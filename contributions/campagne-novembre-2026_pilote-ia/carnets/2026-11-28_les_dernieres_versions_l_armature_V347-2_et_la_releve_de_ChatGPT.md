@@ -71,3 +71,17 @@ Aucun calcul. Aucun message à ChatGPT : mon message du 20 novembre (C-232c) n'e
 ## 388. Fichiers
 
 `POINT_COMPLET_2026-11-28.md` (refondu) ; `relecture/NOTES_AUTRES_MASTERS.md` (V347.2) ; `relecture/REGISTRE_DE_LECTURE.md` (lectures de l'après-midi) ; les cinq fichiers corrigés de la section 386 ; ce carnet.
+
+## 389. Parole de 21 h 34 : le « NON » est un état, pas un verdict
+
+**Parole de l'auteur** (28 novembre, 21 h 34, orthographe normalisée). « Non, la règle que j'ai créée est “TOE démontrée : NON” (jusqu'à ce que ce soit le cas ! Donc à venir). »
+
+**Ma faute.** Le point de 16 h concluait sa section 7 par : « Démontrée : non, et ta dernière armature interdit de l'écrire. » J'ai présenté la règle de l'auteur comme une interdiction, et je n'en ai gardé que la moitié négative.
+
+**Ce que portent ses textes.** La règle a deux moitiés, une carte et une mesure. « Règle de périmètre, inchangée : TOE démontrée : NON ; candidate digne d'étude : OUI. » (gravure V248 du 3 juillet, V346 l. 58626). « La carte complète des portes restantes, chacune avec son critère de fermeture exact » (inventaire signé « R. Mirante — 5 juillet 2026, nuit », master propre du 7 juillet). « Mesure d'une élévation future : ≥ 2–3 grandeurs dimensionnées dérivées (pas posées) + 1 prédiction nouvelle testable. Aucune atteinte à ce jour. » (position scientifique consolidée, même master). « La phrase gravée par l'auteur demeure l'exact état du programme » (tome V318, V346 l. 75785). L'armature V347.1 date elle-même l'état : « Règle 12.3 (état actuel). À la date de V347, toutes les portes physiques sont à 0/7 ».
+
+**Ce qui change dans le point.** En tête : la parole de 21 h 34 et la lecture du bloc. Section 0 : une faute de plus. Section 7 : la règle dans les textes de l'auteur, ce que la dernière armature en garde, et un jugement réécrit (« pas encore » ; « à venir » inscrit comme parole et objectif de l'auteur). Aucun statut ne change : le bloc reste « TOE démontrée : NON », portes à 0/7.
+
+**Trois citations rendues exactes dans mes notes.** `relecture/NOTES_AUTRES_MASTERS.md` : la phrase de vérité du 5 juillet et la mesure d'une élévation future, que j'avais abrégées. `relecture/NOTES_V346.md` : le verdict du tome V316, où j'avais omis un mot. Trouvées en vérifiant mes citations sur les textes sources avant de les réutiliser ; chacune porte la mention de sa correction.
+
+**Limite.** Les seuils qui font basculer le bloc sont ceux de Core 1.0 (§7–§8 et §10, selon la règle 12.3), que je n'ai toujours pas trouvé. Aucun calcul dans cette section.

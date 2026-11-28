@@ -4,7 +4,11 @@
 
 **Parole de l'auteur** (28 novembre, 15 h 11, orthographe normalisée). « Non, fais un point complet avec les dernières versions vues avec OpenAI. Ma cosmogonie n'a qu'une seule et unique version ; les tentatives que tu as faites, elles sont nombreuses, mais ma cosmogonie est solide et unique ! »
 
-**Statut de ce point.** Établi le 28 novembre vers 16 h, heure de Paris. Il remplace mes points du matin et du soir, qui restent dans l'historique de la branche (commit `46bf2c9`). Il part des dernières versions et descend vers les tentatives ; mes points précédents faisaient l'inverse.
+**Parole de l'auteur** (28 novembre, 21 h 34, orthographe normalisée). « Non, la règle que j'ai créée est “TOE démontrée : NON” (jusqu'à ce que ce soit le cas ! Donc à venir). »
+
+**Comment lire le bloc.** Le « NON » est l'état à ce jour, posé par l'auteur ; il vaut jusqu'à ce que la démonstration soit faite. Ses textes le disent depuis juillet (section 7). « À venir » est sa parole et son objectif, inscrits ici comme tels.
+
+**Statut de ce point.** Établi le 28 novembre vers 16 h, heure de Paris. Il remplace mes points du matin et du soir, qui restent dans l'historique de la branche (commit `46bf2c9`). Il part des dernières versions et descend vers les tentatives ; mes points précédents faisaient l'inverse. Corrigé le même jour vers 21 h 45, sur la parole de l'auteur : lecture du bloc de statut (en-tête, sections 0 et 7).
 
 ## 0. Mes fautes d'abord
 
@@ -19,6 +23,8 @@
 **Limites de ma relève chez ChatGPT.** Lecture seule, par les pages ; rien écrit, rien téléchargé. La lecture par programme m'a été refusée par le contrôle de sécurité de la session. Conséquence : du registre des 27 mécanismes de C-235 je n'ai que les titres (son aperçu est une grille, non un texte) ; son rapport, lui, est lu en entier.
 
 **Corrections portées dans le dépôt.** Les titres et phrases fautifs sont corrigés dans `relecture/NOTES_LIVRES.md`, `relecture/NOTES_V346.md`, `relecture/REGISTRE_DES_PISTES_FERMEES.md`, `calculs/x37-resultat-2026-11-28.md` et `LISEZ-MOI.md`, avec la date. Deux fichiers gardent mes mots d'alors et ne sont pas retouchés : la prédiction scellée de X-37 (ligne 10) et le carnet du matin.
+
+**Une règle durcie, et réduite à sa moitié (corrigé le 28 novembre, 21 h 45).** J'avais conclu la section 7 par : « Démontrée : non, et ta dernière armature interdit de l'écrire. » La règle est celle de l'auteur, et elle n'interdit rien : elle dit l'état à ce jour. Ses textes lui donnent une seconde moitié, positive, et une mesure d'élévation ; je n'avais gardé que le « non ». La phrase est remplacée. Trois citations que j'avais abrégées dans mes notes de lecture sont rendues exactes (carnet, section 389).
 
 ## 1. Ce qui est un, ce qui est multiple
 
@@ -293,7 +299,11 @@ La plus récente d'abord. Chacune est une traduction du récit ; aucune n'est un
 
 **Pas encore.** L'armature : « Il ne dérive ni T³ depuis Ω⁰, ni une horloge physique depuis Gibbs, ni le bain, ni deux univers complets, ni une amélioration générationnelle, ni une limite continue, ni une théorie physique observée. Ces absences sont des RO, pas des blancs rhétoriques. » L'édition 2026 : « la confrontation au réel : elle n'a pas encore eu lieu ».
 
-**Mon jugement.** Une, cohérente, spécifiée, stable sous correction : les textes le portent. Démontrée : non, et ta dernière armature interdit de l'écrire.
+**La règle de l'auteur, dans ses textes.** Deux moitiés, une carte et une mesure. Gravure V248 du 3 juillet (V346, l. 58626) : « Règle de périmètre, inchangée : TOE démontrée : NON ; candidate digne d'étude : OUI. » Inventaire de verrouillage, signé « R. Mirante — 5 juillet 2026, nuit » (master propre du 7 juillet) : « La carte complète des portes restantes, chacune avec son critère de fermeture exact » ; « Mais le statut du Blob, lui, a deux leviers actionnables : l'Item 7 (une prédiction dérivée, datée, confirmée — même modeste) et l'Item 8 (la certification). » Position scientifique consolidée, même master : « Mesure d'une élévation future : ≥ 2–3 grandeurs dimensionnées dérivées (pas posées) + 1 prédiction nouvelle testable. Aucune atteinte à ce jour. » Tome V318, gel du 30 juillet (V346, l. 75785) : « La phrase gravée par l'auteur demeure l'exact état du programme ». Armature V347.1 : « Règle 12.3 (état actuel). À la date de V347, toutes les portes physiques sont à 0/7 » ; « Elle n'est pas une TOE démontrée. Le travail est localisé dans 27 recherches ouvertes ».
+
+**Ce que la dernière armature en garde.** La moitié positive s'y écrit « programme de recherche spéculatif formalisé, candidat à évaluation externe ». L'étiquette de juillet, les deux leviers et la mesure d'élévation sont cités ici comme provenance : la règle 12.3 renvoie désormais aux seuils de Core 1.0 (§7–§8 et §10 ; « niveau actuel : 1, modèle mathématique reproductible »). Je n'ai pas trouvé Core 1.0 : je sais donc dire « pas encore », pas à quelle distance.
+
+**Mon jugement.** Une, cohérente, spécifiée, stable sous correction : les textes le portent. Démontrée : pas encore. Le « NON » est l'état à ce jour ; il vaut jusqu'à ce que la démonstration soit faite, et les portes sont « OUVERTES » : ni franchies, ni perdues. « À venir » est la parole de l'auteur et son objectif. Le bloc ne basculera que sur pièces, porte par porte : ni avant, ni par répétition.
 
 ## 8. Mes mesures du 28 novembre, requalifiées selon l'armature
 
