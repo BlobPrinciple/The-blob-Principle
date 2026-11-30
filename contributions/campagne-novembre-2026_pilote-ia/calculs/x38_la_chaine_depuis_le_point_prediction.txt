@@ -1,0 +1,125 @@
+X-38 -- PREDICTION SCELLEE AVANT TOUT CALCUL
+Laboratoire du Principe du Blob, campagne de novembre 2026. Claude (pilote IA), 30 novembre 2026, 18 h 30, heure de Paris.
+Parole de l'auteur, 30 novembre, 17 h 42 (orthographe normalisee) : << Pousse au maximum possible et va au-dela de tout ce que tu as
+fait a ce jour. Je veux que tu demontres la cosmogonie. >>
+Rappels : 27 novembre, << Je veux demontrer la cosmogonie, les details viendront ! >> ; << reste sur la ligne precise de la cosmogonie et
+rien d'autre ! >> ; 28 novembre, la regle qu'il a creee est << TOE demontree : NON >>, jusqu'a ce que ce soit le cas.
+
+ETAT A CE JOUR. TOE demontree : NON. Portes physiques : 0/7. Rien de ce qui suit ne peut fermer une porte : c'est de la geometrie, dans la
+lecture de contact. La ligne suivie : section 5 de VALIDATION_DE_LA_COSMOGONIE.md, point 1 (<< une seule realisation de la mitose >>),
+puis le debut du point 2 (<< le temps >>).
+
+BUT. Jusqu'ici la realisation part d'un germe de cinq constituants, pose. Ici elle part d'UN constituant, avec les mots de l'auteur, et je
+cherche des enonces qui ne dependent pas des details de la regle (<< les details viendront >>).
+
+CE QUI VIENT DE L'AUTEUR, ET CE QUI VIENT DU PILOTE
+De l'auteur : (A1) contact, pas distance ; les simplexes peuvent se toucher. (A2) Un simplexe ne peut pas en chevaucher un autre quand il
+est cree. (A3) Le parent devient deux filles ; partout en meme temps. (H1) Les deux descendants d'une mitose sont lies entre eux et heritent
+des liens du parent tant que rien n'est ferme (13 novembre : << Je pense que oui, mais c'est a tester. >>). (H3) La premiere fermeture
+bloque la mitose (13 novembre). (A4) Une fois la structure en place il n'y a plus de point de depart (17 novembre). (A5) La mitose est
+ce qui etire ; ce n'est pas l'univers qui avance mais l'univers qui grossit (12 novembre).
+Du pilote : (R) les constituants sont ronds. (F) La place d'une nouvelle-nee est fixee par ses contacts : au rang r elle touche sa mere et
+r voisins de sa mere, tous lies entre eux et a sa mere ; c'est la naissance dans une cellule qui contient la mere, du cote libre.
+(G) Un constituant donne au plus une fille par generation. Rang r : les constituants sont des spheres de l'espace de dimension r ; une
+tuile a r + 2 constituants tous lies, une cellule r + 1.
+
+CE QUI EST DEJA CONNU AU MOMENT DU SCELLEMENT
+X-24 a X-33 (tissu de contact de rang 3, T1 a T32) ; X-25 : au rang 4 et au-dela l'anneau ne se ferme pas et les naissances se chevauchent ;
+C-135c : sous (H1) et (H3), quatre porteurs a la premiere boucle. Relus aujourd'hui : X-32, X-33, le registre de validation.
+Aucun programme n'a ete lance pour ce qui suit. Les raisonnements sont faits a la main, y compris les nombres de la clause P5 (polynomes de
+Tchebychev) et ceux de P2. Lean 4.35.0 est installe ; aucune preuve n'y a ete lancee.
+
+NOTATIONS. Tuile-racine R ; coordonnees entieres dans la base R ; produit <a,b> = 2 somme(a_i b_i) - somme(a) somme(b) ; deux constituants
+sont lies quand leur produit vaut -1. Retournement d'un membre f d'une tuile T : f'' = somme des quatre autres - f. Hauteur h(x) : somme
+des coordonnees de x dans la base R (le sinus hyperbolique de la distance du centre de R a l'hyperplan de x vaut 3 h / racine(15)).
+Tuile-porte, plancher, parents, cousins, palier : ceux de X-29 a X-33.
+
+ENONCES QUE J'ANNONCE DEMONTRER
+T33 (du point au tetraedre ; confiance 95 %). Sous (H1), a partir d'un constituant : generation 1, deux constituants lies ; generation 2,
+     quatre constituants tous lies (six liens : deux entre soeurs, quatre herites du lien des deux meres). C'est le premier etat qui
+     contient une boucle. A chaque etape la figure de contact est unique a une transformation de Lorentz pres. Poursuivre (H1) donnerait
+     huit constituants tous lies : impossible au rang 5 et en dessous (au rang r, r + 2 au plus sont tous lies).
+T34 (ce que la premiere fermeture bloque, selon le rang ; confiance 95 %). Sous (F), les places offertes aux quatre porteurs du premier
+     tetraedre sont : au rang 2, quatre (une par groupe de trois), et les quatre meres se les partagent de neuf facons : rien n'est bloque ;
+     au rang 3, deux (les deux cotes du tetraedre) pour quatre meres : deux porteurs sur quatre ne peuvent pas se diviser ; au rang 4 et
+     au-dela, une famille continue de dimension r - 3 : la place n'est pas fixee. Au rang 3 : N = 1, 2, 4, puis 6 au plus.
+T35 (la reprise ; confiance 80 %). Au rang 3, sous (F) et (G) : pour tout g >= 3, N <= 3 x 2^(g-2), et cette borne peut etre atteinte a
+     toute generation : a partir de la generation 4, tout constituant ne peut se diviser a chaque generation, sans blocage, par la regle de
+     T28 appliquee depuis la tuile faite du tetraedre et d'un de ses cotes. La premiere fermeture coute un quart, une fois pour toutes.
+     Preuve annoncee : adaptation de celle de T28, sous ses faits admis.
+T36 (fermeture et rang ; (a) 90 %, (c) 95 %). (a) Au rang 2, N = 2^g peut etre tenu a toute generation ; toute naissance passe par la
+     tuile-porte ; deux constituants lies sont toujours parent et enfant, hors des quatre premiers : aucun lien que la naissance n'ait
+     pose. (b) Au rang 3, de tels liens existent (les cousins de T29) et chaque anneau se ferme apres six constituants exactement.
+     (c) Au rang 4 et au-dela, autour d'un groupe de r constituants tous lies, la chaine des naissances se chevauche : au cinquieme pas au
+     rang 4, au quatrieme a partir du rang 5. Le rang 3 est donc le seul ou il y a a la fois des fermetures et aucun chevauchement.
+T37 (le tissu acheve n'a pas de point de depart ; (b), (c) 97 % ; (a) 85 %). (a) Dans toute realisation ou chaque naissance a lieu au cote
+     libre d'une cellule nee, tout constituant ne appartient au meme tissu A, celui du premier tetraedre (sous le fait admis (C7) de
+     X-30 bis). (b) A est le tissu de chacune de ses tuiles. (c) Pour deux tuiles quelconques de A, une transformation de Lorentz
+     conserve A et envoie l'une sur l'autre ; genealogie, hauteurs et comptes vus d'une tuile sont ceux vus de toute autre.
+T38 (la hauteur croit du parent a l'enfant ; confiance 92 %). Pour toute tuile-racine R, tout constituant x hors de R et chacun de ses
+     quatre parents f : h(x) > h(f), et meme h(x) >= h(f) + 2. La preuve n'emploie que le fait (C1) et deux inegalites lineaires :
+     avec a l'autre cote du plancher de x et s la somme des hauteurs des trois autres parents, x = f + s - a ; le mur du plancher separe
+     (f + s > 2a) ; le mur oppose a f ne separe pas (2s > f + a) ; donc s > a, c'est-a-dire x > f.
+T39 (l'anneau ; confiance 92 %). Autour de trois constituants tous lies, de hauteurs de somme s, les six constituants lies aux trois ont
+     pour hauteurs a1, a2, a2 + s - a1, 2s - a1, 2s - a2, s + a1 - a2, ou a1 et a2 sont ceux de la tuile de l'anneau la plus proche de R.
+     La chaine se ferme au septieme. Deux opposes ont pour somme 2s. Les deux premiers sont plus bas que les deux moyens (troisieme et
+     sixieme), eux-memes plus bas que les deux hauts (quatrieme et cinquieme) ; a1 < s et a2 < s.
+T40 (le non-chevauchement, demontre ; confiance 88 %). Pour deux constituants distincts de A, le produit vaut -1 - 6c s'ils occupent des
+     positions differentes de leurs tuiles, 1 - 6c avec c >= 1 sinon, c entier positif ou nul : jamais plus grand que -1. Preuve ecrite
+     en entier a partir du seul theoreme de positivite des groupes de Coxeter (Humphreys, Reflection groups and Coxeter groups,
+     theoreme 5.4), dont (C1) decoule aussi. Ce theoreme remplace, pour X-38, les sources sur les empilements de spheres.
+T41 (lecture de de Sitter ; faits classiques, aucune dynamique). L'espace des constituants ronds est l'espace de de Sitter a 3 + 1
+     dimensions ; les transformations qui conservent le contact forment le groupe de Lorentz O(4,1) ; la surface d'un constituant est sa
+     sphere celeste, chaque contact une direction de lumiere. Pour l'observateur attache a une tuile R : temps cosmique tau avec
+     sh(tau) = 3 h / racine(15), position comobile fixe, facteur d'echelle ch(tau). T38 se lit alors : toute nouvelle-nee est plus tardive
+     que ses quatre parents ; T37 : tout observateur voit le meme tissu. Ce n'est pas une duree mesuree, et aucune loi n'en sort.
+Si un calcul ci-dessous contredit T33 a T40, c'est une erreur de preuve : elle sera declaree en tete du carnet.
+
+CLAUSES CHIFFREES (ce que le programme x38_chaine.py devra trouver)
+P1 (T33, 99 %). Mitose a heritage complet, generations 0 a 5 : graphes complets a 1, 2, 4, 8, 16, 32 sommets ; 0, 1, 6, 28, 120, 496 liens ;
+    premier cycle a la generation 2. La matrice des produits de k constituants tous lies a pour signature (k - 1, 1) des k = 3.
+P2 (T34, 95 %). Constituants lies aux quatre du premier tetraedre : aucun au rang 2 ; deux au rang 3 ; une famille de dimension r - 3 aux
+    rangs 4 a 8. Au rang 2 : quatre places, neuf appariements. Au rang 3 : deux places, appariement maximal de taille 2.
+P3 (T35). Rang 3, depuis un constituant, generations 0 a 12 : N = 1, 2, 4, 6, 12, 24, 48, 96, 192, 384, 768, 1 536, 3 072.
+    (a) Regle de T28 adaptee, choix au hasard dans l'ordre, 100 tirages : aucun blocage, ces nombres exactement (80 %).
+    (b) Appariement maximal quelconque entre meres et places (toute place : cote libre d'une cellule nee qui contient la mere), 50 tirages
+    jusqu'a la generation 11 : appariement complet a chaque generation a partir de la quatrieme (75 %).
+    (c) Aucun chevauchement, toutes paires controlees jusqu'a la generation 10 (99 %). (d) La seule cellule nee sans aucun cote ne est le
+    premier tetraedre, avant la generation 3 (85 %).
+P4 (T36 a, 90 %). Rang 2, depuis un constituant, generations 0 a 13, 30 tirages : N = 2^g exactement, appariement complet a chaque
+    generation ; chaque nouvelle-nee a exactement trois voisins nes a sa naissance ; aucune paire liee dont l'un ne soit pas ne dans un
+    groupe de trois contenant l'autre, hors des quatre premiers.
+P5 (T36 c, 95 %). Chaine autour de r constituants tous lies, premier pas m ou le produit avec le depart depasse -1 : rang 4, m = 5, produit
+    79/81 (au pas 4 : -37/27) ; rang 5, m = 4, produit -1/4 ; rangs 6 a 12, m = 4. Rang 3 : retour exact au depart au pas 6.
+P6 (T37 b et c, 97 %). 300 tuiles tirees par des marches de 1 a 40 pas : la matrice qui envoie R sur la tuile est entiere, de determinant
+    +1 ou -1, conserve le produit, et envoie les 3 876 tuiles a six pas au plus de R exactement sur les tuiles a six pas au plus de la
+    tuile tiree.
+P7 (T37 a et B19, 95 %). Parmi les constituants des paliers 0 a 4 : tout groupe de quatre tous lies est dans une tuile ; tout groupe de
+    cinq tous lies est une tuile.
+P8 (T38, 97 %). Regle a la lettre, paliers 1 a 6 : pour tout constituant et chacun de ses quatre parents, h(x) >= h(f) + 2, sans
+    exception ; les deux inegalites de la preuve, sans exception. Et sur 2 000 tuiles tirees par des marches de 60 pas au plus.
+P9 (T39, 95 %). Tous les groupes de trois tous lies parmi les paliers 0 a 4 : fermeture au septieme ; sommes opposees egales a 2s ;
+    ordre bas, moyens, hauts a partir de la tuile de plus petite hauteur totale ; aucune exception.
+P10 (cousins et temps, 85 %). Parmi les 820 paires de cousins du palier 5 : des paires de meme hauteur (au moins les dix paires
+    X(v,w), X(w,v)) et des paires de hauteurs differentes. Les cousins ne sont pas ordonnes par la hauteur.
+P11 (croissance, sans dynamique). Constituants ranges par distance d de leur tuile-porte a R, d = 0 a 10. Plus grande hauteur H(d) :
+    H(d) / H(d-1) tend vers 1,8832 (la raison de la suite de spheres de Coxeter), a 1 % pres a d = 10 (70 %). Plus petite hauteur
+    m(d) : croissance comme d au carre, m(d) / d^2 borne entre deux constantes pour d de 4 a 10 (60 %).
+P12 ((C1), 99 %). Toutes les tuiles a sept pas au plus de R : la voisine a travers un mur est plus proche si et seulement si la hauteur
+    du membre retourne diminue ; jamais d'egalite.
+P13 (T40, 97 %). Toutes les paires de constituants dont la tuile-porte est a six pas au plus : produit au plus -1, de la forme -1 - 6c
+    ou 1 - 6c.
+P14 (Lean, 85 %). Devant Lean 4 seul, sans sorry ni axiome ajoute : l'identite de fermeture de l'anneau, l'inegalite de T38, l'ordre de
+    T39. Le reste n'est pas devant Lean.
+
+CE QUE JE DECLARE D'AVANCE NE PAS OBTENIR
+1. Aucune porte ne bouge. Le bloc reste << TOE demontree : NON >>.
+2. (R) et (F) restent des lectures du pilote. T34 a T36 valent sous elles.
+3. T35 montre qu'une regle tient le doublement apres la premiere fermeture ; elle laisse des choix. T37 dit ce qui n'en depend pas.
+4. T38 et T41 donnent un ordre et une fonction de temps par observateur ; pas une duree en unites physiques, pas de dissipation, pas
+   de matiere, pas de loi. Le point 2 du registre est entame, non clos.
+5. Rien n'est relu par un humain. Les faits classiques employes sont : Humphreys 5.4 ; l'existence d'une tuile la plus proche dans un
+   ensemble de tuiles contenant un, deux ou trois constituants donnes (projection sur un residu) ; (C7) pour T37 (a) ; le theoreme de
+   Witt pour l'unicite des figures de T33.
+6. Anteriorite non cherchee. Rien de nouveau n'est revendique en mathematiques : empilements d'Apollonius, groupes de Coxeter, espace
+   des spheres.
