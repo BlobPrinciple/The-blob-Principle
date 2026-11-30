@@ -1,0 +1,111 @@
+X-39 -- PREDICTION SCELLEE AVANT TOUT CALCUL
+Laboratoire du Principe du Blob, campagne de novembre 2026. Claude (pilote IA), 30 novembre 2026. L'heure est celle du commit.
+Parole de l'auteur, 30 novembre, 19 h 37 : << Les temps pas le temps ! >>
+
+ETAT A CE JOUR. TOE demontree : NON. Portes physiques : 0/7. Rien de ce qui suit ne peut fermer une porte : c'est de la geometrie, dans la
+lecture de contact.
+
+MA FAUTE, D'ABORD
+X-38 (section 390, point 14 ; sections 395, 398 et 401) et le registre de validation (section 5, point 2, intitule << Le temps >>)
+cherchent UN temps : une duree, commune aux observateurs. J'y compte comme un manque que la hauteur de T38 depende de la tuile d'ou l'on
+regarde. Or l'armature V347.1 ecrit, en I.4 : << Il n'y a pas un temps. Il y en a trois, et ils n'apparaissent pas ensemble. >> Elle
+definit, en II.4, t1 comme << le nombre de mitoses le long d'une genealogie donnee. Il est un compteur d'evenements, non une duree
+physique >>, et dit de t0 : << ce n'est pas une horloge >>. Le master V346 porte la correction de l'auteur du 23 juillet (EH.3) : << les
+trois temps sont unis >> ; le Temps 2 donne une orientation, << un sens >>, << non une duree >> ; << un seul systeme regarde par deux
+horloges >>. Je l'avais releve le 28 novembre (notes de relecture ; X-37) et je ne l'ai porte ni dans le registre ni dans X-38. C'est la
+troisieme fois que cette faute est faite : 23 juillet, 28 novembre, 30 novembre.
+
+BUT
+Reprendre la chaine depuis le point (X-38) avec la bonne cible : ce que le tissu de contact porte de chacun des trois temps de l'auteur,
+et le rapport de ses deux horloges. Protocole de l'auteur (23 juillet) : << taux de fermeture des K4 contre compte de mitoses >>.
+
+LES TROIS TEMPS, MOTS DE L'AUTEUR (armature V347.1, I.4 et II.4 ; master V346, EH.3 ; accents, indices et tirets transcrits)
+Temps 1, t0, l'eternite : << le temps du substrat et du porteur. Il n'a pas de fleche, pas de perte, pas d'avant ni d'apres. >> ;
+   t0 << designe l'absence d'ordre non trivial >>.
+Temps 2, t1, la direction : << Il nait avec la mitose. >> ; << parent et un enfant, et cet ordre ne peut pas etre inverse : ce qui a ete
+   grave reste grave. C'est une irreversibilite sans usure. Rien ne se perd, mais quelque chose s'accumule. >>
+Temps 3, t2, la dissipation : << Il n'apparait qu'avec la matiere. >> ; 23 juillet : << Le Temps 3 est une etape pour la MATIERE >>,
+   << dissipation par fermeture et ralentissement de la mitose >>, << non pour le simplexe >>.
+
+CE QUI EST DEJA CONNU AU MOMENT DU SCELLEMENT
+X-38 en entier (T33 a T41, clauses P1 a P14, ajouts de la section 397) et son contre-audit. En particulier : au rang 2, aucune paire liee
+hors parente (P4) ; au rang 3, de 337 a 402 liens entre cousins pour 3 072 constituants a la generation 12 (P3 a), soit 0,110 a 0,131 par
+constituant ; par distance de tuile, 10, 30, 120, 390, 1 350 tuiles de cousins pour 60, 210, 690, 2 340, 7 830 constituants nouveaux ; le
+contre-exemple du contre-auditeur (une fille plus basse que sa mere, vue d'une autre tuile). X-37 : le protocole des deux horloges,
+execute sur les operateurs de mai de l'auteur. Relus aujourd'hui : armature I.4 et II.4 ; livre, edition 2026, chapitres sur les trois
+temps ; master V346, XXIV.5 et EH.3.
+Aucun programme n'a ete lance pour ce qui suit. Les raisonnements sont faits a la main.
+
+NOTATIONS
+Celles de X-38. Genealogie d'une tuile R : la relation << f est un parent de x >>, parents comptes depuis R ; ancetre : parent, parent de
+parent, etc. Fermeture : lien entre deux constituants nes qui n'est pas pose par une naissance (a sa naissance, une nouvelle-nee est liee
+aux quatre membres de sa cellule ; tout autre lien est une fermeture). Palier rho_R(x) : 0 sur R, sinon 1 + le plus grand palier des
+quatre parents de x. Passer par les tuiles-portes : toute nouvelle-nee nait quand ses quatre parents sont nes.
+
+ENONCES QUE J'ANNONCE DEMONTRER (sous les faits (K1) a (K4) de X-38)
+T42 (temps 1 : ni fleche, ni avant, ni apres, dans le tissu acheve ; confiance 93 %).
+  (a) Les symetries du tissu (retournements et permutations des positions) envoient tout constituant sur tout autre ; et pour deux
+      constituants lies quelconques, l'une d'elles les echange. Donc aucune fonction definie par le tissu seul ne distingue un
+      constituant d'un autre, et aucun lien ne recoit un sens du tissu seul.
+  (b) Deux constituants distincts sont separes par un intervalle du genre espace (carre de la difference au moins 4) : dans la lecture
+      de de Sitter, aucun n'est dans le passe ni dans le futur de l'autre.
+  (c) Pour deux constituants distincts x et y, il existe une tuile d'ou x est plus bas que y, et une tuile d'ou y est plus bas que x.
+      Deux tuiles differentes sont toujours en desaccord sur l'ordre des hauteurs d'au moins une paire.
+T43 (temps 2 : une orientation par genealogie, non une duree ; (a), (b), (d) 93 % ; (c) 88 %). Pour toute tuile R :
+  (a) la parente comptee depuis R engendre un ordre partiel strict ; la hauteur y croit d'au moins 2 a chaque pas ; tout constituant
+      n'a qu'un nombre fini d'ancetres ;
+  (b) dans toute realisation qui part de R et passe par les tuiles-portes, x ne nait pas avant la generation rho_R(x) ; la regle ou
+      toutes les cellules enfantent ensemble realise l'egalite ; et h(x) >= 1 + 2 rho_R(x) ;
+  (c) un ancetre nait avant son descendant dans toute realisation qui part de R et passe par les tuiles-portes ; et deux constituants
+      dont aucun n'est l'ancetre de l'autre naissent dans un ordre dans une telle realisation, dans l'ordre inverse dans une autre
+      (sous (F), une naissance a la fois). Le compte des mitoses depend de l'histoire ; l'ordre partiel, non ;
+  (d) pour tout x hors de R et tout parent f de x : comptes depuis la tuile obtenue en retournant f dans la tuile-porte de x, x est un
+      parent de f. Toute parente d'une genealogie est renversee dans une autre.
+Temps 3 : je n'annonce aucun theoreme nouveau. X-38 a deja : la premiere fermeture ralentit la mitose au rang 3 et a lui seul (T34,
+T36) ; des fermetures hors naissance n'existent qu'au rang 3 (T36).
+Si un calcul ci-dessous contredit T42 ou T43, c'est une erreur de preuve : elle sera declaree en tete du carnet.
+
+CLAUSES CHIFFREES (programme x39_temps.py, qui importe x38_chaine.py)
+Q1 (T42 a et c ; 97 %). Les 300 constituants dont la tuile-porte est a quatre pas au plus de R. (i) Pour 2 000 paires tirees de
+    constituants distincts (x, y) : la tuile de la preuve contient x et non y ; vus d'elle, x est a la hauteur 1 et y a une hauteur d'au
+    moins 3 ; de meme en echangeant x et y. (ii) Pour toutes les paires liees parmi ces 300 : l'application de la preuve est entiere,
+    conserve le produit, echange les deux constituants, et envoie sur lui-meme l'ensemble des tuiles a trois pas au plus de leur tuile
+    commune. Aucune exception.
+Q2 (T42 b ; 99 %). Deja etabli par la clause P13 de X-38 (produit au plus -1 pour 5 542 785 paires) : le carre de la difference vaut
+    2 - 2 <x,y>, donc au moins 4. Non recalcule.
+Q3 (T43 d ; 97 %). Tous les couples (parent f, enfant x) dont la tuile-porte de x est a cinq pas au plus de R : 3 940 couples. Depuis
+    la tuile de l'enonce, x est un parent de f ; x y est a la hauteur 1, f a la hauteur 3. Aucune exception.
+Q4 (T43 b ; 95 %). Regle ou toutes les cellules enfantent, paliers 1 a 5 (1 795 constituants) : le palier de naissance est rho_R,
+    calcule par les tuiles-portes ; h >= 1 + 2 rho_R. Aucune exception.
+Q5 (T43 c ; 90 %). 300 paires tirees de constituants dont aucun n'est l'ancetre de l'autre, parmi ceux dont la tuile-porte est a cinq
+    pas au plus : les deux realisations de la preuve sont construites, une naissance a la fois ; chaque naissance a lieu au cote libre
+    d'une cellule nee, sans chevauchement ; x nait avant y dans l'une, y avant x dans l'autre. Aucune exception.
+Q6 (desaccord de deux tuiles ; mesure). Parmi les 300 constituants a quatre pas au plus, part des paires dont l'ordre des hauteurs est
+    renverse entre R et une tuile R' : strictement positive pour R' a un, deux et trois pas ; plus grande a deux pas qu'a un pas (80 %).
+    Je ne predis pas sa valeur.
+Q7 (les deux horloges au rang 3, regle de T35, 30 tirages, 13 generations ; mesure). Naissances b_g = N_g - N_(g-1) ; fermetures c_g.
+    (i) aucune fermeture avant la generation 4 (99 %) ;
+    (ii) fermetures cumulees / N a la generation 12 : entre 0,105 et 0,135 dans chaque tirage (replique de P3 a ; 85 %) ;
+    (iii) taux c_g / b_g, moyenne sur les tirages, pour g de 8 a 13 : entre 0,09 et 0,15 a chaque generation ; et le taux de la
+          generation 13 a moins de 15 % de celui de la generation 9 : les deux horloges battent en proportion (65 %) ;
+    (iv) N = 3 x 2^(g-2) exactement malgre les fermetures, sans blocage (deja P3 a ; 97 %) : une fermeture d'anneau ne coute aucune
+         naissance.
+Q8 (hauteur et generation, memes tirages ; mesure, lecture de T41). Moyenne du logarithme de la hauteur des nouvelles-nees de la
+    generation g, moyennee sur les tirages : une droite en g pour g de 6 a 13, R2 >= 0,99 (75 %) ; facteur par generation entre 1,5 et
+    2,3 (55 %). Sous cette lecture seulement : exponentielle dans le compte des generations, loi de puissance dans le compte des
+    naissances ou des fermetures, d'exposant ln(facteur) / ln 2.
+Q9 (les deux horloges sous la regle ou toutes les cellules enfantent, paliers 1 a 6 ; mesure). Fermetures par palier k_p : k_1 = 0 et
+    k_2 = 10 (95 %) ; k_p / naissances du palier entre 0,2 et 0,8 pour p = 4, 5 et 6 (60 %). Le rapport des deux horloges depend de la
+    regle.
+Q10 (rang 2). Deja etabli par la clause P4 de X-38 et par T36 (a) : aucune fermeture, a aucune generation. Non recalcule. Au rang 2 il
+    n'y a qu'une horloge.
+
+CE QUE JE DECLARE D'AVANCE NE PAS OBTENIR
+1. Aucune porte ne bouge. Le bloc reste << TOE demontree : NON >>.
+2. Le temps 3 n'est pas obtenu : rien ne s'use dans le tissu de contact ; il n'y a ni matiere ni dissipation. Compter les fermetures
+   comme l'horloge de la matiere est une lecture, tiree du protocole de l'auteur.
+3. T42 et T43 sont des consequences courtes de X-38. Elles disent ce que le tissu porte des temps 1 et 2 dans la lecture de contact ;
+   elles ne montrent pas que cette lecture est celle du Blob. Les hypotheses (R), (F) et (G) restent du pilote.
+4. Aucune duree, aucune horloge physique. L'armature classe elle-meme en echec la derivation d'une horloge (Echec 4.10).
+5. Rien n'est relu par un humain. Rien de nouveau n'est revendique en mathematiques ; qu'une histoire de naissances ne porte qu'un ordre
+   partiel est une idee connue (croissance sequentielle des ensembles causaux). Anteriorite non cherchee au-dela.
