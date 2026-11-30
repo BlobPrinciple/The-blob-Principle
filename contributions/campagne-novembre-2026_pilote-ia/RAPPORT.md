@@ -680,6 +680,8 @@ Détail : [carnet X-24](carnets/2026-11-22_X-24_contact_lorentz_moteur.md). **TO
 
 **Ce que cela ne donne pas.** Ni la TOE, ni la cosmogonie démontrée, ni le temps 3, ni une horloge.
 
+**Ajout de 21 h 41 : le zeptoverse.** Parole de l'auteur : « Et si nous en étions à ce fameux état découvert récemment !? Le zeptoverse ». Elle est consignée comme hypothèse exploratoire et confrontée aux sources (carnet, section 415). Le zeptoverse est le surnom d'une plage de distances, vers 10⁻²¹ m. Le résultat récent (LHCb, arXiv:2611.00230) est un indice à 3,2 écarts-types d'une désintégration prévue, au taux prévu par le Modèle standard. Ce qui tient : le tissu de X-38 et X-39 est au stade des tétraèdres nus, d'avant la calcification, où le livre de l'auteur ne met aucune usure. Ce qui ne tient pas : ce stade n'est pas le zeptoverse, qui est de la matière, treize à quatorze ordres de grandeur au-dessus du grain tel que le master l'ancre. Aucun calcul nouveau sur le tissu, aucun statut modifié, section non auditée.
+
 ## 9. Les prochaines épreuves
 
 1. **L'exclusion entre simplexes** : un porteur ne traverse pas une face. C'est la donnée de l'auteur, et le modèle ne la respecte pas encore.

@@ -36,7 +36,7 @@ Ce carnet a été réécrit après le contre-audit (section 411). Ce qui a été
 20. **Rien de nouveau n'est revendiqué en mathématiques.** Qu'une histoire de naissances ne porte qu'un ordre partiel est le point de départ de la croissance séquentielle des ensembles causaux (D. P. Rideout et R. D. Sorkin, « A Classical Sequential Growth Dynamics for Causal Sets », Physical Review D 61, 024002, 2000 ; je n'en ai lu que le résumé). Antériorité non cherchée au-delà.
 21. **Bilan de la prédiction.** Neuf clauses sur dix sont vraies ; Q5 ne l'est que hors de la tuile de départ. T42 est démontré. T43 l'est, sauf la seconde phrase de (c), fausse telle que scellée.
 
-**Écrit ou repris après le contre-audit, non audité** : les points 3 à 7, 9, 11 à 13 et 21 ci-dessus ; l'énoncé et la preuve de T43 (c) ; T44 en entier, son programme et ses sorties ; la section 410.
+**Écrit ou repris après le contre-audit, non audité** : les points 3 à 7, 9, 11 à 13 et 21 ci-dessus ; l'énoncé et la preuve de T43 (c) ; T44 en entier, son programme et ses sorties ; la section 410 ; la section 415, ajoutée à 21 h 41.
 
 ## 404. Les temps, dans les textes de l'auteur
 
@@ -236,5 +236,78 @@ Cela ne donne pas le temps 3 : rien ne s'use. Cela ne valide pas la TOE et ne d�
 - `calculs/x39_temps.py`, qui importe `calculs/x38_chaine.py`. Sorties : `x39_Q1.out`, `x39_Q3.out`, `x39_Q4.out`, `x39_Q5.out`, `x39_Q6.out`, `x39_Q7Q8_1_15.out`, `x39_Q7Q8_16_15.out`, `x39_Q7Q8_bilan.out`, `x39_Q9_6.out`.
 - `calculs/x39_ajout_ordre_synchrone.py`, ajout non scellé. Sorties : `x39_ajout_ordre_10.out`, `x39_ajout_places_10.out`.
 - `calculs/x39_contre_audit_rapport.md` : rapport du contre-audit, versé tel quel. `calculs/x39_contre_audit/` : son code et ses sorties.
+
+## 415. Ajout du 30 novembre, 21 h 41 : « Le zeptoverse »
+
+**Parole de l'auteur**, après lecture du résultat : « Et si nous en étions à ce fameux état découvert récemment !? Le zeptoverse ». Je la consigne comme une hypothèse exploratoire de l'auteur [H].
+
+Cette section ne contient aucun calcul nouveau sur le tissu : une lecture des sources, une lecture des textes de l'auteur, et une conversion d'échelle faite sur des nombres déjà versés. Elle n'est ni scellée ni contre-auditée. Aucun statut ne bouge.
+
+### 415.1 Ce qu'est le zeptoverse (sources lues le 30 novembre)
+
+Le zeptoverse n'est pas un état. C'est le surnom d'une plage de distances, autour de 10⁻²¹ m (un zeptomètre), cent milliards de fois sous la taille d'un atome. Les communiqués britanniques du 3 novembre 2026 l'emploient. Le mot « Zeptouniverse » est plus ancien : Buras, Buttazzo, Girrbach-Noe et Knegjens, *Can we reach the Zeptouniverse with rare K and B_{s,d} decays?*, JHEP 11 (2014) 121, arXiv:1408.0728, où 200 TeV correspondent à 10⁻²¹ m.
+
+Rien n'y a été découvert. Le résultat récent est celui de la collaboration LHCb : *Evidence for the decay B⁰ → μ⁺μ⁻ and improved measurements of the decay B⁰ₛ → μ⁺μ⁻*, arXiv:2611.00230, daté du 2 novembre 2026, soumis à Physical Review X, non encore relu par les pairs. Données de 2024 et 2025, 18 fb⁻¹ à 13,6 TeV.
+
+| Grandeur | Mesure, trois périodes combinées | Prévision du Modèle standard |
+|---|---|---|
+| B(B⁰ → μ⁺μ⁻) | (1,14 +0,42 −0,39 (stat) ± 0,05 (syst)) × 10⁻¹⁰ | (1,03 ± 0,05) × 10⁻¹⁰ |
+| B(B⁰ₛ → μ⁺μ⁻) | (3,25 +0,26 −0,25 (stat) +0,13 −0,12 (syst)) × 10⁻⁹ | (3,66 ± 0,14) × 10⁻⁹ |
+
+Le signal B⁰ → μ⁺μ⁻ atteint 3,2 écarts-types (3,0 pour la troisième période seule) : un indice, sous le seuil de 5 qui fait une découverte. L'article conclut : « All measurements are found to be in agreement with the Standard Model expectations. » Il ne parle pas de zeptomètre ; il dit que ces processus sondent des énergies jusqu'à 100 TeV, soit ħc/E ≈ 2 × 10⁻²¹ m (ma conversion).
+
+Réserve : j'ai lu l'article par un outil d'extraction, en deux passes concordantes, et non page à page. Ces chiffres sont à relire sur le PDF avant tout usage public.
+
+### 415.2 Ce que disent les textes de l'auteur
+
+Le livre (édition 2026) place le simplexe sous toute échelle nommée : « un point infiniment plus petit que tout ce que tu saurais imaginer ». Il fait de la matière un empilement : « chaque étage est une strate de calcification » ; « Un proton ne se défait pas spontanément. Il est calcifié. » ; « en dessous, la mitose pousse ».
+
+Il ne donne l'usure qu'à la matière verrouillée : « Un tétraèdre nu est fragile. Un tétraèdre lié par les produits de la forge est verrouillé. » Et le temps de la dissipation, t₂, « n'existe que là où il y a du volume calcifié ».
+
+Le master V346 place le grain à l'échelle de Planck, et dit de quel droit : « Le Blob vit à l'échelle de Planck — conséquence des choix d'ancrage, non une prédiction. » Ses ancres : « arête fondamentale 2,68 l_P = 4,33×10⁻³⁵ m » (V207) ; « La longueur de Planck vaut 1,95 mailles du substrat isotrope » (DY.4). Il ajoute qu'« il ne prédit pas encore de nombre dimensionné spécifique ».
+
+L'armature V347.1, dernière en date, ne fixe aucune échelle : « Le récit n'a pas eu besoin de Maxwell, d'Einstein, du Modèle Standard, de Planck ni de ΛCDM. »
+
+### 415.3 Confrontation
+
+**Ce qui tient.** Le tissu de X-38 et X-39 a des volumes fermés et aucun liant : rien n'y gêne la division (T35, compte exact). Dans les mots du livre, ce sont des tétraèdres nus. L'absence d'usure y est donc ce que le livre dit du stade d'avant la calcification. C'est ma lecture. Elle précise la section 412 : ce que le tissu ne donne pas, c'est ce qui précède l'usure chez l'auteur, la forge, les liants, la calcification.
+
+**Ce qui ne tient pas : ce stade n'est pas le zeptoverse.**
+
+1. Ce que LHCb observe est de la matière qui se défait : un méson B⁰, fait d'un quark b et d'un quark d, qui devient deux muons. Dans les mots de l'auteur, et c'est ma lecture, un étage de la calcification, où le temps 3 est à l'œuvre.
+2. Les ancres du master mettent le grain treize à quatorze ordres de grandeur sous le zeptomètre. Le rapport vaut 2,3 × 10¹³ pour l'arête de 4,33 × 10⁻³⁵ m, 6,2 × 10¹³ pour la longueur de Planck, 1,2 × 10¹⁴ pour la maille de DY.4.
+3. Le tissu achevé n'a aucune échelle : ses symétries échangent tous les constituants (T42), et une taille n'y existe que vue d'une tuile (T38, T43). Il ne peut pas être situé à 10⁻²¹ m, ni ailleurs. Une échelle demande une règle graduée, donc de la matière.
+
+**Mettre le grain lui-même au zeptomètre.** L'ancre de DY.4 lie la maille à la gravité : ℓ_P = ℓ/√G_pur, avec G_pur = 0,2639 mesuré dans le modèle. Une maille de 10⁻²¹ m, à G_pur égal, donnerait une constante de Newton environ 10²⁸ fois plus forte que la vraie. Je n'ai pas recalculé DY.4, et l'armature ne reprend pas cette ancre.
+
+Du dehors, la veille du 15 octobre rappelle la borne de LHAASO (arXiv:2402.06009) : pas de dépendance linéaire de la vitesse de la lumière à l'énergie en dessous de dix fois l'énergie de Planck. Un grain de 10⁻²¹ m qui disperserait la lumière au premier ordre serait exclu ; un grain qui ne la disperse pas ne l'est pas par cette borne.
+
+**Ce que le résultat de LHCb fait au Blob.** Il contraint, il n'appuie pas : le Modèle standard prévoyait ce taux, et la mesure tombe à 0,3 incertitude de la prévision. Le Blob n'a ni particules ni couplages dérivés (verrous V5 à V7 ouverts) : il ne prévoit rien pour cette désintégration. S'il loge un jour une structure vers 10⁻²¹ m, elle devra laisser ce taux intact, à la précision d'aujourd'hui, environ 35 %.
+
+### 415.4 Conversion d'échelle (estimation)
+
+Combien de générations de mitose séparent le grain du zeptomètre ? La réponse dépend de la lecture.
+
+| Lecture | Hypothèses | Générations |
+|---|---|---|
+| Tissu de contact, règle synchrone de T35 | moyenne de ln h : 6,2779 à la génération 13, pente 0,5571 par génération (Q8) | 58 à 61 |
+| Tissu de contact, toutes les cellules enfantent | moyenne de ln h : 4,0474 au palier 6, pente 0,594 par palier (sorties de l'auditeur, `calculs/x39_contre_audit/q4q9.out`) | 52 à 54 paliers |
+| Grains de taille égale (règle U de l'auteur), remplissage compact, doublement à chaque génération | nombre de grains = cube du rapport ; N = 3·2^(g−2) | 134 à 141 |
+
+Pour les deux premières lignes : vu de la tuile d'origine, dans sa réalisation régulière, un constituant de hauteur h est une sphère de rayon angulaire arccot(3h/√15). Le rapport des rayons, origine sur nouvelle-née, vaut 0,7062 h pour h grand. On cherche la génération g où ce rapport atteint R, le rapport du zeptomètre au grain : g = 13 + (ln(R/0,7062) − 6,2779)/0,5571. Pour la troisième : g = 2 + log₂(R³/3).
+
+Ce sont des extrapolations : treize générations calculées, une soixantaine demandées. Chaque fourchette vient des trois ancres du master. L'écart entre les lignes n'est pas une incertitude : il sépare deux lectures, des constituants ronds de toutes tailles (R) ou des fils de longueur commune (B3 du registre).
+
+Vérification du dictionnaire sur la tuile régulière : cinq sphères de rayon 52,24°, de produit −1 deux à deux ; la retournée e₀″, de hauteur 3, a pour rayon 23,28°, et la somme des deux rayons égale la distance des centres, 75,52°.
+
+### 415.5 Ce que l'hypothèse devient, et la suite
+
+Sous une forme qui s'éprouve, elle devient : la première matière calcifiée apparaît à une génération g★. Avec une ancre, g★ donne une longueur, et le zeptomètre est un barreau de l'échelle parmi d'autres. Il faut pour cela un tissu qui calcifie.
+
+La règle est dans le livre : « là où il y a du volume calcifié, la division ne passe plus librement. Le porteur veut se diviser ; le tétraèdre auquel il appartient l'en empêche. » C'est le point 1 de la section 413, avec sa règle.
+
+Angle mort relevé : la veille du Projet ne suivait pas la physique des saveurs. Ce résultat avait vingt-sept jours. Ni le Projet (recherches `zeptoverse` et `LHCb`) ni le labo (recherches `zepto`, `LHCb` et `2611.00230`) n'en portaient trace.
+
+Sources : arXiv:2611.00230 ; arXiv:1408.0728 ; communiqués des universités de Birmingham et de Manchester et de l'UKRI, 3 novembre 2026 ; IFLScience, 18 novembre 2026 ; veille du 15 octobre 2026 (Projet).
 
 TOE démontrée : NON. Portes physiques : 0/7.
