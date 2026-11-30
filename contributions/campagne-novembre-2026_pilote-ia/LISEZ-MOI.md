@@ -1,6 +1,6 @@
 # Campagne de novembre 2026 — guide du dossier
 
-> **TOE démontrée : NON** · portes physiques 0/7 · aucun statut modifié par ce versement.
+> **TOE démontrée : NON** · portes physiques 0/7 · aucun statut du programme modifié par ce versement. Dans le registre du pilote, une ligne change d'état le 30 novembre : B33, de « réfuté » à « sous condition » (X-38).
 
 Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1er et le 13 novembre 2026 : ce qui a été pensé, calculé, prédit, réfuté et retiré. Rien n'a été trié pour faire bonne figure.
 
@@ -9,6 +9,7 @@ Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1e
 | Vous avez | Lisez |
 |---|---|
 | cinq minutes | [POINT_COMPLET_2026-11-28.md](POINT_COMPLET_2026-11-28.md) : le point le plus récent (refondu le 28 novembre à 16 h : une cosmogonie, ses dernières versions dont l'armature V347.2, les tentatives rangées comme tentatives) |
+| cinq minutes de plus | [le carnet X-38 du 30 novembre](carnets/2026-11-30_X-38_la_chaine_depuis_le_point_premiere_fermeture_rang_3_tissu_sans_depart_et_hauteur.md) : la chaîne depuis un seul constituant, sous des hypothèses nommées ; ce qui est faux ou retiré en tête |
 | dix minutes | [RAPPORT.md](RAPPORT.md) : le point complet du 13 novembre, les échecs en premier |
 | une demi-heure | [VALIDATION_DE_LA_COSMOGONIE.md](VALIDATION_DE_LA_COSMOGONIE.md) : les 90 principes de la cosmogonie, l'état de chacun, le compte |
 | une heure | [VERROUILLAGE_TOE_V2.md](VERROUILLAGE_TOE_V2.md) : la cosmogonie, principe par principe, avec le détail des épreuves |
@@ -19,8 +20,8 @@ Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1e
 
 | Dossier | Contenu |
 |---|---|
-| [`carnets/`](carnets/) | Trente-cinq carnets de laboratoire, du 1er au 28 novembre. Chaque laboratoire y a sa section : question, protocole, prédiction, résultat, écarts déclarés. |
-| [`calculs/`](calculs/) | 331 programmes Python et sept fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
+| [`carnets/`](carnets/) | Trente-six carnets de laboratoire, du 1er au 30 novembre. Chaque laboratoire y a sa section : question, protocole, prédiction, résultat, écarts déclarés. |
+| [`calculs/`](calculs/) | 333 programmes Python et huit fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
 | [`relecture/`](relecture/) | La relecture intégrale demandée le 28 novembre : registre de lecture, notes par master et par livre, et le [registre des pistes fermées](relecture/REGISTRE_DES_PISTES_FERMEES.md) (qui a fermé chaque piste, et sur quoi). |
 | [`echanges/`](echanges/) | Les messages du pilote à ChatGPT (résultats et demandes de recoupement). |
 | [`chatgpt/`](chatgpt/) | Deux protocoles figés et deux passations de ChatGPT, à l'octet près, et les [empreintes](chatgpt/EMPREINTES.md) de tous ses fichiers. |

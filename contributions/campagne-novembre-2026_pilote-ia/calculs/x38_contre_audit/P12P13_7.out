@@ -1,0 +1,2 @@
+{"partie": "P12", "duree_s": 0.2, "tuiles": 13056, "par_distance": [1, 5, 20, 70, 240, 810, 2730, 9180], "murs": 19380, "desaccords": 0, "egalites": 0, "meme_distance": 0, "positions_incoherentes": 0, "constituants_porte_a_distance_au_plus": [6, 3330], "tuile_la_plus_proche_unique": 3330, "egale_a_la_descente": 3330}
+{"partie": "P13", "constituants": 3330, "paires": 5542785, "plus_grand_produit": -1, "hors_forme": 0, "paires_liees": 15210, "liees_meme_position": 0, "par_position": [666, 666, 666, 666, 666], "duree_s": 2.2}

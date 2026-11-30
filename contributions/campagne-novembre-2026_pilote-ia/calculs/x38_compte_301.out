@@ -1,0 +1,1 @@
+{"ajout_non_scelle": "compte", "hauteur_maximale": 301, "constituants": 328080, "tuiles": 515046, "seuils": [9, 19, 37, 75, 151, 301], "constituants_de_hauteur_au_plus_le_seuil": [90, 390, 2040, 10590, 58170, 328080], "pentes_logarithmiques_entre_seuils_successifs": [1.9624, 2.4825, 2.3309, 2.4342, 2.5077], "valeur_classique_de_la_dimension_du_residu": 2.4739465, "duree_s": 3.4}

@@ -1,0 +1,2 @@
+{"partie": "P8", "paliers": [5, 5, 20, 90, 330, 1350, 5490], "constituants": 7290, "plus_petits_ecarts": [[2, 40], [4, 180], [6, 240], [8, 540]], "duree_s": 34.2, "hors_racine": 7285, "paires": 29140, "exceptions": 0, "mur_plancher": 0, "mur_oppose": 0, "plancher_pas_ne_avant": 0}
+{"partie": "P10", "constituants_paliers_0_5": 1800, "paires_liees": 8010, "parent_enfant": 7180, "cousins": 820, "meme_hauteur": 280, "ecarts": [[0, 280], [2, 300], [4, 240]]}

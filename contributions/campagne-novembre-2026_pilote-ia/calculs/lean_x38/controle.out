@@ -1,0 +1,34 @@
+== outils
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+== empreinte
+4e9e4c59c2b74dba3fac828cad45dd0c65b84bbb56cd8da130eb57c405d963cf  AnneauEtHauteur.lean
+== 1. Lean compile les enonces et les preuves
+'X38.anneau_ferme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X38.hauteur_croit' depends on axioms: [propext, Quot.sound]
+'X38.hauteur_croit_de_deux' depends on axioms: [propext, Quot.sound]
+'X38.ordre_de_l_anneau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X38.deux_conditions_suffisent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X38.ecart_des_hauts' depends on axioms: [propext, Quot.sound]
+lean AnneauEtHauteur : code 0
+== 2. mots interdits (attendu : 0 partout)
+sorry : 0
+native_decide : 0
+axiom : 0
+unsafe : 0
+implemented_by : 0
+extern : 0
+opaque : 0
+== 3. rejeu par le verificateur de Lean
+leanchecker : code 0
+== 4. enonces modifies : la preuve ne doit plus passer (code 1). Passent (code 0) : l'enonce intact, et le dernier essai (c3 equivaut a c4, c6 a c1)
+intact_recopie : code 0
+anneau_retour_faux : code 1
+anneau_somme_fausse : code 1
+hauteur_trop_forte : code 1
+hauteur_sans_le_mur_du_plancher : code 1
+hauteur_sans_le_mur_oppose : code 1
+ordre_renverse : code 1
+ordre_des_hauts_impose : code 1
+ordre_sans_la_premiere_condition : code 1
+ordre_avec_quatre_conditions_equivalentes : code 0
+== fin

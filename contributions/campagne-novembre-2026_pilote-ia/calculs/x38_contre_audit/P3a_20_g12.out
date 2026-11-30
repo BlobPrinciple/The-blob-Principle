@@ -1,0 +1,1 @@
+{"partie": "P3a", "generation_4": "appariement", "strategie": "hasard", "generations": 12, "attendu": [1, 2, 4, 6, 12, 24, 48, 96, 192, 384, 768, 1536, 3072], "duree_s": 89.2, "tirages": 20, "exacts": 20, "blocages": 0, "blocages_par_generation": {}, "plancher_hors_ou_mere_hors": 0, "naissances": 61320}

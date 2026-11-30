@@ -1386,3 +1386,47 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-37 bis (extension à 128 000 sommets et sensibilité de la composition aux taux posés ; prédiction scellée avant calcul) | `x37b_sensibilite.jsonl` | 11 502 |
 | X-37 bis (extension à 128 000 sommets et sensibilité de la composition aux taux posés ; prédiction scellée avant calcul) | `x37b_extension.jsonl` | 20 485 |
 | X-37 bis (extension à 128 000 sommets et sensibilité de la composition aux taux posés ; prédiction scellée avant calcul) | `x37b_extension_analyse.out` | 4 504 |
+| X-38 (la chaîne depuis le point : première fermeture, rang, tissu achevé, hauteur ; prédiction scellée avant calcul) | `x38_la_chaine_depuis_le_point_prediction.txt` | 13 347 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_chaine.py` | 37 994 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P1.out` | 1 292 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P11_10.out` | 1 296 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P12P13_7.out` | 884 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P2.out` | 1 303 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P3a_1_100.out` | 28 335 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P3b_1_50.out` | 14 346 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P4_1_30.out` | 9 842 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P5.out` | 5 063 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P6_300.out` | 338 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P7P9.out` | 608 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P8P10_6.out` | 861 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_P8m_2000.out` | 210 |
+| X-38 (programme autonome, arithmétique exacte, et ses sorties par clause) | `x38_compte_301.out` | 382 |
+| X-38 (l'anneau et la hauteur devant Lean 4 : énoncés, script de contrôle, sortie) | `lean_x38/AnneauEtHauteur.lean` | 4 300 |
+| X-38 (l'anneau et la hauteur devant Lean 4 : énoncés, script de contrôle, sortie) | `lean_x38/controle.sh` | 2 864 |
+| X-38 (l'anneau et la hauteur devant Lean 4 : énoncés, script de contrôle, sortie) | `lean_x38/controle.out` | 1 422 |
+| X-38 (contre-audit indépendant : rapport versé tel quel) | `x38_contre_audit_rapport.md` | 4 817 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P1.out` | 287 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P11_9.out` | 1 039 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P12P13_7.out` | 529 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P2.out` | 803 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P3a_100_g10.out` | 295 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P3a_20_g12.out` | 305 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P3a_adverse_30_g10.out` | 293 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P3a_g4_sequentiel_4000.out` | 277 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P3a_sequentiel_200_g6.out` | 280 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P3b_50_g10.out` | 277 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P4_30_g11.out` | 195 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P5.out` | 1 633 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P6_60.out` | 196 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P7P9.out` | 380 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P8P10_6.out` | 458 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/P8m_2000.out` | 110 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/ca_x38.py` | 31 655 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/compte_151.out` | 171 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/compte_301.out` | 188 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/lancer.sh` | 848 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/lean_controle_rejeu.out` | 1 422 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/lemmeA.out` | 135 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/obs.out` | 518 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/p19.out` | 140 |
+| X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/poly.out` | 149 |
