@@ -1,0 +1,5 @@
+{"controle": "Q6", "tuile": "un pas", "paires": 44850, "renversees": 5489, "part": 0.1224, "egalite_d_un_cote": 13317, "part_hors_egalites": 0.1741}
+{"controle": "Q6", "tuile": "deux pas", "paires": 44850, "renversees": 7417, "part": 0.1654, "egalite_d_un_cote": 12780, "part_hors_egalites": 0.2313}
+{"controle": "Q6", "tuile": "trois pas, trois positions", "paires": 44850, "renversees": 8194, "part": 0.1827, "egalite_d_un_cote": 12166, "part_hors_egalites": 0.2507}
+{"controle": "Q6", "tuile": "trois pas, retour", "paires": 44850, "renversees": 8061, "part": 0.1797, "egalite_d_un_cote": 12405, "part_hors_egalites": 0.2485}
+{"controle": "Q6 sur les 990 constituants a cinq pas", "tuile": "un pas", "paires": 489555, "part": 0.1769}

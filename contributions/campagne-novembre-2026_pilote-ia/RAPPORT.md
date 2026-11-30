@@ -666,6 +666,20 @@ Détail : [carnet X-24](carnets/2026-11-22_X-24_contact_lorentz_moteur.md). **TO
 
 **Ce que cela ne donne pas.** Ni la TOE, ni la cosmogonie démontrée. Une chaîne de géométrie sous des hypothèses nommées, dont trois ne sont pas de l'auteur.
 
+## 8 sexvicies. Ajout du 30 novembre : X-39 — les trois temps
+
+**Aucun verrou ne bouge : TOE 0/7.** Carnet : [`carnets/2026-11-30_X-39_les_trois_temps_ce_que_la_chaine_depuis_le_point_porte_de_chacun_et_les_deux_horloges.md`](carnets/2026-11-30_X-39_les_trois_temps_ce_que_la_chaine_depuis_le_point_porte_de_chacun_et_les_deux_horloges.md), sections 403 à 414. Prédiction scellée et poussée avant calcul (commit 7f91131). Parole de l'auteur (30 novembre, 19 h 37) : « Les temps pas le temps ! »
+
+**Ce qui est faux ou manque, d'abord.** Ma faute, pour la troisième fois : X-38 et le registre cherchaient un temps unique, une durée commune aux observateurs, alors que l'armature écrit « Il n'y a pas un temps. Il y en a trois ». Une phrase de la prédiction scellée est fausse : deux constituants sans ascendance ne naissent dans les deux ordres que s'ils sont tous deux hors de la tuile de départ, et seulement dans des histoires où l'on naît un à la fois ; la clause Q5 n'est tenue que hors de cette tuile. Le premier jet faisait dire à l'armature plus qu'elle ne dit sur t₁ ; la phrase est retirée. Le temps 3 n'est pas obtenu : rien ne s'use dans le tissu de contact. Le rapport des deux horloges dépend de la règle, et il est compté en liens, non en K₄ comme le demande l'auteur.
+
+**Ce qui est démontré [T, sous les faits et les lectures de X-38].** T42 : toute fonction conservée par les symétries du tissu est constante, et pour deux constituants liés une symétrie les échange ; deux constituants ne sont jamais l'un dans le passé de l'autre ; deux tuiles sont toujours en désaccord sur l'ordre des hauteurs d'une paire. T43 : pour chaque tuile, l'ascendance est un ordre partiel, qu'aucune histoire passant par les tuiles-portes ne renverse ; toute parenté d'une généalogie est renversée dans une autre. T44, ajouté après le contre-audit et non audité : sous la règle synchrone de T35, tout constituant né à la génération g a sa tuile-porte à g − 3 pas de la plus proche des deux tuiles du premier tétraèdre ; l'heure d'une place ne dépend pas de l'histoire.
+
+**Ce qui est mesuré [M].** Les deux horloges du protocole de l'auteur, dans le tissu de contact. Rang 2 : aucune fermeture. Rang 3, règle de T35, 30 tirages de 13 générations : une fermeture pour 8,4 naissances, taux stable de la génération 9 à la génération 13, et aucune naissance perdue. Rang 3, toutes les cellules enfantent : une pour 2,2. Hauteur des nouvelles-nées, vue de la tuile d'origine : facteur 1,746 par génération sous la règle de T35.
+
+**Contre-audit indépendant** (IA de la même famille, code écrit à neuf) : tous les nombres refaits sont retrouvés ; une phrase fausse, un écart non déclaré, quatre trous d'étiquette ou de portée, six choses présentées trop fort ; tout est repris et déclaré. Rapport : `calculs/x39_contre_audit_rapport.md`.
+
+**Ce que cela ne donne pas.** Ni la TOE, ni la cosmogonie démontrée, ni le temps 3, ni une horloge.
+
 ## 9. Les prochaines épreuves
 
 1. **L'exclusion entre simplexes** : un porteur ne traverse pas une face. C'est la donnée de l'auteur, et le modèle ne la respecte pas encore.

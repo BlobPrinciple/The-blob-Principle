@@ -1,0 +1,3 @@
+{"ajout": "ordre des naissances entre deux histoires synchrones", "generations": 10, "graines": [1, 2], "constituants_par_histoire": 768, "nes_dans_les_deux_hors_de_la_tuile_d_origine": 36, "paires": 630, "paires_d_ordre_inverse": 0, "exemple": null}
+{"ajout": "ordre des naissances entre deux histoires synchrones", "generations": 10, "graines": [1, 3], "constituants_par_histoire": 768, "nes_dans_les_deux_hors_de_la_tuile_d_origine": 64, "paires": 2016, "paires_d_ordre_inverse": 0, "exemple": null}
+{"ajout": "ordre des naissances entre deux histoires synchrones", "generations": 10, "graines": [2, 3], "constituants_par_histoire": 768, "nes_dans_les_deux_hors_de_la_tuile_d_origine": 50, "paires": 1225, "paires_d_ordre_inverse": 0, "exemple": null}

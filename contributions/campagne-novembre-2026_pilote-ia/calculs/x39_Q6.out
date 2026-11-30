@@ -1,0 +1,4 @@
+{"clause": "Q6", "tuile": "un pas", "paires": 44850, "ordre_renverse": 5489, "part": 0.1224, "egalite_d_un_cote_au_moins": 13317}
+{"clause": "Q6", "tuile": "deux pas", "paires": 44850, "ordre_renverse": 7417, "part": 0.1654, "egalite_d_un_cote_au_moins": 12780}
+{"clause": "Q6", "tuile": "trois pas, trois positions", "paires": 44850, "ordre_renverse": 8194, "part": 0.1827, "egalite_d_un_cote_au_moins": 12166}
+{"clause": "Q6", "tuile": "trois pas, retour sur la premiere position", "paires": 44850, "ordre_renverse": 8061, "part": 0.1797, "egalite_d_un_cote_au_moins": 12405}

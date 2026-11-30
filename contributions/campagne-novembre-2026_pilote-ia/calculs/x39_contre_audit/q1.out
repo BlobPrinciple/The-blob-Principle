@@ -1,0 +1,2 @@
+{"controle": "Q1 (i), T42 (c)", "constituants": 300, "essais": 4000, "exceptions": 0}
+{"controle": "Q1 (ii), T42 (a), symetrie w P_tau w^-1 construite par reflexions", "paires_liees_parmi_les_300": 1350, "paires_testees": 250, "conformes": 250, "tuiles_testees_par_paire": 96}

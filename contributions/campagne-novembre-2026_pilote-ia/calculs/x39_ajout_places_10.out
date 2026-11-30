@@ -1,0 +1,21 @@
+{"ajout": "generation moins distance de la tuile-porte", "generations": 10, "graine": 1, "constituants_nes_depuis_la_generation_3": 764, "effectifs_par_ecart_et_cote_du_mur": [[2, "au-dela du mur", 255], [3, "en deca du mur", 509]]}
+{"ajout": "generation moins distance de la tuile-porte", "generations": 10, "graine": 2, "constituants_nes_depuis_la_generation_3": 764, "effectifs_par_ecart_et_cote_du_mur": [[2, "au-dela du mur", 255], [3, "en deca du mur", 509]]}
+{"ajout": "generation moins distance de la tuile-porte", "generations": 10, "graine": 3, "constituants_nes_depuis_la_generation_3": 764, "effectifs_par_ecart_et_cote_du_mur": [[2, "au-dela du mur", 255], [3, "en deca du mur", 509]]}
+{"ajout": "generation moins distance de la tuile-porte", "generations": 10, "graine": 4, "constituants_nes_depuis_la_generation_3": 764, "effectifs_par_ecart_et_cote_du_mur": [[2, "au-dela du mur", 255], [3, "en deca du mur", 509]]}
+{"ajout": "generation moins distance de la tuile-porte", "generations": 10, "graine": 5, "constituants_nes_depuis_la_generation_3": 764, "effectifs_par_ecart_et_cote_du_mur": [[2, "au-dela du mur", 255], [3, "en deca du mur", 509]]}
+{"ajout": "generation moins distance de la tuile-porte", "generations": 10, "graine": 6, "constituants_nes_depuis_la_generation_3": 764, "effectifs_par_ecart_et_cote_du_mur": [[2, "au-dela du mur", 255], [3, "en deca du mur", 509]]}
+{"ajout": "meme place, deux histoires", "graines": [1, 2], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 36, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [1, 3], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 64, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [1, 4], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 63, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [1, 5], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 89, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [1, 6], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 68, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [2, 3], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 50, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [2, 4], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 96, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [2, 5], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 51, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [2, 6], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 107, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [3, 4], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 51, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [3, 5], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 83, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [3, 6], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 104, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [4, 5], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 98, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [4, 6], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 70, "nes_a_des_generations_differentes": 0}
+{"ajout": "meme place, deux histoires", "graines": [5, 6], "nes_dans_les_deux_hors_de_la_tuile_d_origine": 54, "nes_a_des_generations_differentes": 0}

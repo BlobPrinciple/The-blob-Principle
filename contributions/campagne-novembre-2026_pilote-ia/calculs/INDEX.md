@@ -1430,3 +1430,27 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/obs.out` | 518 |
 | X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/p19.out` | 140 |
 | X-38 (contre-audit indépendant : code écrit à neuf et sorties) | `x38_contre_audit/poly.out` | 149 |
+| X-39 (les trois temps de l'auteur dans la chaîne depuis le point, et les deux horloges ; prédiction scellée avant calcul) | `x39_les_trois_temps_prediction.txt` | 10 745 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_temps.py` | 13 105 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q1.out` | 194 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q3.out` | 65 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q4.out` | 183 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q5.out` | 153 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q6.out` | 578 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q7Q8_16_15.out` | 5 500 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q7Q8_1_15.out` | 5 491 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q7Q8_bilan.out` | 992 |
+| X-39 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x39_Q9_6.out` | 236 |
+| X-39 (ajout non scellé, après le contre-audit : l'heure d'une place sous la règle synchrone ; programme et sorties) | `x39_ajout_ordre_synchrone.py` | 5 023 |
+| X-39 (ajout non scellé, après le contre-audit : l'heure d'une place sous la règle synchrone ; programme et sorties) | `x39_ajout_ordre_10.out` | 755 |
+| X-39 (ajout non scellé, après le contre-audit : l'heure d'une place sous la règle synchrone ; programme et sorties) | `x39_ajout_places_10.out` | 3 665 |
+| X-39 (contre-audit indépendant : rapport versé tel quel) | `x39_contre_audit_rapport.md` | 4 971 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/base.out` | 169 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/bilan.out` | 1 453 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/ca39.py` | 20 726 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q1.out` | 277 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q3.out` | 108 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q4q9.out` | 1 540 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q5.out` | 604 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q6.out` | 737 |
+| X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q7_20x13.out` | 8 387 |

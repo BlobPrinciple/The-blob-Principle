@@ -12,6 +12,8 @@ Prédiction scellée avant tout calcul : `calculs/x38_la_chaine_depuis_le_point_
 
 Ce carnet a été repris après le contre-audit (section 399). Les passages écrits ou repris après son passage n'ont pas été audités ; ils sont nommés à la fin de la section 390.
 
+**Erratum du 30 novembre, 19 h 37.** Parole de l'auteur : « Les temps pas le temps ! » Le point 14 de la section 390, la fin des sections 395 et 398 et le point 2 de la section 401 jugent T38 sur un temps unique : une durée, commune aux observateurs. La cosmogonie ne la demande pas : elle pose trois temps, et le deuxième est un compte et un sens, non une durée. Ces passages sont repris dans le carnet X-39. Le texte ci-dessous n'est pas retouché.
+
 ## 390. Ce qui est faux, manque ou reste ouvert, d'abord
 
 1. **La cosmogonie n'est pas démontrée.** Aucune porte ne bouge. Ce carnet démontre des énoncés de géométrie, dans la lecture de contact, sous trois lectures du pilote : les constituants sont ronds (R) ; la place d'une nouvelle-née est fixée par ses contacts (F) ; un constituant donne au plus une fille par génération (G). Il ne montre pas que ces lectures sont celles du Blob.
