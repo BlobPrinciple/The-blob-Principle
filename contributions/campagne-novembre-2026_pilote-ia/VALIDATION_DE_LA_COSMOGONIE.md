@@ -189,7 +189,7 @@ Les trois temps (X-39). L'auteur a corrigé le 30 novembre : « Les temps pas le
 
 D'après la grille des verrous, elle porte : N = 2^g, l'étirement par l'arête, les paliers, la mitose emprisonnée, la symbiose des âges, la cellule de quatre, le parent qui devient deux filles, un volume sans chevauchement, et, par son opérateur, les deux lignées, les modes protégés aux rencontres, la neutralité, la séparation et la persistance du bain, une seule vitesse au premier ordre.
 
-Elle ne porte pas : l'espace né des seuls contacts (les trois dimensions et les distances y sont posées par le germe) ; la règle U (elle y est instable, C-149c) ; le temps ; la cadence ; l'évolution du bain ; la règle de Born.
+Elle ne porte pas : l'espace né des seuls contacts (les trois dimensions et les distances y sont posées par le germe) ; la règle U (elle y est instable, C-149c) ; une horloge ; la cadence ; l'évolution du bain ; la règle de Born.
 
 ### Où ils s'excluent
 
