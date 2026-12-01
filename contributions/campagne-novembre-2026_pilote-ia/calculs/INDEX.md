@@ -1500,3 +1500,50 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/mur_six_anciens_5x80.out` | 6 252 |
 | X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/mur_six_jeunes_5x80.out` | 6 238 |
 | X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/paliers_6.out` | 4 500 |
+| X-41 (le moteur du tome V343 rejoué ; prédiction scellée avant tout calcul de mesure) | `x41_le_moteur_du_tome_V343_prediction.txt` | 7 824 |
+| X-41 (moteur T³ scellé : Pachner 2→3 et 3→2 sur le tore, trois actions ; contrôle de structure et 66 tours) | `x41_moteur_t3.py` | 14 518 |
+| X-41 (moteur T³ scellé : Pachner 2→3 et 3→2 sur le tore, trois actions ; contrôle de structure et 66 tours) | `x41_moteur_t3_controle.out` | 636 |
+| X-41 (moteur T³ scellé : Pachner 2→3 et 3→2 sur le tore, trois actions ; contrôle de structure et 66 tours) | `x41_moteur_t3_mesures.out` | 137 387 |
+| X-41 (lecture mécanique des clauses, comparaison au tome, échelle, clic, expositions) | `x41_lecture_des_clauses.py` | 22 015 |
+| X-41 (lecture mécanique des clauses, comparaison au tome, échelle, clic, expositions) | `x41_lecture_des_clauses.out` | 5 730 |
+| X-41 (lecture mécanique des clauses, comparaison au tome, échelle, clic, expositions) | `x41_lecture_du_tome.out` | 6 242 |
+| X-41 (lecture mécanique des clauses, comparaison au tome, échelle, clic, expositions) | `x41_lecture_de_l_echelle.out` | 6 325 |
+| X-41 (lecture mécanique des clauses, comparaison au tome, échelle, clic, expositions) | `x41_lecture_du_clic.out` | 2 620 |
+| X-41 (lecture mécanique des clauses, comparaison au tome, échelle, clic, expositions) | `x41_lecture_des_expositions.out` | 2 623 |
+| X-41 (l'énoncé E2 est une identité de comptage exacte) | `x41_ajout_identite_de_flux.py` | 2 551 |
+| X-41 (l'énoncé E2 est une identité de comptage exacte) | `x41_ajout_identite_de_flux.out` | 1 052 |
+| X-41 (prolongement scellé : L = 7 et troisième graine) | `x41_prolongement_prediction.txt` | 3 680 |
+| X-41 (prolongement scellé : L = 7 et troisième graine) | `x41_prolongement_mesures.out` | 29 341 |
+| X-41 (prolongement scellé : L = 7 et troisième graine) | `x41_lecture_du_prolongement.out` | 2 375 |
+| X-41 (contre-calculs scellés de deux phrases de ChatGPT : le gel à neuf, n_c selon la durée) | `x41_contre_calculs_des_phrases_de_chatgpt_prediction.txt` | 2 938 |
+| X-41 (contre-calculs scellés de deux phrases de ChatGPT : le gel à neuf, n_c selon la durée) | `x41_ajout_gel_a_neuf.py` | 3 936 |
+| X-41 (contre-calculs scellés de deux phrases de ChatGPT : le gel à neuf, n_c selon la durée) | `x41_ajout_gel_a_neuf.out` | 716 |
+| X-41 (contre-calculs scellés de deux phrases de ChatGPT : le gel à neuf, n_c selon la durée) | `x41_tours_courts_mesures.out` | 48 264 |
+| X-41 (contre-calculs scellés de deux phrases de ChatGPT : le gel à neuf, n_c selon la durée) | `x41_lecture_de_la_duree.out` | 4 267 |
+| X-41 (addendum scellé : n_c compté depuis le début du tour) | `x41_n_c_compte_depuis_le_debut_prediction.txt` | 1 722 |
+| X-41 (addendum scellé : n_c compté depuis le début du tour) | `x41_ajout_depuis_le_debut.py` | 2 531 |
+| X-41 (addendum scellé : n_c compté depuis le début du tour) | `x41_ajout_depuis_le_debut_fenetres.out` | 47 446 |
+| X-41 (addendum scellé : n_c compté depuis le début du tour) | `x41_ajout_depuis_le_debut.out` | 8 507 |
+| X-41 (second prolongement scellé : la traversée entre μ = 2 et μ = 3, départs froid et chaud) | `x41_la_traversee_prediction.txt` | 3 358 |
+| X-41 (second prolongement scellé : la traversée entre μ = 2 et μ = 3, départs froid et chaud) | `x41_ajout_traversee.py` | 5 379 |
+| X-41 (second prolongement scellé : la traversée entre μ = 2 et μ = 3, départs froid et chaud) | `x41_traversee_mesures.out` | 84 559 |
+| X-41 (second prolongement scellé : la traversée entre μ = 2 et μ = 3, départs froid et chaud) | `x41_traversee_bilan.out` | 9 784 |
+| X-41 (troisième prolongement scellé : séries de N₃ au point de traversée ; pentes ajoutées après lecture) | `x41_le_point_de_traversee_prediction.txt` | 2 884 |
+| X-41 (troisième prolongement scellé : séries de N₃ au point de traversée ; pentes ajoutées après lecture) | `x41_ajout_serie.py` | 6 228 |
+| X-41 (troisième prolongement scellé : séries de N₃ au point de traversée ; pentes ajoutées après lecture) | `x41_series_mesures.out` | 58 204 |
+| X-41 (troisième prolongement scellé : séries de N₃ au point de traversée ; pentes ajoutées après lecture) | `x41_series_bilan.out` | 3 109 |
+| X-41 (troisième prolongement scellé : séries de N₃ au point de traversée ; pentes ajoutées après lecture) | `x41_series_pentes.out` | 1 017 |
+| X-41 (contre-audit indépendant : rapport) | `x41_contre_audit_rapport.md` | 22 495 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/citations.out` | 1 506 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/citations.py` | 731 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/complements.out` | 80 786 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/lancer.sh` | 682 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/lancer_complements.sh` | 712 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/lecture_des_nombres_du_carnet.txt` | 1 468 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/moteur_independant.c` | 13 217 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/resume.txt` | 7 489 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/resume_complements.txt` | 6 189 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/resumer.py` | 1 314 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/sommet_du_flux.out` | 24 666 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/sommet_du_flux.py` | 1 192 |
+| X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/tours.out` | 62 552 |

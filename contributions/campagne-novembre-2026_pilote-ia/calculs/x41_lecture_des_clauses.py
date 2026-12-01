@@ -161,7 +161,7 @@ def partie_echelle(R):
     for act in ('A0', 'A1', 'A2'):
         for mu in (1.0, 2.0, 3.0):
             T = {}
-            for L in (4, 5, 6):
+            for L in (4, 5, 6, 7):
                 v = G[(act, mu, L)]
                 if v:
                     moy = lambda f: (lambda w: None if None in w else sum(w) / len(w))([f(x) for x in v])

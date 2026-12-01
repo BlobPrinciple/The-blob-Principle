@@ -6,6 +6,8 @@ les numeros de 4-simplexe sont remis a "depart" entre deux blocs, parce que le c
  serie L mu blocs taille graine   : une ligne JSON : la serie de N3 (un releve par bloc), ses moments sur la seconde moitie, son histogramme.
  bilan f...                        : par L, le mu ou la variance de N3 est la plus grande, l'aplatissement, et la croissance de la variance avec N0.
 Aplatissement m4 / m2^2 : 3 pour une cloche, 1 pour deux pics egaux ; au-dessous de 2, je dis "deux bosses".
+Partie ajoutee apres le scelle et apres lecture des series (declaree au carnet) :
+ pentes f...                       : par L, la pente des aretes par sommet entre deux mu, et sa croissance avec N0 ; le croisement des tailles.
 Claude, 1er decembre 2026."""
 import json, math, os, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -48,3 +50,12 @@ if __name__ == '__main__':
             sortie(dict(partie='verdicts', exposant_en_L_de_la_variance_sur_N0_au_pic=round(e, 2), rappel='3 si la variance croit comme N0^2 (deux phases), moins sinon',
                         S1_deux_bosses_a_la_plus_grande_taille=(pics[Ls[-1]]['aplatissement'] is not None and pics[Ls[-1]]['aplatissement'] < 2),
                         S2_exposant_au_moins_2=(e >= 2), S3_mu_du_pic_par_taille={str(L): pics[L]['mu'] for L in Ls}, aretes_par_sommet_au_pic={str(L): pics[L]['aretes_par_sommet'] for L in Ls}))
+    elif a[0] == 'pentes':
+        R = [json.loads(l) for f in a[1:] for l in open(f) if l.strip()]; R = [r for r in R if r.get('partie') == 'serie']; A = {(r['L'], r['mu']): r['aretes_par_sommet'] for r in R}; D = {(r['L'], r['mu']): round(r['moyennes_par_quart'][3] / r['moyennes_par_quart'][2] - 1, 3) for r in R}
+        Ls = sorted({L for L, mu in A}); MU = sorted({mu for L, mu in A})
+        sortie(dict(partie='aretes par sommet', par_mu={str(mu): {str(L): A[(L, mu)] for L in Ls} for mu in MU}, derive_entre_les_quarts_3_et_4={str(mu): {str(L): D[(L, mu)] for L in Ls} for mu in MU},
+                    sens_avec_la_taille={str(mu): ('monte' if all(A[(Ls[i + 1], mu)] > A[(Ls[i], mu)] for i in range(len(Ls) - 1)) else 'descend' if all(A[(Ls[i + 1], mu)] < A[(Ls[i], mu)] for i in range(len(Ls) - 1)) else 'ni l un ni l autre') for mu in MU}))
+        for lo, hi in ((2.35, 2.45), (2.3, 2.5)):
+            P = {L: (A[(L, lo)] - A[(L, hi)]) / (hi - lo) for L in Ls}
+            sortie(dict(partie='pentes', entre=[lo, hi], pente_par_L={str(L): round(P[L], 2) for L in Ls}, rapport_des_pentes_extremes=round(P[Ls[-1]] / P[Ls[0]], 3), rapport_des_N0=round((Ls[-1] / Ls[0]) ** 3, 3),
+                        exposant_en_N0=round(math.log(P[Ls[-1]] / P[Ls[0]]) / (3 * math.log(Ls[-1] / Ls[0])), 2)))

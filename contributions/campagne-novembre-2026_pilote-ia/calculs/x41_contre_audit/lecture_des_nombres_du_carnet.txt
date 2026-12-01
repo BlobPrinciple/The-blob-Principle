@@ -1,0 +1,22 @@
+434 clic L=4 A1 3e6 :
+ mu 3.0 ajoutes 156508 fermes 99.889% ouverts 173.0 delai 1894.5 N3 271.3 graines 2
+ mu 2.0 ajoutes 293643 fermes 99.833% ouverts 491.3 delai 3094.0 N3 749.7 graines 3
+ mu 1.0 ajoutes 209265 fermes 99.537% ouverts 968.7 delai 6970.3 N3 1516.0 graines 3
+434/436 n_c bilan (moyenne, ES, ET par graine) A1 :
+ mu 1.0 L 4 toutes 5.8314 ES 0.0065 ET 0.0112 n=3 stationnaires 5.8314 n=3 valence 5.7569 N1/N0 24.69
+ mu 1.0 L 5 toutes 5.8985 ES 0.0197 ET 0.0340 n=3 stationnaires 5.8985 n=3 valence 5.8738 N1/N0 47.56
+ mu 1.0 L 6 toutes 5.8846 ES 0.0068 ET 0.0118 n=3 stationnaires 5.8846 n=3 valence 5.9262 N1/N0 81.28
+ mu 1.0 L 7 toutes 5.9289 ES 0.0140 ET 0.0197 n=2 stationnaires 5.9289 n=2 valence 5.9535 N1/N0 128.87
+ mu 2.0 L 4 toutes 5.6407 ES 0.0019 ET 0.0033 n=3 stationnaires 5.6407 n=3 valence 5.5281 N1/N0 12.71
+ mu 2.0 L 5 toutes 5.8396 ES 0.0024 ET 0.0042 n=3 stationnaires 5.8388 n=2 valence 5.7592 N1/N0 24.92
+ mu 2.0 L 6 toutes 5.9154 ES 0.0076 ET 0.0131 n=3 stationnaires 5.9154 n=3 valence 5.8539 N1/N0 41.06
+ mu 2.0 L 7 toutes 5.9380 ES 0.0061 ET 0.0087 n=2 stationnaires 5.9380 n=2 valence 5.9071 N1/N0 64.58
+436 A0 mu=1 :
+ L 4 rho 0.684 valence 5.7215 n_c 4.9293
+ L 5 rho 0.665 valence 5.8546 n_c 4.9460
+ L 6 rho 0.658 valence 5.9151 n_c 4.9705
+ L 7 rho 0.650 valence 5.9460 n_c 4.9814
+437 pente en unites de rho (pente N1/N0 divisee par (N0-1)/2) entre 2,35 et 2,45 :
+ L 5 pente rho 0.202
+ L 6 pente rho 0.184
+ L 7 pente rho 0.216
