@@ -1,0 +1,30 @@
+X-41, CONTRE-CALCULS DE DEUX PHRASES D'ETAPE DE CHATGPT -- LE GEL A NEUF, ET n_c SELON LA DUREE
+Prediction scellee avant ces deux calculs. Claude, pilote IA. 1er decembre 2026, 8 h 40, heure de Paris.
+Auteur du Blob Principle : Rudolphe Mirante. Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+SITUATION (declaree).
+ChatGPT (GPT-6.2 Astra, effort Max) est en pause depuis 8 h 30 environ : quota epuise, retabli a 12 h 56 selon sa page. Je n'ai de lui
+que sept phrases d'etape, aucun tableau, aucun programme. Deux de ces phrases se laissent contre-calculer avec mes seuls programmes :
+(a) "fermer un anneau imposerait le gel a exactement neuf constituants" (mur du paroxysme de X-40), avec "une enumeration exhaustive
+    jusqu'a onze constituants" ;
+(b) sur le moteur T^3 : "le seuil n_c change nettement avec la duree d'observation".
+Rien de lui n'est accepte sans contre-calcul ; rien de moi non plus.
+
+(a) LE GEL A NEUF. Protocole : depart de X-40 (la cellule K et ses deux cotes, six constituants) ; regle du mur de x40_etages.py (permis) ;
+toutes les suites de naissances permises, sans la discipline des balayages (c'est un sur-ensemble des histoires de X-40), jusqu'a onze
+constituants. Programme : x41_ajout_gel_a_neuf.py, qui importe x40_etages.py.
+G1. Toute naissance qui ferme un anneau porte l'etat a neuf constituants exactement, et plus aucune place n'y est permise (65 %).
+G2. Il existe des etats a onze constituants ou une place reste permise, et aucun d'eux n'a ferme d'anneau (80 %).
+Ce qui ferait tomber (a) : un anneau ferme a une autre taille que neuf, ou un etat a anneau qui pousse encore.
+
+(b) n_c SELON LA DUREE. Mes tours du premier scelle sont longs (6.10^6 pas a L = 5, 12.10^6 a L = 6) et le tissu n'y devient
+stationnaire qu'apres plusieurs millions de pas. Hypothese [H] : les n_c du tome V343 a L = 5 et 6 ont ete lus pendant la croissance
+du tissu (le tome ne donne pas la duree ; sa table du clic annonce 3.10^6 pas a L = 4). Deux effets jouent en sens contraires : un
+tissu encore peu dense tire n_c vers le bas ; une croissance en cours (plus de 2->3 que de 3->2) le tire vers le haut.
+Protocole : programme scelle x41_moteur_t3.py, action A1 (0,4 ; 0,05), Barker, L = 5 et 6, mu = 1 et 2, graines 1, 2, 3,
+tours de 1.10^6 et de 3.10^6 pas, mesure sur la seconde moitie (regle du programme). Lecture de n_c : bilan annule (x41_lecture_des_clauses.py).
+D1. A 3.10^6 pas, n_c a L = 6 et mu = 1 depasse 5,96, au-dessus de ma valeur stationnaire (5,89), et se rapproche du 6,009 du tome (55 %).
+D2. A 3.10^6 pas, |n_c - tome| <= 0,03 aux quatre points (L = 5, 6 ; mu = 1, 2) (35 %).
+D3. Entre 1.10^6 et 3.10^6 pas, n_c bouge de plus de 0,05 a L = 6, aux deux mu (70 %) : la phrase de ChatGPT tient.
+D4. Aucun de ces tours courts n'est stationnaire a L = 6 par ma regle des 5 % (80 %).
+Ce qui ferait tomber (b) : n_c identique a 0,02 pres a 1.10^6, 3.10^6 et 12.10^6 pas.
