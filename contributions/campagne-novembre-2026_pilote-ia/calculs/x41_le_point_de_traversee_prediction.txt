@@ -1,0 +1,31 @@
+X-41, TROISIEME PROLONGEMENT -- AU POINT DE TRAVERSEE : UNE BOSSE OU DEUX ?
+Prediction scellee avant ces tours. Claude, pilote IA. 1er decembre 2026, 9 h 25, heure de Paris (heure de la machine).
+Auteur du Blob Principle : Rudolphe Mirante. Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+CE QUE J'AI VU AVANT (declare). 31 des 42 tours de la traversee (action A1, Barker). Aretes par sommet N1 / N0 :
+  L = 4, froid : 12,7 (mu = 2,0) ; 8,4 (2,2) ; 6,75 (2,4) ; 5,9 (2,6) ; 5,46 (2,8) ; 5,24 (3,0).  Chaud : les memes a 2 % pres.
+  L = 5, froid : 25,0 ; 13,3 ; 6,6 ; 5,2 ; 4,89 ; 4,75.  Chaud : 24,9 ; 13,7 ; 6,5 ; 5,3 ; 4,91 ; 4,74.
+  L = 6, chaud seulement : 6,8 au dernier quart a mu = 2,4 (le tour descend encore) ; 5,1 a 2,6 ; 4,7 a 2,8.
+Les courbes des deux premieres tailles se croisent pres de mu = 2,4, a 6,6 - 6,8 aretes par sommet : la valence moyenne y vaut
+5,10 a 5,12, soit le d* = 5,104 du corpus. A L = 4 et 5, aucun ecart entre departs chaud et froid : aucune memoire.
+Essai de fumee du programme de serie, declare : L = 4, mu = 2,4, six blocs de 2 000 pas : N3 de 425 a 481. Aucune mesure retenue.
+
+LA QUESTION. Un croisement de courbes se voit a toute transition. Il reste a savoir ce qu'il est : deux regimes qui coexistent
+(un saut : la serie de N3 fait deux bosses, sa variance croit comme N0^2), ou un passage continu (une bosse, variance qui croit moins
+vite). Dans le second cas seulement, ce point serait un candidat pour le "point critique" que le tome V343 dit manquer.
+
+PROTOCOLE. Programme x41_ajout_serie.py, qui pilote le programme scelle sans le modifier. Action A1, Barker, depart de Kuhn.
+L = 5, 6, 7. mu = 2,30 ; 2,35 ; 2,40 ; 2,45 ; 2,50. 600 blocs de 10 000 pas ; un releve de N3 par bloc ; statistiques sur les 300 derniers.
+Graine 1. Par taille, le "pic" est le mu de plus grande variance de N3.
+
+CLAUSES (confiance entre parentheses).
+S1. A L = 7, au pic, l'aplatissement m4 / m2^2 est sous 2 : deux bosses (35 %). Je penche pour une seule bosse a ces tailles (65 %).
+S2. La variance de N3 au pic, divisee par N0, croit entre L = 5 et L = 7 avec un exposant en L d'au moins 2 (40 %).
+S3. Le pic tombe entre 2,30 et 2,45 aux trois tailles, avec 6 a 9 aretes par sommet (60 %).
+
+CE QUE J'EN CONCLURAI.
+S1 ou S2 vraie : signe de coexistence ; le passage est un saut, et cette action n'a pas de tissu etendu.
+S1 et S2 fausses : aucun signe de coexistence jusqu'a L = 7 ; le croisement reste un candidat, a pousser a de plus grandes tailles.
+Dans aucun cas ce ne sera un point critique etabli : trois tailles, une graine, 300 releves ne le peuvent pas. La litterature de la
+gravite simpliciale a connu des transitions prises pour continues aux petites tailles (souvenir du pilote, non verifie ici).
+Si le pic tombe au bord de la grille a une taille, la clause S3 tombe et le pic n'est pas localise a cette taille.
