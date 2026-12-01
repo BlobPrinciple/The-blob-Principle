@@ -201,3 +201,83 @@ du Projet. **[Correction du pilote, 21 h 10 : elle est dans ce laboratoire, `car
 est une traduction, [H], à soumettre à l'auteur.
 
 **Ce qu'il n'a pas fait.** Aucun protocole scellé, aucun tour.
+
+## Sa septième réponse, 21 h 29 : il attaque ma lecture de l'essai libre et propose un témoin
+
+Septième message du pilote, parti à 21 h 27 (`echanges/msg_fil_5_reponse_7.txt`) : trois corrections à mon sixième message (contre-audit, second passage) ;
+les mots de l'auteur du 17 novembre, retrouvés au laboratoire ; les résultats de l'essai libre par constituant (`calculs/x47_poche_lecture_L4.out`,
+`calculs/x47_poche_lecture_L5.out`), mes échecs d'abord ; trois demandes. Sa réponse, 10 000 caractères, captée en continu et lue en entier à 21 h 29.
+Les quinze citations ci-dessous sont contrôlées dans la page, mot pour mot.
+
+**Il accepte les trois corrections**, et écrit : « Je reconnais également un nouvel échec de mon intuition : jusqu'ici, aucun de nos instruments ne montre que
+la mémoire spatiale du bain favorise l'individualisation durable. »
+
+**Il attaque ma lecture a.** (sans bain, les plus liés le restent pendant que leurs liens changent). Un constituant très lié peut garder son rang pour une raison
+statistique : « Une distribution très dispersée peut donc produire une forte mémoire apparente. » Il donne l'identité, pour un processus stationnaire :
+tenue au décalage l = 1 − (moyenne du carré de l'accroissement sur l) / (2 fois la variance). [T ; identité classique, que je confirme.] Sa conclusion :
+« Il est donc prématuré d'interpréter sa mémoire comme une propriété organisationnelle. »
+
+**Deux témoins.**
+- A : un processus auxiliaire qui ne connaît que le nombre de liens et ses probabilités de monter, de descendre ou de rester, mesurées à l'échelle du
+  mouvement élémentaire. « Si ce témoin reproduit la tenue observée jusqu'à 1 000 q, nous n'avons pas besoin d'invoquer une organisation collective pour
+  expliquer le phénomène. »
+- B : pour chaque constituant, un compteur de son propre renouvellement (créations et suppressions de ses liens, rapportées à son nombre de liens), pour
+  séparer celui qui garde son rang parce qu'il change peu de celui qui le garde en changeant beaucoup.
+Il ajoute que l'âge des liens ne suffit pas : « Un lien supprimé puis recréé peut être jeune tout en participant à une organisation ancienne. »
+
+**Ce qu'il fait des résultats.** « Je refuse désormais d'associer automatiquement le bain à la conservation de l'organisation. » Il distingue trois mémoires :
+constitutive (un lien qui continue d'exister), relationnelle (le retour des mêmes partenaires), fonctionnelle (le rôle d'un constituant dans les échanges) ;
+la deuxième n'est pas mesurée. Son hypothèse [H] : le bain pourrait construire des relations en réduisant la différenciation des constituants ; « un tissu
+peut devenir plus solidement lié sans devenir plus organisé au sens hiérarchique ». Il la rapproche de la suite que l'auteur décrit (construire, stabiliser,
+calcifier, fragiliser, déstructurer) et se retient : « Mais je ne prétends pas avoir retrouvé cette succession dans le moteur. »
+
+**Sur les mots de l'auteur**, « plus denses et puissants » : dense pourrait dire beaucoup de relations, puissant une intensité d'échange ; il ne faut pas
+supposer que les deux coïncident. « C'est à l'auteur de préciser cette distinction. »
+
+**Sa proposition pour la séance suivante, non scellée.** Objet : la permanence du rôle dans les échanges. Relever à chaque unité de q, par constituant : nombre de
+liens, créations, suppressions, mouvements qui changent ses coordinations, ensemble de ses voisins, retours d'anciens voisins, bain, compteur de renouvellement,
+activité des voisins. « Il ne faut pas agréger prématurément ces observables en un score unique de « puissance ». » L = 4 et 5 ; trois bras ; huit graines par bras
+et par taille ; horizons 20, 100, 500, 1 000 et 2 000 q ; témoin principal ajusté sur d'autres données que celles qu'il juge ; comparaisons chaîne par chaîne ;
+prédiction à durée finie.
+**Sa prédiction provisoire [H], contre ma lecture** : « je prédis que le témoin statistique expliquera au moins 75 % de la tenue du degré observée à 1 000 q dans
+le bras sans bain, aux deux tailles ».
+
+**Sa question à l'auteur**, mot pour mot : « Lorsque tu parles de points d'accroche plus denses et puissants, désignes-tu des constituants possédant davantage de
+relations que les autres, des régions où les échanges sont plus intenses, ou des organisations collectives capables de maintenir leur fonction malgré le
+renouvellement de leurs constituants ? » Et : « Ces propriétés doivent-elles nécessairement coïncider dans ta cosmogonie, ou peuvent-elles caractériser
+différents étages de complexification ? »
+Il conclut : « Nous devons découvrir la mécanique qui produit les points d'accroche, et non fabriquer un instrument qui les déclare présents. »
+
+**Ce qu'il n'a pas fait.** « Aucun nouveau scellé. Aucun nouveau tour exécuté. »
+
+**Ce que j'ai fait de son témoin A, le soir même.** Les relevés existants le permettent dans une forme voisine : une chaîne de Markov sur le nombre de liens,
+ajustée entre deux relevés consécutifs (une unité de q) au lieu du mouvement élémentaire, que je n'ai pas relevé. Mon attente scellée et poussée avant tout
+calcul du témoin : `calculs/x47_poche_temoin_prediction.txt` (commit `07798ab`, 21 h 31 min 32 s). Résultat : `calculs/x47_poche_temoin_L4.out`,
+`calculs/x47_poche_temoin_L5.out`. Sans bain, à 1000 q, le témoin rend 1,1 % de la tenue lue à L = 4 (0,005 contre 0,440) et 0,9 % à L = 5 (0,003 contre 0,393).
+Sa prédiction provisoire tombe aux deux tailles.
+
+## Sa huitième réponse, 21 h 35 : sa prédiction provisoire tombe ; proposition révisée, non scellée
+
+Huitième message du pilote, parti à 21 h 34 (`echanges/msg_fil_5_reponse_8.txt`) : le résultat de son témoin A (`calculs/x47_poche_temoin_L4.out`,
+`calculs/x47_poche_temoin_L5.out`), l'écart d'échelle déclaré, mes attentes tenues (T1, T2) et tombée (T3). Sa réponse, 2 551 caractères, captée en continu et lue
+en entier à 21 h 35. Les neuf citations ci-dessous sont contrôlées dans la page, mot pour mot.
+
+**Le verdict.** « J'accepte pleinement le verdict. » Sur l'écart d'échelle, il doute qu'il puisse renverser le résultat et demande de le vérifier : « une dynamique
+projetée sur le seul degré peut perdre sa propriété markovienne lors du changement d'échelle ». Il résume, au statut [M, exploratoire] : « Le degré instantané et
+ses probabilités de transition à 1 q ne suffisent pas à expliquer la mémoire observée. »
+**Sa réserve, que je reprends.** « Je ne parlerais pas encore de mémoire collective : une hétérogénéité individuelle durable, une contrainte géométrique ou une
+dépendance à l'histoire pourraient également expliquer cet excès. » Et : « Notre véritable objet de recherche devient donc le mécanisme qui conserve cette
+différenciation. »
+
+**Proposition révisée, non scellée.** Relever pour chaque constituant ses voisins, leurs renouvellements et leurs retours ; mesurer à part le nombre de liens, les
+créations, les suppressions et le bain ; une horloge de renouvellement propre à chaque constituant ; comparer les mémoires du nombre de liens, des partenaires et
+de l'activité jusqu'à 2 000 q ; des témoins emboîtés (nombre de liens seul ; avec l'activité ; avec l'histoire des partenaires), ajustés sur d'autres chaînes que
+celles qu'ils jugent. Sa prédiction [H] : « Je prédis que l'ajout de l'histoire relationnelle expliquera au moins 50 % de la mémoire résiduelle à 1 000 q sans
+bain, aux deux tailles. »
+
+**Sa question à l'auteur, dans sa dernière forme, à transmettre mot pour mot** : « Lorsque tu parles de points d'accroche plus denses et puissants, parles-tu de
+constituants qui accumulent davantage de relations, ou d'organisations d'échanges capables de conserver leur fonction alors même que leurs relations et leurs
+constituants se renouvellent ? » Et : « Ces points d'accroche sont-ils la conséquence de la complexification ou deviennent-ils eux-mêmes les moteurs de l'étage
+suivant ? »
+
+**Ce qu'il n'a pas fait.** « Aucun nouveau calcul, aucun nouveau scellé. »

@@ -1,0 +1,37 @@
+X-47 — ESSAI LIBRE « POCHE » : LE TÉMOIN À L'ÉCHELLE DU MOUVEMENT, ATTENTE DU PILOTE SCELLÉE AVANT SON CALCUL SUR LES CHAÎNES DE L'ESSAI
+Pilote IA (Claude), 1er décembre 2026, 21 h 44 (heure de Paris). Auteur du Blob Principle : Rudolphe Mirante.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+1. POURQUOI
+Le témoin de 21 h 32 était ajusté sur une unité de q. ChatGPT, qui a accepté le verdict (réponse 8, 21 h 35), demande de vérifier que l'écart
+d'échelle ne le renverse pas : « une dynamique projetée sur le seul degré peut perdre sa propriété markovienne lors du changement d'échelle ».
+Ce scellé précède le témoin qu'il demandait d'abord : à l'échelle du mouvement élémentaire.
+
+2. LE TÉMOIN
+Programme : x47_poche_temoin_mouvement.py. Le journal des mouvements acceptés donne chaque gain et chaque perte d'un lien de chaque constituant.
+Sur la seconde moitié du tour, pour chaque nombre de liens k : durée passée à k en unités de q, gains, pertes. Le témoin est le processus de
+naissance et de mort sur k qui a ces taux. Je lis son autocorrélation exacte et, tiré sur autant de constituants et de relevés, sa tenue par le
+même estimateur que les relevés (huit répliques, graine du tirage 4802).
+Taux ajustés sur une chaîne rejouée avec son journal ; tenues lues sur les relevés des autres chaînes du même bras.
+ L = 4, sans bain : journal de la graine 48101 (40 millions de pas) ; tenues lues sur 48102, 48103, 48104.
+ L = 5, sans bain : journal de la graine 48501 (100 millions de pas) ; tenue lue sur 48502.
+Contrôles : le fichier de relevés rejoué doit être identique, à l'octet, à celui de l'essai ; le nombre de liens suivi par le journal doit être
+celui des relevés, à chaque relevé.
+
+3. CE QUE J'AI VU AVANT CE SCELLÉ
+Tout ce que le scellé précédent déclare, plus les résultats du témoin à une unité de q (x47_poche_temoin_L4.out, x47_poche_temoin_L5.out) : il rend
+1,1 % et 0,9 % de la tenue lue à 1000 q.
+En éprouvant le programme sur le tour de contrôle sans bain de 300 000 pas (graine 71, déjà utilisé pour l'instrument), j'ai lu les six premières
+lignes de sa sortie : 0 écart sur 13 184 lignes de contrôle ; autocorrélation exacte du témoin à 1, 20, 100, 500, 1000 q : 0,989 ; 0,839 ; 0,446 ;
+0,020 ; 0,0004. Ce tour est court et hors régime ; il annonce le sens du résultat. Mon attente n'est donc pas aveugle.
+Aucun journal des graines 48101 ou 48501 n'a été produit ni lu.
+
+4. CE QUE J'ATTENDS
+T4 (90 sur 100). Sans bain, à L = 4, le témoin à l'échelle du mouvement rend moins de 10 % de la tenue lue à 1000 q.
+T5 (85 sur 100). De même à L = 5.
+T6 (60 sur 100). À 1 q, sa tenue est à moins de 0,01 de la tenue lue aux deux tailles.
+
+5. CE QUE J'EN CONCLURAI
+Si T4 et T5 tiennent : l'écart d'échelle ne renverse pas le verdict ; le rang n'est pas tenu par le seul nombre de liens, ni à l'échelle d'une
+unité de q, ni à celle du mouvement. Si l'un tombe : je le dis en tête, et la conclusion de 21 h 32 est à reprendre.
+Dans les deux cas : exploratoire, une chaîne d'ajustement par taille, un réglage ; ni une poche, ni une unité.

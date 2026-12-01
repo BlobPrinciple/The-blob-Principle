@@ -1,0 +1,34 @@
+X-47 — ESSAI LIBRE « POCHE » : TÉMOIN DE MARKOV SUR LE NOMBRE DE LIENS (N0 = 125 ; 8 répliques par chaîne lue ; graine du tirage 4801)
+
+ bras sans_bain
+   matrice ajustée sur le lot 1 (1 chaîne(s), 5158375 passages) ; autocorrélation exacte du témoin aux décalages [1, 20, 100, 500, 1000, 2000] : ['0.9907', '0.8536', '0.4984', '0.0365', '0.0014', '0.0000']
+   matrice ajustée sur le lot 2 (1 chaîne(s), 5168375 passages) ; autocorrélation exacte du témoin aux décalages [1, 20, 100, 500, 1000, 2000] : ['0.9910', '0.8586', '0.5139', '0.0428', '0.0019', '0.0000']
+   décalage | tenue lue (moyenne ± erreur sur les chaînes) | tenue du témoin, même estimateur | part de la tenue que le témoin rend | par chaîne lue
+        1 | +0.9908 ± 0.0002 | +0.9906 ± 0.0002 | +1.000 | ['+0.999', '+1.000']
+       20 | +0.9171 ± 0.0023 | +0.8534 ± 0.0027 | +0.931 | ['+0.925', '+0.936']
+      100 | +0.7697 ± 0.0065 | +0.5018 ± 0.0092 | +0.652 | ['+0.635', '+0.670']
+      500 | +0.5247 ± 0.0159 | +0.0375 ± 0.0047 | +0.071 | ['+0.061', '+0.083']
+     1000 | +0.3931 ± 0.0166 | +0.0034 ± 0.0015 | +0.009 | ['+0.012', '+0.005']
+     2000 | +0.2411 ± 0.0004 | -0.0008 ± 0.0019 | -0.003 | ['+0.004', '-0.011']
+
+ bras local
+   matrice ajustée sur le lot 1 (1 chaîne(s), 2070875 passages) ; autocorrélation exacte du témoin aux décalages [1, 20, 100, 500, 1000, 2000] : ['0.9820', '0.7044', '0.2086', '0.0021', '0.0000', '0.0000']
+   matrice ajustée sur le lot 2 (1 chaîne(s), 2086625 passages) ; autocorrélation exacte du témoin aux décalages [1, 20, 100, 500, 1000, 2000] : ['0.9818', '0.7014', '0.2041', '0.0020', '0.0000', '0.0000']
+   décalage | tenue lue (moyenne ± erreur sur les chaînes) | tenue du témoin, même estimateur | part de la tenue que le témoin rend | par chaîne lue
+        1 | +0.9819 ± 0.0001 | +0.9816 ± 0.0001 | +1.000 | ['+1.000', '+0.999']
+       20 | +0.8393 ± 0.0011 | +0.6990 ± 0.0020 | +0.833 | ['+0.836', '+0.829']
+      100 | +0.5271 ± 0.0006 | +0.2025 ± 0.0038 | +0.384 | ['+0.392', '+0.377']
+      500 | +0.0654 ± 0.0069 | +0.0014 ± 0.0015 | +0.022 | ['-0.001', '+0.040']
+     1000 | +0.0193 ± 0.0136 | -0.0007 ± 0.0015 | -0.038 | ['-0.390', '+0.023']
+     2000 | -0.0044 ± 0.0020 | -0.0003 ± 0.0003 | +0.062 | ['-0.028', '+0.095']
+
+ bras melange
+   matrice ajustée sur le lot 1 (1 chaîne(s), 2318250 passages) ; autocorrélation exacte du témoin aux décalages [1, 20, 100, 500, 1000, 2000] : ['0.9862', '0.7664', '0.3182', '0.0129', '0.0003', '0.0000']
+   matrice ajustée sur le lot 2 (1 chaîne(s), 2322625 passages) ; autocorrélation exacte du témoin aux décalages [1, 20, 100, 500, 1000, 2000] : ['0.9864', '0.7708', '0.3283', '0.0144', '0.0004', '0.0000']
+   décalage | tenue lue (moyenne ± erreur sur les chaînes) | tenue du témoin, même estimateur | part de la tenue que le témoin rend | par chaîne lue
+        1 | +0.9864 ± 0.0001 | +0.9861 ± 0.0002 | +1.000 | ['+0.999', '+1.000']
+       20 | +0.8654 ± 0.0013 | +0.7667 ± 0.0027 | +0.886 | ['+0.882', '+0.890']
+      100 | +0.6046 ± 0.0028 | +0.3211 ± 0.0064 | +0.531 | ['+0.518', '+0.544']
+      500 | +0.1603 ± 0.0134 | +0.0133 ± 0.0007 | +0.083 | ['+0.073', '+0.095']
+     1000 | +0.0275 ± 0.0009 | +0.0011 ± 0.0008 | +0.040 | ['+0.012', '+0.067']
+     2000 | +0.0018 ± 0.0002 | -0.0003 ± 0.0015 | -0.180 | ['+0.556', '-1.119']
