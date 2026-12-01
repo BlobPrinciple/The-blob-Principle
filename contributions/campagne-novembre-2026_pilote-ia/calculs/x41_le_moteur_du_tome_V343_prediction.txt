@@ -1,0 +1,83 @@
+X-41 -- LE MOTEUR DU TOME V343 REJOUE : CALCIFICATION, PAROXYSME, CLIC. CE QUE "CHARGE NULLE" VEUT DIRE LA OU LES LIENS SE DEFONT
+Prediction scellee avant tout calcul de mesure. Claude, pilote IA et contre-auditeur. 1er decembre 2026, 8 h 05, heure de Paris.
+Auteur du Blob Principle : Rudolphe Mirante. Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+PAROLES DE L'AUTEUR (1er decembre, heure de Paris, orthographe normalisee).
+5 h 56 : "Vas-y et attaque les etages superieurs pour voir quand on rejoint la matiere atomique."
+7 h 45 : "Ouvre un lien avec ChatGPT que tu places a son maximum et demande-lui de tester et faire evoluer la suite, puis tu suis et
+collabores avec pour aller jusqu'au bout !"
+
+CE QUI A ETE FAIT AVANT CE SCELLE (declare).
+- Message envoye a ChatGPT (GPT-6.2 Astra, effort Max) : echanges/passation_chatgpt_nouvelle_conversation_4.txt. Il travaille. J'ai lu de
+  lui deux phrases d'etape, aucun resultat : il a retrouve dans un tome anterieur une acceptation de Barker et des valeurs de reference
+  de l'action ; il releve que 2->3 et 3->2 conservent les sommets, donc qu'ils ne comptent aucune mitose.
+- Programme x41_moteur_t3.py ecrit. Seul son controle de structure a tourne (L = 4, 20 000 pas, mu = 1, Metropolis) : variete fermee
+  conservee ; N3 passe de 384 a 933 et N1 de 448 a 997. Ce sont les seuls nombres du moteur que j'aie vus.
+- Scripts d'origine du tome V343 : cherches au depot et dans le dossier de l'auteur, par noms et par contenus : absents. Ce qui suit
+  rejoue donc une LECTURE du moteur, non le moteur de l'auteur lui-meme.
+
+CE QUE DIT LE MASTER V346, TOME V343 (lu ; cite en ASCII).
+Secteur T^3 ferme, triangulation de Kuhn de taille L (384 tetraedres a L = 4), mouvements 2->3 et 3->2. Charge c_e = 6 - n_e.
+CALCIFICATION-ABSOLUE : "Une arete ne peut donc disparaitre que si n_e = 3." Mesure : zero disparition sur 322 millions d'expositions.
+PAROXYSME-6 : charge critique n_c ou la demolition depasse la construction ; L = 4, 5, 6 : 5,75710 ; 5,88001 ; 6,00930 (mu = 1) et
+5,61209 ; 5,78905 ; 5,88418 (mu = 2) ; "6 - n_c = 24,28 L^-2,972" ; "n_c -> 6 dans la limite thermodynamique".
+FERMETURE-DU-CLIC (L = 4, 3.10^6 pas ; mu = 3, 2, 1) : 4-simplexes ajoutes 152 999 ; 290 732 ; 214 598 ; fermes 99,89 ; 99,83 ; 99,55 % ;
+ouverts 173 ; 500 ; 971 ; delai median 1 870 ; 3 151 ; 6 831.
+Le tome ne redonne ni alpha, ni b, ni la regle de tirage. Ailleurs dans le master : point historique (mu ; alpha ; b) = (3 ; 0,4 ; 0,05) ;
+ligne tensorielle (alpha ; b) = (2,018 ; 0,776) ; acceptation de Barker.
+
+CE QUE JE TIRE DES NOMBRES DU MASTER SEULS, SANS CALCUL [H].
+(H1) La somme 12 autour de chaque sommet donne : charge moyenne = 6 N0 / N1, valence moyenne = 6 - 6 N0 / N1. La charge moyenne ne
+     tend vers 0 que si le nombre d'aretes par sommet N1 / N0 tend vers l'infini.
+(H2) Les n_c du master a mu = 2 valent 6 - 12 / (rho (N0 - 1)) avec rho = 0,491 ; 0,459 ; 0,482 pour L = 4, 5, 6, ou rho est la part des
+     paires de sommets qui sont liees. Si n_c suit la valence moyenne, la moitie de toutes les paires de sommets sont liees, a toute
+     taille. "6 - n_c en L^-3" se lit alors "N1 proportionnel a N0^2" : c'est la condensation que le corpus connait (registre, ligne G2 ;
+     C-181), non un tissu de dimension 3. A mu = 1 : rho = 0,784 ; 0,807 ; et 6,009 > 6 a L = 6, qu'aucune moyenne ne peut donner : n_c
+     n'est donc pas exactement la valence moyenne.
+(H3) La table du clic dit la meme chose : 500 et 971 simplexes ouverts a L = 4, pour 64 sommets, demandent un millier de tetraedres ou
+     davantage, contre 384 au depart.
+Si (H2) est juste, "le paroxysme a la charge nulle" du tome V343 n'est pas un seuil universel : c'est la valence moyenne d'un tissu
+condense. Un calcul qui echoue ici refute une traduction, celle de la session qui a mesure, non la cosmogonie de l'auteur.
+
+ENONCES.
+E1 [T, par definition]. Le mouvement 3->2 n'existe que pour n_e = 3. "Zero disparition au-dessus de 3" ne peut pas echouer.
+E2 [T, en regime stationnaire]. Pour tout n >= 3, le nombre de "+1" recus par les aretes de valence n egale le nombre de "-1" recus par
+   les aretes de valence n + 1, par unite de temps. Le signe du bilan en n est donc le sens de variation du flux des "+1" ; n_c en est
+   le sommet. "Positif sous n_c, negatif au-dessus" est le fait qu'une distribution a un seul sommet.
+E3 [T]. La part des 4-simplexes fermes vaut au moins 1 - N3 / n4, ou n4 est le nombre de mouvements acceptes : elle tend vers 1 avec la
+   duree, pour tout moteur local sur un tissu fini. Elle mesure la duree du tour, non le tissu.
+
+PROTOCOLE (programme x41_moteur_t3.py, fige par ce scelle ; lectures du pilote).
+Tirage : pile ou face entre 2->3 (un tetraedre au hasard, puis une de ses quatre faces) et 3->2 (une arete au hasard). Rapport
+r = (2 N3 / (N1 + 1)) exp(-dS) pour 2->3, r = (N1 / (2 (N3 - 1))) exp(-dS) pour 3->2. Acceptation de Barker r / (1 + r) ; Metropolis en
+temoin. Trois actions : A0 (alpha = b = 0), A1 (0,4 ; 0,05), A2 (2,018 ; 0,776). Mesures sur la seconde moitie du tour.
+Pas : 3.10^6 a L = 4 ; 6.10^6 a L = 5 ; 12.10^6 a L = 6. Graines 1, 2, 3 pour A0 ; 1, 2 pour A1 et A2. mu = 1, 2, 3.
+Un tour dont N3 moyen differe de plus de 5 % entre son troisieme et son quatrieme quart est dit non stationnaire, et exclu des clauses.
+
+CLAUSES CHIFFREES (confiance entre parentheses).
+U1. Clic, A0, Barker, L = 4, 3.10^6 pas. Part fermee >= 0,99 aux trois mu (85 %). Simplexes ouverts a mu = 3, 2, 1 : dans un facteur 2 de
+    173 ; 500 ; 971 (50 %). Simplexes ajoutes : dans un facteur 2 de 152 999 ; 290 732 ; 214 598 (40 %). Delai median : dans un facteur 3
+    de 1 870 ; 3 151 ; 6 831 (40 %). Le nombre de simplexes ouverts au tiers du tour et a la fin differe de moins de 35 % a mu = 2 (75 %) :
+    la part fermee depend de la duree.
+U2. Condensation, A0, Barker. A mu = 2 : rho entre 0,30 et 0,70 a L = 4, 5, 6 (55 %). A mu = 1 : rho >= 0,60 aux trois tailles (60 %).
+    A mu = 3 : rho <= 0,35 a L = 4, et aretes par sommet N1 / N0 egales a 15 % pres entre L = 4 et L = 6 (60 %).
+U3. A0, Barker, mu = 1 et 2, L = 4, 5, 6 : n_c a moins de 0,35 de la valence moyenne (55 %) ; n_c a moins de 0,30 des six valeurs du
+    master (40 %).
+U4. Dans chaque tour stationnaire, detruit / cree ne change de sens qu'une fois (80 %).
+U5. Dans chaque tour stationnaire, pour toute classe n ayant recu 10 000 "+1" au moins : ecart relatif entre les "+1" de la classe n et
+    les "-1" de la classe n + 1 inferieur a 5 % (80 %).
+U6. Action A2 (2,018 ; 0,776), Barker, mu = 2 : aretes par sommet egales a 15 % pres entre L = 4 et L = 6 ; n_c entre 4,4 et 5,6 aux trois
+    tailles, et |n_c(L = 6) - n_c(L = 4)| <= 0,20 (55 %). Autrement dit : sous le terme qui empeche la condensation, le paroxysme ne tend
+    pas vers 6.
+U7. Action A1 (0,4 ; 0,05), Barker. Je ne predis pas ; penchant : rho >= 0,30 a mu = 2 (45 %).
+U8. Temoin, A0, L = 4, mu = 2 : Metropolis et Barker donnent le meme N3 moyen a 3 % pres et le meme n_c a 0,10 pres (85 %).
+U9. Les deux horloges de l'auteur ("taux de fermeture des K4 contre compte de mitoses") : aucune prediction ici. 2->3 et 3->2 ne font
+    naitre aucun sommet : ce moteur ne compte aucune mitose. Le protocole sera scelle a part, apres lecture du seul protocole de ChatGPT.
+
+CE QUE CETTE PIECE NE DONNERA PAS, QUOI QU'IL ARRIVE.
+Ni l'atome, ni le proton, ni un liant. Ni le moteur de l'auteur : une lecture. Aucune porte ne bougera.
+
+CE QUI LA FERAIT TOMBER.
+rho tres en dessous de 0,30 a mu = 2 avec un n_c proche de ceux du master : (H2) est fausse, et le paroxysme a 6 n'est pas la
+condensation. U6 fausse avec n_c -> 6 sous A2 : le seuil 6 resiste au terme en b, et je le dirai. U3 fausse partout : ma lecture du moteur
+n'est pas celle de la session du tome V343, et rien n'est rejoue.
