@@ -46,6 +46,6 @@ Une arête neuve y porte donc presque pas de bain, et son retrait n'est pas frei
 
 ## À chercher de la même façon
 
-La même séance de septembre contient la gravure du tome V343 (cycle de la matière : CALCIFICATION-ABSOLUE, PAROXYSME-6, FERMETURE-DU-CLIC). Vérifié le 1er décembre à 16 h 10 : ses tables y figurent. Le source de son coureur, ses durées et sa règle d'interpolation de n_c sont donc à y chercher ; X-41 les disait introuvables sans avoir cherché là. Non fait à ce jour.
+La même séance de septembre contient la gravure du tome V343 (cycle de la matière : CALCIFICATION-ABSOLUE, PAROXYSME-6, FERMETURE-DU-CLIC). Vérifié le 1er décembre, peu avant 16 h 07 : ses tables y figurent. Le source de son coureur, ses durées et sa règle d'interpolation de n_c sont donc à y chercher ; X-41 les disait introuvables sans avoir cherché là. Non fait à ce jour.
 
 État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
