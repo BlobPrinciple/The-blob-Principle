@@ -1653,6 +1653,7 @@ a837f810da6f2f56f3bf9b8a58ef4d5e36daa8dc052ed5d970440a784d76735a  ./contribution
 21e2f910a3c18553b26e5cf6efae0fda90a292afa85e2b4cfe54b7b544f8ea53  ./contributions/campagne-novembre-2026_pilote-ia/calculs/x3_anneaux.py
 83b1398107bb9d482219e9948420d5bf71b072674eae0c39ec5cab2a0bbd2928  ./contributions/campagne-novembre-2026_pilote-ia/calculs/x3_b.json.gz
 e318a27162ed2b620ee04503c3985e1631630e6bbdcd0ba5dc556eb9227907b9  ./contributions/campagne-novembre-2026_pilote-ia/calculs/x3_b.out
+614cfa2df4b21211ba34a03fa635cf6715ba729c2f039c0c48cd9f8d3ae2e8fa  ./contributions/campagne-novembre-2026_pilote-ia/calculs/x40_les_etages_prediction.txt
 0c91ac7e44d442f563faacbd529358a855f3f0fe460184e96a56491ae9f334c7  ./contributions/campagne-novembre-2026_pilote-ia/calculs/x4_couronnes.json
 6d3b0ac34d5d373308387d80146948a924c4f6f340e7c902b673d5ed4f51eddf  ./contributions/campagne-novembre-2026_pilote-ia/calculs/x4_couronnes.out
 9bf434dad50ce67232e64dda1467d33382aac73a19a484d4719233e5a9884059  ./contributions/campagne-novembre-2026_pilote-ia/calculs/x4_couronnes.py

@@ -1,0 +1,108 @@
+X-40 -- LES ETAGES : LE CYCLE DE LA MATIERE DE L'AUTEUR LU SUR LA SURFACE DU TISSU, LE MUR DU PAROXYSME, LES BARREAUX JUSQU'A L'ATOME
+Prediction scellee avant tout calcul. Claude, pilote IA et contre-auditeur. 1er decembre 2026. Auteur du Blob Principle : Rudolphe Mirante.
+Etat a ce jour : TOE demontree : NON. Portes physiques : 0/7.
+
+PAROLE DE L'AUTEUR (1er decembre, 5 h 56, heure de Paris) : "vas y et attaque les etages superieurs pour voir quand on rejoins la matiere atomique"
+
+LECTURE RETENUE, DECLAREE.
+"Etages" est pris au sens du livre (edition 2026, chapitre 9) : les strates de calcification de la matiere, du tetraedre nu a l'atome.
+Le laboratoire connait un autre sens, depuis le 20 novembre (etage k = groupe de k + 1 constituants tous lies) : il n'est pas retenu ici.
+
+CE QUE DISENT LES TEXTES DE L'AUTEUR (lus avant d'ecrire ceci ; aucun calcul sur le tissu n'a ete fait).
+- Livre, ch. 9 : le Blob "ne dispose pas de la table de correspondance" entre configurations et particules ; il "ne derive pas la masse du proton",
+  ni "la charge de l'electron". Un etage : "une brique, un liant, un assemblage plus grand qui devient brique a son tour".
+- Livre, ch. 11 : l'interaction forte "serait le liant du premier etage" ; l'electromagnetisme "le liant des atomes et des molecules" ;
+  "Le corpus ne derive ni les portees ni les intensites."
+- Armature V347.1, I.11 et II.11 : la hierarchie des etages est la porte de renormalisation G0 ; son contrat (11.15) est ouvert.
+- Master V346, tome V343, "Le cycle de la matiere : charge locale, calcification, fermeture du clic". Une seule quantite entiere, la charge
+  c_e = 6 - n_e (n_e : nombre de tetraedres autour de l'arete). CALCIFICATION-ABSOLUE : une arete ne disparait que si n_e = 3.
+  PAROXYSME-6 : la charge ou la demolition depasse la construction tend vers n_e = 6. Le cycle : c_e = 3 plancher, c_e > 0 construction,
+  c_e = 0 paroxysme, c_e < 0 exces et demolition, retour vers c_e = 3. FERMETURE-DU-CLIC : chaque mouvement attache un 4-simplexe ;
+  "Le present est l'ensemble des D4 ouverts" (D4 : le 4-simplexe).
+- Livre, ch. 5 : "la ou il y a du volume calcifie, la division ne passe plus librement."
+
+CE QUI EST DEJA AU DOSSIER ET N'EST PAS REVENDIQUE ICI.
+X-25 bis (23 novembre) : la surface du tissu de contact de rang 3 (les cellules nees qui ont un cote libre) est une sphere de dimension 3
+triangulee ; une naissance y est le mouvement 1 -> 4, une fermeture d'anneau le mouvement 2 -> 3 ; jamais par trois cellules ; tout lien
+ne reste a la surface. X-31 : cousins. X-38, X-39 : regle de T35, fermetures comptees en liens. Registre des pistes, section 4.1 : le test
+designe est le protocole des deux horloges sur un operateur qui porte la calcification ou le paroxysme, cible avant tir.
+Ce que X-40 ajoute : la charge de l'auteur et ses seuils (3, 0, negatif), lus sur cette surface ; le clic ; le paroxysme pris comme mur.
+
+DEFINITIONS.
+Tissu de contact de rang 3, racine R, tuile-porte, parents : comme de X-29 a X-39. Ensemble ne B clos par ascendance : tout ne a ses
+quatre parents nes ; B contient R ; N = nombre de nes. Surface : les cellules nees qui ont un cote libre.
+Coordination n(u,v) d'un lien : nombre de cellules de la surface qui le contiennent. Charge c(u,v) = 6 - n(u,v).
+Anneau : les six constituants lies a trois constituants tous lies. Anneau ferme : les six sont nes. F : nombre d'anneaux fermes.
+Tuile nee : ses cinq membres sont nes. Tuile fermee : ses cinq cellules sont recouvertes (ses cinq voisines sont nees). Sinon : ouverte.
+Mur du paroxysme (lecture du pilote) : une naissance n'est permise que si, apres elle et apres les fermetures d'anneau qu'elle entraine,
+aucun lien n'a une charge negative.
+
+T45 (LA CHARGE DE L'AUTEUR SUR LA SURFACE DU TISSU). Pour tout ensemble ne clos par ascendance, a toute etape :
+(a) la somme des charges des liens d'un constituant vaut 12, pour chaque constituant ne. Le nombre de liens est 4N - 10 + F, le nombre de
+    cellules de la surface 3N - 10 + F, la somme de toutes les charges 6N, la charge moyenne 6N / (4N - 10 + F) ;
+(b) a la naissance de z, de parents p1..p4, qui ferme k anneaux autour de triples t1..tk de ses parents, avec les partenaires v1..vk :
+    le lien (z, p) nait a la charge 3 moins le nombre de triples ti qui contiennent p ; le lien (z, vi) nait a la charge 3 ;
+    chaque lien entre deux parents perd 1 et regagne 1 par triple ti qui le contient ; chaque lien (vi, t), t dans ti, perd 1 ;
+    aucune autre charge ne change ;
+(c) k vaut 0, 1 ou 2 ;
+(d) aucun lien, aucun constituant ne quitte la surface ; un groupe de trois tous lies la quitte exactement quand son anneau se ferme ;
+    une cellule, quand son second cote nait. La charge d'un lien monte ou descend, le lien ne disparait jamais : le tissu de contact ne
+    porte que la moitie "construction" du cycle de l'auteur, sans demolition ni retour.
+Statut annonce : [T], sous les faits de X-25 bis, (K1), (K2), et pour (c) un fait classique de plus : les descentes d'un element d'un
+groupe de Coxeter engendrent un sous-groupe fini. (a) est la relation GAUSS-12 du corpus ; (d) redit X-25 bis dans les mots de l'auteur.
+
+T46 (LE MUR DU PAROXYSME, REGLE SYNCHRONE). Sous le mur, depuis le premier tetraedre K et ses deux cotes a et b (6 constituants,
+generation 3), si a chaque generation les naissances sont ajoutees une a une parmi les places offertes au debut de la generation, une
+par porteur au plus, jusqu'a ce qu'aucune ne soit permise : la generation 4 compte 2 ou 4 naissances, et aucune naissance n'est permise
+ensuite. Le tissu se fige a 8 ou 10 constituants. Depuis R, quand toutes les cellules enfantent : les 5 naissances du palier 1 sont
+permises, aucune au palier 2 ; fige a 10. Statut annonce : [T], par enumeration.
+
+CLAUSES CHIFFREES.
+S1. T45 (a). Regle ou toutes les cellules enfantent, paliers 0 a 6 ; regle de T35, graines 1 a 30, generations 3 a 13. A chaque etape :
+    somme des charges autour de chaque constituant = 12, aucune exception ; liens = 4N - 10 + F et cellules de surface = 3N - 10 + F,
+    exactement. Sous la regle de T35, F est egal, tirage par tirage, au nombre de fermetures de X-39.
+S2. T45 (b). A chaque naissance des memes calculs, les charges apres l'evenement sont celles de l'enonce : aucune exception.
+S3. T45 (c). Au plus deux anneaux fermes par naissance. Tuiles a distance 0 a 7 de R : 1, 5, 20, 70, 240, 810, 2 730, 9 180 ; parmi elles,
+    celles qui ont deux descentes : 0, 0, 0, 10, 30, 120, 390, 1 350 ; aucune n'en a trois. Je ne predis pas si le cas k = 2 se produit
+    avant le palier 6 (penchant : oui, 60 %).
+S4. Spectre des charges, toutes les cellules. Palier 0 : dix liens a 3. Palier 1 : vingt a 3, dix a 0. Palier 2 : trente a 3, soixante a 2,
+    vingt a 0, dix a -3. Part des liens de charge <= 0 aux paliers 3, 4, 5, 6 : 0,235 ; 0,258 ; 0,247 ; 0,247, a 0,02 pres. Part des liens
+    de charge < 0 aux paliers 5 et 6 : entre 0,14 et 0,21. Charge moyenne au palier 6 : 1,3500 (compte deja connu). Liens de la racine :
+    charge 3 - 3g au palier g (confiance 70 %).
+S5. Spectre des charges, regle de T35, 30 tirages. Premiere charge <= 0 et premiere charge < 0 : generation 4, dans les 30 tirages.
+    Generations 9 a 13 : part de charge <= 0 entre 0,08 et 0,35 ; part de charge < 0 entre 0,02 et 0,20 ; charge moyenne entre 1,45 et
+    1,46. Plus petite charge a la generation 13 : entre -12 et -2.
+S6. Clic. Toutes les cellules : tuiles nees aux paliers 0 a 6 : 1, 6, 36, 156, 636, 2 616, 10 536 ; une tuile nee au palier p est fermee au
+    palier p + 1 et pas avant ; part des tuiles fermees aux paliers 1 a 6 : 0,167 ; 0,167 ; 0,231 ; 0,245 ; 0,243 ; 0,248. Regle de T35 :
+    part des tuiles fermees aux generations 9 a 13 sous 0,03. (Moteur de l'auteur, tome V343 : 99,55 a 99,89 % de fermes.)
+S7. T46. Generation 4 sous le mur : 20 ensembles maximaux de cellules, 16 de quatre naissances et 4 de deux ; dans les 20 cas aucune
+    naissance permise a la generation 5. Depuis R, toutes les cellules, sous le mur : 5 naissances, puis 0.
+S8. Mur asynchrone (exploratoire, regle du pilote). Depart : K, a, b. Un balayage : les constituants nes avant lui, dans un ordre tire au
+    hasard ; chacun, a son tour, prend au hasard une place permise par le mur parmi les cotes libres des cellules nees qui le contiennent
+    et dont il est un parent (les places nees pendant le balayage comptent) ; s'il n'en a aucune, il est compte "empeche". 20 graines
+    (1 a 20), jusqu'a 4 000 constituants, 80 balayages ou gel. Cinq tailles de lecture : 250, 500, 1 000, 2 000, 4 000.
+    (i) gel a 30 constituants au plus : dans 6 tirages au plus sur 20 ;
+    (ii) tirages qui survivent : croissance exponentielle. Sur les dix derniers balayages, ln N contre le balayage est une droite
+         (R2 >= 0,98) ; facteur par balayage entre 1,2 et 1,9 ; l'ajustement en puissance (ln N contre ln du balayage) est moins bon que
+         l'exponentiel dans 15 tirages survivants au moins sur 20 (ou dans les trois quarts des survivants) ;
+    (iii) part des constituants empeches, sur les cinq derniers balayages : entre 0,2 et 0,8 ;
+    (iv) anneaux fermes par naissance, en fin de tirage : entre 0,01 et 0,20 ;
+    (v) toutes les charges valent 0, 1, 2 ou 3 ; part des liens a la charge 0 en fin de tirage : entre 0,25 et 0,65.
+    Confiance : 55 %. L'auteur ecrit qu'"un observateur de matiere verrait une loi de puissance la ou le substrat vit une exponentielle" :
+    si la clause (ii) est fausse dans ce sens, je le dirai tel quel.
+S9. Barreaux (estimation, arithmetique sur des nombres deja verses). Generation ou le rapport des rayons, origine sur nouvelle-nee,
+    atteint le rapport R d'une longueur au grain. Tissu de contact, regle de T35 : g = 13 + (ln(R / 0,7062) - 6,2779) / 0,5571.
+    Toutes les cellules : palier = 6 + (ln(R / 0,7062) - 4,0474) / 0,5944. Grains egaux, remplissage compact : g = 2 + log2(R^3 / 3).
+    Trois ancres du master pour le grain : 4,33e-35 m ; 1,616e-35 m ; 8,30e-36 m. Valeurs attendues (calcul a la main, a refaire) :
+    zeptometre (1e-21 m) : 58 a 61 ; 52 a 54 ; 134 a 141. Attometre (1e-18 m) : 70 a 73 ; 63 a 66 ; 164 a 171.
+    Femtometre (1e-15 m) : 82 a 85 ; 75 a 78 ; 193 a 201. Angstrom (1e-10 m, l'atome) : 103 a 106 ; 94 a 97 ; 243 a 250.
+S10. T44 de X-39, reste non audite, est soumis au meme contre-audit. Aucune prediction.
+
+CE QUE CETTE PIECE NE DONNERA PAS, QUOI QU'IL ARRIVE.
+Ni l'atome, ni le proton, ni la table de correspondance. Ni liants, ni bain, ni forge. Ni le temps 3 : un tissu rigide ne se defait pas.
+Ni une echelle : les barreaux sont une conversion, sous deux lectures qui ne s'accordent pas. Aucune porte ne bougera.
+Les hypotheses (R), (F), (G) et le mur sont du pilote.
+
+CE QUI LA FERAIT TOMBER.
+Une seule exception a S1, S2 ou S3 : T45 est faux tel qu'ecrit. Un cas de S7 qui ne se fige pas : T46 est faux.
+S4, S5, S6 faux : mes derivations a la main sont fausses, et je le dirai. S8 : pari ouvert, declare comme tel.
