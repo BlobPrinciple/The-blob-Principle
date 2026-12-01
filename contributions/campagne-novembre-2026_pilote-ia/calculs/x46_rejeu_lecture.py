@@ -19,10 +19,11 @@ def main():
     A = open(sys.argv[1], encoding="utf-8").read(); B = open(sys.argv[2], encoding="utf-8").read()
     bon = 0; tot = 0
     # R2
-    partA = A.split("# R4")[0]; vus = {}
+    partA = A.split("# R4")[0]; vus = {}; doubles = 0
     for l in partA.splitlines():
         m = re.match(r"^(\d) (\d\.\d\d) (\d+) (\d\.\d{5}) ", l)
-        if m: vus[(int(m.group(1)), float(m.group(2)), int(m.group(3)))] = m.group(4)
+        if m:
+            cle = (int(m.group(1)), float(m.group(2)), int(m.group(3))); doubles += cle in vus; vus[cle] = m.group(4)
     print("R2 — n_c, 2 000 000 de pas, graines 1, 2, 3 du programme de l'auteur")
     for (L, mu), v in R2.items():
         ligne = []
@@ -34,11 +35,11 @@ def main():
     r2 = (bon, tot)
     # R4
     print("R4 — clic, L = 4, 3 000 000 de pas, graine 1")
-    b4 = t4 = 0
+    b4 = t4 = 0; vus4 = []
     for bloc in A.split("# R4")[1].split("# hors scellé")[0].split("\n\n"):
         m = re.search(r"mu=(\d\.\d\d)", bloc)
         if not m: continue
-        mu = m.group(1); c = R4[mu]
+        mu = m.group(1); c = R4[mu]; vus4.append(mu)
         lu = dict(ajoutes=int(re.search(r"histoire : (\d+)", bloc).group(1)), k2=int(re.search(r"k=2\(2->3\):(\d+)", bloc).group(1)),
                   k3=int(re.search(r"k=3\(3->2\):(\d+)", bloc).group(1)), ouverts=int(re.search(r"OUVERTS.*: (\d+)", bloc).group(1)),
                   median=int(re.search(r"median=(\d+)", bloc).group(1)), part=re.search(r"soit ([\d.]+)%", bloc).group(1))
@@ -46,7 +47,7 @@ def main():
         print(f"  mu = {mu} : ajoutés {lu['ajoutes']} (2->3 : {lu['k2']} ; 3->2 : {lu['k3']}) ; fermés {lu['part']} % ; ouverts {lu['ouverts']} ; délai médian {lu['median']} | cibles : {c}")
     # R1
     print("R1 — calcification, L = 5, 4 000 000 de pas, graine 1")
-    b1 = t1 = 0
+    b1 = t1 = 0; vus1 = []
     for bloc in B.split("# R3")[0].split("=== CALCIFICATION")[1:]:
         mu = re.search(r"mu=(\d\.\d\d)", bloc).group(1)
         for l in bloc.splitlines():
@@ -54,6 +55,7 @@ def main():
             if not m: continue
             n, ex, di = int(m.group(1)), int(m.group(2)), int(m.group(3))
             if n in R1[mu]:
+                vus1.append((mu, n))
                 ce, cd = R1[mu][n]
                 if n == 3: t1 += 2; b1 += (ex == ce) + (di == cd)
                 else: t1 += 1; b1 += (ex == ce)
@@ -70,7 +72,13 @@ def main():
             p = lignes[i].split(); ok = int(p[0]) == L and p[3] == cible; b3 += ok; print(f"  L = {p[0]} : {p[3]} (cible {cible}) {'exact' if ok else 'DIFFÉRENT'}")
         else: print(f"  L = {L} : tour non rendu (cible {cible})")
     print(f"\nBilan : R1 {b1}/{t1} entiers exacts ; R2 {r2[0]}/{r2[1]} valeurs exactes à la cinquième décimale ; R3 {b3}/{t3} ; R4 {b4}/{t4} entiers exacts.")
-    print("R TIENT (rejeu exact)" if (b1, r2[0], b3, b4) == (t1, r2[1], t3, t4) else "R ne tient pas en entier : voir les lignes ci-dessus")
+    # Totaux fixés par le scellé (correction après contre-audit : une sortie tronquée ne doit pas pouvoir rendre « R TIENT »).
+    complet = (t1, r2[1], t3, t4) == (7, 18, 4, 11)
+    # Chaque cible une fois et une seule (second contre-audit : un bloc en double ne doit pas remplacer un bloc manquant).
+    distinct = doubles == 0 and sorted(vus4) == sorted(R4) and sorted(vus1) == sorted((mu, n) for mu in R1 for n in R1[mu]) and len(lignes) == len(R3)
+    if not distinct: print("SORTIES NON CONFORMES : un bloc manque, ou figure en double.")
+    if not complet: print(f"SORTIES INCOMPLÈTES : le scellé demande 7, 18, 4 et 11 cibles ; lues : {t1}, {r2[1]}, {t3}, {t4}.")
+    print("R TIENT (rejeu exact)" if complet and distinct and (b1, r2[0], b3, b4) == (7, 18, 4, 11) else "R ne tient pas en entier : voir les lignes ci-dessus")
     if len(sys.argv) > 3:
         C = open(sys.argv[3], encoding="utf-8").read(); v = [float(l.split()[3]) for l in C.splitlines() if re.match(r"^\d \d\.\d\d \d+ ", l)]
         if v:

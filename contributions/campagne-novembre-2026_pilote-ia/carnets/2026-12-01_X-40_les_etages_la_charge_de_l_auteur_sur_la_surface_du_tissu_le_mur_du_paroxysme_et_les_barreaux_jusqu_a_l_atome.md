@@ -259,7 +259,7 @@ Cela ne donne ni l'atome, ni le proton, ni le premier étage. Ni liant, ni bain.
 ## 427. Suite, sur la même ligne
 
 1. Ce qui manque au tissu pour monter la première marche : que des liens puissent se défaire. Trois voies, dans les textes de l'auteur : le lien usé qui se divise (ligne B16) ; les deux lignées et leur rencontre (lignes C1 à C8) ; le moteur de l'auteur lui-même, où la démolition existe. La plus courte : rejouer ses quatre mesures du tome V343 sur son moteur, puis y compter ses deux horloges selon la charge.
-2. Sous le mur : placer le mur à une autre charge (c'est un paramètre du pilote, non de l'auteur), et comprendre pourquoi deux brins, depuis K comme depuis R.
+2. Sous le mur : placer le mur à une autre charge (c'est un paramètre du pilote, non de l'auteur), et comprendre pourquoi deux brins, depuis K comme depuis R. **[X-46 : ChatGPT donne un énoncé, qu'il note [T] sous les hypothèses de ce tissu, preuve non certifiée : sans anneau fermé, le graphe dual des tuiles est un arbre dont le squelette, feuilles retirées, est un chemin ; il ne pourrait donc pas y avoir plus de deux directions de croissance. Éprouvé par le pilote sur les 4 909 états sans anneau jusqu'à douze constituants, depuis le départ à six, sans exception (`calculs/x46_contre_calcul_chatgpt_mur.out`) ; R n'est pas éprouvé, et les brins d'ici comptent plus de 700 constituants. Si la preuve est juste, cela dit pourquoi pas plus de deux brins ; pas pourquoi deux.]**
 3. Éprouver (R), (F) et (G) contre les textes de l'auteur.
 
 ## 428. Fichiers

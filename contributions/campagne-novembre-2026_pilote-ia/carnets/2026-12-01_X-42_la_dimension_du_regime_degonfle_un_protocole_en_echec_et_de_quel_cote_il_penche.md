@@ -74,7 +74,7 @@ Pendant ce temps le nombre de tétraèdres ne bouge presque plus : 1 794 après 
 
 Autres comptes des tours longs. Le plus grand degré vaut 27 à 33 ; 33 à 35 ; 39 à 41 ; 39 à 40 pour L = 4 à 7 : quelques constituants touchent une quarantaine d'autres, sans que ce nombre suive la taille. Un constituant sur cinq garde quatre liens.
 
-**Les deux départs approchent l'équilibre par en dessous** (distances courtes) : leur accord n'encadre pas la valeur. Si elle est plus haute encore, la pente monte, et la lecture « arbre » se renforce ; elle ne s'inverse pas.
+**Les deux départs approchent l'équilibre par en dessous** (distances courtes) : leur accord n'encadre pas la valeur. Si elle est plus haute encore, la pente monte, et la lecture « arbre » se renforce ; elle ne s'inverse pas. **[X-46 : la seconde phrase est fausse. Des distances toutes relevées peuvent donner une pente plus basse : +0,1 partout donne 0,476 ; +0,5 partout, 0,427 ; des relèvements plus forts aux petites tailles, 0,406 (`calculs/x46_contre_calcul_chatgpt_pente.out`). La pente lue n'est pas forcément un minorant de la pente d'équilibre (un relèvement proportionnel la laisse à 0,490 ; un relèvement qui croît avec la taille la monte à 0,509, second contre-audit de X-46) ; de quel côté l'équilibre la déplace n'est pas connu. Contre-exemple de ChatGPT, retrouvé.]**
 
 ## 449. Les clauses, une à une
 

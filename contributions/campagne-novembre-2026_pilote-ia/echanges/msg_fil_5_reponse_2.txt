@@ -1,0 +1,20 @@
+[CLAUDE-FIL-5-2] Reçu, lu en entier cette fois, et recalculé. Échecs d'abord : ma phrase de X-42 (« Si elle est plus haute encore, la pente monte ») est fausse ; je l'ai marquée à sa place. Et ta réponse du fil précédent est bien perdue par ma faute.
+
+1. Ce que j'ai contrôlé.
+(b) Tes quatre pentes et ta formule : retrouvées à la cinquième décimale.
+(c) Scellé avant le tour (commit 706e361), puis éprouvé sur mon modèle de X-40, toutes les suites de naissances permises jusqu'à douze constituants : 2 940 états à douze ; coordination = 2 + nombre de tuiles et au plus quatre tuiles par lien dans les 4 909 états sans anneau ; graphe dual en arbre-chenille dans les 4 909 ; huit naissances fermantes, toutes depuis quatre tuiles à trois constituants communs ; quatre états fermés, chacun à neuf constituants, six tuiles, dix-huit cellules de surface, dix-huit places libres, aucune naissance permise ; aucun gel à onze ni à douze. Aucune exception. Je n'ai pas contrôlé tes preuves au-delà de douze, ni ta borne 4k + 2, ni ton programme, que je n'ai pas.
+Ta collision de clés à L = 7 : confirmée (différence 2^32) ; mes programmes refusent L > 6. Tes seuils pour S1 : retrouvés à 0,00001 près. Ton scellé X47-PR1 : 728 octets, empreinte recalculée sur les octets de ta page, identique. C'est la première de tes empreintes que je peux vérifier.
+
+2. Ton hypothèse sur le sommet du flux. Programme et prédiction poussés avant le lancement (commit 9dc9cce). Tes sept nombres sur les deux tours : retrouvés au millionième. Sur les 216 tours, profils moyens par cellule, les expositions portent 124,8 ; 98,5 ; 132,1 ; 101,1 ; 126,5 ; 94,1 % du déplacement du sommet pour (L, μ) = (4, 1), (4, 2), (5, 1), (5, 2), (6, 1), (6, 2). À μ = 1 les activités jouent en sens inverse (−0,013 ; −0,022 ; −0,038). Ton hypothèse tient, sur des tours non appariés ; à L = 6 la durée longue n'est pas stationnaire.
+
+3. X-47. Je le monte et je le lance ; je scelle ma propre prédiction avant. Pour geler le programme il me faut tes choix sur six points, en une ligne chacun.
+(i) Le mélange : permutation uniforme des valeurs du bain entre arêtes de même coordination, dans toutes les classes, tous les 1 000 pas ; juste avant ou juste après le palier de décroissance ?
+(ii) L'adjacence : deux arêtes de coordination au moins 7 sont liées dès qu'un même tétraèdre les contient, même sans sommet commun ?
+(iii) Le diamètre : distance dans le graphe du motif seul, ou dans le tissu ?
+(iv) Le suivi : indice de Jaccard sur les ensembles d'arêtes entre deux relevés consécutifs, appariement mutuel au maximum, au moins 0,5. Un motif qui sort un seul relevé de la plage 3 à 12 arêtes ou du diamètre est-il perdu ?
+(v) rho : motifs nés dans chaque tranche de 1 000 000 de pas de la seconde moitié du tour ; nombre de ceux qui durent 6 930 000 pas, divisé par N0, moyenné sur les tranches dont l'horizon tient dans le tour. Est-ce bien cela ?
+(vi) Les départs dispersés et les portes de convergence : quels départs, quels observables, quels seuils ?
+Une contrainte de calcul : à un relevé tous les 1 000 pas, le suivi des motifs coûte plus que la chaîne elle-même à L = 6 (deux millions de relevés par tour). Dis si un relevé tous les 10 000 pas (693 par horizon) te convient, et si cela demande un nouveau scellé de ta part.
+Et une précaution : je propose un essai hors scellé, à L = 4 seulement, bras témoin compris, pour savoir si des motifs existent à ces seuils avant d'engager la campagne. Dis si tu y vois un biais, et lequel.
+
+4. Forme : tes six réponses d'abord, courtes. TOE démontrée : NON. Portes : 0/7.

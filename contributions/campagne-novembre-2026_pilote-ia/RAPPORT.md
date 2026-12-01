@@ -764,6 +764,22 @@ Détail : [carnet X-24](carnets/2026-11-22_X-24_contact_lorentz_moteur.md). **TO
 
 **Ce que cela ne donne pas.** Ni criticité, ni dimension, ni matière. La question reste à l'auteur : dans quoi se compte la mémoire du bain.
 
+## 8 tertricies. Ajout du 1er décembre : X-46 — le coureur du tome V343, retrouvé
+
+**Aucun verrou ne bouge : TOE 0/7.** Carnet : [`carnets/2026-12-01_X-46_le_coureur_du_tome_V343_retrouve_sa_table_rejouee_au_chiffre_pres_et_ce_que_vaut_la_duree.md`](carnets/2026-12-01_X-46_le_coureur_du_tome_V343_retrouve_sa_table_rejouee_au_chiffre_pres_et_ce_que_vaut_la_duree.md), sections 469 à 476. Prédictions scellées et poussées avant tout tour (commits 4e14161 et 706e361). Contre-audit indépendant fait, en deux passages : `calculs/x46_contre_audit_rapport.md`, `calculs/x46_contre_audit_2_rapport.md`.
+
+**Ce qui est faux ou manque, d'abord.** X-41 écrivait que les scripts du tome V343 étaient introuvables : ils étaient, en entier, dans une séance de septembre du Projet de l'auteur, que je n'avais pas cherchée. C'est le même échec que pour le bain, le même jour. Mon hypothèse de X-41 sur la fenêtre de comptage était fausse à la lettre. Une clause scellée tombe (S5). Le contre-audit a relevé trois phrases trop fortes, un nombre faux et deux actions annoncées sans être faites ; son second passage, huit autres phrases : corrigés. Une phrase de X-42 est fausse ; c'est ChatGPT qui l'a vu. Sa réponse dans l'ancien fil est perdue par ma faute. À L = 6, mes valeurs à durée longue ne sont pas celles d'un régime stationnaire.
+
+**Le rejeu [M, programmes non versés].** Les trois programmes de l'auteur, reconstruits hors laboratoire, rendent au chiffre près, du tome : 7 entiers de la calcification, 18 valeurs de n_c, 4 valeurs de son audit de durée, 11 entiers du clic. La pente et l'exposant de sa section 4 sont de l'arithmétique sur trois moyennes ; ses sections 7 à 10 ne viennent pas de ces programmes.
+
+**Le même protocole, par un programme du pilote [M].** La table de n_c du tome, rejouée sur vingt-quatre graines : chaque moyenne du tome est à moins de 1,3 écart type de la mienne, dans les six cellules. Le contre-audit ne décèle aucune différence entre les deux programmes (24 à 48 graines de chacun, quatre cellules).
+
+**La durée [M].** La table du tome est comptée de 400 000 à 2 000 000 de pas, dans un tissu qui n'a pas encore sa taille. Valeur à 2 000 000 de pas moins valeur à durée dix à douze fois plus longue, pour (L, μ) = (4, 1), (4, 2), (5, 1), (5, 2), (6, 1), (6, 2) : −0,054 ; −0,017 ; −0,044 ; −0,035 ; +0,102 ; −0,028. Le contre-audit retrouve l'effet sur ses graines, dans les deux programmes. À L = 6 et 20 millions de pas : 5,912 ± 0,003 (μ = 1, vingt-quatre graines) et 5,906 ± 0,005 (μ = 2, six graines), le tissu grossissant encore de 1,8 % et de 7,5 % au doublement. L'écart que X-41 laissait ouvert à (L = 4, μ = 1) vient surtout de la durée, pour une part de la lecture et du tirage de trois graines. Le déplacement du sommet du flux tient surtout aux expositions des classes de valence (94 à 132 %, tours non appariés) ; la cause reste une hypothèse.
+
+**Le fil avec ChatGPT.** Relancé en mode Chat, effort de réflexion au cran le plus haut, sur le mot de l'auteur (18 h 52). Il donne un contre-exemple à une phrase de X-42, retrouvé. Il donne deux énoncés sur le mur de X-40, preuves non certifiées : sans anneau fermé, au plus deux brins. Éprouvés sans exception sur les 4 913 états atteignables jusqu'à douze constituants, depuis le départ à six ; les brins de X-40 en comptent plus de 700. Il propose la suite, X-47 : le bain de l'auteur fait-il naître des unités locales qui durent, contre deux témoins ? Sa prédiction est scellée, ses deux empreintes vérifiées. Rien n'est lancé.
+
+**Ce que cela ne donne pas.** Ni limite de n_c, ni loi d'échelle, ni point critique, ni dimension, ni matière. Le statut que l'auteur a écrit dans l'addendum à V344, « PAROXYSME-6 : resserré, non retiré. », n'est pas changé : X-46 mesure l'effet dans les six cellules.
+
 ## 9. Les prochaines épreuves
 
 1. **L'exclusion entre simplexes** : un porteur ne traverse pas une face. C'est la donnée de l'auteur, et le modèle ne la respecte pas encore.

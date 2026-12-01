@@ -1,0 +1,19 @@
+A. S3 PAR LA MESURE — n_c à 2 000 000 de pas, premier cinquième écarté
+   cyc2 = coureur de l'auteur reconstruit, graines 101 à 124 ; pilote = x46_coureur.c, graines 4601 à 4624 (x46_table.out)
+ L mu | cyc2 : n  moyenne   s       | pilote : n moyenne   s       | cyc2 − pilote  σ      t      ddl   p Welch≈  p perm. | écart détectable (80 %, 5 %) | rapport des s
+ 4 1  | 24  5.78881  0.03941 | 24  5.77651  0.03509 | +0.01230   0.01077 +1.14  45.4  0.25     0.26    | 0.0302                       | 1.12
+ 4 2  | 24  5.61460  0.01898 | 24  5.60415  0.01874 | +0.01045   0.00544 +1.92  46.0  0.05     0.06    | 0.0152                       | 1.01
+ 5 1  | 24  5.85298  0.04537 | 24  5.85155  0.03717 | +0.00143   0.01197 +0.12  44.3  0.90     0.91    | 0.0335                       | 1.22
+ 6 1  | 24  6.00995  0.05156 | 24  6.00935  0.03786 | +0.00060   0.01306 +0.05  42.2  0.96     0.96    | 0.0366                       | 1.36
+   (p perm. : test de permutation sur la différence des moyennes, 20 000 tirages, graine 12345)
+
+B. EFFET DE LA DURÉE, GRAINES DU CONTRE-AUDITEUR
+   pilote, L = 4, mu = 1, 2 M (9001-9024) contre 24 M (9001-9006) : 2 M 5.78675 (s 0.0325, n 24) ; long 5.82670 (s 0.0086, n 6) ; effet -0.0400 ± 0.0075 (t -5.3, ddl 28)
+      N3 moyen dans la fenêtre : 2 M 1499.1 ; 24 M 1518.8 ; part 98.70 % ; N3 en fin de tour à 2 M : 1504.8 (99.08 %)
+   cyc2, L = 4, mu = 1, 2 M (101-124) contre 24 M (1, 101-104) : 2 M 5.78881 (s 0.0394, n 24) ; long 5.83477 (s 0.0043, n 5) ; effet -0.0460 ± 0.0083 (t -5.6, ddl 25)
+   pilote, L = 6, mu = 1, 2 M (9001-9012) contre 20 M (9001-9006) : 2 M 6.00220 (s 0.0475, n 12) ; long 5.91750 (s 0.0073, n 6) ; effet +0.0847 ± 0.0140 (t +6.0, ddl 12)
+      N3 moyen dans la fenêtre : 2 M 14755.3 ; 20 M 17369.2 ; part 84.95 % ; N3 en fin de tour : 2 M 16211.5 (93.33 %), 20 M 17545.7
+   cyc2, L = 6, mu = 1, 2 M (101-124) contre 20 M (graines 1 à 7) : 2 M 6.00995 (s 0.0516, n 24) ; long 5.91405 (s 0.0192, n 7) ; effet +0.0959 ± 0.0128 (t +7.5, ddl 27)
+
+   20 M, L = 6, mu = 1 : auteur (7 graines) 5.91405 ± 0.00725 (s 0.0192) ; pilote, graines du contre-auditeur (6) 5.91750 ± 0.00296 ; différence -0.0035 ± 0.0078
+   24 M, L = 4, mu = 1 : auteur (5 graines) 5.83477 ± 0.00190 ; pilote (6 graines du contre-auditeur) 5.82670 ± 0.00351 ; différence +0.0081 ± 0.0040

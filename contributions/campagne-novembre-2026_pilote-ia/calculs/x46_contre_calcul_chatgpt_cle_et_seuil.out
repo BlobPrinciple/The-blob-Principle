@@ -1,0 +1,11 @@
+(1) N0 = 343 : clé de (0, 5, 10, 40) = 591715 ; clé de (106, 153, 222, 226) = 4295559011 ; différence = 4294967296 ; 2^32 = 4294967296 ; même clé sur 32 bits : True
+    plus grande clé possible : N0^4 = 13841287201 à L = 7, contre 2176782336 à L = 6 (2^32 = 4294967296) : injective jusqu'à L = 6, pas à L = 7.
+(2) seuil de remplacement pour S1, par cellule
+    L = 4, mu = 1 : écart 0.01941 ; seuil 0.08512 (ChatGPT : 0.08512) à 0,000015 près ; passe
+    L = 4, mu = 2 : écart 0.00794 ; seuil 0.04569 (ChatGPT : 0.04568) à 0,000015 près ; passe
+    L = 5, mu = 1 : écart 0.02846 ; seuil 0.03209 (ChatGPT : 0.03209) à 0,000015 près ; passe
+    L = 5, mu = 2 : écart 0.01425 ; seuil 0.02245 (ChatGPT : 0.02244) à 0,000015 près ; passe
+    L = 6, mu = 1 : écart 0.00005 ; seuil 0.06646 (ChatGPT : 0.06646) à 0,000015 près ; passe
+    L = 6, mu = 2 : écart 0.00556 ; seuil 0.04262 (ChatGPT : 0.04263) à 0,000015 près ; passe
+    ses six seuils sont retrouvés à 0,000015 près (plus grand écart : 0,000012) (il part des écarts types arrondis de x46_bilan.out).
+(3) texte X47-PR1 : 728 octets ; SHA-256 76a1ff7dfd3dec699abd4882a6e7364bc2e0b7f0b39a81adeac7719518efca67 ; égale à celle qu'il donne : True

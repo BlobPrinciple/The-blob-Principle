@@ -1,0 +1,28 @@
+== aucune altération
+   Bilan : R1 7/7 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 11/11 entiers exacts.
+   R TIENT (rejeu exact)
+== B : ligne n = 4 de mu = 3 retirée (test du premier contre-audit)
+   Bilan : R1 6/6 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 11/11 entiers exacts.
+   SORTIES INCOMPLÈTES : le scellé demande 7, 18, 4 et 11 cibles ; lues : 6, 18, 4, 11.
+   R ne tient pas en entier : voir les lignes ci-dessus
+== A : bloc du clic à mu = 1 retiré (test du premier contre-audit)
+   Bilan : R1 7/7 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 8/8 entiers exacts.
+   SORTIES INCOMPLÈTES : le scellé demande 7, 18, 4 et 11 cibles ; lues : 7, 18, 4, 8.
+   R ne tient pas en entier : voir les lignes ci-dessus
+== A : bloc du clic à mu = 2 dupliqué à la place de rien
+   Bilan : R1 7/7 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 14/14 entiers exacts.
+   SORTIES INCOMPLÈTES : le scellé demande 7, 18, 4 et 11 cibles ; lues : 7, 18, 4, 14.
+   R ne tient pas en entier : voir les lignes ci-dessus
+== B : bloc de calcification à mu = 1 retiré
+   Bilan : R1 5/5 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 11/11 entiers exacts.
+   SORTIES INCOMPLÈTES : le scellé demande 7, 18, 4 et 11 cibles ; lues : 5, 18, 4, 11.
+   R ne tient pas en entier : voir les lignes ci-dessus
+== B : dernière ligne de R3 retirée
+   Bilan : R1 7/7 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 3/4 ; R4 11/11 entiers exacts.
+   R ne tient pas en entier : voir les lignes ci-dessus
+== A : bloc du clic à mu = 1 retiré ET bloc à mu = 2 dupliqué (totaux 7, 18, 4, 11 conservés)
+   Bilan : R1 7/7 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 11/11 entiers exacts.
+   R TIENT (rejeu exact)
+== A : une valeur de R2 retirée (L = 6, mu = 2, graine 3)
+   
+   arrêt sur erreur : KeyError

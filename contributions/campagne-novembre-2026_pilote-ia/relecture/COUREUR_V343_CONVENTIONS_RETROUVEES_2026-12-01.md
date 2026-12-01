@@ -82,7 +82,7 @@ Même programme, graine 1, μ = 1, durée variée (le premier cinquième toujour
 | 4 | 5,80681 | 5,83806 | 5,82956 (24 millions) |
 | 6 | 5,98373 | 5,92168 | 5,93444 (20 millions) |
 
-C'est cet audit que le tome V344 résume : la valeur gravée à L = 6 venait de trois graines à 2 millions de pas ; une graine à 20 millions donne 5,93444.
+C'est cet audit que le tome V344 résume : la valeur gravée à L = 6 venait de trois graines à 2 millions de pas ; une graine à 20 millions donne 5,93444. [Après contre-audit : c'est l'addendum à V344 qui le résume, non le tome.]
 
 ## Ce que cela change pour X-41
 
@@ -94,6 +94,18 @@ C'est cet audit que le tome V344 résume : la valeur gravée à L = 6 venait de 
 - La lecture de n_c : X-41 interpolait le logarithme du rapport, puis le « bilan » (créé − détruit)/(créé + détruit). Le tome interpole le rapport lui-même.
 - Le point 6 (5,757 au tome contre 5,831 chez moi, à L = 4 et μ = 1) : l'audit de l'auteur donne lui-même 5,838 et 5,830 à 8 et 24 millions de pas.
   Ce que vaut l'écart à 2 millions de pas est l'objet de X-46.
+
+## Précisions ajoutées après le contre-audit de X-46 (1er décembre au soir)
+
+Le contre-auditeur a contrôlé les douze conventions contre les quatre sources reconstruits : exactes dans ce qu'elles affirment. Cinq précisions, toutes mineures :
+
+- Point 4 : le programme refuse aussi un triangle qui n'a pas exactement deux sommets opposés ; cela n'arrive pas sur une variété fermée.
+- Point 7 : le rejeu exact dépend aussi des distributions uniformes de la bibliothèque standard du compilateur, pas du seul générateur.
+- Point 10 : l'affichage s'arrête à la classe 13.
+- Point 11 : q va de 3 à 19 ; sans inversion, le programme rend −1.
+- Point 12 : les tétraèdres du germe portent la marque −1, ce qui revient à n'en porter aucune.
+
+Ce que X-46 a mesuré avec ces conventions : carnet `carnets/2026-12-01_X-46_le_coureur_du_tome_V343_retrouve_sa_table_rejouee_au_chiffre_pres_et_ce_que_vaut_la_duree.md`.
 
 ## Ce qui n'est pas contrôlable depuis les pièces du laboratoire
 

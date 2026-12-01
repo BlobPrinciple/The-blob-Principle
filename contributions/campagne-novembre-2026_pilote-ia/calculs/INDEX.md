@@ -1613,3 +1613,63 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/resume_A.py` | 3 575 |
 | X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/resume_B.py` | 2 784 |
 | X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/resume_C.py` | 2 890 |
+| X-46 (ajout non scellé : L = 6, vingt-quatre graines) | `x46_ajout_L6.out` | 60 144 |
+| X-46 (ajout non scellé : L = 6, vingt-quatre graines) | `x46_ajout_L6.py` | 1 964 |
+| X-46 (ajout : n_c, sommet du flux et écart) | `x46_ajout_demi_classe.out` | 2 294 |
+| X-46 (ajout : n_c, sommet du flux et écart) | `x46_ajout_demi_classe.py` | 2 600 |
+| X-46 (ajout descriptif : les pentes) | `x46_ajout_pente.out` | 943 |
+| X-46 (ajout descriptif : les pentes) | `x46_ajout_pente.py` | 1 940 |
+| X-46 (test proposé par ChatGPT : expositions contre activités) | `x46_ajout_sommet_expositions_activites.out` | 1 383 |
+| X-46 (test proposé par ChatGPT : expositions contre activités) | `x46_ajout_sommet_expositions_activites.py` | 4 774 |
+| X-46 (ajout : taille du tissu dans les fenêtres de comptage) | `x46_ajout_tissu.out` | 1 593 |
+| X-46 (ajout : taille du tissu dans les fenêtres de comptage) | `x46_ajout_tissu.py` | 2 209 |
+| X-46 (partie S : clauses S1 à S5) | `x46_bilan.out` | 3 423 |
+| X-46 (partie S : conduite et bilan, scellés) | `x46_conduite.py` | 9 134 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_bilan.out` | 7 863 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_bilan.py` | 12 409 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_mesures.out` | 2 347 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_mesures.py` | 6 719 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_mesures_s3c.out` | 398 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_mesures_s3c.py` | 1 425 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_rejeu.out` | 3 004 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_rejeu_commandes.txt` | 817 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_test_lecture_tronquee.out` | 376 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_tours.sh` | 2 258 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_tours_d4.out` | 32 635 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_tours_d6.out` | 19 906 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_tours_s3.out` | 3 911 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_tours_s3b.out` | 3 912 |
+| X-46 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x46_contre_audit/ca_tours_s3c.out` | 27 549 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_citations.out` | 2 559 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_citations.py` | 2 143 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_lecture_tronquee.out` | 2 047 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_lecture_tronquee.py` | 2 932 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_mur.out` | 390 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_mur.py` | 4 342 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_mur_relance.out` | 2 677 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_nombres.out` | 4 547 |
+| X-46 (second contre-audit : programmes et sorties du contre-auditeur) | `x46_contre_audit_2/ca2_nombres.py` | 6 009 |
+| X-46 (second contre-audit : rapport) | `x46_contre_audit_2_rapport.md` | 5 752 |
+| X-46 (contre-audit indépendant : rapport) | `x46_contre_audit_rapport.md` | 21 986 |
+| X-46 (contre-calcul de ChatGPT : clé sur 32 bits et seuils) | `x46_contre_calcul_chatgpt_cle_et_seuil.out` | 1 231 |
+| X-46 (contre-calcul de ChatGPT : clé sur 32 bits et seuils) | `x46_contre_calcul_chatgpt_cle_et_seuil.py` | 3 690 |
+| X-46 (contre-calcul de ChatGPT : empreintes de ses deux scellés) | `x46_contre_calcul_chatgpt_empreintes.out` | 545 |
+| X-46 (contre-calcul de ChatGPT : empreintes de ses deux scellés) | `x46_contre_calcul_chatgpt_empreintes.py` | 1 494 |
+| X-46 (contre-calcul des énoncés de ChatGPT : le mur de X-40) | `x46_contre_calcul_chatgpt_mur.out` | 2 677 |
+| X-46 (contre-calcul des énoncés de ChatGPT : le mur de X-40) | `x46_contre_calcul_chatgpt_mur.py` | 6 328 |
+| X-46 (contre-calcul de ChatGPT : la pente de X-42) | `x46_contre_calcul_chatgpt_pente.out` | 929 |
+| X-46 (contre-calcul de ChatGPT : la pente de X-42) | `x46_contre_calcul_chatgpt_pente.py` | 2 180 |
+| X-46 (contre-calculs des énoncés de ChatGPT : prédiction scellée) | `x46_contre_calculs_des_theoremes_de_chatgpt_prediction.txt` | 3 794 |
+| X-46 (partie S : le coureur du pilote, scellé) | `x46_coureur.c` | 12 701 |
+| X-46 (essai hors protocole, déclaré dans le scellé) | `x46_essai_hors_protocole.out` | 1 016 |
+| X-46 (prédiction scellée avant tout tour) | `x46_le_coureur_du_tome_V343_prediction.txt` | 7 361 |
+| X-46 (partie S : 72 tours longs) | `x46_longs.out` | 91 033 |
+| X-46 (partie R : sorties du rejeu des programmes de l'auteur, non versés) | `x46_rejeu_hors_labo_A.out` | 6 381 |
+| X-46 (partie R : commandes du rejeu hors laboratoire) | `x46_rejeu_hors_labo_A.sh` | 621 |
+| X-46 (partie R : sorties du rejeu des programmes de l'auteur, non versés) | `x46_rejeu_hors_labo_B.out` | 1 511 |
+| X-46 (partie R : commandes du rejeu hors laboratoire) | `x46_rejeu_hors_labo_B.sh` | 288 |
+| X-46 (partie R : sorties du rejeu des programmes de l'auteur, non versés) | `x46_rejeu_hors_labo_ajout.out` | 523 |
+| X-46 (partie R : empreintes de la reconstruction, non versée) | `x46_rejeu_hors_labo_empreintes.txt` | 1 243 |
+| X-46 (partie R : lecture du rejeu hors laboratoire) | `x46_rejeu_lecture.out` | 2 424 |
+| X-46 (partie R : lecture du rejeu hors laboratoire) | `x46_rejeu_lecture.py` | 6 647 |
+| X-46 (partie S : 144 tours au protocole du tome) | `x46_table.out` | 177 113 |

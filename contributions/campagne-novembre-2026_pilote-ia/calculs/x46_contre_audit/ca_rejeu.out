@@ -1,0 +1,34 @@
+# Rejeu du contre-auditeur : programmes de l'auteur reconstruits (hors laboratoire, non versés), recompilés par lui (g++ -O3 -march=native), binaires identiques octet pour octet à ceux du pilote (cmp).
+# Commandes : voir ca_rejeu_commandes.txt. Dernière ligne : le programme du pilote, graine 4601, pour la reproductibilité de x46_table.out.
+# R2 (7 valeurs sur 18)
+4 1.00 1 5.80681 0.61099 0.85777 1.03406 1.19621 1.38463 1.54480
+4 1.00 2 5.75244 0.60892 0.86918 1.04304 1.20631 1.36637 1.53187
+4 2.00 3 5.59167 0.59138 0.86531 1.09295 1.33923 1.59459 1.93097
+5 1.00 1 5.88594 0.62643 0.87192 1.01649 1.14892 1.30463 1.45646
+5 2.00 2 5.78457 0.59157 0.84868 1.04155 1.22721 1.42693 1.64374
+6 1.00 3 6.05042 0.62691 0.87020 0.99340 1.12428 1.24914 1.35627
+6 2.00 1 5.90820 0.60336 0.84622 1.01554 1.18707 1.37384 1.61289
+# R1 calc L=5 4M graine 1 mu=3
+=== CALCIFICATION : taux de disparition d'une arete selon sa charge n_e ===
+ L=5 mu=3.00
+ n_e | exposition   | disparitions | taux relatif
+   3 |     10843166 |        88467 | 0.008159   <- charge minimale
+   4 |      9116311 |            0 | 0.000000
+   5 |      7436932 |            0 | 0.000000
+   6 |      5303004 |            0 | 0.000000
+   7 |      3096097 |            0 | 0.000000
+   8 |      1558358 |            0 | 0.000000
+   9 |       690499 |            0 | 0.000000
+  10 |       275305 |            0 | 0.000000
+  11 |        99701 |            0 | 0.000000
+# R4 clic L=4 3M graine 1 mu=3
+L=4 mu=3.00 steps=3000000
+ 4-simplexes ajoutes a l'histoire : 152999
+ par nb de tetraedres colles k : k=1(1->4):0  k=2(2->3):76436  k=3(3->2):76563  k=4(4->1):0
+ FERMES (les 5 tetraedres recouverts) : 152826  soit 99.89%
+ encore OUVERTS (frontiere/present)   : 173
+ delai de fermeture : median=1870  moyenne=3454.0  min=1  max=147184
+# R3 une valeur
+4 1.00 1 5.83806 0.59848 0.84444 1.03006 1.20587 1.39134 1.58222
+# pilote : reproductibilite x46_table.out (graine 4601, L=4 mu=1)
+{"L":4,"N0":64,"mu":1,"alpha":0.4,"b":0.05,"graine":4601,"pas":2000000,"debut_du_comptage":400000,"releves":32000,"n_c":5.79180,"classe_de_l_inversion":5,"rapports_detruit_sur_cree":[0.00000,0.60346,0.86503,1.03549,1.20463,1.35732,1.55627,1.77495,1.99577,2.26166],"expositions":[6443599,9445862,9675604,8403969,6415358,4340583,2682588,1436096,708950,301848],"crees":[47364,78343,90526,87408,72549,53448,34350,19356,9700,4288],"detruits":[0,47277,78308,90510,87395,72546,53458,34356,19359,9698],"disparitions_a_valence_3":55525,"N3_moyen":1499.672,"N1_moyen":1563.672,"valence_moyenne":5.75442,"acceptes_23":72150,"acceptes_32":70990,"acceptes_23_comptes":55570,"acceptes_32_comptes":55525,"N3_final":1544,"N1_final":1608,"controle_depart":{"euler":0,"N1":448,"N2":768,"N3":384,"N2_egal_2N3":true,"valence_min":4,"liens_euler_2":true,"somme_charges_12":true,"incoherences":0},"controle_final":{"euler":0,"N1":1608,"N2":3088,"N3":1544,"N2_egal_2N3":true,"valence_min":3,"liens_euler_2":true,"somme_charges_12":true,"incoherences":0},"variete_fermee_finale":true}

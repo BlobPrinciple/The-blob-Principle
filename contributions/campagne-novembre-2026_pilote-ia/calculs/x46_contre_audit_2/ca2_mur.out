@@ -1,0 +1,5 @@
+états par taille : {6: 1, 7: 8, 8: 56, 9: 204, 10: 552, 11: 1152, 12: 2940} ; total 4913
+gelés : {9: 4, 10: 72} ; à anneau fermé : {9: 4}
+états sans anneau : 4909 ; défauts : {'budget': 0, 'arbre': 0, 'chemin': 0, 'tuiles != N-4': 0} ; plus grand nombre de tuiles sur un lien : 4
+indépendance de l'ordre : 725 états identiques sur 725 reconstruits dans un autre ordre
+durée : 33 s

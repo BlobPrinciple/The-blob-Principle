@@ -1,0 +1,44 @@
+1. Taille du tissu (N3) : (a) fenêtre du tome / fenêtre longue ; (b) fin à 2 M / fenêtre longue ; (c) croissance fenêtre simple -> doublée
+  (4, 1) : (a) 98.82 % ; (b) 99.36 % ; (c) +0.301 %
+  (4, 2) : (a) 97.94 % ; (b) 98.71 % ; (c) +0.080 %
+  (5, 1) : (a) 95.95 % ; (b) 98.10 % ; (c) +0.548 %
+  (5, 2) : (a) 85.03 % ; (b) 93.58 % ; (c) +1.076 %
+  (6, 1) : (a) 85.02 % ; (b) 93.30 % ; (c) +1.791 %
+  (6, 2) : (a) 60.57 % ; (b) 74.76 % ; (c) +7.465 %
+2. Valence moyenne (champ valence_moyenne), 2 M contre durée la plus longue
+  (4, 1) : 5.75445 -> 5.75723 ; écart +0.00278
+  (4, 2) : 5.52163 -> 5.53084 ; écart +0.00922
+  (5, 1) : 5.86945 -> 5.87463 ; écart +0.00518
+  (5, 2) : 5.72260 -> 5.76256 ; écart +0.03996
+  (6, 1) : 5.91349 -> 5.92629 ; écart +0.01281
+  (6, 2) : 5.76485 -> 5.85539 ; écart +0.09054
+3. Sommet du flux : décomposition expositions / activités. Deux ordres d'échange, puis leur moyenne ; tours employés
+  (4, 1) : déplacement +0.05356 | expositions d'abord : E +0.06676, k -0.01320 | activités d'abord : E +0.06689, k -0.01333 | moyenne : E +0.06683 (124.8 %), k -0.01326
+  (4, 2) : déplacement +0.01641 | expositions d'abord : E +0.01613, k +0.00027 | activités d'abord : E +0.01619, k +0.00022 | moyenne : E +0.01616 (98.5 %), k +0.00024
+  (5, 1) : déplacement +0.06764 | expositions d'abord : E +0.08792, k -0.02029 | activités d'abord : E +0.09081, k -0.02317 | moyenne : E +0.08937 (132.1 %), k -0.02173
+  (5, 2) : déplacement +0.05183 | expositions d'abord : E +0.05252, k -0.00069 | activités d'abord : E +0.05230, k -0.00047 | moyenne : E +0.05241 (101.1 %), k -0.00058
+  (6, 1) : déplacement +0.14343 | expositions d'abord : E +0.18059, k -0.03716 | activités d'abord : E +0.18233, k -0.03890 | moyenne : E +0.18146 (126.5 %), k -0.03803
+  (6, 2) : déplacement +0.09843 | expositions d'abord : E +0.09250, k +0.00593 | activités d'abord : E +0.09278, k +0.00566 | moyenne : E +0.09264 (94.1 %), k +0.00579
+  tours employés : 180 (24 courts et 6 à la durée la plus longue par cellule) ; tours existants : 216
+  tours 4601 et 4631 : 5.296222 ; 5.291885 ; 5.335629 ; 5.330314 ; E +0.038918 ; k -0.004826
+4. Pentes de X-42 (x42_ajout_convergence_descriptif.out : 2,2833 ; 3,3205 ; 4,0829 ; 5,302 pour N0 = 64, 125, 216, 343)
+  publiées                       : pente 0.49031
+  +0,1                           : pente 0.47617
+  +0,5                           : pente 0.42723
+  +0,4/+0,3/+0,2/+0,1            : pente 0.40572
+  témoin : x 1,2 partout         : pente 0.49031
+  témoin : +0,1/+0,2/+0,3/+0,4   : pente 0.50890
+5. Seuils de remplacement de S1, 3*sqrt(sA^2/3 + sP^2/24) : écarts types exacts, puis arrondis à 5 décimales comme dans x46_bilan.out
+  (4, 1) : exact 0.085119 ; avec écarts types arrondis 0.085116 ; ChatGPT 0.08512 ; |exact − ChatGPT| = 0.000001 ; écart tome − pilote 0.01941 ; passe True
+  (4, 2) : exact 0.045692 ; avec écarts types arrondis 0.045684 ; ChatGPT 0.04568 ; |exact − ChatGPT| = 0.000012 ; écart tome − pilote 0.00794 ; passe True
+  (5, 1) : exact 0.032087 ; avec écarts types arrondis 0.032090 ; ChatGPT 0.03209 ; |exact − ChatGPT| = 0.000003 ; écart tome − pilote 0.02846 ; passe True
+  (5, 2) : exact 0.022447 ; avec écarts types arrondis 0.022445 ; ChatGPT 0.02244 ; |exact − ChatGPT| = 0.000007 ; écart tome − pilote 0.01425 ; passe True
+  (6, 1) : exact 0.066463 ; avec écarts types arrondis 0.066460 ; ChatGPT 0.06646 ; |exact − ChatGPT| = 0.000003 ; écart tome − pilote 0.00005 ; passe True
+  (6, 2) : exact 0.042621 ; avec écarts types arrondis 0.042629 ; ChatGPT 0.04263 ; |exact − ChatGPT| = 0.000009 ; écart tome − pilote 0.00556 ; passe True
+6. Clé des tétraèdres : ((a*N0+b)*N0+c)*N0+d, a<b<c<d<N0
+  N0 = 216 : plus grande clé 2146455719 ; 2^31 = 2147483648 ; 2^32 = 4294967296 ; tient sur 32 bits non signés : True ; sur 32 bits signés : True
+  N0 = 343 : plus grande clé 13719990738 ; 2^31 = 2147483648 ; 2^32 = 4294967296 ; tient sur 32 bits non signés : False ; sur 32 bits signés : False
+  L = 7 : clés 591715 et 4295559011 ; égales modulo 2^32 : True
+7. Empreintes SHA-256 des deux scellés de ChatGPT, prises sur les octets du fichier chatgpt/FIL_5_... (blocs de code, sans le saut de ligne final)
+  X47-PR1|L=4,… : 728 octets ; ASCII : True ; une ligne : True ; SHA-256 76a1ff7dfd3dec699abd4882a6e7364bc2e0b7f0b39a81adeac7719518efca67
+  X47-PR1-A1|p… : 1008 octets ; ASCII : True ; une ligne : True ; SHA-256 199bae9611a3c0cbb16fb047652a0ec300eede78c9915af5b586f1792801728f

@@ -25,3 +25,6 @@ R3 — audit de durée, graine 1, mu = 1
 
 Bilan : R1 7/7 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 11/11 entiers exacts.
 R TIENT (rejeu exact)
+
+Ajout après lecture, non scellé — programme de l'auteur, L = 6, mu = 1, 20 000 000 de pas : graine 1 : 5.93444 ; graines 2 à 7 : 5.93460 ; 5.89402 ; 5.91458 ; 5.92815 ; 5.90447 ; 5.88807
+  moyenne des 7 graines : 5.91405 ; écart type 0.01917 ; erreur sur la moyenne 0.00725

@@ -1,0 +1,5 @@
+(L = 4, mu = 2), 2 000 000 de pas, premier cinquième écarté
+ cyc2 (graines 101 à 148) : n 48, moyenne 5.61348, s 0.01931
+ pilote (4601 à 4624 et 9101 à 9124) : n 48, moyenne 5.60956, s 0.01821
+ cyc2 − pilote : +0.00392 ± 0.00383 (t +1.02) ; écart détectable (80 %, 5 %) : 0.0107
+ règle fixée avant le bloc s3c : sous 2 sigma -> hasard ; verdict : hasard (pas de différence décelée)

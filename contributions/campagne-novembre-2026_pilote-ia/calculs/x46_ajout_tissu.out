@@ -1,0 +1,9 @@
+ L  mu | N3 fenêtre du tome | N3 fin du tour de 2 M | N3 fenêtre simple | N3 fenêtre doublée | (a) fenêtre du tome / doublée | (b) fin à 2 M / doublée | (c) croissance au doublement
+ 4  1 |             1499.8 |                1508.1 |            1513.2 |             1517.7 |                        98.82 % |                  99.36 % |                      +0.30 %
+ 4  2 |              739.0 |                 744.8 |             753.9 |              754.5 |                        97.94 % |                  98.71 % |                      +0.08 %
+ 5  1 |             5620.1 |                5745.8 |            5825.4 |             5857.3 |                        95.95 % |                  98.10 % |                      +0.55 %
+ 5  2 |             2579.8 |                2839.2 |            3001.6 |             3033.9 |                        85.03 % |                  93.58 % |                      +1.08 %
+ 6  1 |            14764.8 |               16203.5 |           17061.7 |            17367.2 |                        85.02 % |                  93.30 % |                      +1.79 %
+ 6  2 |             5297.3 |                6538.6 |            8138.6 |             8746.1 |                        60.57 % |                  74.76 % |                      +7.47 %
+Fenêtres longues : de 2,4 à 12 puis de 4,8 à 24 millions de pas à L = 4 ; de 2 à 10 puis de 4 à 20 millions à L = 5 et 6 (premier cinquième écarté).
+À L = 6 le tissu grossit encore d'une fenêtre longue à l'autre : les rapports (a) et (b) y sont des majorants de la part réellement atteinte.

@@ -58,4 +58,35 @@ Entre ces phrases, sa page compte 7, puis 11, puis 33 commandes lancées, et 16 
 
 **Reprise prévue.** À 18 h 17, par le bouton « Continuer le chat » s'il est proposé, sans nouveau message, sans achat, sans changement de forfait, sans remise à zéro du quota.
 
+## Troisième reprise, 1er décembre, de 18 h 21 à 18 h 56 : la réponse finale perdue, le fil bloqué
+
+**18 h 21.** Page rechargée. Elle affiche « Votre chat peut maintenant continuer ». Bouton « Continuer le chat » cliqué une fois, à 18 h 22.
+L'interface poste alors elle-même un tour d'utilisateur, « Continue ce chat » : troisième tour du fil, que le pilote n'a pas tapé.
+
+### La phrase d'étape, puis la réponse finale
+
+11. Il écrit que l'erratum X-43 est public, qu'il contient les valeurs interpolées de valence plate, et qu'il les intègre à son verdict sur X-41, en distinguant
+le point où une courbe atteint d⋆ et le point où deux tailles se croisent.
+
+Après 2 min 33 s d'activité, sa réponse finale a commencé à s'écrire. Le pilote en a relevé trois fragments à l'écran, sur 21 000 caractères environ :
+- trois désaccords annoncés : l'écart d'une demi-classe de X-41 n'est pas une identité de l'estimateur ; dans X-42, relever les quatre distances d'équilibre
+  peut abaisser leur pente ; et, noté [T] sous les hypothèses du tissu de X-40, un anneau sous le mur impose le gel à neuf à toute taille ;
+- ses pièces du matin : PR1, 8 h 03 min 45 s, 10 978 octets, SHA-256 d7e198a2fdaaa9ed5516db662f32b15969bf98fc29a451975524bff66c1e3a00 ;
+  PR2, 8 h 12 min 36 s, 2 246 octets, SHA-256 058889837557a9de9fe9a8efce1c7003eff3928ab52d9b33a511b99732386ff5, avec le début de son texte ;
+- le mur : 1, 8, 56, 204, 552, 1 152 états de six à onze constituants ; 1 973 états ; 4 076 transitions ; huit transitions fermantes vers quatre états gelés à neuf.
+
+### La perte
+
+La page a ensuite affiché : « Vous avez atteint la longueur maximum pour cette conversation, mais vous pouvez lancer un nouveau chat pour continuer à discuter. »
+La réponse n'y était plus. **Faute du pilote** : il relevait la page par fragments et n'avait pas copié le texte en entier pendant qu'il s'écrivait.
+
+Après rechargement, la page affiche « Réflexion en cours », sans texte, pendant plus de trente minutes.
+À 18 h 52, l'auteur écrit : « Je crois surtout que ça bloque ! Relance en discussion et non work. Mais tu cales au plus haut niveau possible ».
+Bouton d'arrêt cliqué une fois à 18 h 56 : sans effet visible. Le fil est laissé tel quel.
+
+**Constat sur le réglage.** En mode Work, effort « Max » : deux arrêts sur le quota, puis un arrêt sur la longueur de la conversation ; aucune réponse finale lisible en trois reprises.
+Rien n'a été acheté ; ni forfait changé, ni quota remis à zéro.
+
+La suite est dans `FIL_5_REPONSE_LUE_ET_CONTRE_CALCULEE_2026-12-01.md` : nouvelle conversation, mode Chat, réponse complète, lue et recalculée. Il y écrit ne plus avoir ses cinq textes scellés.
+
 État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.

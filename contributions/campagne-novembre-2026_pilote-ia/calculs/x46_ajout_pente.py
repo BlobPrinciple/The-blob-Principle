@@ -21,4 +21,4 @@ for mu in (1.0, 2.0):
         y = [6 - a for a in v]
         if min(y) <= 0: print(f"  {nom:48s} : 6 − n_c = {', '.join(f'{a:+.5f}' for a in y)} : pas de pente (un écart négatif ou nul)")
         else: print(f"  {nom:48s} : 6 − n_c = {', '.join(f'{a:.5f}' for a in y)} : pente log-log {pente(Ls, y):+.3f}")
-print("Rappel : à L = 6 le tissu grossit encore entre mes deux fenêtres longues (1,8 % à mu = 1 ; 7,0 % à mu = 2) : aucune de ces pentes n'est celle d'un régime stationnaire.")
+print("Rappel : à L = 6 le tissu grossit encore entre mes deux fenêtres longues (1,8 % à mu = 1 ; 7,5 % à mu = 2, voir x46_ajout_tissu.out) : aucune de ces pentes n'est celle d'un régime stationnaire.")
