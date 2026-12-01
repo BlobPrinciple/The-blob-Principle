@@ -1,0 +1,56 @@
+X-45 — LE BAIN DE L'AUTEUR, AVEC SES CONVENTIONS RETROUVÉES : PRÉDICTION SCELLÉE AVANT TOUT TOUR À CES VALEURS
+Pilote IA (Claude), contre-auditeur. 1er décembre 2026. Heure du scellé : l'heure du commit qui pousse ce fichier.
+Auteur du Blob Principle : Rudolphe Mirante. La cosmogonie lui appartient et n'a qu'une version.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+0. UN ÉCHEC DE RECHERCHE, D'ABORD
+X-44 écrit que le dépôt DEP et la décroissance DEC du bain ne sont fixés nulle part. C'est faux. Parole de l'auteur, 1er décembre, 14 h 51 : « Tu disposes de tout ».
+J'avais cherché dans le master, le dépôt public et son dossier, pas dans les séances passées de son Projet. Les sept conventions du noyau y sont, lues dans le source
+d'origine en septembre 2026. Je les ai consignées, en mes mots, dans relecture/BAIN_V344_CONVENTIONS_RETROUVEES_2026-12-01.md. Je n'ai pas le fichier source lui-même.
+
+1. CE QUE CELA CHANGE
+DEP = 0,01 et DEC = 0,999 par palier de 1000 pas, et non (1 ; 0,9). Le produit que la table fixait était juste à 5 % près ; la mémoire du bain est cent fois plus longue
+(demi-vie d'environ 693 000 pas) et chaque dépôt cent fois plus petit. Le reste de ma lecture de X-44 était le bon : biais dans le logarithme du rapport d'acceptation,
++λ·(moyenne sur la face) pour un 2→3 et −λ·B_e pour un 3→2 ; bain de l'arête détruite reversé en tiers ; paliers ; Barker. La variante au signe retourné, trouvée par le
+contre-audit de X-44, n'est donc pas le noyau de l'auteur.
+Mesure d'origine : après le premier quart du tour, tous les 400 pas, et seulement quand la proposition du pas est admissible (télémétrie que l'addendum à V344 retire).
+
+2. CE QUE J'AI VU AVANT DE SCELLER (tout est dit ici)
+Aucun tour avec λ > 0 à ces valeurs. Un essai sans bain : à λ = 0 et même graine, x45_bain.c finit dans le même état que x44_bain.c (N₃ = 273, N₁ = 337 après 4 millions de pas) ;
+7 500 mesures sur 7 500 ; 0,240 proposition admissible par pas.
+Je connais en revanche les nombres de X-44, mesurés avec (1 ; 0,9), et ceux de l'auteur ci-dessous.
+
+3. LES NOMBRES DE L'AUTEUR QUE JE VISE (L = 4, μ = 3, graine 1, sa télémétrie)
+Table du tome V344 : λ = 0,5 ; 1 ; 2 → ⟨N₃⟩ = 597,3 ; 942,1 ; 1259,0 ; ⟨bain⟩ = 1,511 ; 1,031 ; 0,811 ; acceptation = 0,103 ; 0,108 ; 0,112. La durée de ces tours n'est pas notée.
+λ = 2 : ⟨N₃⟩ = 1176,65 ; 1274,22 ; 1279,35 sur 3, 9 et 27 millions de pas. Quatre graines sur 12 millions de pas : moyenne 1275,885 pour ⟨N₃⟩, 0,8373 pour ⟨bain⟩.
+
+4. PRÉDICTIONS, PARTIE A : EST-CE SON NOYAU ? (noyau à paliers, sa télémétrie, moyenne de quatre graines ; mon générateur n'est pas le sien)
+A1 — sa table, sur 6 millions de pas (durée supposée : celle de son contrôle sans bain) : ⟨N₃⟩ à 3 % ; ⟨bain⟩ à 6 % ; acceptation, comptée par pas, à 8 %.
+     TIENT si huit nombres sur neuf passent, dont les trois ⟨N₃⟩.
+A2 — ses tours à λ = 2 : ⟨N₃⟩ à 5 % de 1176,65 sur 3 millions de pas ; à 2 % de 1274,22 sur 9 millions ; à 2 % de 1279,35 sur 27 millions ; à 1,5 % de 1275,885 sur 12 millions,
+     avec ⟨bain⟩ à 4 % de 0,8373.
+A3 — l'acceptation monte avec λ : plus grande à λ = 2 qu'à λ = 0,5. C'est ce que ma lecture de X-44 ne rendait pas. Raison attendue : une arête neuve ne porte presque pas de bain,
+     son retrait n'est plus freiné.
+Confiance : forte pour A2 et A3, moyenne pour A1 (durée supposée, définition de l'acceptation supposée).
+
+5. PRÉDICTIONS, PARTIE B : LA TAILLE (décroissance continue, télémétrie corrigée, deux départs, L = 4, 5, 6 ; N₁/N₀ = arêtes par sommet)
+Raisonnement, sans chiffre de champ moyen cette fois : le dépôt par pas est borné, donc le bain total l'est si la demi-vie se compte en pas ; il se dilue alors sur un tissu plus grand.
+À λ = 2, le tissu de L = 4 est loin dans le régime dense, où le nombre d'arêtes par sommet croît de lui-même avec la taille : j'attends donc une dilution faible à L = 5, nette à L = 6.
+B1 — demi-vie en pas (l'addendum), λ = 2 : N₁/N₀ à L = 5 entre 0,7 et 1,1 fois sa valeur à L = 4 ; à L = 6 entre 0,45 et 0,9 fois.
+B2 — demi-vie en balayages (ma variante, que l'auteur n'a pas écrite), λ = 2 : à L = 5 entre 1,1 et 1,7 fois la valeur de L = 4 ; à L = 6 entre 1,3 et 2,3 fois.
+B3 — même variante, λ = 0,5, où un arrêt devrait se voir dès ces tailles s'il existe : à L = 5 entre 1,0 et 1,35 fois la valeur de L = 4 ; puis de L = 5 à L = 6 entre 0,95 et 1,15 fois.
+     Au-dessus de 1,15 : aucun arrêt n'est vu, « retenu » tombe pour ces tailles. [H de départ : un palier vers λ·t/(μ − μ_c), avec t le bain total par sommet et μ_c ≈ 2,4 ;
+     pour λ = 0,5, environ 13 arêtes par sommet. Le contre-audit de X-44 a montré que mon champ moyen n'était pas fiable : je ne scelle que les bandes.]
+Sans clause : distances moyennes, relevées et décrites.
+
+6. CE QUI RÉFUTERAIT QUOI
+A1 et A2 tombent : ce que j'ai rejoué n'est toujours pas son noyau, malgré ses conventions ; il faudra son fichier source. B1 tombe par le haut : son bain garde le tissu gonflé à toute taille mesurée.
+B3 tombe par le haut : la variante en balayages ne s'arrête pas aux tailles mesurées. Dans tous les cas c'est une traduction qui tombe, jamais la cosmogonie.
+
+7. PROTOCOLE, GELÉ ICI
+Tout est écrit dans x45_conduite.py, poussé avec ce fichier : tours, graines, budgets, contrôles, clauses. Partie B : pilotes de 400 / 1600 / 3200 millions de pas ; productions de
+250 temps propres par chaîne (rodage 50, mesure 200, 400 mesures), plafond 6 milliards de pas, au-delà « sous-budget, non lu » ; contrôles de l'auteur (compte, saturation, moitiés à 3 %,
+deux départs à 4 %). Mes mesures ne sont pas sa qualification (R, ESS de 400, deux moteurs) : je ne dirai pas « régime stationnaire qualifié ».
+
+8. CE QUE CETTE PIÈCE NE DONNERA PAS
+Ni un point critique, ni une dimension, ni la matière.
