@@ -1,0 +1,83 @@
+X-44 — LE BAIN : PRÉDICTION SCELLÉE AVANT TOUT TOUR AVEC BAIN
+Pilote IA (Claude), contre-auditeur. 1er décembre 2026. Heure du scellé : l'heure du commit qui pousse ce fichier.
+Auteur du Blob Principle : Rudolphe Mirante. La cosmogonie lui appartient et n'a qu'une version.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+Ce fichier est poussé avec le noyau (x44_bain.c) et la conduite (x44_conduite.py) AVANT tout tour où le bain agit (lambda > 0),
+et AVANT que j'aie lu le protocole du bain que ChatGPT dit avoir scellé à 13 h 28 min 06 s (je n'en connais que l'empreinte).
+
+1. LE TEXTE DE L'AUTEUR (master V346 ; citations vérifiées par programme)
+Tome V344, section 5 : « Un champ B_e par arête. » À chaque 2→3 accepté, « dépôt DEP sur l’arête créée et DEP/3 sur celles de la face ».
+« Le biais de formation vaut » +λ·⟨B⟩_face « pour un 2→3 et −λ·B_e pour un 3→2 ». « Décroissance lente (dilution). »
+Son contrôle sans bain, à L = 4 et μ = 3 : « ⟨N₃⟩ = 269,63 ». Sa table, à L = 4, μ = 3 :
+    λ = 0,5 ; 1,0 ; 2,0   →   ⟨N₃⟩ = 597,3 ; 942,1 ; 1259,0   ⟨bain⟩ = 1,511 ; 1,031 ; 0,811   acceptation = 0,103 ; 0,108 ; 0,112.
+« Le bain s’auto-régule : 1,51 → 1,03 → 0,81 quand λ monte. Plus il oriente, moins il s’accumule. » Sa réserve : « Une taille, une graine, un μ. »
+Sa marche, section 9 : « Qualifier le régime du bain : définir la mesure cible, mesurer τ_int et R, vérifier la convergence à L = 5 et 7. »
+Section 6 : « Si la criticité du Blob est celle d’un système entraîné, elle n’est atteignable par aucun réglage : c’est un attracteur dynamique. »
+Addendum à V344 : « BATH-PLATEAU-4SEED : retiré. » (télémétrie fautive) ; « BATH-NESS-NUM : FAIL » ; le noyau à paliers était cyclostationnaire,
+corrigé par une décroissance « continue B_e ×= DEC^{1/1000} à chaque pas, à demi-vie identique. »
+
+2. CE QUE LE MASTER NE FIXE PAS (cherché : master, dépôt public, dossier de l'auteur ; rien trouvé)
+Les valeurs de DEP et de DEC ; l'endroit exact où entre le biais ; le sort du bain d'une arête qui disparaît ; la définition de ⟨bain⟩ ;
+la façon dont la décroissance se compte quand la taille change (l'auteur n'a mesuré qu'à L = 4).
+
+3. MA LECTURE, ET CE QUI LA FONDE AVANT TOUTE SIMULATION
+Lecture : DEP = 1 ; DEC = 0,9 par palier de 1000 pas ; le biais s'ajoute au logarithme du rapport d'acceptation ; le bain d'une arête retirée
+par un 3→2 est réparti en tiers sur les trois arêtes de la face qui la remplace (rien n'est détruit) ; ⟨bain⟩ = bain total / nombre d'arêtes ;
+« acceptation » = mouvements acceptés par pas.
+Fondement, par l'arithmétique de sa propre table. Si le bain est conservé hors décroissance, le bain total stationnaire vaut
+T = 2·DEP·a·K, où a est le nombre de 2→3 acceptés par pas (la moitié de l'acceptation) et K = 1000·(DEC/(1−DEC) + 1/2) = 9500 en paliers.
+Avec DEP = 1, DEC = 0,9, N₁ = 64 + N₃ :
+    λ = 0,5 : T = 19000 × 0,0515 = 978,5 ; T/N₁ = 978,5/661,3 = 1,480 (sa table : 1,511, écart −2,1 %)
+    λ = 1,0 : T = 19000 × 0,0540 = 1026 ; T/N₁ = 1026/1006,1 = 1,020 (1,031, écart −1,1 %)
+    λ = 2,0 : T = 19000 × 0,0560 = 1064 ; T/N₁ = 1064/1323,0 = 0,804 (0,811, écart −0,8 %)
+Le bain total est donc presque constant (979 ; 1026 ; 1064) : son « auto-régulation » est une dilution sur un nombre d'arêtes qui croît.
+Cette lecture rend sa colonne ⟨bain⟩ à 2 % près à partir de ses colonnes ⟨N₃⟩ et acceptation. Elle ne dit rien encore de ⟨N₃⟩ : c'est l'épreuve P1.
+
+4. CE QUE J'AI VU AVANT DE SCELLER (tout est dit ici)
+Aucun tour avec λ > 0. Trois essais sans bain (λ = 0, où le bain est déposé mais n'agit pas) :
+ a. même graine, 4 millions de pas, L = 4 : état final identique à celui du moteur indépendant de X-41 (N₃ = 273, N₁ = 337) ; bain total 466,687 contre 466,471 par le bilan ;
+ b. vitesse : 4 millions de pas en 0,5 s à L = 4, en 1,0 s à L = 6 ;
+ c. essai de la conduite sur le témoin T0-L4 (x44_essai_sans_bain.out) : temps propre de N₃ = 107 958 pas ; ⟨N₃⟩ = 269,353 (pilote), 270,201 (départ froid),
+    269,704 (départ chaud, parti de N₃ = 1509) ; distance moyenne 2,28 et 2,33 ; acceptation 0,0508.
+
+5. LE RAISONNEMENT QUE J'ÉPROUVE
+Le dépôt par pas est borné (au plus un 2→3 par pas). Donc le bain total l'est : T ≤ DEP·K quelle que soit la taille, si la demi-vie se compte en pas.
+Le bain par arête, T/N₁, se dilue alors quand le tissu grandit. En champ moyen le bain agit comme un μ abaissé : μ_eff = μ − λ·T/N₁(μ_eff).
+Avec les courbes d'équilibre N₁/N₀(μ, L) versées dans X-41, la solution donne, pour λ = 1 et une demi-vie comptée en pas : 13,5 ; 10,5 ; 7,3 arêtes
+par sommet à L = 4, 5, 6 (sa table à L = 4 : 15,7 ; le champ moyen sous-estime). Le tissu retournerait donc vers le noyau d'équilibre quand L croît.
+Si au contraire la demi-vie se compte en balayages (K proportionnel à N₀ ; variante que l'auteur n'a pas écrite, indiscernable de la sienne à L = 4),
+T croît comme N₀ et la même équation donne 14 ; 17,6 ; 21,5, avec une limite finie λ·t₀/(μ − μ_c) ≈ 16/0,6 ≈ 27 quand L croît, où μ_c ≈ 2,4 est le μ de
+valence plate : le tissu serait retenu au bord du régime dense, ni dense ni dégonflé, pour tout λ d'une plage. Ce serait un mécanisme pour l'attracteur
+dynamique que l'auteur conjecture. [H ; champ moyen ; rien de cela n'est mesuré]
+
+6. PRÉDICTIONS (action (0,4 ; 0,05), μ = 3, Barker, tirage à parts égales, DEP = 1, DEC = 0,9)
+P1 — la lecture, à L = 4, noyau à paliers, bain réparti, λ = 0,5 ; 1 ; 2 : ⟨N₃⟩ à 15 % de 597,3 ; 942,1 ; 1259,0 ; ⟨bain⟩ à 10 % de 1,511 ; 1,031 ; 0,811 ;
+     acceptation à 15 % de 0,103 ; 0,108 ; 0,112. La lecture TIENT si sept nombres sur neuf passent, dont les trois ⟨N₃⟩. Confiance : moyenne ; la forme
+     du biais est ma supposition. Bras témoin (bain détruit avec l'arête) : je prédis qu'il échoue sur ⟨bain⟩, trop bas, pour deux λ au moins.
+     Si P1 tombe, P3 à P5 restent des énoncés sur ma lecture, non sur le noyau de l'auteur, et je le dirai.
+P2 — bilan du bain, toutes les configurations lues à bain réparti : bain total mesuré à 2 % de 2·DEP·a·K. (Presque une identité si le régime est stationnaire.)
+P3 — dilution, décroissance continue par pas (l'addendum), λ = 1 : N₁/N₀ à L = 5 entre 0,55 et 0,85 fois sa valeur à L = 4 ; à L = 6 entre 0,35 et 0,65 fois.
+P4 — demi-vie comptée en balayages (ma variante), λ = 1 : N₁/N₀ à L = 5 entre 0,95 et 1,5 fois sa valeur à L = 4 ; à L = 6 entre 0,9 et 1,9 fois ;
+     et jamais plus de 31 arêtes par sommet. Au-dessus de 2 fois à L = 6 : tissu dense, P4 tombe. Au-dessous de 0,9 : dilution, P4 tombe.
+P5 — même variante, L = 5 : N₁/N₀ entre 8,5 et 14 pour λ = 0,5 ; entre 22 et 38 pour λ = 2.
+Témoin : sans bain, L = 4, ⟨N₃⟩ à 2 % de 269,63.
+Sans clause : la distance moyenne entre constituants est relevée et décrite, rien n'en est conclu.
+
+7. CE QUI RÉFUTERAIT QUOI
+P3 tombe par le haut (pas de dilution) : mon raisonnement de la section 5 est faux dans ses conséquences ; le bain reste efficace à toute taille.
+P4 tombe par le haut : la variante en balayages mène au tissu dense, sans retenue. P4 tombe par le bas : elle se dilue aussi.
+P1 tombe : ma lecture n'est pas le noyau de l'auteur. Dans tous les cas c'est une traduction qui tombe, jamais la cosmogonie.
+
+8. PROTOCOLE, GELÉ ICI (règles de l'auteur : respiration, budget gelé avant lecture, trois contrôles)
+Configurations, budgets, graines, contrôles et clauses sont écrits dans x44_conduite.py, poussé avec ce fichier, et ne changeront pas après lecture.
+ - Pilote par configuration : départ froid, 200 / 600 / 1600 millions de pas à L = 4 / 5 / 6 ; il mesure le temps propre intégré de N₃ ; doublé une fois s'il ne
+   contient pas cinquante temps propres.
+ - Production : deux départs (froid ; chaud, depuis un tissu gonflé à μ = 1) ; rodage de 50 temps propres, mesure sur 400, 800 mesures ; plafond 6 milliards de
+   pas par chaîne, au-delà « sous-budget, non lu ».
+ - Contrôles : compte ; saturation ; stabilité des deux moitiés à 3 % ; accord des deux départs à 4 %. Une configuration qui en manque un n'est pas lue.
+ - Tailles : L = 4, 5, 6. L = 7 n'est pas scellée et ne sera pas lancée dans cette pièce.
+Mes mesures ne sont pas la qualification que l'auteur demande (R, ESS, deux moteurs) : je ne dirai pas « régime stationnaire qualifié ».
+
+9. CE QUE CETTE PIÈCE NE DONNERA PAS
+Ni un point critique, ni une dimension, ni la matière. Au mieux : si le bain, tel que je le lis, garde ou non un tissu gonflé quand la taille croît.
