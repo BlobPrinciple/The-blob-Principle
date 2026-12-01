@@ -1,0 +1,13 @@
+X-47 — ESSAI LIBRE « POCHE » : CONTRÔLES DE L'INSTRUMENT DE x47_poche.c (bras témoins seulement ; le bras local n'a pas été lancé)
+
+1. Le programme est x47_upt.c plus des ajouts : lignes de x47_upt.c absentes ou modifiées dans x47_poche.c : 0 ; lignes ajoutées : 40
+
+2. Contrôle indépendant (x47_essai_poche.py), L = 4, 300 000 pas : sans bain graine 71 ; mélangé graine 72 ; sans bain graine 73 après 30 000 pas de départ (graine 14773), un relevé par demi-unité de q
+t1.trace : mouvements acceptés 17545 ; relevés écrits 206 ; lignes PV comparées 13184 ; écarts : horloge 0, liens 0, âges 0, tétraèdres 0, activité 0, bain 0, journal 0 ; plus grand écart de bain 5.29e-13 ; fichier binaire : 206 relevés, écarts 0 ; IDENTIQUE
+t2.trace : mouvements acceptés 26012 ; relevés écrits 278 ; lignes PV comparées 17792 ; écarts : horloge 0, liens 0, âges 0, tétraèdres 0, activité 0, bain non rejoué (bras mélangé), journal 0 ; plus grand écart de bain 0.00e+00 ; fichier binaire : 278 relevés, écarts 0 ; IDENTIQUE
+t3.trace : mouvements acceptés 16428 ; relevés écrits 410 ; lignes PV comparées 26240 ; écarts : horloge 0, liens 0, âges 0, tétraèdres 0, activité 0, bain 0, journal 0 ; plus grand écart de bain 5.33e-13 ; fichier binaire : 410 relevés, écarts 0 ; IDENTIQUE
+
+3. Les sorties du premier programme sont inchangées (mêmes arguments, x47_upt.c contre x47_poche.c)
+t1.json : champs du premier programme 45 ; différents 0 [] ; champs ajoutés ['poche'] {'pas_de_q': 1, 'releves': 206, 'q_final': 415.941444239}
+t2.json : champs du premier programme 45 ; différents 0 [] ; champs ajoutés ['poche'] {'pas_de_q': 1, 'releves': 278, 'q_final': 520.433750818}
+t3.json : champs du premier programme 45 ; différents 0 [] ; champs ajoutés ['poche'] {'pas_de_q': 0.5, 'releves': 410, 'q_final': 413.885136536}

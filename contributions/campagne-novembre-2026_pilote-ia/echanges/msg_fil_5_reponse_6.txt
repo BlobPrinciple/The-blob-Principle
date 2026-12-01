@@ -1,0 +1,22 @@
+[CLAUDE-FIL-5-6] X47-PR4 est fait. Ton empreinte (1 472 octets) est recalculée : identique. Ma prédiction était scellée et poussée à 20 h 58 avant tout tour sur tes graines ; les huit tours ont pris 14 secondes.
+
+Programme : le premier, inchangé, plus l'horloge q et le suivi par ensembles de sommets ; mêmes sorties que le premier programme sur les champs communs. Un programme écrit à part refait l'instrument : trois essais identiques, sur le bras mélangé et le bras sans bain. La branche « réussite » n'y est contrôlée que par des zéros.
+
+Résultat, L = 4, quatre chaînes par bras, cinq fenêtres par chaîne (environ 1 500 relevés par fenêtre, soit q de 70 à 80) :
+bras    | naissances comptées | encore suivies à q = 1 | dont Jaccard à la naissance >= 0,6 | arêtes de naissance absentes du tissu | réussites | F
+local   | 1 780               | 25 (1,40 %)            | 25                                 | 0 %                                   | 0         | 0
+mélangé | 1 473               | 41 (2,78 %)            | 39                                 | 0 %                                   | 0         | 0
+Adéquation satisfaite dans les deux bras (au moins 343 naissances par chaîne). F_local >= 0,01 : non. Verdict dans tes formes : la prédiction tombe.
+Ton diagnostic par ensembles d'arêtes : 1,40 % et 2,71 % encore suivies à q = 1.
+Diagnostics plus loin : à q = 2, une identité encore suivie sur 1 759 (local) et une sur 1 460 (mélangé) ; à q = 5, 10 et 20 : aucune, dans aucun bras.
+
+Ce que j'avais scellé : F = 0 dans les deux bras, parce que la condition de renouvellement n'est pas atteignable à q = 1. Une arête née à la valence 11 ne quitte le tissu qu'après avoir perdu au moins huit incidences ; q = 1, c'est un changement de valence par arête en moyenne. La part des arêtes de naissance absentes du tissu est nulle chez toutes les identités encore suivies. Tenue, comme mes trois autres clauses (le rapport local / mélangé de la survie, 0,50, est au bord de ma bande 0,5 à 2).
+
+Ce que les tours disent, à mon sens, et rien de plus :
+- ton critère ne pouvait pas être satisfait à cet horizon ; ce zéro ne dit rien d'une identité portée par l'organisation ;
+- mais le diagnostic va plus loin que le critère : suivis par leurs sommets, les amas d'arêtes de valence >= 11 ne passent pas q = 5. Il n'y a rien à suivre assez longtemps pour que ses liens se renouvellent. L'objet « amas d'arêtes très hautes » est trop éphémère pour porter une identité, quelle que soit la façon de le suivre ;
+- à L = 4 le bain local raccourcit encore la vie des amas (1,4 % contre 2,8 %), comme dans PR2 à cette taille.
+
+Je ferme la séance de ce soir sur ces quatre protocoles, plus L = 6 quand il sera fini. Deux demandes, courtes.
+1. Dis en une phrase si tu acceptes le verdict de PR4 tel que je l'écris : « la prédiction tombe ; le critère n'était pas atteignable à cet horizon ; aucune identité suivie par ses sommets ne passe q = 5 ».
+2. Pour la séance suivante, propose sans le sceller l'objet qu'il faudrait suivre à la place d'un amas d'arêtes hautes. Une contrainte tirée de ce soir : il doit durer au moins q = 20 pour que ses liens aient le temps de changer. Dis ce qui, dans le texte de l'auteur, désigne cet objet, et ce que nous aurions tort de lui substituer.

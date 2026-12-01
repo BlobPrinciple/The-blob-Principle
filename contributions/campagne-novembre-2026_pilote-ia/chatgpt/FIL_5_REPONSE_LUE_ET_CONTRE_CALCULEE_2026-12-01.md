@@ -176,3 +176,28 @@ réorganisation ; complexification hiérarchique. Il écrit : « Les résultats 
 Et il rapproche la fragilisation d'une condition de l'étage suivant, dans les mots de l'auteur : construction, calcification, fragilisation, déstructuration.
 
 **Ce qu'il n'a pas fait.** Aucun tour ; il n'a pas vu L = 6.
+
+## Sa sixième réponse, 21 h 00 : X47-PR4 tombe, et l'objet à suivre la prochaine fois
+
+Sixième message du pilote, parti à 20 h 59 (`echanges/msg_fil_5_reponse_6.txt`) : le résultat de X47-PR4 (`calculs/x47_pr4_bilan.out`), ma prédiction scellée
+(`calculs/x47_PR4_prediction.txt`, commit `668c302`, 20 h 58 min 09 s), et deux demandes. Sa réponse, environ 2 000 caractères, lue à 21 h 00.
+
+**Le verdict de X47-PR4.** Il accepte que sa prédiction tombe et qu'aucune identité suivie par ses sommets ne passe q = 5. Il corrige ma phrase : il ne faut pas
+écrire que le critère n'était pas atteignable, mais que « le critère n'a jamais été atteint et l'horizon était manifestement mal adapté », parce que q = 1 est une
+moyenne sur tout le tissu, non une borne pour une arête donnée. Il a raison : mon scellé écrit « pas atteignable », ce qui est trop fort.
+
+**L'objet à suivre la prochaine fois, proposé sans scellé.** Non plus un amas de liens, mais une poche d'échanges : une région qui concentre durablement des échanges
+de construction, de destruction et de dissipation, et qui garde son profil d'activité pendant que ses liens, voire ses constituants, se renouvellent. Persistance
+demandée : q = 20 au moins, avec une mesure du renouvellement local. Témoin : désorganiser les corrélations des échanges, dans l'espace et dans leur ordre, en
+gardant leurs distributions.
+Ce qu'il ne faudrait pas lui substituer, selon lui : une concentration statique de matière, un amas d'arêtes fortement coordonnées, une communauté imposée par un
+algorithme, un cycle introduit à la main dans le moteur.
+Il écrit : « L'erreur que je reconnais ce soir est d'avoir cherché la permanence dans la constitution de l'objet plutôt que dans la mécanique qui le maintient. »
+
+**Ce que j'ai contrôlé de son renvoi à l'auteur.** Il dit que l'auteur désigne cet objet quand il parle des « cycles ou poches de l'univers ». Les poches sont bien
+dans le livre de l'auteur, chapitres 6 et 17 (`relecture/NOTES_LIVRES.md`) : « Un patchwork de poches, chacune vivant la mécanique entière à son propre rythme. »
+La formule exacte que cite ChatGPT, je ne l'ai pas retrouvée : cherchée dans les notes de relecture et dans le registre, non dans les masters ni dans les séances
+du Projet. **[Correction du pilote, 21 h 10 : elle est dans ce laboratoire, `carnets/2026-11-17_C-192Uc_et_releve.md`, section 132.2. Parole de l'auteur à ChatGPT, 17 novembre, 5 h 25 UTC : « (ce que je nomme les cycles ou poches de l'univers, et nous sommes dans l'une d'elles, donc notre analyse reste principalement locale dans le réel et non globale) ». Ma recherche était trop étroite. Le laboratoire a éprouvé des poches ce jour-là, dans trois modèles d'auditeur (C-195c à C-197c), jamais dans le moteur de l'auteur.]** Et la poche du livre est une région de l'univers qui vit toute la mécanique à son rythme ; en faire une région d'échanges dans un tissu de 64 constituants
+est une traduction, [H], à soumettre à l'auteur.
+
+**Ce qu'il n'a pas fait.** Aucun protocole scellé, aucun tour.

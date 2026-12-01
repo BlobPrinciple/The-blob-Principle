@@ -1,0 +1,11 @@
+X-47, contre-audit, second passage : sorties de ca2_pr4_rejeu.sh, comparées champ par champ.
+- chaîne locale 47401 et chaîne mélangée 47402 rejouées avec x47_pr4.c : tous les champs identiques à x47_pr4.out (bloc pr4 compris).
+- x47_pr4.c contre x47_upt.c, chaîne locale 47401 : tous les champs du premier programme identiques.
+- graine 61 (essai cité par le scellé) rejouée avec la version versée de x47_pr4.c : identique à la sortie de travail de 20 h 55 min 58 s,
+  écrite avant la dernière modification du source (20 h 56 min 34 s). L'écart de version est donc sans effet sur cette sortie.
+- Recomptes de x47_pr4_bilan.out à partir de x47_pr4.out : naissances 1 780 et 1 473 ; encore suivies à 20 relevés 25 et 41 ; fidèles 25 et 39 ;
+  part moyenne repassée sous le seuil 0,25/25 = 0,0100 et 4,1667/39 = 0,1068 ; à 40 relevés 1 sur 1 759 et 1 sur 1 460 ; aucune à 100, 200, 400 ;
+  réussites 0. Encore suivies à q = 1, par chaîne : local 1,2 %, 1,2 %, 1,4 %, 1,9 % ; mélangé 3,0 %, 3,2 %, 2,3 %, 2,8 % (4 chaînes sur 4 ;
+  test exact de Fisher sur les totaux p = 0,006).
+- Horloge : q moyen par fenêtre de 100 000 pas, 76,7 (local) et 71,3 (mélangé), soit q = 1 en 1 304 et 1 402 pas ; x47_ajout_lecture.out
+  estime 1 326 et 1 400 pas par changement de valence d'une arête.
