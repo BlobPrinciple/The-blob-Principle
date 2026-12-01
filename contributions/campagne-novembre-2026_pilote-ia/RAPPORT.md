@@ -738,6 +738,20 @@ Détail : [carnet X-24](carnets/2026-11-22_X-24_contact_lorentz_moteur.md). **TO
 
 **Ce qui tient [M].** Relu après coup dans mes sorties, le μ de valence plate vaut 2,4137 ; 2,3899 ; 2,4136 pour L = 4, 5, 6, contre 2,40087 ; 2,38055 ; 2,40407 chez l'auteur. À L = 4 et μ = 3, trois moteurs donnent le même noyau de référence à 1,5 % près (269,63 chez l'auteur).
 
+## 8 untricies. Ajout du 1er décembre : X-44 — le bain de l'auteur rejoué
+
+**Aucun verrou ne bouge : TOE 0/7.** Carnet : [`carnets/2026-12-01_X-44_le_bain_de_l_auteur_rejoue_la_dilution_avec_la_taille_et_la_retenue_par_balayage.md`](carnets/2026-12-01_X-44_le_bain_de_l_auteur_rejoue_la_dilution_avec_la_taille_et_la_retenue_par_balayage.md), sections 456 à 462. Prédiction scellée et poussée avant tout tour avec bain (commit 218b006). Contre-audit indépendant fait : rapport `calculs/x44_contre_audit_rapport.md`.
+
+**Ce qui est faux ou manque, d'abord.** Ma lecture du noyau du bain (tome V344, section 5) tombe à la lettre contre la table de l'auteur : six nombres sur neuf dans la tolérance, sept exigés. Ses trois volumes sont rendus à moins de 2 % ; son acceptation et son bain ne le sont pas à λ = 1 et 2 (jusqu'à −30 %). Ce qui suit porte sur ma lecture. Le master ne chiffre ni le dépôt, ni la décroissance ; trois tailles seulement ; mes contrôles ne sont pas la qualification que l'auteur demande.
+
+**Ce que sa table fixe.** Le bain total vaut 2·DEP·a·K (dépôt contre décroissance) : sa colonne ⟨bain⟩ se recalcule à 2 % près depuis ses colonnes ⟨N₃⟩ et acceptation, et mes 13 configurations le vérifient à 0,2 %. Dans cette lecture, la baisse du bain par arête quand λ monte est surtout une dilution (le bain total baisse de 24 %, le nombre d'arêtes double).
+
+**La taille [M], à λ = 1, en arêtes par sommet pour L = 4, 5, 6.** Demi-vie comptée en pas, comme l'addendum l'écrit : 15,45 ; 11,98 ; 8,58 — le gain du bain se réduit, sans limite mesurée. Demi-vie comptée en balayages, variante du pilote : 15,45 ; 19,86 ; 23,04 — le nombre d'arêtes croît lentement ; trois tailles ne disent pas s'il s'arrête [H]. Les deux se confondent à L = 4, seule taille mesurée par l'auteur.
+
+**Contre-audit indépendant.** Un noyau recodé de zéro retombe sur mes nombres (925,5 ± 0,8 contre 924,86 ; 1 373,5 ± 0,8 contre 1 372,41 ; 2 362,6 ± 1,9 contre 2 358,02). Il montre que le champ moyen de mon scellé n'est pas reproductible tel qu'écrit et sous-estime les états mesurés d'un facteur 1,3 à 3,5 ; et il trouve après coup une autre lecture, le signe du biais du 3→2, qui rendrait l'acceptation de l'auteur (huit nombres sur neuf), non scellée.
+
+**Ce que cela ne donne pas.** Ni criticité mesurée, ni dimension, ni matière. Une question pour l'auteur : dans quoi se compte la mémoire du bain.
+
 ## 9. Les prochaines épreuves
 
 1. **L'exclusion entre simplexes** : un porteur ne traverse pas une face. C'est la donnée de l'auteur, et le modèle ne la respecte pas encore.

@@ -6,6 +6,8 @@ Auteur du Blob Principle : Rudolphe Mirante. La cosmogonie lui appartient et n'a
 
 Paroles de l'auteur (orthographe normalisée). 27 novembre, 17 h 04 : « Continue et reste sur la ligne précise de la cosmogonie et rien d'autre ! » 28 novembre, 6 h 29 : « Tu relis tous les vrais masters et tous les vrais livres, pas de résumé ! »
 
+**Précision du 1er décembre, après le contre-audit de X-44.** Ce que ce carnet nomme « μ de valence plate » est, chez l'auteur, le μ « mean-flat » : celui où la valence moyenne vaut d★. Il précise : « mean-flat n’est pas full-flat ». Le texte ci-dessous est laissé tel quel.
+
 Sections 451 à 455. Statuts : [T] démontré, [M] mesuré, [H] hypothèse, [OPEN] ouvert, [FAIL] échec. Un calcul qui échoue réfute une traduction, jamais la cosmogonie.
 
 ---

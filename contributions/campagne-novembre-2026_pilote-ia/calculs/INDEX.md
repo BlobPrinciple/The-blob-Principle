@@ -1563,3 +1563,27 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-43 (erratum : 41 citations sur 41) | `x43_citations_du_master.out` | 2 119 |
 | X-43 (erratum : le μ de valence plate relu après coup dans les sorties versées de X-41, contre les valeurs du tome V345) | `x43_ajout_mu_de_valence_plate.py` | 2 847 |
 | X-43 (erratum : le μ de valence plate relu après coup dans les sorties versées de X-41, contre les valeurs du tome V345) | `x43_ajout_mu_de_valence_plate.out` | 1 341 |
+| X-44 (le bain : prédiction scellée avant tout tour avec bain) | `x44_le_bain_prediction.txt` | 8 868 |
+| X-44 (le bain : noyau en C, sur le socle du moteur indépendant de X-41 ; lecture du pilote) | `x44_bain.c` | 16 061 |
+| X-44 (le bain : conduite des pilotes et des productions, contrôles de l'auteur, clauses) | `x44_conduite.py` | 10 977 |
+| X-44 (le bain : seul essai fait avant scellé, sans bain) | `x44_essai_sans_bain.out` | 4 051 |
+| X-44 (le bain : 16 pilotes, temps propres) | `x44_pilotes.out` | 21 669 |
+| X-44 (le bain : 32 chaînes de production, budgets gelés) | `x44_productions.out` | 43 941 |
+| X-44 (le bain : contrôles et verdicts des clauses) | `x44_bilan.out` | 11 379 |
+| X-44 (le bain : nombres dérivés pour le carnet, lus après les tours) | `x44_ajout_lecture.py` | 3 685 |
+| X-44 (le bain : nombres dérivés pour le carnet, lus après les tours) | `x44_ajout_lecture.out` | 6 008 |
+| X-44 (contre-audit indépendant : rapport) | `x44_contre_audit_rapport.md` | 17 972 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/ca_bain.c` | 9 690 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/champ_moyen.out` | 3 135 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/champ_moyen.py` | 2 908 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/champ_moyen_coherence.out` | 2 005 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/champ_moyen_coherence.py` | 2 063 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/essai_signe.out` | 1 655 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/essai_signe.sh` | 357 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/essai_signe_long.out` | 9 400 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/essai_signe_long.sh` | 661 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/lance.sh` | 1 167 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/resume.out` | 6 430 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/resume.py` | 2 304 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/tours.out` | 13 268 |
+| X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/tours.temps` | 44 |

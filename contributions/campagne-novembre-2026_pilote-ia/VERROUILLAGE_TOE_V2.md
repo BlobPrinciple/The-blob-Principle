@@ -243,6 +243,8 @@ Paroles de l'auteur du 15 novembre, statut [H] : les simplexes peuvent se touche
 
 **Ajout du 1er décembre (X-43, erratum).** Aucun verrou ne bouge. X-41 et X-42 n'avaient pas été confrontés aux tomes V344 et V345 du master : le croisement de X-41 est le μ de valence plate de l'auteur ; la règle de méthode de X-42 est sa règle de la respiration ; ses budgets dépassent les miens de 2,7 à 14 fois ; la porte C2-R du mélange numérique est passée à L = 4 et 5 chez lui, réplication à deux moteurs en échec. Le point critique reste non établi. La marche qu'il écrit est le bain, régime entraîné, que je n'ai pas mesuré. Carnet : `carnets/2026-12-01_X-43_erratum_de_X-41_et_X-42_ce_que_les_tomes_V344_et_V345_disaient_deja.md`.
 
+**Ajout du 1er décembre (X-44).** Aucun verrou ne bouge. Le bain du tome V344 est rejoué dans une lecture du pilote, qui tombe à la lettre contre la table de l'auteur (volumes rendus à moins de 2 %, acceptation et bain non rendus à λ = 1 et 2). [M] Le bain total est fixé par le dépôt et la décroissance ; avec une demi-vie comptée en pas, le gain du bain se réduit quand la taille croît (15,45 ; 11,98 ; 8,58 arêtes par sommet pour L = 4, 5, 6) ; comptée en balayages, variante du pilote, le nombre d'arêtes croît lentement (15,45 ; 19,86 ; 23,04) et trois tailles ne disent pas s'il s'arrête. [H] S'il s'arrêtait, ce serait un mécanisme pour l'attracteur dynamique que l'auteur conjecture. Aucune criticité, aucune dimension n'est mesurée. Carnet : `carnets/2026-12-01_X-44_le_bain_de_l_auteur_rejoue_la_dilution_avec_la_taille_et_la_retenue_par_balayage.md`.
+
 ## 2. Les sept verrous au 12 novembre
 
 | Verrou | Ce qu'il faut démontrer | Acquis | Manque | État |

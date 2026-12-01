@@ -1,0 +1,13 @@
+{"nom": "P1-lam0.5-redis1", "mu_moins_lambda_bain": 2.252, "N1_sur_N0_mesure": 10.262, "N1_sur_N0_equilibre_a_ce_mu": 7.96, "rapport_mesure_sur_equilibre": 1.29, "hors_grille": false}
+{"nom": "P1-lam1.0-redis1", "mu_moins_lambda_bain": 2.095, "N1_sur_N0_mesure": 15.451, "N1_sur_N0_equilibre_a_ce_mu": 10.7, "rapport_mesure_sur_equilibre": 1.44, "hors_grille": false}
+{"nom": "P1-lam2.0-redis1", "mu_moins_lambda_bain": 1.862, "N1_sur_N0_mesure": 20.4092, "N1_sur_N0_equilibre_a_ce_mu": 15.86, "rapport_mesure_sur_equilibre": 1.29, "hors_grille": true}
+{"nom": "P3-L4", "mu_moins_lambda_bain": 2.095, "N1_sur_N0_mesure": 15.4493, "N1_sur_N0_equilibre_a_ce_mu": 10.7, "rapport_mesure_sur_equilibre": 1.44, "hors_grille": false}
+{"nom": "P3-L5", "mu_moins_lambda_bain": 2.407, "N1_sur_N0_mesure": 11.9793, "N1_sur_N0_equilibre_a_ce_mu": 6.57, "rapport_mesure_sur_equilibre": 1.82, "hors_grille": false}
+{"nom": "P3-L6", "mu_moins_lambda_bain": 2.537, "N1_sur_N0_mesure": 8.5804, "N1_sur_N0_equilibre_a_ce_mu": 5.59, "rapport_mesure_sur_equilibre": 1.53, "hors_grille": false}
+{"nom": "P4-L5", "mu_moins_lambda_bain": 2.328, "N1_sur_N0_mesure": 19.8642, "N1_sur_N0_equilibre_a_ce_mu": 9.01, "rapport_mesure_sur_equilibre": 2.2, "hors_grille": false}
+{"nom": "P4-L6", "mu_moins_lambda_bain": 2.431, "N1_sur_N0_mesure": 23.0382, "N1_sur_N0_equilibre_a_ce_mu": 6.57, "rapport_mesure_sur_equilibre": 3.5, "hors_grille": false}
+{"nom": "P5-lam0.5", "mu_moins_lambda_bain": 2.38, "N1_sur_N0_mesure": 11.9041, "N1_sur_N0_equilibre_a_ce_mu": 7.28, "rapport_mesure_sur_equilibre": 1.63, "hors_grille": false}
+{"nom": "P5-lam2.0", "mu_moins_lambda_bain": 2.233, "N1_sur_N0_mesure": 29.3826, "N1_sur_N0_equilibre_a_ce_mu": 12.19, "rapport_mesure_sur_equilibre": 2.41, "hors_grille": false}
+{"L6_balayage_courbe_chaud_seul": {"a": 0.047, "n": 19.34, "mu_eff": 2.279}}
+{"L6_balayage_courbe_chaud_seul": {"a": 0.05, "n": 20.3, "mu_eff": 2.269}}
+{"L6_balayage_courbe_chaud_seul": {"a": 0.054, "n": 21.56, "mu_eff": 2.257}}
