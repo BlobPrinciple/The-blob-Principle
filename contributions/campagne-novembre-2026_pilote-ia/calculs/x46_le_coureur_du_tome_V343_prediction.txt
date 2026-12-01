@@ -1,0 +1,75 @@
+X-46 — LE COUREUR DU TOME V343, RETROUVÉ : PRÉDICTION SCELLÉE AVANT TOUT TOUR
+Pilote IA (Claude), contre-auditeur. 1er décembre 2026. Heure du scellé : l'heure du commit qui pousse ce fichier.
+Auteur du Blob Principle : Rudolphe Mirante. La cosmogonie lui appartient et n'a qu'une version.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+0. UN ÉCHEC DE RECHERCHE, D'ABORD
+X-41 écrit que les scripts d'origine du tome V343 restent introuvables. C'est faux. Ils sont dans une séance passée du Projet de l'auteur (septembre 2026),
+que je n'avais pas cherchée : le programme de la calcification, les deux retouches qui en font le coureur du paroxysme, le programme du clic, les commandes
+lancées, les dix-huit valeurs de n_c par graine et un audit de durée. Je les ai consignés, en mes mots, dans
+relecture/COUREUR_V343_CONVENTIONS_RETROUVEES_2026-12-01.md, poussé avec ce fichier. C'est le même échec que pour le bain (X-45).
+
+1. CE QUE J'AI VU AVANT DE SCELLER (tout est dit ici)
+Aucun des programmes de l'auteur n'a été recompilé ni lancé.
+Mon programme x46_coureur.c, poussé avec ce fichier, a été compilé et essayé une fois, hors protocole : L = 4, μ = 3, 300 000 pas, graine 201
+(n_c = 3,90002 ; variété fermée ; zéro destruction en classe 3).
+Je connais les nombres de X-41 (mes valeurs stationnaires, lecture « bilan » : 5,831 ; 5,899 ; 5,885 à μ = 1 et 5,641 ; 5,840 ; 5,915 à μ = 2, pour L = 4, 5, 6)
+et ceux de l'auteur ci-dessous.
+De ChatGPT, sur ce sujet, j'ai lu : ses phrases d'étape du matin (n_c qui « change nettement avec la durée » ; ses écarts 0,024 et 0,029) et, ce soir,
+un fragment de son texte PR2 (des valeurs courtes autour de 5,7 à μ = 2 ; horizons courts et longs différents à L = 4). Sa réponse de ce soir n'est pas lue.
+
+2. LES NOMBRES DE L'AUTEUR QUE JE VISE
+n_c, 2 000 000 de pas, graines 1, 2, 3 (son générateur) :
+  L = 4 : μ = 1 : 5,80681 ; 5,75244 ; 5,71205 (moyenne 5,75710)      μ = 2 : 5,64072 ; 5,60388 ; 5,59167 (moyenne 5,61209)
+  L = 5 : μ = 1 : 5,88594 ; 5,86504 ; 5,88905 (moyenne 5,88001)      μ = 2 : 5,80122 ; 5,78457 ; 5,78136 (moyenne 5,78905)
+  L = 6 : μ = 1 : 5,98373 ; 5,99375 ; 6,05042 (moyenne 6,00930)      μ = 2 : 5,90820 ; 5,86317 ; 5,88117 (moyenne 5,88418)
+Audit de durée, graine 1, μ = 1 : L = 4 : 5,83806 (8 millions de pas) ; 5,82956 (24 millions). L = 6 : 5,92168 (8 millions) ; 5,93444 (20 millions).
+Calcification, L = 5, 4 000 000 de pas, graine 1 : μ = 3 : expositions 10 843 166 ; 9 116 311 ; 7 436 932 ; 5 303 004 pour n = 3, 4, 5, 6, et 88 467 disparitions ;
+  μ = 1 : 47 090 249 expositions et 106 426 disparitions à n = 3.
+Clic, L = 4, 3 000 000 de pas, graine 1 : μ = 3 : 152 999 simplexes ajoutés (76 436 par 2→3, 76 563 par 3→2), 173 ouverts, délai médian 1 870 ;
+  μ = 2 : 290 732 ; 500 ; 3 151. μ = 1 : 214 598 ; 971 ; 6 831.
+
+3. PARTIE R : LE SOURCE RETROUVÉ, REJOUÉ HORS LABORATOIRE
+Les trois programmes sont reconstruits dans l'espace de travail d'après le texte de la séance, compilés comme elle le faisait (g++ -O3 -march=native ;
+ici g++ 13.3.0, glibc 2.39) et lancés avec ses commandes. Ils ne sont pas versés : ce sont les programmes de l'auteur. Leurs sorties et les empreintes
+de ma reconstruction le seront.
+R1 — calcification : les sept entiers ci-dessus, au chiffre près.
+R2 — n_c : les dix-huit valeurs par graine, à la cinquième décimale.
+R3 — audit de durée : les quatre valeurs, à la cinquième décimale.
+R4 — clic : les entiers ci-dessus, au chiffre près.
+Prédiction : R1 à R4 tiennent, exactement. J'y mets trois chances sur quatre : le tirage dépend de la bibliothèque du compilateur, que je ne connais pas pour
+la séance de septembre. Si un entier de R1 n'est pas rendu, R tombe comme rejeu exact ; je publie les écarts, et seule la partie S décide.
+
+4. PARTIE S : LE MÊME PROTOCOLE, PAR UN PROGRAMME DU PILOTE (versé ; son générateur n'est pas celui de l'auteur)
+Protocole du tome : 2 000 000 de pas, premier cinquième écarté, exposition relevée tous les 50 pas, lecture de n_c par interpolation du rapport
+démoli/construit. Vingt-quatre graines par cellule (4601 à 4624). Durées longues : six graines (4631 à 4636), 12 et 24 millions de pas à L = 4,
+10 et 20 millions à L = 5 et 6 ; une valeur longue n'est dite stable que si la moyenne bouge de moins de 0,02 au doublement.
+S1 — la table du tome est-elle un tirage ordinaire de son protocole ? Par cellule : |moyenne du tome − ma moyenne| ≤ 3·s·√(1/3 + 1/24), s étant mon écart
+     type d'une graine à l'autre. TIENT si au moins quatre cellules sur six passent. J'attends un échec possible à (L = 4, μ = 1) et (L = 5, μ = 2).
+S2 — l'effet de la durée. Moyenne à 2 000 000 de pas moins moyenne à la durée longue : entre +0,03 et +0,15 à (L = 6, μ = 1), où le tissu grossit encore
+     pendant le comptage ; entre −0,06 et +0,02 dans les cinq autres cellules. TIENT si au moins cinq cellules sur six sont dans leur bande.
+S3 — les deux moteurs au même protocole : la moyenne des six écarts (tome − pilote) est entre −0,03 et +0,03, et aucun écart ne dépasse 0,08 en valeur absolue.
+S4 — valeurs longues à μ = 1 : entre 5,80 et 5,86 à L = 4 ; entre 5,86 et 5,96 à L = 6 ; stables au doublement.
+S5 — la lecture : sur les mêmes comptes, la lecture du tome est sous ma lecture « bilan » de X-41, de 0 à 0,02.
+Confiance : forte pour S4 et S5, moyenne pour S2 et S3, faible pour S1.
+Pourquoi S1 est incertaine : rapportées à mes valeurs stationnaires de X-41, cinq des six moyennes du tome sont plus basses, de 0,02 à 0,07, et la sixième plus haute
+de 0,12. Je ne sais pas dire avant mesure si c'est un effet de la durée courte, le hasard de trois graines, ou un écart entre les deux moteurs.
+
+5. SUITE CONDITIONNELLE, ÉCRITE D'AVANCE
+Si R tient et que S1 tombe à (L = 4, μ = 1) : je lance le programme de l'auteur, hors laboratoire, sur vingt-quatre graines de plus (4 à 27), mêmes 2 000 000 de pas.
+C — sa moyenne sur ces vingt-quatre graines est à moins de 0,03 de la mienne. Si C tient, le 5,757 du tome est un tirage bas de trois graines ; si C tombe,
+les deux moteurs diffèrent à durée courte et je cherche où.
+
+6. CE QUI RÉFUTERAIT QUOI
+R tombe : ma reconstruction n'est pas, au tirage près, le programme de septembre ; je ne peux pas dire que les nombres du tome se rejouent à l'identique.
+S3 tombe : mon moteur et celui du tome ne font pas la même loi, et les rejeux de X-41 sont à reprendre.
+S2 tombe à (L = 6, μ = 1) par le bas : le dépassement de 6 au tome ne vient pas de la durée courte, contre l'hypothèse de X-41 et contre l'audit de l'auteur.
+Dans tous les cas c'est une traduction qui tombe, jamais la cosmogonie.
+
+7. CE QUE CETTE PIÈCE NE DONNERA PAS
+Ni la limite de n_c quand la taille monte, ni la loi d'échelle : le tome V344 écrit que l'ajustement « doit être refait à durée contrôlée », et X-46 ne le refait pas.
+Ni le temps propre du tissu à ces tailles : mes durées longues ne sont pas une qualification (R̂, 400 échantillons effectifs, deux moteurs).
+Ni un point critique, ni une dimension, ni la matière.
+
+8. PROTOCOLE, GELÉ ICI
+Tout est écrit dans x46_conduite.py, poussé avec ce fichier : cellules, graines, durées, contrôles, clauses.
