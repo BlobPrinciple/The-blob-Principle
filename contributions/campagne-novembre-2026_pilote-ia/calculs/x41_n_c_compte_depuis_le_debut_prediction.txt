@@ -1,0 +1,19 @@
+X-41, ADDENDUM AU CONTRE-CALCUL (b) -- n_c COMPTE DEPUIS LE DEBUT DU TOUR
+Prediction scellee avant ce calcul. Claude, pilote IA. 1er decembre 2026, 8 h 38, heure de Paris (heure de la machine).
+Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+CE QUE J'AI VU AVANT (declare). Deux tours courts du contre-calcul (b) : A1, L = 6, mu = 1, 3.10^6 pas, graines 1 et 2 : n_c = 5,856 et
+5,927 sur la seconde moitie, contre 5,888 en regime stationnaire (12.10^6 pas). Le tissu a deja 95 % de sa taille a 3.10^6 pas. Ma
+clause D1 (n_c > 5,96) a donc peu de chances de tenir : la croissance est plus rapide que je ne l'ecrivais.
+
+L'IDEE. Mon programme ne compte que sur la seconde moitie d'un tour. Le tome V343 ne dit pas d'ou il compte. S'il compte depuis le
+debut, la phase de croissance (plus de 2->3 que de 3->2) entre dans le bilan, et elle pese d'autant plus que L est grand.
+MOYEN, sans toucher au programme scelle : la marche ne depend pas de la duree du tour ; a graine egale, un tour de T / 2 pas mesure
+la fenetre ]T / 4, T / 2] de la meme marche. En sommant les compteurs des tours de 3.10^6, 1,5.10^6, 750 000, 375 000, 187 500, 93 750 et
+46 875 pas, j'obtiens le bilan sur ]23 437, 3.10^6]. Programme : x41_ajout_depuis_le_debut.py. A1, Barker, L = 5 et 6, mu = 1 et 2, graines 1 a 3.
+
+CLAUSES.
+C1. Compte depuis le debut, n_c a L = 6 et mu = 1 depasse 5,95 (50 %) et s'ecarte de moins de 0,04 du 6,009 du tome (30 %).
+C2. Compte depuis le debut, n_c est au-dessus de sa valeur de seconde moitie aux quatre points (65 %).
+C3. Aux quatre points, |n_c - tome| <= 0,03 (25 %).
+Si C1 et C3 tombent, je ne sais pas d'ou vient l'ecart avec le tome a L = 6, mu = 1, et je l'ecrirai tel quel.
