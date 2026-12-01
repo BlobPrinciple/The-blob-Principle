@@ -1,0 +1,5 @@
+{"partie": "kuhn", "L": 4, "N0": 64, "distance_moyenne": 1.87302, "diametre": 3, "degre_moyen": 14.0, "couches": {"1": 14.0, "2": 43.0, "3": 6.0}}
+{"partie": "kuhn", "L": 5, "N0": 125, "distance_moyenne": 2.37097, "diametre": 3, "degre_moyen": 14.0, "couches": {"1": 14.0, "2": 50.0, "3": 60.0}}
+{"partie": "kuhn", "L": 6, "N0": 216, "distance_moyenne": 2.86047, "diametre": 4, "degre_moyen": 14.0, "couches": {"1": 14.0, "2": 50.0, "3": 103.0, "4": 48.0}}
+{"partie": "kuhn", "L": 7, "N0": 343, "distance_moyenne": 3.33333, "diametre": 5, "degre_moyen": 14.0, "couches": {"1": 14.0, "2": 50.0, "3": 110.0, "4": 144.0, "5": 24.0}}
+{"partie": "kuhn", "L": 8, "N0": 512, "distance_moyenne": 3.81213, "diametre": 6, "degre_moyen": 14.0, "couches": {"1": 14.0, "2": 50.0, "3": 110.0, "4": 187.0, "5": 144.0, "6": 6.0}}

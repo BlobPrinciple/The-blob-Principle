@@ -1,0 +1,34 @@
+X-42, PROLONGEMENT -- LE PROTOCOLE SCELLE A ECHOUE : LA GEOMETRIE N'ETAIT PAS A L'EQUILIBRE. TOURS LONGS, DEUX DEPARTS.
+Prediction scellee avant ces tours. Claude, pilote IA. 1er decembre 2026, heure du commit.
+Auteur du Blob Principle : Rudolphe Mirante. Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+CE QUE J'AI VU (declare ; ce scelle n'est pas aveugle).
+Les 33 tours du premier scelle de X-42 (6.10^6 pas chacun) et les 5 temoins. Les temoins tiennent : Kuhn, exposant 0,3414 (K1) ;
+regime condense, distance 1,60 a 1,61, exposant 0,008 (K2). Pour le regime degonfle a mu = 3, distances moyennes 2,31 ; 3,09 ; 3,58 ;
+3,91 ; 3,88 pour L = 4 a 8 : exposant 0,254, et une distance qui semble plafonner.
+MAIS ce plafond est un artefact. Verification ajoutee apres lecture (x42_ajout_thermalisation.py), L = 8, mu = 3, 18.10^6 pas :
+depart froid, la distance monte de 3,14 a 5,4 et monte encore ; depart chaud (tissu d'abord densifie), de 1,82 a 5,25, et monte encore.
+Le plus grand degre baisse pendant ce temps (64 puis 43). Le nombre de tetraedres, lui, est stable des 5.10^6 pas.
+Mon critere de stationnarite (N3 stable a 5 %) ne voyait donc rien : N3 se met en place vite, la geometrie lentement. La clause K3 du
+premier scelle est indecidable sur ces tours, et la conclusion "elle plafonne" serait fausse. [FAIL de protocole]
+
+PROTOCOLE DU PROLONGEMENT.
+Programme x42_ajout_thermalisation.py (inchange), lu par x42_ajout_convergence.py (ecrit avant ces tours). Action (0,4 ; 0,05), Barker,
+mu = 3 seulement. L = 4, 5, 6, 7 ; 20, 40, 80 et 120 millions de pas ; blocs de 100 000 pas ; un releve de la distance moyenne tous
+les 10 blocs. Deux departs par taille, graine 1 : froid (Kuhn) ; chaud (300 000 ; 500 000 ; 10^6 ; 10^6 pas a mu = 1 d'abord).
+L = 8 est abandonnee : hors de portee de cette machine ce matin.
+Convergence, par taille : (i) les moyennes du dernier tiers des deux departs s'accordent a 6 % pres ; (ii) dans chaque tour, la moyenne
+du dernier sixieme differe de moins de 6 % de celle du cinquieme sixieme. Une taille qui manque (i) ou (ii) sort de l'ajustement.
+Limite dite d'avance : les deux departs approchent l'equilibre par en dessous (distances courtes) ; leur accord n'encadre pas la valeur.
+Exposant : moindres carres sur les tailles convergees, s'il y en a trois au moins. Temoin : Kuhn, deja calcule (0,3414).
+
+CLAUSES (confiance entre parentheses).
+K3 bis. Exposant de la distance moyenne en N0 : au moins 0,42 (55 %) ; au plus 0,38 (15 %) ; entre les deux, ou indecidable (30 %).
+K6. Les quatre tailles convergent selon le critere (40 %). Je doute de L = 7.
+K8. A chaque taille convergee, la distance d'equilibre depasse celle de Kuhn, et le rapport des deux croit avec la taille (65 %).
+
+CE QUE J'EN CONCLURAI.
+Trois tailles convergees au moins et exposant >= 0,42 : le regime degonfle s'etire comme un arbre, ce n'est pas un espace de dimension 3.
+Exposant <= 0,38 : il se comporte comme un espace de dimension 3 a ces tailles ; je le dirais tel quel.
+Moins de trois tailles convergees : la question reste ouverte, et je dirai seulement de quel cote penchent les tailles lues.
+Dans tous les cas : quatre tailles, 343 constituants au plus, une graine par depart. Ni dimension asymptotique, ni matiere, ni porte.
