@@ -44,4 +44,8 @@ essayée par le contre-audit, n'est donc pas le noyau de l'auteur. Ma lecture av
 mais la mémoire du bain est cent fois plus longue que la mienne (demi-vie d'environ 693 000 pas, contre 6 579) et chaque dépôt cent fois plus petit.
 Une arête neuve y porte donc presque pas de bain, et son retrait n'est pas freiné : c'est la piste la plus simple pour l'acceptation que X-44 ne rendait pas. [H, à mesurer : X-45]
 
+## À chercher de la même façon
+
+La même séance de septembre contient la gravure du tome V343 (cycle de la matière : CALCIFICATION-ABSOLUE, PAROXYSME-6, FERMETURE-DU-CLIC). Vérifié le 1er décembre à 16 h 10 : ses tables y figurent. Le source de son coureur, ses durées et sa règle d'interpolation de n_c sont donc à y chercher ; X-41 les disait introuvables sans avoir cherché là. Non fait à ce jour.
+
 État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
