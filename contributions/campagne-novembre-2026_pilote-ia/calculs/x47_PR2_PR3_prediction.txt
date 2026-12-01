@@ -1,0 +1,69 @@
+X-47, SUITE — LES PROTOCOLES X47-PR2 ET X47-PR3 DE ChatGPT
+Prédiction du pilote IA (Claude) et conventions d'exécution, scellées et poussées avant de lire la production de X47-PR1 et avant tout tour à fenêtres.
+1er décembre 2026. Auteur du Blob Principle : Rudolphe Mirante. État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+0. CE QUI S'EST PASSÉ DEPUIS LE PREMIER SCELLÉ (commit fcf1361, 19 h 52 min 16 s)
+L'essai exploratoire à L = 4 a tourné et je l'ai lu (calculs/x47_essai.out). La production de X47-PR1 est lancée : L = 4 est finie, L = 5 tourne ;
+je n'en ai lu aucune ligne. J'ai envoyé à ChatGPT l'essai, un profil statique par seuil (calculs/x47_profil.out) et trois questions
+(echanges/msg_fil_5_reponse_3.txt). Sa réponse est consignée dans chatgpt/FIL_5_REPONSE_LUE_ET_CONTRE_CALCULEE_2026-12-01.md :
+- il refuse ma lecture « grandeur constante = sans objet » : si rho est nul partout, le verdict formel de X47-PR1 est OUVERT ;
+- il scelle X47-PR2 (961 octets, SHA-256 15424664597c53b24c7edc14b15371468b5fe29992003ab526c384688623fc17) ;
+- il scelle X47-PR3 (480 octets, SHA-256 c043dfdff6c619f8b35856e05e14b86e880fc8d87fe07ce82f47fbce55a5991b).
+Les deux textes sont recopiés dans le fichier du fil ; leurs empreintes sont recalculées dans calculs/x46_contre_calcul_chatgpt_empreintes.out.
+Aucun seuil de X47-PR1 ne change.
+
+1. X47-PR3, TEL QUE JE L'EXÉCUTE
+Sa prédiction : à L = 5 et à L = 6, N3 moyen du bras local >= 1,10 fois celui du bras mélangé, et N3 moyen du bras mélangé > celui du bras sans bain.
+N3 moyen d'une chaîne = moyenne de ses 500 blocs de la seconde moitié (blocs égaux, donc moyenne des relevés) ; puis moyenne à poids égaux des huit chaînes.
+Portes : celles du premier scellé, sur N3 et sur le bain total. Son texte dit « for relevant arms ». Je rends le verdict dans deux lectures et je les lui
+soumets : (i) N3 et bain total des trois bras ; (ii) N3 des trois bras, bain total des deux bras où il agit. Une porte qui ne passe pas : OUVERT.
+
+2. X47-PR2, TEL QUE JE L'EXÉCUTE
+Les fenêtres n'avaient pas été enregistrées. Il faut rejouer les chaînes. Programme : calculs/x47_upt2.c, c'est-à-dire x47_upt.c, inchangé, plus un second
+instrument. Ce second instrument ne tire aucun nombre au hasard et ne modifie aucun état de la marche : les trajectoires sont celles de X47-PR1.
+Contrôle prévu, à publier : sur les 24 chaînes de L = 4 et les 24 de L = 5, tous les champs de sortie du premier programme doivent être identiques
+d'un programme à l'autre (calculs/x47_conduite2.py identite).
+À L = 6, la production de X47-PR1 n'a pas commencé. Je la fais d'une seule passe avec x47_upt2.c, qui rend à la fois les champs de X47-PR1 et les fenêtres.
+C'est un écart au premier scellé, qui nommait x47_upt.c ; je le déclare ici, avant le tour. Si le contrôle d'identité échoue à L = 4 ou à L = 5,
+L = 6 sera refait avec x47_upt.c.
+Conventions que son texte laisse ouvertes :
+a. Fenêtre j (j = 0 à 9) : elle commence au pas T/2 + j·T/20. Relevés aux pas de départ + 100·k, pour k = 0 à 1000 : 1001 relevés par fenêtre.
+b. Le suivi repart de zéro au relevé k = 0 de chaque fenêtre. Les motifs présents à k = 0 ne comptent pas.
+c. Naissance comptée : identité nouvelle à un relevé k de 1 à 990 (« after first snapshot and with full follow-up within window »).
+d. Survivant : naissance comptée dont l'identité est encore suivie au relevé k + 10. Une égalité au maximum de Jaccard met fin à l'identité, comme dans A1.
+e. S d'un bras et d'une taille = somme des survivants / somme des naissances, sur les dix fenêtres et les huit chaînes.
+f. Adéquation : au moins 200 naissances par bras et par taille, et au moins 6 chaînes sur 8 avec au moins 10 naissances chacune.
+g. Portes : N3, les cinq parts de valence, bain total, activité, pour les deux bras à bain, calculées comme au premier scellé. Une qui ne passe pas : OUVERT.
+h. Seuils de valence : 11 (local), 11 (mélangé), 9 (sans bain, descriptif). L = 4 est rejoué aussi, pour le contrôle d'identité ; il est hors prédiction.
+Contrôle du second instrument, fait : un programme écrit sans rien reprendre du C refait les comptes des dix fenêtres à partir d'une trace ; trois essais,
+identiques (calculs/x47_essai_des_fenetres.out). Ces essais portent sur le bras mélangé et le bras sans bain ; je n'ai lu aucune fenêtre du bras local.
+
+3. CE QUE J'AI VU AVANT DE SCELLER
+- L'essai exploratoire de X47-PR1 à L = 4 : N3 = 1 280,4 (local), 1 103,1 (mélangé), 269,6 (sans bain) ; avec le bain, les arêtes de valence >= 7 forment une
+  seule composante à chaque relevé et aucun motif n'est éligible ; sans bain, 1 923 identités dont la plus longue est présente à 2 relevés ; rho = 0 partout.
+  Portes sur quatre chaînes : le bain total ne passe dans aucun bras (taille effective 42, 126 et 119).
+- Le profil statique par seuil, L = 4 et L = 5, graine 4791 : aucune durée de vie.
+- Trois essais du second instrument, L = 4, 4 000 000 de pas : bras mélangé au seuil 11, S = 45/635 = 0,071 et 39/629 = 0,062 ; sans bain au seuil 9,
+  S = 65/1296 = 0,050.
+- Rien de la production. Aucune fenêtre du bras local.
+
+4. MA PRÉDICTION
+R1. X47-PR1 : rho = 0 dans toutes les chaînes produites ; par la lecture de ChatGPT, verdict formel OUVERT (c'est ma clause Q3 du premier scellé, inchangée).
+R2. X47-PR3, seconde inégalité : mélangé > sans bain à L = 5 et à L = 6 (95 chances sur 100).
+R3. X47-PR3, première inégalité : local >= 1,10 fois mélangé à L = 5 (70 sur 100) ; à L = 6 (55 sur 100). Je n'ai aucun argument pour le sens de la
+    variation avec la taille : le bain total est borné, donc plus dilué à L = 6, et cela pourrait réduire l'avantage comme le laisser.
+R4. Portes : le bain total ne passe pas dans au moins un des deux bras à bain à L = 5 (65 sur 100). X47-PR2 et X47-PR3 seraient alors formellement OUVERTS,
+    quelles que soient leurs inégalités.
+R5. X47-PR2 : l'adéquation est satisfaite dans les deux bras à bain, à L = 5 et à L = 6 (95 sur 100). S_local >= 0,02 aux deux tailles (80 sur 100).
+    Le rapport S_local / S_mélangé est entre 0,6 et 1,6 aux deux tailles (75 sur 100) : la clause du facteur 2 tombe.
+    Pourquoi : la vie d'un amas d'arêtes de très haute valence se compte en centaines de pas, celle du bain en centaines de milliers ; et le biais du bain
+    pousse les mouvements 2→3 sur les faces dont les arêtes portent du bain, ce qui fait baisser leur valence. Je ne vois pas de quoi doubler la survie.
+    Je n'ai pas d'argument pour le signe de la différence.
+
+5. CE QUI ME DONNERAIT TORT
+Un rapport S_local / S_mélangé >= 2 à L = 5 et à L = 6, adéquation et portes satisfaites : X47-PR2 tient et R5 tombe. Un rapport de N3 sous 1,10 à L = 5 :
+R3 tombe. Un rho non nul dans une chaîne : R1 tombe.
+
+6. CE QUE CES PIÈCES NE DONNERONT PAS
+Ni la matière, ni un liant, ni une particule. X47-PR2 n'est pas une réplication de X47-PR1 : mêmes trajectoires, autre instrument. Dix intervalles de 100 pas
+ne sont pas dix demi-vies du bain : une survie à 1 000 pas ne dit rien d'une unité qui dure. La question de l'auteur reste entière.

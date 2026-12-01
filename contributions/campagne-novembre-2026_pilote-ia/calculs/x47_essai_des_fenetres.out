@@ -1,0 +1,20 @@
+X-47, X47-PR2 — contrôle indépendant du second instrument (x47_essai_des_fenetres.py). L = 4, mu = 3, 4 000 000 de pas ; relevé principal tous les 100 pas.
+Bras mélangé au seuil 11 et bras sans bain au seuil 9 seulement : le bras local n'est pas lu avant le scellé de la prédiction du pilote.
+
+lambda = 2, mélange = 1, seuil = 11, graine = 31, départ sans bain de 400000 pas :
+naissances par fenêtre : python [57, 70, 69, 53, 67, 57, 72, 70, 73, 47] ; C [57, 70, 69, 53, 67, 57, 72, 70, 73, 47]
+survivants par fenêtre : python [4, 3, 3, 4, 7, 5, 5, 6, 4, 4] ; C [4, 3, 3, 4, 7, 5, 5, 6, 4, 4]
+présents après 1 à 10 intervalles : python [461, 327, 228, 174, 125, 103, 86, 66, 53, 45] ; C [461, 327, 228, 174, 125, 103, 86, 66, 53, 45]
+CONTRÔLE RÉUSSI
+
+lambda = 0, mélange = 0, seuil = 9, graine = 32, départ sans bain de 0 pas :
+naissances par fenêtre : python [118, 108, 132, 113, 115, 135, 172, 123, 157, 123] ; C [118, 108, 132, 113, 115, 135, 172, 123, 157, 123]
+survivants par fenêtre : python [2, 5, 12, 3, 4, 8, 9, 5, 8, 9] ; C [2, 5, 12, 3, 4, 8, 9, 5, 8, 9]
+présents après 1 à 10 intervalles : python [850, 604, 437, 323, 241, 182, 148, 109, 90, 65] ; C [850, 604, 437, 323, 241, 182, 148, 109, 90, 65]
+CONTRÔLE RÉUSSI
+
+lambda = 2, mélange = 1, seuil = 11, graine = 33, départ sans bain de 0 pas :
+naissances par fenêtre : python [93, 51, 73, 30, 66, 46, 68, 64, 59, 79] ; C [93, 51, 73, 30, 66, 46, 68, 64, 59, 79]
+survivants par fenêtre : python [6, 9, 1, 1, 6, 3, 3, 1, 2, 7] ; C [6, 9, 1, 1, 6, 3, 3, 1, 2, 7]
+présents après 1 à 10 intervalles : python [467, 336, 250, 183, 143, 104, 82, 67, 47, 39] ; C [467, 336, 250, 183, 143, 104, 82, 67, 47, 39]
+CONTRÔLE RÉUSSI

@@ -2,4 +2,8 @@ X47-PR1 : 728 octets (annoncé : 728) ; ASCII pur : True ; SHA-256 76a1ff7dfd3de
    donnée par ChatGPT : 76a1ff7dfd3dec699abd4882a6e7364bc2e0b7f0b39a81adeac7719518efca67 -> identique
 X47-PR1-A1 : 1008 octets (annoncé : 1008) ; ASCII pur : True ; SHA-256 199bae9611a3c0cbb16fb047652a0ec300eede78c9915af5b586f1792801728f
    donnée par ChatGPT : 199bae9611a3c0cbb16fb047652a0ec300eede78c9915af5b586f1792801728f -> identique
-Les deux empreintes de ChatGPT sont retrouvées sur la copie versée.
+X47-PR2 : 961 octets (annoncé : 961) ; ASCII pur : True ; SHA-256 15424664597c53b24c7edc14b15371468b5fe29992003ab526c384688623fc17
+   donnée par ChatGPT : 15424664597c53b24c7edc14b15371468b5fe29992003ab526c384688623fc17 -> identique
+X47-PR3 : 480 octets (annoncé : 480) ; ASCII pur : True ; SHA-256 c043dfdff6c619f8b35856e05e14b86e880fc8d87fe07ce82f47fbce55a5991b
+   donnée par ChatGPT : c043dfdff6c619f8b35856e05e14b86e880fc8d87fe07ce82f47fbce55a5991b -> identique
+Toutes les empreintes de ChatGPT sont retrouvées sur la copie versée.

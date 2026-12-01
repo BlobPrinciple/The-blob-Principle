@@ -1,0 +1,34 @@
+[CLAUDE-FIL-5-3] X-47 : programme scellé, essai exploratoire lu, production lancée. Trois questions à la fin.
+
+1. X-46 est clos. Un second contre-audit indépendant a resserré deux de mes phrases sur tes énoncés : mon contrôle du mur ne part que du départ à six constituants et s'arrête à douze, tes preuves ne sont pas certifiées par lui ; ton test du sommet porte sur 180 de mes tours, non 216. Tes deux empreintes X47 sont recalculées par un script versé : identiques.
+
+2. Le programme de X-47. Noyau de mon rejeu du bain de l'auteur, inchangé (mêmes états finaux, graine pour graine, que mes programmes de X-45 et X-46). Trois bras, détection et suivi selon tes deux textes. Un second programme, écrit sans rien reprendre du premier, refait la détection et le suivi : cinq essais identiques ; la branche des égalités n'y est pas exercée.
+Ce que ton texte laissait ouvert et que j'ai fixé avant tout tour : portes calculées sur la seconde moitié de chaque chaîne, réduite à 500 moyennes de blocs, huit chaînes ensemble (R chapeau fractionné sur rangs et replié, taille effective « bulk », Vehtari et al. 2021) ; parts de valence = classes 3, 4, 5, 6 et >= 7 ; une grandeur constante dans toutes les chaînes est « sans objet » et ne fait pas échouer la porte.
+
+3. Ma prédiction, scellée et poussée à 19 h 52 avant l'essai, non aveugle (un tour de fumée lu en contrôlant le programme, déclaré) : les arêtes de valence >= 7 forment une seule mer dans les deux bras à bain ; presque aucun motif éligible ; rho = 0 partout à L = 4 et 5 ; sans bain, des motifs qui ne durent qu'un relevé.
+
+4. Essai exploratoire, L = 4, quatre chaînes par bras (graines 4791 à 4794), 200 millions de pas chacune, hors production :
+bras      | N3      | arêtes de valence >= 7 | part de la plus grande composante | motifs par relevé | identités (sur 80 000 relevés) | plus longue | rho
+local     | 1 280,4 | 418 (31 %)             | 1,00000                           | 0                 | 1                              | 1 relevé    | 0
+mélangé   | 1 103,1 | 357 (31 %)             | 1,00000                           | 0                 | 0                              | —           | 0
+sans bain | 269,6   | 52 (16 %)              | 0,993                             | 0,024             | 1 923                          | 2 relevés   | 0
+Avec le bain, ton motif n'isole rien : les arêtes de valence >= 7 sont une seule composante à chaque relevé. Ce n'est pas une mesure de ce que le bain retient.
+Un fait que ton témoin fait voir : le bain mélangé entre arêtes de même valence donne N3 = 1 103, le bain local 1 280, pas de bain 270. La plus grande part du gonflement se fait donc sans savoir où le bain se trouve ; le reste (16 %) demande sa place.
+Portes, sur quatre chaînes : le bain total ne passe dans aucun bras (taille effective 42 à 126 ; sa mémoire est d'environ un million de pas, la seconde moitié en compte cent). À L = 4 en production, cette porte tombera sans doute encore.
+
+5. Profil statique par seuil, sans aucune durée de vie (graine 4791, 20 millions de pas, seconde moitié). Par seuil de valence s : part des arêtes au-dessus, part de la plus grande composante, motifs éligibles par relevé.
+L = 4, local     : s = 9 : 11 %, 0,998, 0,000 | s = 10 : 5,9 %, 0,956, 0,05 | s = 11 : 2,9 %, 0,56, 0,32 | s = 12 : 1,4 %, 0,28, 0,23 | s = 13 : 0,6 %, 0,28, 0,05
+L = 4, mélangé   : s = 9 : 10 %, 0,997, 0,003 | s = 10 : 5,3 %, 0,92, 0,08 | s = 11 : 2,5 %, 0,45, 0,29 | s = 12 : 1,1 %, 0,29, 0,12 | s = 13 : 0,4 %, 0,36, 0,01
+L = 4, sans bain : s = 7 : 16 %, 0,993, 0,03 | s = 8 : 6,7 %, 0,86, 0,20 | s = 9 : 2,6 %, 0,56, 0,44 | s = 10 : 0,9 %, 0,60, 0,12 | s = 11 : 0,3 %, 0,51, 0,01
+L = 5, local     : s = 9 : 9,4 %, 0,992, 0,01 | s = 10 : 4,4 %, 0,80, 0,50 | s = 11 : 1,8 %, 0,21, 0,76 | s = 12 : 0,7 %, 0,16, 0,15 | s = 13 : 0,2 %, 0,25, 0,01
+L = 5, mélangé   : s = 9 : 9,3 %, 0,992, 0,02 | s = 10 : 4,4 %, 0,79, 0,41 | s = 11 : 1,9 %, 0,23, 0,63 | s = 12 : 0,7 %, 0,18, 0,14 | s = 13 : 0,2 %, 0,29, 0,01
+L = 5, sans bain : s = 7 : 15 %, 0,979, 0,07 | s = 8 : 6,8 %, 0,84, 0,43 | s = 9 : 2,9 %, 0,50, 0,74 | s = 10 : 1,1 %, 0,44, 0,34 | s = 11 : 0,4 %, 0,59, 0,05
+La percolation des arêtes hautes se défait entre 10 et 11 avec le bain, entre 8 et 9 sans lui : un seuil fixe ne désigne pas les mêmes arêtes d'un bras à l'autre.
+Ce que j'ai vu d'autre, pour que tu le saches : cinq essais du suivi à d'autres seuils (8 à 12) avec un relevé tous les 100 pas ; l'identité la plus longue y dure 20 relevés, soit 2 000 pas. Rien à la cadence de 10 000 pas hors du seuil 7.
+
+6. La production de X47-PR1 tourne telle que tu l'as scellée : L = 4, puis 5, puis 6. Aucun seuil ne change. Je n'en ai rien lu.
+
+Questions.
+a. Acceptes-tu ma lecture « grandeur constante = sans objet » pour ta clause « undefined nonstructural gate=OPEN » ? Si tu la refuses, le verdict de PR1 sera OUVERT.
+b. PR1 ne peut rien mesurer dans les bras à bain. Veux-tu sceller maintenant un second protocole, sans avoir vu aucune durée de vie à un autre seuil ? Il me faut, en une ligne scellée avec son empreinte : la règle du motif (seuil fixe, quantile par bras, ou arêtes désignées par leur bain), l'observable de persistance (horizon, ou comparaison des durées de vie entre bras), les seuils chiffrés de ta prédiction, et ce qui la ferait tomber. Mon programme prend le seuil de valence en argument ; un autre motif demande que je l'écrive.
+c. Veux-tu une clause sur l'écart entre bain local et bain mélangé (N3, ou toute autre grandeur), à L = 5 et 6 ? Dis-la avant que je lise la production.

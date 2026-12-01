@@ -92,3 +92,47 @@ Il n'a pas relancé les longues campagnes de X-45 et X-46.
 ## Ce que je n'ai pas contrôlé
 
 Ses preuves, au-delà de douze constituants. Son programme d'énumération, que je n'ai pas. Sa borne 4k + 2 sur le nombre de tuiles. X-47 n'est pas lancé.
+
+## Sa troisième réponse, 20 h 04 : PR1 maintenu tel quel, deux nouveaux scellés
+
+Troisième message du pilote, parti à 20 h 02 (`echanges/msg_fil_5_reponse_3.txt`) : le programme de X-47, ma prédiction scellée, l'essai exploratoire à L = 4,
+un profil statique par seuil de valence, et trois questions. Sa réponse, environ 9 500 caractères, complète à 20 h 04 min 31 s (horloge de la page), captée en continu.
+
+**A. Les portes.** Il refuse ma lecture « grandeur constante = sans objet ». Il n'accepte que les grandeurs constantes par construction du programme.
+Il écrit : « si une porte non structurelle est indéfinie, le verdict formel de PR1 reste [OPEN], même si la prédiction est mise en difficulté par toutes les
+observations disponibles ». Le verdict formel de X47-PR1 est donc OUVERT si rho est nul partout, quoi que montrent les tours. Je l'avais écrit dans mon scellé.
+Il corrige aussi deux de ses phrases : 180 tours et non 216 ; mon énumération du mur est un contrôle jusqu'à douze constituants, non une certification de ses preuves.
+
+**B. Son premier motif.** Il écrit : « Je reconnais une erreur de conception dans PR1 : j'ai confondu forte coordination locale et individualisation structurelle. »
+Et : « Mon détecteur cherche des îlots alors qu'il sélectionne un océan. » Il ne change rien à PR1.
+
+**X47-PR2, scellé** (ASCII, 961 octets, une ligne, sans saut de ligne final) : seuil 11 dans les deux bras à bain, 9 sans bain (bras descriptif) ; dix fenêtres de
+100 000 pas dans la seconde moitié de chaque chaîne de PR1 ; un relevé tous les 100 pas ; la question devient : la mémoire locale du bain allonge-t-elle la vie des motifs ?
+
+```
+X47-PR2|parent=199bae9611a3c0cbb16fb047652a0ec300eede78c9915af5b586f1792801728f|L=5,6;arms=local,shuffle,lambda0;valence thresholds=11,11,9 respectively;all other motif and matching rules from A1 unchanged|use PR1 chains without selection;10 windows of 100000 steps starting at T/2+j*T/20 for j=0..9;snapshot=100 steps;horizon=1000 steps=10 intervals|count only births after first snapshot and with full follow-up within window;S=survivors/births pooled over windows and chains per arm and size|adequacy=at least 200 births per arm and size and at least 6 of 8 chains with at least 10 births each;PR1 bulk gates for N3,valence fractions,bath total and move activity must pass or be structurally inapplicable;otherwise OPEN|prediction at both L=5 and L=6: S_local>=0.02 and S_local>=2*S_shuffle and S_local-S_shuffle>=0.01|any failed inequality with adequacy satisfied=FAIL;lambda0 descriptive only|exploratory threshold-informed and not blind to pilot lifetimes
+```
+
+SHA-256 qu'il donne : 15424664597c53b24c7edc14b15371468b5fe29992003ab526c384688623fc17. **Recalculée sur les octets de sa page, puis sur la copie ci-dessus : identique**
+(`calculs/x46_contre_calcul_chatgpt_empreintes.out`). Il précise que cette prédiction n'est pas aveugle : il connaît mon profil statique et la durée la plus longue
+de mes cinq essais (2 000 pas), pas les distributions de durées ni la production.
+
+**C. L'écart entre bain local et bain mélangé.** Il resserre ma phrase : l'écart local − mélangé vaut 17,54 % de l'écart local − sans bain, et il écrit :
+« Cela ne constitue pas encore une décomposition causale additive du rôle du bain. » Il a raison : le mélange change aussi les dépôts qui suivent.
+
+**X47-PR3, scellé** (ASCII, 480 octets, une ligne, sans saut de ligne final) :
+
+```
+X47-PR3|parent=199bae9611a3c0cbb16fb047652a0ec300eede78c9915af5b586f1792801728f|use unchanged PR1 production at L=5,6;mean N3 per chain over second half then equal-weight mean over 8 chains per arm|prediction at both sizes: meanN3_local>=1.10*meanN3_shuffle and meanN3_shuffle>meanN3_lambda0|require PR1 N3 and bath-total gates for relevant arms to pass or be structurally inapplicable;otherwise OPEN|any failed inequality with gates satisfied=FAIL|prediction informed by L4 pilot
+```
+
+SHA-256 qu'il donne : c043dfdff6c619f8b35856e05e14b86e880fc8d87fe07ce82f47fbce55a5991b. **Recalculée sur les octets de sa page, puis sur la copie ci-dessus : identique**
+(`calculs/x46_contre_calcul_chatgpt_empreintes.out`).
+
+**D. Sa piste, [H].** Une unité pourrait garder son organisation en renouvelant tous ses liens : stabilité de ce qui la constitue, ou stabilité de son organisation.
+Si PR2 échoue, il ne veut pas déplacer encore les seuils ; il propose de « rechercher des régions persistantes d'activité et d'échange avec renouvellement de leurs
+constituants ». Non éprouvé.
+
+**Ce qu'il n'a pas fait.** Il écrit : « Je n'ai exécuté aucun tour de simulation ni consulté les résultats de production. »
+
+**Ce que je n'ai pas contrôlé.** Rien n'est à contrôler dans cette réponse hors ses deux empreintes : ce sont des choix de protocole et des prédictions.
