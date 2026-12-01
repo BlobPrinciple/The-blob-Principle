@@ -8,6 +8,8 @@ Paroles de l'auteur, 1er décembre, heure de Paris (orthographe normalisée) :
 5 h 56 : « Vas-y et attaque les étages supérieurs pour voir quand on rejoint la matière atomique. »
 7 h 45 : « Ouvre un lien avec ChatGPT que tu places à son maximum et demande-lui de tester et faire évoluer la suite, puis tu suis et collabores avec pour aller jusqu'au bout ! »
 
+**Erratum du 1er décembre, 13 h (X-43).** Ce carnet n'a pas été confronté aux tomes V344 et V345 du master, ni à l'addendum à V344, où l'auteur avait déjà écrit plusieurs de ses constats, la règle de méthode qu'il enfreint ou redécouvre, et la marche suivante. Lire d'abord [l'erratum](2026-12-01_X-43_erratum_de_X-41_et_X-42_ce_que_les_tomes_V344_et_V345_disaient_deja.md). Le texte ci-dessous est laissé tel quel.
+
 Sections 429 à 443. Statuts : [T] démontré, [M] mesuré, [H] hypothèse, [OPEN] ouvert, [FAIL] échec. Un calcul qui échoue réfute une traduction, jamais la cosmogonie.
 
 ---

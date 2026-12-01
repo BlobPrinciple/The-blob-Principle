@@ -241,6 +241,8 @@ Paroles de l'auteur du 15 novembre, statut [H] : les simplexes peuvent se touche
 
 **Ajout du 1er décembre (X-42).** Aucun verrou ne bouge. La dimension du régime dégonflé du moteur du tome V343 : mon protocole scellé a échoué, la géométrie n'étant pas à l'équilibre quand le nombre de tétraèdres l'est ; le prolongement, sur des tours de 20 à 120 millions de pas depuis deux départs, reste formellement indécidable (une taille convergée sur quatre). [M] Les témoins tiennent : exposant 0,3414 pour la triangulation de départ. [H] Les tailles lues penchent du côté d'un arbre : exposant 0,49. Aucun régime de ce moteur n'est établi comme un espace de dimension 3 aux réglages mesurés. Pas encore de contre-audit indépendant. Le verrou V4 reste partiel.
 
+**Ajout du 1er décembre (X-43, erratum).** Aucun verrou ne bouge. X-41 et X-42 n'avaient pas été confrontés aux tomes V344 et V345 du master : le croisement de X-41 est le μ de valence plate de l'auteur ; la règle de méthode de X-42 est sa règle de la respiration ; ses budgets dépassent les miens de 2,7 à 14 fois ; la porte C2-R du mélange numérique est passée à L = 4 et 5 chez lui, réplication à deux moteurs en échec. Le point critique reste non établi. La marche qu'il écrit est le bain, régime entraîné, que je n'ai pas mesuré. Carnet : `carnets/2026-12-01_X-43_erratum_de_X-41_et_X-42_ce_que_les_tomes_V344_et_V345_disaient_deja.md`.
+
 ## 2. Les sept verrous au 12 novembre
 
 | Verrou | Ce qu'il faut démontrer | Acquis | Manque | État |

@@ -1,0 +1,42 @@
+OK    le point de production historique (μ, α, b) = (3 ; 0,4 ; 0,05) n’est pas dans la région intéressante
+OK    resserré, non retiré
+OK    Chercher l’attracteur critique dans le régime entraîné plutôt que par balayage de couplages.
+OK    Si la criticité du Blob est celle d’un système entraîné, elle n’est atteignable par aucun réglage : c’est un a
+OK    Tout système a un temps propre.
+OK    Le bruit de sous-convergence n’est pas neutre : il imite systématiquement le signal recherché.
+OK    la valeur à L = 6 passe de 6,00930 ± 0,021 (3 graines, 2 M) à 5,93444 (1 graine, 20 M)
+OK    ⟨n_e⟩ traversant d★ = 5,1043 entre 2,3 et 2,4
+OK    Première susceptibilité croissante du corpus.
+OK    la transition est lisse
+OK    2,40087 · 2,38055 · 2,40407
+OK    payer assez de temps propre et reproduire avec un second moteur
+OK    Pas de « run until pass ».
+OK    Qualifier le régime du bain
+OK    Le bain transforme, il ne détruit pas.
+OK    La balance détaillée est volontairement abandonnée : le système a une mémoire.
+OK    C2-R n’est pas franchi, aucun point fixe RG, ξ borné.
+OK    condensation (gini 0,17, plus uniforme qu’à μ = 3)
+OK    BATH-NESS-NUM : FAIL
+OK    doit être refait à durée contrôlée
+OK    Règle permanente : le budget de mesure se gèle avant de lire
+OK    Le critère d’arrêt était le résultat.
+OK    L5 PASS, réplication FAIL
+OK    bande μ ∈ [2,0 ; 2,3]
+OK    97,7 à L = 5
+OK    1,09 M propositions
+OK    n̄_e = 6x/(1+x) est déterministe en x
+OK    L4/L5 PASS, réplication FAIL
+OK    ⟨N₃⟩ = 269,63
+OK    tient · loi d’échelle à refaire
+OK    gel par calcification
+OK    le prétendu premier ordre à μ = 2 (maillage trop grossier ; la transition est lisse)
+OK    4 chaînes × 45 000 mesures = 360 M propositions
+OK    108 M suffisants pour 397 temps propres
+OK    L^{5,943}
+OK    Le verrou C2 n’est plus « trouver le mode lent ».
+OK    Un champ B_e par arête.
+OK    premier mécanisme cosmogonique reproduit
+OK    χ ∼ N₀^{1,88}
+OK    27,3 à L = 4
+OK    L7 tenu à l’écart
+absentes : 0 sur 41

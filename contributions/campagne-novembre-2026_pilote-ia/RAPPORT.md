@@ -728,6 +728,16 @@ Détail : [carnet X-24](carnets/2026-11-22_X-24_contact_lorentz_moteur.md). **TO
 
 **Ce que cela ne donne pas.** Ni une dimension asymptotique, ni un point critique, ni l'atome, ni un liant.
 
+## 8 tricies. Ajout du 1er décembre : X-43 — erratum de X-41 et de X-42
+
+**Aucun verrou ne bouge : TOE 0/7.** Carnet : [`carnets/2026-12-01_X-43_erratum_de_X-41_et_X-42_ce_que_les_tomes_V344_et_V345_disaient_deja.md`](carnets/2026-12-01_X-43_erratum_de_X-41_et_X-42_ce_que_les_tomes_V344_et_V345_disaient_deja.md), sections 451 à 455. Aucun nouveau tour de calcul ; 41 citations du master vérifiées par programme. **Pas de contre-audit.**
+
+**L'échec.** X-41 et X-42 ont rejoué le moteur du tome V343 sans le confronter aux tomes V344 et V345 du master V346, ni à l'addendum à V344. L'auteur y avait écrit : l'identité de la valence moyenne ; le μ de valence plate (mon « croisement ») ; le retrait du premier ordre à μ = 2 ; PAROXYSME-6 « resserré, non retiré », avec sa dépendance à la durée ; la règle de la respiration et les contrôles de durée, que X-42 enfreint puis redécouvre ; des budgets de 2,7 à 14 fois supérieurs aux miens ; que le point (3 ; 0,4 ; 0,05) « n’est pas dans la région intéressante » ; et la marche suivante, le bain, régime entraîné.
+
+**Ce qui change.** Le mot « condensé » devient « dense » (l'auteur écarte la condensation). La proposition de passer C14 « en tension » est retirée. La suite n'est plus un balayage de couplages à l'équilibre : c'est le bain.
+
+**Ce qui tient [M].** Relu après coup dans mes sorties, le μ de valence plate vaut 2,4137 ; 2,3899 ; 2,4136 pour L = 4, 5, 6, contre 2,40087 ; 2,38055 ; 2,40407 chez l'auteur. À L = 4 et μ = 3, trois moteurs donnent le même noyau de référence à 1,5 % près (269,63 chez l'auteur).
+
 ## 9. Les prochaines épreuves
 
 1. **L'exclusion entre simplexes** : un porteur ne traverse pas une face. C'est la donnée de l'auteur, et le modèle ne la respecte pas encore.

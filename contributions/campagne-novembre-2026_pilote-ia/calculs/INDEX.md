@@ -1559,3 +1559,7 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_tours_longs.out` | 61 826 |
 | X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_ajout_convergence.out` | 4 011 |
 | X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_ajout_convergence_descriptif.out` | 2 058 |
+| X-43 (erratum de X-41 et X-42 : chaque citation du master est-elle une sous-chaîne exacte ; le master n'est pas versé) | `x43_citations_du_master.py` | 2 750 |
+| X-43 (erratum : 41 citations sur 41) | `x43_citations_du_master.out` | 2 119 |
+| X-43 (erratum : le μ de valence plate relu après coup dans les sorties versées de X-41, contre les valeurs du tome V345) | `x43_ajout_mu_de_valence_plate.py` | 2 847 |
+| X-43 (erratum : le μ de valence plate relu après coup dans les sorties versées de X-41, contre les valeurs du tome V345) | `x43_ajout_mu_de_valence_plate.out` | 1 341 |

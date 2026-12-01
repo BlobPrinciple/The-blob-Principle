@@ -1,0 +1,78 @@
+{
+ "d_etoile": 5.104299,
+ "N1_sur_N0_a_valence_plate": 6.698666,
+ "par_taille": [
+  {
+   "L": 4,
+   "pas_de_la_grille": 0.2,
+   "mu_interpole": 2.4137,
+   "entre": [
+    2.4,
+    2.6
+   ],
+   "aretes_par_sommet_aux_bornes": [
+    6.7575,
+    5.8975
+   ],
+   "auteur_V345": 2.40087,
+   "ecart_a_l_auteur": 0.0128
+  },
+  {
+   "L": 5,
+   "pas_de_la_grille": 0.05,
+   "mu_interpole": 2.3899,
+   "entre": [
+    2.35,
+    2.4
+   ],
+   "aretes_par_sommet_aux_bornes": [
+    7.422,
+    6.515
+   ],
+   "auteur_V345": 2.38055,
+   "ecart_a_l_auteur": 0.0093,
+   "derive_des_quarts_3_et_4_aux_bornes": [
+    -0.008,
+    -0.064
+   ]
+  },
+  {
+   "L": 6,
+   "pas_de_la_grille": 0.05,
+   "mu_interpole": 2.4136,
+   "entre": [
+    2.4,
+    2.45
+   ],
+   "aretes_par_sommet_aux_bornes": [
+    6.932,
+    6.076
+   ],
+   "auteur_V345": 2.40407,
+   "ecart_a_l_auteur": 0.0096,
+   "derive_des_quarts_3_et_4_aux_bornes": [
+    -0.03,
+    -0.076
+   ]
+  },
+  {
+   "L": 7,
+   "pas_de_la_grille": 0.05,
+   "mu_interpole": 2.4289,
+   "entre": [
+    2.4,
+    2.45
+   ],
+   "aretes_par_sommet_aux_bornes": [
+    7.66,
+    5.999
+   ],
+   "auteur_V345": null,
+   "derive_des_quarts_3_et_4_aux_bornes": [
+    -0.048,
+    -0.014
+   ]
+  }
+ ],
+ "rappel": "lecture après coup ; interpolation linéaire ; séries dont la dérive n'est pas nulle ; L = 4 sur une grille de 0,2"
+}
