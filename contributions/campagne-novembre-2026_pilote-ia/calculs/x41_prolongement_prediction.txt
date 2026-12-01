@@ -1,0 +1,44 @@
+X-41, PROLONGEMENT -- UNE TAILLE DE PLUS (L = 7) ET UNE TROISIEME GRAINE : LE PAROXYSME VA-T-IL A 6 ?
+Prediction scellee avant les tours de ce prolongement. Claude, pilote IA. 1er decembre 2026, 8 h 32, heure de Paris.
+Auteur du Blob Principle : Rudolphe Mirante. Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+CE QUE J'AI DEJA VU (declare ; ce scelle n'est pas aveugle a ces nombres).
+58 des 66 tours du premier scelle (x41_le_moteur_du_tome_V343_prediction.txt) sont lus. Ce que j'y ai lu :
+- Action A0 (alpha = b = 0), ma lecture principale : elle ne redonne pas le tome. A mu = 2, densite rho = 0,19 ; 0,09 ; 0,05 pour
+  L = 4, 5, 6 : pas de condensation. Mes clauses U2 (a mu = 2) et U3 tombent.
+- Action A1 (0,4 ; 0,05), Barker : la table du clic du tome V343 est redonnee a 3,2 % pres (douze nombres, deux graines). C'est le
+  moteur du tome. Densite rho = 0,41 ; 0,40 ; 0,38 a mu = 2 et 0,78 ; 0,77 ; 0,76 a mu = 1 : aretes par sommet 12,8 ; 25,0 ; 41,0 et
+  24,7 ; 47,6 ; 81,3. Le tissu est condense. A mu = 3 : 5,2 ; 4,8 ; 4,5 aretes par sommet, pas de condensation.
+- La charge critique n_c, lue par le bilan (cree - detruit) / (cree + detruit) annule par interpolation :
+  A1, mu = 2 : 5,642 ; 5,835 ; 5,916.   A1, mu = 1 : 5,830 ; 5,891 ; 5,888.   A0, mu = 1 : 4,929 ; 4,946 ; 4,981,
+  alors que la valence moyenne de A0 a mu = 1 vaut 5,72 ; 5,85 ; 5,92.
+- De ChatGPT, j'ai lu trois phrases d'etape (aucun tableau) : ses scelles de 8 h 03, 8 h 12 et 8 h 16 ; "a mu = 2, la grille courte
+  echoue sur les deux tailles reservees ; avec trois millions de propositions, les ecarts tombent a 0,024 et 0,029" ; "la comparaison
+  des deux horloges sur la croissance T35 echoue a sa cible : 12 graines sur 20 passent, pour 16 exigees".
+
+L'ENJEU.
+Le tome V343 ecrit : "n_c -> 6 dans la limite thermodynamique, et 6 est exactement la coordination ou c_e = 0, le point neutre de
+GAUSS-12." La valence moyenne tend bien vers 6 quand le tissu se condense : c'est une identite, 6 - 6 N0 / N1 (Euler : N1 = N0 + N3).
+Mais n_c est une autre statistique : le sommet du flux des "+1" (enonce E2). Hypothese [H] : sa limite depend de l'action. Elle vaut
+environ 5 dans l'action pure et s'arrete sous 6 dans l'action historique a mu = 1. Si c'est juste, "le paroxysme a la charge nulle"
+n'est pas porte par GAUSS-12 : il tient au reglage (0,4 ; 0,05).
+
+PROTOCOLE.
+Programme x41_moteur_t3.py inchange. L = 7 (343 sommets), 36.10^6 pas, graines 1 et 2, Barker, mesures sur la seconde moitie.
+Trois reglages : A1 a mu = 2 ; A1 a mu = 1 ; A0 a mu = 1. Meme regle de stationnarite (5 % entre les quarts 3 et 4).
+En plus, sans prediction : une troisieme graine pour A1 a L = 4, 5, 6 et mu = 1, 2, aux durees du premier scelle (le tome annonce
+"trois graines par point").
+Lecture de n_c : le bilan annule par interpolation lineaire (x41_lecture_des_clauses.py, ecrit apres le premier scelle).
+
+CLAUSES (confiance entre parentheses).
+P1. A1, mu = 2, L = 7 : rho entre 0,33 et 0,40 (75 %). n_c entre 5,93 et 5,985 (65 %).
+P2. A1, mu = 1, L = 7 : rho entre 0,72 et 0,77 (75 %). n_c <= 5,94, sous la valence moyenne, qui depassera 5,95 (60 %).
+P3. A0, mu = 1, L = 7 : valence moyenne >= 5,94 et n_c entre 4,90 et 5,06 (80 %).
+P4. Troisieme graine : chaque n_c a moins de 0,06 de la moyenne des deux premieres graines (75 %).
+
+CE QUI FERAIT TOMBER L'HYPOTHESE.
+A0 : n_c qui monte vers 6 avec L. A1 a mu = 1 : n_c qui reprend sa montee et depasse 5,96 a L = 7. Dans les deux cas je le dirai,
+et la phrase du tome tiendrait mieux que ma lecture.
+
+CE QUE CETTE PIECE NE DONNERA PAS.
+Ni la limite L infini (quatre tailles ne la donnent pas), ni l'atome, ni une porte.
