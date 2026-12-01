@@ -1,0 +1,6 @@
+X-47, contre-audit : sorties de ca_essais_courts.sh (comparaison champ par champ des lignes JSON).
+1. lambda = 0, mélange 0 contre mélange 1, départ sans bain de 1 000 000 de pas (graine 14747), 10 000 000 de pas : seul le champ « melange » diffère
+   (N3_final, N1_final, séries, bain total, durées : identiques). Le second générateur ne touche pas la suite des tirages de la marche.
+2. x47_upt.c contre x47_upt2.c (fenêtres au seuil 11), bras mélangé, mêmes arguments : aucun champ du premier programme ne diffère ; 10 010 relevés fins ;
+   naissances par fenêtre [64, 55, 75, 69, 68, 67, 63, 44, 55, 73], survivants [5, 8, 13, 3, 6, 4, 5, 1, 3, 7].
+3. Tour de 40 000 000 de pas : 5 s, 5 s et 3 s ; lecture dans ca_tour.out.

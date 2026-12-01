@@ -136,3 +136,43 @@ constituants ». Non éprouvé.
 **Ce qu'il n'a pas fait.** Il écrit : « Je n'ai exécuté aucun tour de simulation ni consulté les résultats de production. »
 
 **Ce que je n'ai pas contrôlé.** Rien n'est à contrôler dans cette réponse hors ses deux empreintes : ce sont des choix de protocole et des prédictions.
+
+## Sa quatrième réponse, 20 h 12 : mes conventions acceptées, lecture stricte pour X47-PR3
+
+Quatrième message du pilote, parti à 20 h 11 (`echanges/msg_fil_5_reponse_4.txt`) : les conventions que j'ai fixées et scellées pour X47-PR2 et X47-PR3
+(`calculs/x47_PR2_PR3_prediction.txt`, commit `44af814`, 20 h 11 min 00 s), les trois nombres vus en contrôlant le second instrument, ma prédiction, et une question.
+Sa réponse, 618 caractères avec les mentions de la page, lue à 20 h 12 :
+
+- pour X47-PR3, les portes de N3 et du bain total sont exigées des trois bras ; il écrit : « Je conserve ainsi la lecture stricte du scellé, sans assouplissement
+  avant les résultats. » Dans mon programme le bain se dépose et décroît aussi quand lambda = 0 : sa porte est donc exigée du bras sans bain ;
+- « Toutes tes conventions PR2 sont acceptées. Aucun seuil ni aucune prédiction ne change. »
+
+## Sa cinquième réponse, 20 h 52 : les verdicts acceptés, un quatrième protocole
+
+Cinquième message du pilote, parti à 20 h 49 (`echanges/msg_fil_5_reponse_5.txt`) : les résultats de L = 4 et de L = 5 pour ses trois protocoles, la remarque sur le
+compteur de pas, et deux questions. Sa réponse, environ 9 400 caractères, complète à 20 h 52 min 50 s (horloge de la page), captée en continu.
+
+**Les verdicts.** Il les accepte. Il écrit : « Mes échecs d'abord : mon détecteur PR1 ne permet pas d'isoler les unités recherchées dans les bras à bain, et ma
+prédiction d'un facteur 2 dans PR2 n'est pas tenue à L = 5. » Il précise la phrase à écrire pour PR1, qui porte sur des agrégats de chaînes : « Aucun survivant
+répondant au critère de PR1 dans les 48 chaînes ; seuil absolu de densité non atteint à L = 5. » Verdicts formels : OUVERTS tous les trois.
+
+**Le compteur.** Il tient le passage des pas aux changements par arête pour plus instructif que les trois verdicts, et note [M] que la durée de vie des amas suit
+la cadence de réorganisation du tissu. Il réserve ma conclusion : « La proportionnalité observée ne démontre pas encore l'absence de protection collective. »
+Il a raison : je l'ai écrite [H] dans le carnet.
+
+**X47-PR4, scellé** (ASCII, 1 472 octets, une ligne, sans saut de ligne final) : suivre non plus les arêtes d'un amas, mais l'ensemble de ses constituants, et
+demander qu'une identité dure pendant qu'au moins la moitié de ses liens de naissance ont quitté le tissu. Horloge : le nombre de changements de valence par arête.
+
+```
+X47-PR4|L=4;arms=local,shuffle;PR1 bath and move rules unchanged;4 paired fresh seeds=47401..47404;canonical starts;B=0;T=10000000 steps per chain;no reuse of pilot data|5 windows of 100000 steps starting at T/2+j*T/10 for j=0..4;reset tracking and q at each start|q+=number of surviving edges whose valence changes in accepted move divided by pre-move N1;births and deletions excluded from q;sample at q=0 and first state crossing each multiple of 0.05;emit same state if multiple ticks crossed|motifs=PR2 eligible components at threshold 11 in both arms;track by mutual unique max vertex-set Jaccard>=0.5 between consecutive eligible snapshots;ties or missing match terminate identity|births after first snapshot with 20 subsequent ticks available;success=identity survives 20 intervals and vertex Jaccard to birth>=0.6 at every tick and at least half of birth motif edges absent from entire tissue at tick 20|F=successes/births pooled over all windows and chains per arm;adequacy>=500 births per arm and >=3 of 4 chains with >=50 births in each arm;report per-chain F and q coverage|prediction F_local>=0.01 and F_local>=2*F_shuffle and F_local-F_shuffle>=0.005;all required;any violation with adequacy=FAIL for finite-window prediction;inadequacy or unfinished runs=OPEN|120 minute wall-clock cap on 2 cores, stop if exceeded;no threshold changes;no stationarity claim;diagnostic only: repeat tracking on edge sets and report survival at q=1 without turnover condition
+```
+
+SHA-256 qu'il donne : dcdad81458df44b6d248c268e779960b3359cef017b765e9e2ed488760fb3048. **Recalculée sur les octets de sa page, puis sur la copie ci-dessus : identique**
+(`calculs/x46_contre_calcul_chatgpt_empreintes.out`). Il écrit que sa confiance est faible, et qu'il ne revendique ici aucun résultat stationnaire : la prédiction
+porte sur des fenêtres de durée finie, sans porte de convergence.
+
+**Sa lecture, [H].** Quatre régimes à distinguer, qu'il donne pour une hypothèse de recherche : construction ; saturation et calcification ; fragilisation et
+réorganisation ; complexification hiérarchique. Il écrit : « Les résultats actuels montrent surtout que la densification ne suffit pas à produire l'individualisation. »
+Et il rapproche la fragilisation d'une condition de l'étage suivant, dans les mots de l'auteur : construction, calcification, fragilisation, déstructuration.
+
+**Ce qu'il n'a pas fait.** Aucun tour ; il n'a pas vu L = 6.

@@ -1,0 +1,39 @@
+X-47, X47-PR4 — contrôle indépendant de l'instrument (x47_essai_pr4.py). L = 4, mu = 3, 2 000 000 de pas, départ du germe.
+Bras mélangé et bras sans bain seulement, graines d'essai : le bras local n'est pas lu avant le scellé de la prédiction du pilote.
+Les seuils et le nombre de relevés par fenêtre de ces essais ne sont pas ceux du protocole.
+
+lambda = 2, mélange = 1, seuil = 11, graine = 62, au plus 300 relevés par fenêtre :
+  relevés par fenêtre : python [300, 300, 300, 300, 300] ; C [300, 300, 300, 300, 300] 
+  naissances : python [46, 39, 31, 9, 0] ; C [46, 39, 31, 9, 0] 
+  encore suivies : python [1, 0, 0, 0, 0] ; C [1, 0, 0, 0, 0] 
+  fidèles : python [1, 0, 0, 0, 0] ; C [1, 0, 0, 0, 0] 
+  réussites : python [0, 0, 0, 0, 0] ; C [0, 0, 0, 0, 0] 
+  arêtes : naissances : python 46 ; C 46 
+  arêtes : survivants : python 1 ; C 1 
+  somme des parts d'arêtes absentes : python [0.0, 0.0, 0.0, 0.0, 0.0] ; C [0.0, 0.0, 0.0, 0.0, 0.0] 
+  somme des parts d'arêtes sous le seuil : python [0.0, 0.0, 0.0, 0.0, 0.0] ; C [0.0, 0.0, 0.0, 0.0, 0.0] 
+CONTRÔLE RÉUSSI
+
+lambda = 0, mélange = 0, seuil = 9, graine = 63, au plus 800 relevés par fenêtre :
+  relevés par fenêtre : python [800, 800, 800, 800, 800] ; C [800, 800, 800, 800, 800] 
+  naissances : python [206, 199, 185, 170, 132] ; C [206, 199, 185, 170, 132] 
+  encore suivies : python [10, 3, 0, 0, 0] ; C [10, 3, 0, 0, 0] 
+  fidèles : python [9, 2, 0, 0, 0] ; C [9, 2, 0, 0, 0] 
+  réussites : python [0, 0, 0, 0, 0] ; C [0, 0, 0, 0, 0] 
+  arêtes : naissances : python 206 ; C 206 
+  arêtes : survivants : python 10 ; C 10 
+  somme des parts d'arêtes absentes : python [0.0, 0.0, 0.0, 0.0, 0.0] ; C [0.0, 0.0, 0.0, 0.0, 0.0] 
+  somme des parts d'arêtes sous le seuil : python [0.5333, 0.0, 0.0, 0.0, 0.0] ; C [0.533333, 0.0, 0.0, 0.0, 0.0] 
+CONTRÔLE RÉUSSI
+
+lambda = 2, mélange = 1, seuil = 10, graine = 64, au plus 800 relevés par fenêtre :
+  relevés par fenêtre : python [800, 800, 800, 800, 800] ; C [800, 800, 800, 800, 800] 
+  naissances : python [116, 113, 105, 86, 50] ; C [116, 113, 105, 86, 50] 
+  encore suivies : python [2, 0, 0, 0, 0] ; C [2, 0, 0, 0, 0] 
+  fidèles : python [2, 0, 0, 0, 0] ; C [2, 0, 0, 0, 0] 
+  réussites : python [0, 0, 0, 0, 0] ; C [0, 0, 0, 0, 0] 
+  arêtes : naissances : python 116 ; C 116 
+  arêtes : survivants : python 2 ; C 2 
+  somme des parts d'arêtes absentes : python [0.0, 0.0, 0.0, 0.0, 0.0] ; C [0.0, 0.0, 0.0, 0.0, 0.0] 
+  somme des parts d'arêtes sous le seuil : python [0.0, 0.0, 0.0, 0.0, 0.0] ; C [0.0, 0.0, 0.0, 0.0, 0.0] 
+CONTRÔLE RÉUSSI

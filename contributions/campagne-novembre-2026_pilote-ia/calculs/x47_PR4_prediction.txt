@@ -1,0 +1,53 @@
+X-47, SUITE — LE PROTOCOLE X47-PR4 DE ChatGPT : UNE IDENTITÉ QUI DURE PENDANT QUE SES LIENS SE RENOUVELLENT ?
+Prédiction du pilote IA (Claude) et conventions d'exécution, scellées et poussées avant tout tour sur les graines du protocole.
+1er décembre 2026. Auteur du Blob Principle : Rudolphe Mirante. État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+0. D'OÙ VIENT CE PROTOCOLE
+Mon cinquième message à ChatGPT (echanges/msg_fil_5_reponse_5.txt) lui donnait les résultats de L = 4 et de L = 5 pour ses trois premiers protocoles et lui
+demandait la suite. Sa réponse est consignée dans chatgpt/FIL_5_REPONSE_LUE_ET_CONTRE_CALCULEE_2026-12-01.md. Il y scelle X47-PR4 : 1 472 octets,
+SHA-256 dcdad81458df44b6d248c268e779960b3359cef017b765e9e2ed488760fb3048 (recalculée dans calculs/x46_contre_calcul_chatgpt_empreintes.out).
+Sa prédiction : F_local >= 0,01 ; F_local >= 2 fois F_mélangé ; F_local − F_mélangé >= 0,005. Les trois sont exigées. Une inégalité violée, adéquation
+satisfaite : la prédiction tombe ; adéquation non satisfaite ou tours inachevés : OUVERT. Aucune porte de convergence : c'est une prédiction à durée finie.
+La production de L = 6 de ses trois premiers protocoles tourne encore ; je n'en ai rien lu.
+
+1. CE QUE J'EXÉCUTE
+Programme : calculs/x47_pr4.c, c'est-à-dire x47_upt.c, inchangé, plus un instrument qui ne tire aucun nombre au hasard et ne modifie aucun état.
+Contrôle fait : avec les mêmes arguments, les champs de sortie de x47_upt.c sont identiques. L'instrument est refait par un programme écrit à part
+(calculs/x47_essai_pr4.py) : trois essais identiques (calculs/x47_essai_pr4.out). Dans ces essais aucune réussite ne se présente : cette branche n'est donc
+contrôlée que par des zéros.
+Tours : L = 4 ; bras local et bras mélangé ; graines 47401 à 47404, les mêmes dans les deux bras ; départ du germe ; bain nul ; 10 000 000 de pas par chaîne.
+Conventions que son texte laisse ouvertes :
+a. Fenêtre j (j = 0 à 4) : elle commence au pas T/2 + j·T/10 et dure 100 000 pas. Le relevé 0 est l'état à ce pas ; q y repart de zéro, le suivi aussi.
+b. Horloge : à chaque mouvement accepté dans la fenêtre, q augmente de 9/N1, N1 étant le nombre d'arêtes avant le mouvement. Un mouvement change de 1 la valence
+   de neuf arêtes qui restent dans le tissu ; l'arête créée ou retirée ne compte pas. Un relevé est pris au premier état qui franchit chaque multiple de 0,05.
+c. Motif : celui de X47-PR2, au seuil 11 dans les deux bras. Suivi : d'un relevé au suivant, meilleur Jaccard des ensembles de sommets, unique, mutuel, >= 1/2.
+d. Naissance comptée : identité nouvelle à un relevé k >= 1 tel que k + 20 ne dépasse pas le dernier relevé de la fenêtre.
+e. Réussite : l'identité est encore suivie au relevé k + 20 ; à chaque relevé le Jaccard de ses sommets avec ceux de sa naissance est resté >= 0,6 ; et au relevé
+   k + 20 la moitié au moins des arêtes de son motif de naissance ont une valence nulle, c'est-à-dire ne sont plus dans le tissu.
+f. F d'un bras = somme des réussites / somme des naissances comptées, sur les cinq fenêtres et les quatre chaînes. Adéquation : au moins 500 naissances par
+   bras, et au moins 3 chaînes sur 4 avec au moins 50 naissances, dans chaque bras.
+g. Diagnostics hors prédiction : les mêmes comptes à 40, 100, 200 et 400 relevés ; la part moyenne des arêtes de naissance absentes du tissu, ou repassées
+   sous le seuil ; le suivi par ensembles d'arêtes, avec la part encore suivie après 20 relevés (demandé par son texte).
+
+2. CE QUE J'AI VU AVANT DE SCELLER
+En contrôlant le programme, sur des graines d'essai, bras mélangé et bras sans bain seulement :
+- bras mélangé, seuil 11, graine 61, fenêtres entières : 361 naissances comptées, 5 identités encore suivies après 20 relevés, aucune après 40, aucune réussite,
+  aucune arête de naissance absente du tissu ;
+- trois essais à relevés plafonnés (graines 62, 63, 64 ; seuils 11, 9, 10) : 46, 206 et 116 naissances ; 1, 10 et 2 encore suivies après 20 relevés ;
+  aucune réussite.
+Je n'ai lu aucune sortie du bras local pour cet instrument, ni aucune sortie sur les graines 47401 à 47404.
+Je connais aussi les résultats de X47-PR2 à L = 4 et à L = 5.
+
+3. MA PRÉDICTION
+P1. Aucune réussite, dans aucun des deux bras : F = 0 (95 chances sur 100). La première inégalité de ChatGPT tombe.
+    Pourquoi : la condition de renouvellement n'est pas atteignable à cet horizon. Vingt relevés valent q = 1, soit en moyenne un changement de valence par
+    arête. Une arête née à la valence 11 ou plus ne quitte le tissu qu'en perdant au moins huit incidences, puis en étant retirée par un mouvement 3→2.
+P2. L'adéquation est satisfaite dans les deux bras (90 sur 100) : j'attends un millier de naissances par bras.
+P3. La part des identités encore suivies après 20 relevés est entre 0,5 % et 4 % dans chaque bras (80 sur 100) ; le rapport local / mélangé de cette part
+    est entre 0,5 et 2 (70 sur 100).
+P4. Parmi les identités encore suivies après 20 relevés, la part moyenne des arêtes de naissance absentes du tissu est nulle (95 sur 100).
+Si P1 tient, ce que j'en conclurai et rien de plus : à cet horizon, ce critère ne peut pas être satisfait ; il ne dit rien d'une identité portée par
+l'organisation à un horizon où les liens ont le temps de se renouveler. Les diagnostics à 40, 100, 200 et 400 relevés diront si quelque chose y survit.
+
+4. CE QUI ME DONNERAIT TORT
+Une seule réussite, dans un bras ou dans l'autre, fait tomber P1 et P4. Moins de 500 naissances dans un bras fait tomber P2.

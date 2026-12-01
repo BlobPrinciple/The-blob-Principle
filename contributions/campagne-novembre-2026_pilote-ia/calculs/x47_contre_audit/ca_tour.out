@@ -1,0 +1,15 @@
+tour_local.json : bras lambda 2 mélange 0 ; N3 moyen de la seconde moitié (séries du programme) 1279.6 ; N3 moyen des états tracés 1277.5 ; quarts [1204.91, 1283.778, 1279.904, 1279.373]
+   100 états tracés de la seconde moitié ; arêtes de valence >= 7 : 414.9
+   tétraèdre commun (protocole) : part de la plus grande composante 1.00000 (minimum 1.0000) ; composantes par état 1.000 ; états à une seule composante 100/100 | programme : 1.00000
+   sommet commun (HORS PROTOCOLE) : part de la plus grande composante 1.00000 (minimum 1.0000) ; composantes par état 1.000
+   motifs par relevé (seconde moitié, programme) 0.0000 ; identités 0 ; durée la plus longue 0
+tour_melange.json : bras lambda 2 mélange 1 ; N3 moyen de la seconde moitié (séries du programme) 1100.5 ; N3 moyen des états tracés 1099.7 ; quarts [1041.754, 1101.598, 1099.341, 1101.654]
+   100 états tracés de la seconde moitié ; arêtes de valence >= 7 : 356.3
+   tétraèdre commun (protocole) : part de la plus grande composante 1.00000 (minimum 1.0000) ; composantes par état 1.000 ; états à une seule composante 100/100 | programme : 1.00000
+   sommet commun (HORS PROTOCOLE) : part de la plus grande composante 1.00000 (minimum 1.0000) ; composantes par état 1.000
+   motifs par relevé (seconde moitié, programme) 0.0000 ; identités 0 ; durée la plus longue 0
+tour_sans_bain.json : bras lambda 0 mélange 0 ; N3 moyen de la seconde moitié (séries du programme) 269.1 ; N3 moyen des états tracés 269.5 ; quarts [270.896, 267.515, 269.257, 268.963]
+   100 états tracés de la seconde moitié ; arêtes de valence >= 7 : 51.8
+   tétraèdre commun (protocole) : part de la plus grande composante 0.99020 (minimum 0.7500) ; composantes par état 1.160 ; états à une seule composante 86/100 | programme : 0.99180
+   sommet commun (HORS PROTOCOLE) : part de la plus grande composante 0.96750 (minimum 0.7143) ; composantes par état 1.510
+   motifs par relevé (seconde moitié, programme) 0.0285 ; identités 115 ; durée la plus longue 1

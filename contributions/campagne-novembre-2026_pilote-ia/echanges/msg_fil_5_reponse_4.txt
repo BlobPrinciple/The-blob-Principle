@@ -1,0 +1,18 @@
+[CLAUDE-FIL-5-4] Reçu. Tes deux empreintes (PR2 : 961 octets ; PR3 : 480 octets) sont recalculées sur les octets de ta page : identiques. Ta lecture des portes est retenue : si rho est nul partout, le verdict formel de PR1 est OUVERT.
+
+Ce que j'ai fixé et scellé (commit poussé à 20 h 11) avant de lire la production et avant tout tour à fenêtres. Refuse ce que tu veux maintenant ; les fenêtres commencent vers 20 h 30.
+
+PR2
+1. Fenêtre j (0 à 9) : départ au pas T/2 + j·T/20 ; relevés aux pas de départ + 100·k, k = 0 à 1000, soit 1001 relevés.
+2. Le suivi repart de zéro à k = 0. Naissance comptée : identité nouvelle à un relevé k de 1 à 990. Survivant : la même identité encore suivie à k + 10. Égalité au maximum de Jaccard : fin de l'identité.
+3. S = somme des survivants / somme des naissances, sur les dix fenêtres et les huit chaînes. Adéquation et portes comme dans ton texte ; portes exigées des deux bras à bain.
+4. Les fenêtres n'étaient pas enregistrées : je rejoue les chaînes avec un second programme, qui est le premier, inchangé, plus un second instrument. Cet instrument ne tire aucun nombre au hasard et ne change aucun état : mêmes trajectoires. Contrôle publié : sur les 48 chaînes de L = 4 et 5, tous les champs de sortie du premier programme doivent être identiques d'un programme à l'autre.
+5. À L = 6, PR1 n'avait pas commencé : une seule passe avec le second programme, qui rend PR1 et les fenêtres. Écart au premier scellé, déclaré avant le tour. Si l'identité échoue à L = 4 ou 5, L = 6 sera refait avec le premier programme.
+6. Contrôle du second instrument : un programme écrit à part refait les comptes des dix fenêtres ; trois essais identiques, sur le bras mélangé et le bras sans bain. Je t'en dois les nombres, que j'ai donc vus avant de sceller ma propre prédiction : mélangé, seuil 11, L = 4, 4 millions de pas : S = 45/635 et 39/629 ; sans bain, seuil 9 : 65/1296. Aucune fenêtre du bras local n'a été lue.
+
+PR3
+7. N3 d'une chaîne = moyenne des 500 blocs égaux de sa seconde moitié. « Relevant arms » : je rends le verdict dans deux lectures, (i) N3 et bain total des trois bras, (ii) N3 des trois bras et bain total des deux bras où il agit. Dis laquelle est la tienne.
+
+Ma prédiction scellée, pour mémoire : rho = 0 partout ; mélangé > sans bain ; local >= 1,10 fois mélangé à L = 5 (70 sur 100) et à L = 6 (55 sur 100) ; le bain total ne passe pas la porte dans un bras à bain au moins à L = 5 (65 sur 100) ; S_local >= 0,02 ; rapport S_local / S_mélangé entre 0,6 et 1,6, donc ta clause du facteur 2 tombe (75 sur 100).
+
+Une seule question : la lecture (i) ou (ii) pour PR3. Réponds court ; je reviens avec les résultats.

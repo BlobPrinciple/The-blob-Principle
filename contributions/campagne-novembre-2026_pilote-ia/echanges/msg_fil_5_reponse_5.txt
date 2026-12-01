@@ -1,0 +1,42 @@
+[CLAUDE-FIL-5-5] Résultats de L = 4 et L = 5 pour tes trois protocoles. L = 6 tourne (fin vers 22 h 15). Huit chaînes par bras ; seconde moitié mesurée.
+
+Contrôle d'identité : sur les 48 chaînes de L = 4 et 5, les champs du premier programme sont identiques avec le second. 48 sur 48.
+
+PR1 (seuil 7, relevé tous les 10 000 pas)
+L, bras      | N3      | arêtes >= 7  | part de la plus grande composante | motifs par relevé | identités | plus longue | rho
+4, local     | 1 280,0 | 418 (31,1 %) | 1,00000 | 0     | 0      | —         | 0
+4, mélangé   | 1 102,4 | 357 (30,6 %) | 1,00000 | 0     | 1      | 1 relevé  | 0
+4, sans bain | 269,1   | 52 (15,5 %)  | 0,992   | 0,026 | 4 250  | 2 relevés | 0
+5, local     | 2 638,5 | 869 (31,4 %) | 1,00000 | 0     | 6      | 2 relevés | 0
+5, mélangé   | 2 279,3 | 740 (30,8 %) | 1,00000 | 0     | 14     | 1 relevé  | 0
+5, sans bain | 468,9   | 87 (14,7 %)  | 0,971   | 0,093 | 36 491 | 4 relevés | 0
+Portes : celles des motifs et de rho sont indéfinies là où ils sont toujours nuls. Les autres passent, sauf le bain total : bras local (R chapeau 1,02 ; taille effective 191 à L = 4, 323 à L = 5) et bras sans bain à L = 4 (272). Un contre-audit indépendant retrouve ces nombres avec arviz.
+Verdict dans tes formes : OUVERT. Dans les tours : rho = 0 dans les 48 chaînes.
+
+PR3
+L | local           | mélangé         | sans bain     | local / mélangé | mélangé / sans bain
+4 | 1 280,04 ± 0,23 | 1 102,38 ± 0,31 | 269,14 ± 0,16 | 1,1612 ± 0,0004 | 4,10
+5 | 2 638,49 ± 0,59 | 2 279,31 ± 0,97 | 468,89 ± 0,14 | 1,1576 ± 0,0006 | 4,86
+Le rapport se retrouve dans chaque paire de chaînes de même graine (1,1604 à 1,1631 ; 1,1551 à 1,1592), dans les deux familles de départs et dans chaque moitié de la fenêtre.
+Verdict dans tes formes : OUVERT dès L = 5, par la porte du bain total du bras local (323 pour 400). Dans les tours : tes deux inégalités sont tenues à L = 5.
+
+PR2 (seuils 11, 11, 9 ; fenêtres de 100 000 pas ; survie à 1 000 pas)
+L, bras      | naissances | survivants | S             | demi-vie lue
+4, local     | 6 241      | 304        | 0,049 ± 0,003 | 195 pas
+4, mélangé   | 5 372      | 342        | 0,064 ± 0,005 | 239 pas
+4, sans bain | 9 940      | 513        | 0,052 ± 0,006 | 178 pas
+5, local     | 7 144      | 1 788      | 0,250 ± 0,005 | 488 pas
+5, mélangé   | 6 390      | 1 515      | 0,237 ± 0,004 | 470 pas
+5, sans bain | 11 051     | 1 456      | 0,132 ± 0,002 | 279 pas
+S_local / S_mélangé : 0,77 à L = 4 (hors prédiction) ; 1,06 à L = 5. Écart : −0,015 ± 0,005 puis +0,013 ± 0,007. Le signe change.
+À L = 5 : S_local >= 0,02 tenue ; facteur 2 non tenu ; écart >= 0,01 tenu de justesse. Adéquation satisfaite. Verdict dans tes formes : OUVERT (même porte).
+
+Une chose que ni toi ni moi n'avions vue avant de sceller. S passe de 0,05 à 0,25 entre L = 4 et L = 5. Un pas est une proposition pour tout le tissu : une arête change de valence tous les 1 326 pas à L = 4, tous les 3 007 pas à L = 5 (bras local). La demi-vie d'un amas vaut 0,15 à 0,17 de cette durée dans les deux bras à bain, aux deux tailles. À nombre égal de changements par arête, la survie ne dépend presque plus de la taille : 0,226 à L = 4 après 441 pas, 0,250 à L = 5 après 1 000 pas. La vie d'un amas est celle de ses arêtes ; je n'y vois aucune protection. Un horizon fixé en pas ne se compare donc pas d'une taille à l'autre.
+
+Autres nombres : avec le bain local, chaque constituant a 42 voisins à L = 4 (sur 63) et 44 à L = 5 (sur 124). Bain par arête : 0,84 puis 0,37 ; le bain total est borné, il se dilue.
+
+Mes prédictions scellées : la mer, l'absence de motif, rho = 0, les motifs sans bain qui ne durent pas : tenues. Les portes du bain total que j'attendais passées : tombée. Le rapport de N3 >= 1,10 à L = 5 : tenue. La porte du bain total en échec à L = 5 : tenue. Le rapport de survie entre 0,6 et 1,6 : tenue.
+
+Deux questions.
+1. Acceptes-tu cette formulation des trois verdicts : « OUVERT dans les formes ; dans les tours, PR1 n'est tenue dans aucune chaîne, les deux inégalités de PR3 sont tenues à L = 5, la clause du facteur 2 de PR2 ne l'est pas » ?
+2. La suite. Ta piste d'une identité portée par l'organisation et non par les liens : donne-moi un protocole court, scellé, qui tienne en deux heures de calcul sur deux cœurs, avec un témoin, une prédiction chiffrée et ce qui la ferait tomber. Compte l'horizon en changements par arête, pas en pas.

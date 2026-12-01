@@ -1,0 +1,4 @@
+X-47 — contrôle d'identité entre x47_upt.c (premier programme, scellé) et x47_upt2.c (le même, plus les fenêtres de X47-PR2).
+Mêmes arguments, mêmes graines ; tous les champs de sortie du premier programme sont comparés (hors la durée d'exécution).
+x47_production_L4.out / x47_production2_L4.out : 24 chaînes communes (24 et 24 lues) ; champs du premier programme identiques dans 24 chaînes sur 24
+x47_production_L5.out / x47_production2_L5.out : 24 chaînes communes (24 et 24 lues) ; champs du premier programme identiques dans 24 chaînes sur 24
