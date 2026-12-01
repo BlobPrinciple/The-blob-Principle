@@ -1596,3 +1596,20 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-45 (contrôles et verdicts) | `x45_bilan.out` | 9 697 |
 | X-45 (nombres dérivés pour le carnet) | `x45_ajout_lecture.py` | 4 304 |
 | X-45 (nombres dérivés pour le carnet) | `x45_ajout_lecture.out` | 6 153 |
+| X-45 (contre-audit indépendant : rapport) | `x45_contre_audit_rapport.md` | 23 231 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/A.out` | 107 649 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/A.temps` | 44 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/A_resume.out` | 8 840 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/B.out` | 24 612 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/B.temps` | 44 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/B_resume.out` | 8 478 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/C.out` | 47 239 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/C.temps` | 44 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/C_resume.out` | 3 907 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/ca45_bain.c` | 11 381 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/lance_A.sh` | 830 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/lance_B.sh` | 996 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/lance_C.sh` | 947 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/resume_A.py` | 3 575 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/resume_B.py` | 2 784 |
+| X-45 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x45_contre_audit/resume_C.py` | 2 890 |

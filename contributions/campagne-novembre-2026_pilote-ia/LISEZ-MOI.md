@@ -28,7 +28,7 @@ Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1e
 | Dossier | Contenu |
 |---|---|
 | [`carnets/`](carnets/) | Quarante-trois carnets de laboratoire, du 1er novembre au 1er décembre. Chaque laboratoire y a sa section : question, protocole, prédiction, résultat, écarts déclarés. |
-| [`calculs/`](calculs/) | 365 programmes Python et huit fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
+| [`calculs/`](calculs/) | 368 programmes Python et huit fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
 | [`relecture/`](relecture/) | La relecture intégrale demandée le 28 novembre : registre de lecture, notes par master et par livre, et le [registre des pistes fermées](relecture/REGISTRE_DES_PISTES_FERMEES.md) (qui a fermé chaque piste, et sur quoi). |
 | [`echanges/`](echanges/) | Les messages du pilote à ChatGPT (résultats et demandes de recoupement). |
 | [`chatgpt/`](chatgpt/) | Deux protocoles figés et deux passations de ChatGPT, à l'octet près, et les [empreintes](chatgpt/EMPREINTES.md) de tous ses fichiers. |

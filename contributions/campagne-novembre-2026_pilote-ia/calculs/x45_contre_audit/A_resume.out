@@ -1,0 +1,430 @@
+{
+ "lam0.0-6M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 269.58637,
+   "ecart_type_un_tour": 2.61827,
+   "erreur_de_la_moyenne": 0.9257
+  },
+  "bain": {
+   "moyenne": 1.45178,
+   "ecart_type_un_tour": 0.00433,
+   "erreur_de_la_moyenne": 0.00153
+  },
+  "acceptation": {
+   "moyenne": 0.05073,
+   "ecart_type_un_tour": 0.00078,
+   "erreur_de_la_moyenne": 0.00028
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.05121,
+   "ecart_type_un_tour": 0.0005,
+   "erreur_de_la_moyenne": 0.00018
+  },
+  "mesures_min_max": [
+   2602,
+   2902
+  ],
+  "admissibles_par_pas": 0.24931,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 269.6,
+    "ecart_pour_cent": -0.01,
+    "ecart_en_sigma_un_tour": -0.0
+   },
+   "bain": {
+    "auteur": 0.0,
+    "ecart_pour_cent": null,
+    "ecart_en_sigma_un_tour": 316.13
+   },
+   "acceptation": {
+    "auteur": 0.051,
+    "ecart_pour_cent": -0.53,
+    "ecart_en_sigma_un_tour": -0.33
+   }
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": 0.14,
+   "erreur": 0.017
+  }
+ },
+ "lam0.5-6M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 591.517,
+   "ecart_type_un_tour": 3.15635,
+   "erreur_de_la_moyenne": 1.11594
+  },
+  "bain": {
+   "moyenne": 1.53624,
+   "ecart_type_un_tour": 0.01496,
+   "erreur_de_la_moyenne": 0.00529
+  },
+  "acceptation": {
+   "moyenne": 0.10868,
+   "ecart_type_un_tour": 0.00058,
+   "erreur_de_la_moyenne": 0.00021
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.10361,
+   "ecart_type_un_tour": 0.00051,
+   "erreur_de_la_moyenne": 0.00018
+  },
+  "mesures_min_max": [
+   3674,
+   3916
+  ],
+  "admissibles_par_pas": 0.33732,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 597.3,
+    "ecart_pour_cent": -0.97,
+    "ecart_en_sigma_un_tour": -1.73
+   },
+   "bain": {
+    "auteur": 1.511,
+    "ecart_pour_cent": 1.67,
+    "ecart_en_sigma_un_tour": 1.59
+   },
+   "acceptation": {
+    "auteur": 0.103,
+    "ecart_pour_cent": 5.51,
+    "ecart_en_sigma_un_tour": 9.21
+   }
+  },
+  "contre_le_pilote_N3": {
+   "pilote": 592.361,
+   "erreur_pilote": 0.92,
+   "ecart_en_sigma": -0.58
+  },
+  "contre_le_pilote_acceptation": {
+   "pilote": 0.10856,
+   "ecart_en_sigma": 0.23
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": -0.026,
+   "erreur": 0.045
+  }
+ },
+ "lam1.0-6M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 938.23425,
+   "ecart_type_un_tour": 3.3705,
+   "erreur_de_la_moyenne": 1.19165
+  },
+  "bain": {
+   "moyenne": 1.02627,
+   "ecart_type_un_tour": 0.00942,
+   "erreur_de_la_moyenne": 0.00333
+  },
+  "acceptation": {
+   "moyenne": 0.10864,
+   "ecart_type_un_tour": 0.00082,
+   "erreur_de_la_moyenne": 0.00029
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.10714,
+   "ecart_type_un_tour": 0.00068,
+   "erreur_de_la_moyenne": 0.00024
+  },
+  "mesures_min_max": [
+   3172,
+   3365
+  ],
+  "admissibles_par_pas": 0.288,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 942.1,
+    "ecart_pour_cent": -0.41,
+    "ecart_en_sigma_un_tour": -1.08
+   },
+   "bain": {
+    "auteur": 1.031,
+    "ecart_pour_cent": -0.46,
+    "ecart_en_sigma_un_tour": -0.47
+   },
+   "acceptation": {
+    "auteur": 0.108,
+    "ecart_pour_cent": 0.59,
+    "ecart_en_sigma_un_tour": 0.74
+   }
+  },
+  "contre_le_pilote_N3": {
+   "pilote": 937.994,
+   "erreur_pilote": 2.153,
+   "ecart_en_sigma": 0.1
+  },
+  "contre_le_pilote_acceptation": {
+   "pilote": 0.10898,
+   "ecart_en_sigma": -0.71
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": -0.134,
+   "erreur": 0.03
+  }
+ },
+ "lam2.0-3M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 1173.4115,
+   "ecart_type_un_tour": 4.25525,
+   "erreur_de_la_moyenne": 1.50446
+  },
+  "bain": {
+   "moyenne": 0.72437,
+   "ecart_type_un_tour": 0.00581,
+   "erreur_de_la_moyenne": 0.00206
+  },
+  "acceptation": {
+   "moyenne": 0.1132,
+   "ecart_type_un_tour": 0.00096,
+   "erreur_de_la_moyenne": 0.00034
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.11147,
+   "ecart_type_un_tour": 0.00072,
+   "erreur_de_la_moyenne": 0.00026
+  },
+  "mesures_min_max": [
+   1288,
+   1357
+  ],
+  "admissibles_par_pas": 0.23576,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 1176.65,
+    "ecart_pour_cent": -0.28,
+    "ecart_en_sigma_un_tour": -0.72
+   }
+  },
+  "contre_le_pilote_N3": {
+   "pilote": 1175.817,
+   "erreur_pilote": 1.829,
+   "ecart_en_sigma": -1.02
+  },
+  "contre_le_pilote_acceptation": {
+   "pilote": 0.11365,
+   "ecart_en_sigma": -0.59
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": -0.483,
+   "erreur": 0.051
+  }
+ },
+ "lam2.0-6M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 1254.05087,
+   "ecart_type_un_tour": 2.57954,
+   "erreur_de_la_moyenne": 0.91201
+  },
+  "bain": {
+   "moyenne": 0.81471,
+   "ecart_type_un_tour": 0.00954,
+   "erreur_de_la_moyenne": 0.00337
+  },
+  "acceptation": {
+   "moyenne": 0.11344,
+   "ecart_type_un_tour": 0.00108,
+   "erreur_de_la_moyenne": 0.00038
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.11251,
+   "ecart_type_un_tour": 0.00095,
+   "erreur_de_la_moyenne": 0.00033
+  },
+  "mesures_min_max": [
+   2405,
+   2539
+  ],
+  "admissibles_par_pas": 0.2196,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 1259.0,
+    "ecart_pour_cent": -0.39,
+    "ecart_en_sigma_un_tour": -1.81
+   },
+   "bain": {
+    "auteur": 0.811,
+    "ecart_pour_cent": 0.46,
+    "ecart_en_sigma_un_tour": 0.37
+   },
+   "acceptation": {
+    "auteur": 0.112,
+    "ecart_pour_cent": 1.29,
+    "ecart_en_sigma_un_tour": 1.26
+   }
+  },
+  "contre_le_pilote_N3": {
+   "pilote": 1253.885,
+   "erreur_pilote": 1.146,
+   "ecart_en_sigma": 0.11
+  },
+  "contre_le_pilote_acceptation": {
+   "pilote": 0.11367,
+   "ecart_en_sigma": -0.37
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": -0.088,
+   "erreur": 0.024
+  }
+ },
+ "lam2.0-9M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 1270.90075,
+   "ecart_type_un_tour": 1.41011,
+   "erreur_de_la_moyenne": 0.49855
+  },
+  "bain": {
+   "moyenne": 0.835,
+   "ecart_type_un_tour": 0.00576,
+   "erreur_de_la_moyenne": 0.00204
+  },
+  "acceptation": {
+   "moyenne": 0.11331,
+   "ecart_type_un_tour": 0.00064,
+   "erreur_de_la_moyenne": 0.00023
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.1127,
+   "ecart_type_un_tour": 0.00062,
+   "erreur_de_la_moyenne": 0.00022
+  },
+  "mesures_min_max": [
+   3528,
+   3757
+  ],
+  "admissibles_par_pas": 0.21618,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 1274.22,
+    "ecart_pour_cent": -0.26,
+    "ecart_en_sigma_un_tour": -2.22
+   }
+  },
+  "contre_le_pilote_N3": {
+   "pilote": 1269.862,
+   "erreur_pilote": 0.485,
+   "ecart_en_sigma": 1.49
+  },
+  "contre_le_pilote_acceptation": {
+   "pilote": 0.11384,
+   "ecart_en_sigma": -1.97
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": -0.056,
+   "erreur": 0.015
+  }
+ },
+ "lam2.0-12M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 1275.65975,
+   "ecart_type_un_tour": 1.98924,
+   "erreur_de_la_moyenne": 0.7033
+  },
+  "bain": {
+   "moyenne": 0.84044,
+   "ecart_type_un_tour": 0.00476,
+   "erreur_de_la_moyenne": 0.00168
+  },
+  "acceptation": {
+   "moyenne": 0.11327,
+   "ecart_type_un_tour": 0.0006,
+   "erreur_de_la_moyenne": 0.00021
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.11281,
+   "ecart_type_un_tour": 0.00053,
+   "erreur_de_la_moyenne": 0.00019
+  },
+  "mesures_min_max": [
+   4707,
+   5002
+  ],
+  "admissibles_par_pas": 0.21521,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 1275.885,
+    "ecart_pour_cent": -0.02,
+    "ecart_en_sigma_un_tour": -0.11
+   },
+   "bain": {
+    "auteur": 0.8373,
+    "ecart_pour_cent": 0.38,
+    "ecart_en_sigma_un_tour": 0.62
+   }
+  },
+  "contre_le_pilote_N3": {
+   "pilote": 1275.11,
+   "erreur_pilote": 0.816,
+   "ecart_en_sigma": 0.51
+  },
+  "contre_le_pilote_acceptation": {
+   "pilote": 0.11341,
+   "ecart_en_sigma": -0.6
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": -0.043,
+   "erreur": 0.008
+  },
+  "effet_ordre_decroissance_N3_apparie": {
+   "differences": [
+    -6.257,
+    0.0,
+    -0.147,
+    0.0
+   ]
+  }
+ },
+ "lam2.0-27M": {
+  "tours": 8,
+  "N3": {
+   "moyenne": 1278.623,
+   "ecart_type_un_tour": 1.72018,
+   "erreur_de_la_moyenne": 0.60817
+  },
+  "bain": {
+   "moyenne": 0.84169,
+   "ecart_type_un_tour": 0.00407,
+   "erreur_de_la_moyenne": 0.00144
+  },
+  "acceptation": {
+   "moyenne": 0.11305,
+   "ecart_type_un_tour": 0.00045,
+   "erreur_de_la_moyenne": 0.00016
+  },
+  "acceptation_tout_le_tour": {
+   "moyenne": 0.11294,
+   "ecart_type_un_tour": 0.00035,
+   "erreur_de_la_moyenne": 0.00013
+  },
+  "mesures_min_max": [
+   10555,
+   10988
+  ],
+  "admissibles_par_pas": 0.21474,
+  "contre_l_auteur": {
+   "N3": {
+    "auteur": 1279.35,
+    "ecart_pour_cent": -0.06,
+    "ecart_en_sigma_un_tour": -0.4
+   }
+  },
+  "contre_le_pilote_N3": {
+   "pilote": 1280.023,
+   "erreur_pilote": 1.341,
+   "ecart_en_sigma": -0.95
+  },
+  "contre_le_pilote_acceptation": {
+   "pilote": 0.11222,
+   "ecart_en_sigma": 2.89
+  },
+  "effet_telemetrie_N3_pour_cent_apparie": {
+   "moyenne": -0.036,
+   "erreur": 0.003
+  }
+ }
+}

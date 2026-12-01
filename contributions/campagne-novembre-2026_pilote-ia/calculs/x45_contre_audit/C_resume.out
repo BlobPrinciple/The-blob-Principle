@@ -1,0 +1,227 @@
+{
+ "DEP=0.005_DEC=0.9995": {
+  "DEP": 0.005,
+  "DEC": 0.9995,
+  "DEP_fois_K": 9997.5,
+  "A1_sur_9": 3,
+  "A1_N3_sur_3": 0,
+  "A1_tient": false,
+  "detail": {
+   "0.5": {
+    "N3": 507.24,
+    "bain": 1.358,
+    "acceptation": 0.10434,
+    "acceptation_tout_le_tour": 0.0969,
+    "dans_la_tolerance": [
+     false,
+     false,
+     true
+    ]
+   },
+   "1.0": {
+    "N3": 823.56,
+    "bain": 0.9492,
+    "acceptation": 0.10779,
+    "acceptation_tout_le_tour": 0.1039,
+    "dans_la_tolerance": [
+     false,
+     false,
+     true
+    ]
+   },
+   "2.0": {
+    "N3": 1155.84,
+    "bain": 0.7188,
+    "acceptation": 0.11033,
+    "acceptation_tout_le_tour": 0.10877,
+    "dans_la_tolerance": [
+     false,
+     false,
+     true
+    ]
+   }
+  },
+  "N3_12M": 1226.4,
+  "bain_12M": 0.8106,
+  "A2_12M_N3_a_1,5%": false,
+  "A2_12M_bain_a_4%": true,
+  "tours": 16
+ },
+ "DEP=0.01_DEC=0.999": {
+  "DEP": 0.01,
+  "DEC": 0.999,
+  "DEP_fois_K": 9995.0,
+  "A1_sur_9": 9,
+  "A1_N3_sur_3": 3,
+  "A1_tient": true,
+  "detail": {
+   "0.5": {
+    "N3": 590.48,
+    "bain": 1.5399,
+    "acceptation": 0.10895,
+    "acceptation_tout_le_tour": 0.10384,
+    "dans_la_tolerance": [
+     true,
+     true,
+     true
+    ]
+   },
+   "1.0": {
+    "N3": 937.02,
+    "bain": 1.0321,
+    "acceptation": 0.10917,
+    "acceptation_tout_le_tour": 0.10754,
+    "dans_la_tolerance": [
+     true,
+     true,
+     true
+    ]
+   },
+   "2.0": {
+    "N3": 1254.3,
+    "bain": 0.8137,
+    "acceptation": 0.11336,
+    "acceptation_tout_le_tour": 0.11249,
+    "dans_la_tolerance": [
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "N3_12M": 1275.29,
+  "bain_12M": 0.8416,
+  "A2_12M_N3_a_1,5%": true,
+  "A2_12M_bain_a_4%": true,
+  "tours": 20
+ },
+ "DEP=0.02_DEC=0.998": {
+  "DEP": 0.02,
+  "DEC": 0.998,
+  "DEP_fois_K": 9990.0,
+  "A1_sur_9": 7,
+  "A1_N3_sur_3": 1,
+  "A1_tient": false,
+  "detail": {
+   "0.5": {
+    "N3": 627.91,
+    "bain": 1.5741,
+    "acceptation": 0.1098,
+    "acceptation_tout_le_tour": 0.10724,
+    "dans_la_tolerance": [
+     false,
+     true,
+     true
+    ]
+   },
+   "1.0": {
+    "N3": 975.49,
+    "bain": 1.0543,
+    "acceptation": 0.11034,
+    "acceptation_tout_le_tour": 0.10964,
+    "dans_la_tolerance": [
+     false,
+     true,
+     true
+    ]
+   },
+   "2.0": {
+    "N3": 1296.42,
+    "bain": 0.8311,
+    "acceptation": 0.11378,
+    "acceptation_tout_le_tour": 0.11374,
+    "dans_la_tolerance": [
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "N3_12M": 1298.96,
+  "bain_12M": 0.8323,
+  "A2_12M_N3_a_1,5%": false,
+  "A2_12M_bain_a_4%": true,
+  "tours": 16
+ },
+ "DEP=1_DEC=0.9": {
+  "DEP": 1,
+  "DEC": 0.9,
+  "DEP_fois_K": 9500.0,
+  "A1_sur_9": 5,
+  "A1_N3_sur_3": 3,
+  "A1_tient": false,
+  "detail": {
+   "0.5": {
+    "N3": 594.96,
+    "bain": 1.477,
+    "acceptation": 0.10343,
+    "acceptation_tout_le_tour": 0.1038,
+    "dans_la_tolerance": [
+     true,
+     true,
+     true
+    ]
+   },
+   "1.0": {
+    "N3": 924.79,
+    "bain": 0.8948,
+    "acceptation": 0.09408,
+    "acceptation_tout_le_tour": 0.09488,
+    "dans_la_tolerance": [
+     true,
+     false,
+     false
+    ]
+   },
+   "2.0": {
+    "N3": 1241.43,
+    "bain": 0.5625,
+    "acceptation": 0.07807,
+    "acceptation_tout_le_tour": 0.0793,
+    "dans_la_tolerance": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  "N3_12M": 1243.05,
+  "bain_12M": 0.5599,
+  "A2_12M_N3_a_1,5%": false,
+  "A2_12M_bain_a_4%": false,
+  "tours": 16
+ },
+ "lam2_27M_seize_graines": {
+  "graines": 16,
+  "N3": 1278.685,
+  "erreur": 0.527,
+  "auteur": 1279.35,
+  "acceptation": 0.1129,
+  "erreur_acc": 0.00014,
+  "pilote_acceptation": 0.11222
+ },
+ "L6_lam2_pas_200M": [
+  {
+   "graine": 8612,
+   "N1_sur_N0": 16.7677,
+   "err": 0.0159,
+   "N3": 3405.831,
+   "err_N3": 3.438,
+   "moities": [
+    3401.56,
+    3410.11
+   ]
+  },
+  {
+   "graine": 8611,
+   "N1_sur_N0": 16.7894,
+   "err": 0.0188,
+   "N3": 3410.519,
+   "err_N3": 4.059,
+   "moities": [
+    3408.36,
+    3412.68
+   ]
+  }
+ ]
+}

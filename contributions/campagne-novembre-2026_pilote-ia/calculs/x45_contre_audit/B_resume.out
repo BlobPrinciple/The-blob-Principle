@@ -1,0 +1,580 @@
+{
+ "L4-lam0.5-mode2": {
+  "chaines": 4,
+  "pas_par_chaine": 15000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   10.7353,
+   0.0229
+  ],
+  "N3": [
+   623.059,
+   1.46577
+  ],
+  "bain_par_arete": [
+   1.5702,
+   0.00632
+  ],
+  "bain_total": [
+   1077.46525,
+   2.03278
+  ],
+  "bain_total_max": [
+   1100.10825,
+   3.20657
+  ],
+  "acceptation": [
+   0.10854,
+   0.00025
+  ],
+  "biais_moyen_23_admissible": [
+   0.93483,
+   0.00264
+  ],
+  "biais_moyen_32_admissible": [
+   0.3395,
+   0.00932
+  ],
+  "biais_moyen_23_uniforme": [
+   0.86855,
+   0.00252
+  ],
+  "biais_moyen_32_uniforme": [
+   0.78492,
+   0.00301
+  ],
+  "fraction_aretes_valence3": [
+   0.13898,
+   0.00079
+  ],
+  "valence_max": 17,
+  "N1_sur_N0_par_chaine": [
+   10.7628,
+   10.7526,
+   10.6669,
+   10.7589
+  ],
+  "depart_chaud": [
+   10.7589
+  ],
+  "moities_ecart_max_pour_cent": 1.03,
+  "pilote_N1_sur_N0": 10.7278,
+  "ecart_au_pilote_pour_cent": 0.07
+ },
+ "L4-lam2.0-mode1": {
+  "chaines": 4,
+  "pas_par_chaine": 15000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   20.96635,
+   0.02303
+  ],
+  "N3": [
+   1277.8475,
+   1.47481
+  ],
+  "bain_par_arete": [
+   0.83957,
+   0.00347
+  ],
+  "bain_total": [
+   1126.31575,
+   3.43276
+  ],
+  "bain_total_max": [
+   1147.5045,
+   6.83936
+  ],
+  "acceptation": [
+   0.11316,
+   0.00043
+  ],
+  "biais_moyen_23_admissible": [
+   2.05329,
+   0.00936
+  ],
+  "biais_moyen_32_admissible": [
+   0.72645,
+   0.00871
+  ],
+  "biais_moyen_23_uniforme": [
+   1.92242,
+   0.00843
+  ],
+  "biais_moyen_32_uniforme": [
+   1.67893,
+   0.00723
+  ],
+  "fraction_aretes_valence3": [
+   0.14135,
+   0.00085
+  ],
+  "valence_max": 21,
+  "N1_sur_N0_par_chaine": [
+   20.9574,
+   20.9122,
+   21.024,
+   20.9718
+  ],
+  "depart_chaud": [
+   20.9718
+  ],
+  "moities_ecart_max_pour_cent": 0.68,
+  "pilote_N1_sur_N0": 20.9461,
+  "ecart_au_pilote_pour_cent": 0.1
+ },
+ "L5-lam0.5-mode2": {
+  "chaines": 4,
+  "pas_par_chaine": 50000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   13.10345,
+   0.01755
+  ],
+  "N3": [
+   1512.93025,
+   2.19117
+  ],
+  "bain_par_arete": [
+   1.24404,
+   0.00335
+  ],
+  "bain_total": [
+   2036.11825,
+   2.9908
+  ],
+  "bain_total_max": [
+   2066.96525,
+   1.85403
+  ],
+  "acceptation": [
+   0.10427,
+   0.00016
+  ],
+  "biais_moyen_23_admissible": [
+   0.78293,
+   0.00236
+  ],
+  "biais_moyen_32_admissible": [
+   0.1612,
+   0.00119
+  ],
+  "biais_moyen_23_uniforme": [
+   0.71326,
+   0.00198
+  ],
+  "biais_moyen_32_uniforme": [
+   0.62189,
+   0.00158
+  ],
+  "fraction_aretes_valence3": [
+   0.13525,
+   0.00019
+  ],
+  "valence_max": 17,
+  "N1_sur_N0_par_chaine": [
+   13.1,
+   13.151,
+   13.0964,
+   13.0664
+  ],
+  "depart_chaud": [
+   13.0664
+  ],
+  "moities_ecart_max_pour_cent": 0.49,
+  "pilote_N1_sur_N0": 13.0833,
+  "ecart_au_pilote_pour_cent": 0.15
+ },
+ "L5-lam2.0-mode1": {
+  "chaines": 4,
+  "pas_par_chaine": 60000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   22.06198,
+   0.01087
+  ],
+  "N3": [
+   2632.7465,
+   1.35591
+  ],
+  "bain_par_arete": [
+   0.37302,
+   0.00074
+  ],
+  "bain_total": [
+   1028.392,
+   1.67224
+  ],
+  "bain_total_max": [
+   1054.10575,
+   2.83708
+  ],
+  "acceptation": [
+   0.10287,
+   0.00016
+  ],
+  "biais_moyen_23_admissible": [
+   0.94416,
+   0.00213
+  ],
+  "biais_moyen_32_admissible": [
+   0.14046,
+   0.0005
+  ],
+  "biais_moyen_23_uniforme": [
+   0.87097,
+   0.00181
+  ],
+  "biais_moyen_32_uniforme": [
+   0.74599,
+   0.00149
+  ],
+  "fraction_aretes_valence3": [
+   0.11805,
+   0.00035
+  ],
+  "valence_max": 18,
+  "N1_sur_N0_par_chaine": [
+   22.04,
+   22.0613,
+   22.0917,
+   22.0549
+  ],
+  "depart_chaud": [
+   22.0549
+  ],
+  "moities_ecart_max_pour_cent": 0.33,
+  "pilote_N1_sur_N0": 22.0851,
+  "ecart_au_pilote_pour_cent": -0.1
+ },
+ "L5-lam2.0-mode2": {
+  "chaines": 2,
+  "pas_par_chaine": 70000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   31.90235,
+   0.03385
+  ],
+  "N3": [
+   3862.793,
+   4.234
+  ],
+  "bain_par_arete": [
+   0.50061,
+   0.00352
+  ],
+  "bain_total": [
+   1996.039,
+   11.926
+  ],
+  "bain_total_max": [
+   2037.492,
+   8.508
+  ],
+  "acceptation": [
+   0.10231,
+   0.00057
+  ],
+  "biais_moyen_23_admissible": [
+   1.28058,
+   0.00985
+  ],
+  "biais_moyen_32_admissible": [
+   0.18381,
+   0.00348
+  ],
+  "biais_moyen_23_uniforme": [
+   1.18609,
+   0.00824
+  ],
+  "biais_moyen_32_uniforme": [
+   1.00127,
+   0.00723
+  ],
+  "fraction_aretes_valence3": [
+   0.11863,
+   0.00061
+  ],
+  "valence_max": 20,
+  "N1_sur_N0_par_chaine": [
+   31.8685,
+   31.9362
+  ],
+  "depart_chaud": [],
+  "moities_ecart_max_pour_cent": 0.33,
+  "pilote_N1_sur_N0": 31.9111,
+  "ecart_au_pilote_pour_cent": -0.03
+ },
+ "L6-lam0.0-mode1": {
+  "chaines": 2,
+  "pas_par_chaine": 50000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   4.53965,
+   0.00325
+  ],
+  "N3": [
+   764.566,
+   0.7
+  ],
+  "bain_par_arete": [
+   0.57424,
+   0.00063
+  ],
+  "bain_total": [
+   563.0145,
+   1.0255
+  ],
+  "bain_total_max": [
+   573.1875,
+   1.6995
+  ],
+  "acceptation": [
+   0.05632,
+   0.00012
+  ],
+  "biais_moyen_23_admissible": [
+   0.0,
+   0.0
+  ],
+  "biais_moyen_32_admissible": [
+   0.0,
+   0.0
+  ],
+  "biais_moyen_23_uniforme": [
+   0.0,
+   0.0
+  ],
+  "biais_moyen_32_uniforme": [
+   0.0,
+   0.0
+  ],
+  "fraction_aretes_valence3": [
+   0.29757,
+   0.00027
+  ],
+  "valence_max": 16,
+  "N1_sur_N0_par_chaine": [
+   4.5364,
+   4.5429
+  ],
+  "depart_chaud": [],
+  "moities_ecart_max_pour_cent": 0.37
+ },
+ "L6-lam0.5-mode2": {
+  "chaines": 4,
+  "pas_par_chaine": 120000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   14.72788,
+   0.01679
+  ],
+  "N3": [
+   2965.22,
+   3.62577
+  ],
+  "bain_par_arete": [
+   1.07177,
+   0.00227
+  ],
+  "bain_total": [
+   3407.881,
+   3.60628
+  ],
+  "bain_total_max": [
+   3454.2395,
+   3.37398
+  ],
+  "acceptation": [
+   0.101,
+   0.0001
+  ],
+  "biais_moyen_23_admissible": [
+   0.69303,
+   0.00164
+  ],
+  "biais_moyen_32_admissible": [
+   0.11058,
+   0.00058
+  ],
+  "biais_moyen_23_uniforme": [
+   0.62574,
+   0.00135
+  ],
+  "biais_moyen_32_uniforme": [
+   0.53587,
+   0.00115
+  ],
+  "fraction_aretes_valence3": [
+   0.13533,
+   0.00014
+  ],
+  "valence_max": 19,
+  "N1_sur_N0_par_chaine": [
+   14.7548,
+   14.7019,
+   14.7589,
+   14.6959
+  ],
+  "depart_chaud": [
+   14.6959
+  ],
+  "moities_ecart_max_pour_cent": 0.57,
+  "pilote_N1_sur_N0": 14.7053,
+  "ecart_au_pilote_pour_cent": 0.15
+ },
+ "L6-lam2.0-mode1": {
+  "chaines": 4,
+  "pas_par_chaine": 100000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   16.73085,
+   0.00442
+  ],
+  "N3": [
+   3397.86525,
+   0.95522
+  ],
+  "bain_par_arete": [
+   0.28085,
+   0.00025
+  ],
+  "bain_total": [
+   1014.615,
+   0.7698
+  ],
+  "bain_total_max": [
+   1043.567,
+   1.87023
+  ],
+  "acceptation": [
+   0.10151,
+   7e-05
+  ],
+  "biais_moyen_23_admissible": [
+   0.72493,
+   0.0009
+  ],
+  "biais_moyen_32_admissible": [
+   0.10877,
+   0.00023
+  ],
+  "biais_moyen_23_uniforme": [
+   0.65809,
+   0.0007
+  ],
+  "biais_moyen_32_uniforme": [
+   0.5617,
+   0.00052
+  ],
+  "fraction_aretes_valence3": [
+   0.12801,
+   8e-05
+  ],
+  "valence_max": 18,
+  "N1_sur_N0_par_chaine": [
+   16.7214,
+   16.741,
+   16.7351,
+   16.7259
+  ],
+  "depart_chaud": [
+   16.7259
+  ],
+  "moities_ecart_max_pour_cent": 0.32,
+  "pilote_N1_sur_N0": 16.774,
+  "ecart_au_pilote_pour_cent": -0.26
+ },
+ "L6-lam2.0-mode2": {
+  "chaines": 2,
+  "pas_par_chaine": 180000000,
+  "invariants": true,
+  "N1_sur_N0": [
+   41.1758,
+   0.0157
+  ],
+  "N3": [
+   8677.9725,
+   3.3985
+  ],
+  "bain_par_arete": [
+   0.37309,
+   0.00024
+  ],
+  "bain_total": [
+   3317.954,
+   3.405
+  ],
+  "bain_total_max": [
+   3385.98,
+   14.945
+  ],
+  "acceptation": [
+   0.09831,
+   9e-05
+  ],
+  "biais_moyen_23_admissible": [
+   0.96825,
+   0.00117
+  ],
+  "biais_moyen_32_admissible": [
+   0.10314,
+   8e-05
+  ],
+  "biais_moyen_23_uniforme": [
+   0.89204,
+   0.00079
+  ],
+  "biais_moyen_32_uniforme": [
+   0.74619,
+   0.00042
+  ],
+  "fraction_aretes_valence3": [
+   0.11235,
+   3e-05
+  ],
+  "valence_max": 19,
+  "N1_sur_N0_par_chaine": [
+   41.1915,
+   41.1601
+  ],
+  "depart_chaud": [],
+  "moities_ecart_max_pour_cent": 0.32,
+  "pilote_N1_sur_N0": 41.1381,
+  "ecart_au_pilote_pour_cent": 0.09
+ },
+ "rapports": {
+  "B1_pas_lam2_L5_sur_L4": [
+   1.0523,
+   0.0013
+  ],
+  "B1_pas_lam2_L6_sur_L4": [
+   0.798,
+   0.0009
+  ],
+  "pas_lam2_L6_sur_L5": [
+   0.7584,
+   0.0004
+  ],
+  "B2_bal_lam2_L5_sur_L4": [
+   1.5216,
+   0.0023
+  ],
+  "B2_bal_lam2_L6_sur_L4": [
+   1.9639,
+   0.0023
+  ],
+  "B3_bal_lam05_L5_sur_L4": [
+   1.2206,
+   0.0031
+  ],
+  "B3_bal_lam05_L6_sur_L5": [
+   1.124,
+   0.002
+  ],
+  "L6_avec_bain_sur_sans_bain_pas_lam2": [
+   3.6855,
+   0.0028
+  ]
+ }
+}

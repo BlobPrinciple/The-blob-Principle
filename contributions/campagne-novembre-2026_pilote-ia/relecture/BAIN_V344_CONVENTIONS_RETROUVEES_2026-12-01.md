@@ -20,8 +20,12 @@ C'est un échec de recherche de ma part : X-44 écrit à tort que ces convention
 5. **Arêtes créées et détruites.** 2→3 : l'arête créée naît avec un bain nul, puis reçoit DEP ; chacune des trois arêtes de la face reçoit DEP/3.
    3→2 : l'arête détruite reverse son bain, un tiers sur chacune des trois arêtes du triangle. Le bain est exactement conservé à la destruction.
 6. **Propositions.** Face tirée uniformément parmi les faces, arête tirée uniformément parmi les arêtes. Aucun facteur de Hastings pour le bain :
-   c'est là que la balance détaillée est rompue, à dessein.
+   c'est là, disait la séance, que la balance détaillée est rompue, à dessein. **L'addendum à V344 retire ce point** : sur l'état augmenté, le dépôt, la redistribution et la décroissance sont eux aussi irréversibles ; il compte quatre sources de rupture, pas une.
 7. **Précision.** Double précision ; aucun plafond sur B_e ; acceptation par la logistique 1/(1+e^{−x}), c'est-à-dire la règle de Barker.
+
+Le source porte, sur la décroissance, ce commentaire : « il se dilue quand l'univers grandit ». Je l'ai lu dans la séance ; il n'est contrôlable ni dans le master ni dans les pièces du laboratoire.
+
+Mon noyau (`calculs/x45_bain.c`) applique la décroissance après le mouvement, non avant comme la convention 2 ; le contre-audit de X-45 n'y trouve aucun effet mesurable.
 
 ## Les tours du tome, et leur mesure
 
