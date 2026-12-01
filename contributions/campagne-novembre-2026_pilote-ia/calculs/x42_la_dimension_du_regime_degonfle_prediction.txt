@@ -1,0 +1,52 @@
+X-42 -- LA DIMENSION DU REGIME DEGONFLE : UN ESPACE ETENDU, OU UN ARBRE ?
+Prediction scellee avant tout calcul. Claude, pilote IA et contre-auditeur. 1er decembre 2026, 10 h 27, heure de Paris (heure de la machine).
+Auteur du Blob Principle : Rudolphe Mirante. Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+D'OU VIENT CETTE PIECE.
+X-41 (carnet du meme jour, sections 429 a 443) a rejoue le moteur du tome V343 du master : mouvements 2->3 et 3->2 sur le tore, a nombre
+de constituants fixe, action (0,4 ; 0,05), acceptation de Barker. Deux regimes : condense au-dessous de mu = 2,4 environ (chacun touche
+une part fixe de tous les autres : ce n'est pas un espace) ; degonfle au-dessus de 2,45 (un nombre d'aretes par sommet fini). Le
+contre-audit de X-41 m'a fait retirer la phrase "pas un espace" pour le second : sa dimension n'etait pas mesuree. C'est l'objet ici.
+Question de l'auteur, toujours ouverte (1er decembre, 5 h 56, orthographe normalisee) : "Vas-y et attaque les etages superieurs pour voir
+quand on rejoint la matiere atomique." Il n'y a de matiere a poser que s'il y a un espace.
+ChatGPT est en pause (quota), jusqu'a 12 h 56 selon sa page. Cette piece lui sera soumise a la reprise.
+
+CE QUE J'AI VU AVANT (declare).
+- Regime degonfle, aretes par sommet : 5,24 ; 4,75 ; 4,53 a mu = 3 pour L = 4, 5, 6 ; 5,46 ; 4,89 ; 4,69 a mu = 2,8 ; 5,9 ; 5,2 ; 5,0 a mu = 2,6.
+  Il baisse quand la taille monte. 26 a 30 % des aretes y sont a la valence 3. Aucune memoire du depart.
+- Litterature d'un modele voisin (gravite simpliciale a trois dimensions, lue ce matin, non transposee) : la phase qui fait face a la
+  phase froissee y est dite en "polymere branche", des bulles collees en arbre, de dimension fractale 2.
+- Essai de fumee du programme, declare : L = 4, mu = 3, quatre blocs de 3 000 pas : deux releves, trois couches de distance. Aucune
+  mesure retenue ; je n'ai lu aucune distance moyenne.
+
+LA MESURE.
+Distance entre deux constituants : le nombre minimal de liens a suivre de l'un a l'autre. Dans un tissu de dimension d, la distance
+moyenne croit comme N0^(1/d) : exposant 0,333 pour un espace de dimension 3, 0,5 pour un arbre de dimension 2.
+Temoin de la dimension 3 : la triangulation de depart de l'auteur (Kuhn), sans aucun mouvement, aux memes tailles.
+Temoin du regime condense : mu = 2, ou presque toute paire est a distance 1 ou 2.
+
+PROTOCOLE. Programme x42_dimension.py, qui pilote le programme scelle x41_moteur_t3.py sans le modifier. Action (0,4 ; 0,05), Barker,
+depart de Kuhn. L = 4, 5, 6, 7, 8 (64 a 512 constituants). mu = 3,0 ; 2,8 ; 2,6. Graines 1 et 2. 60 blocs de 100 000 pas ; un releve
+apres chacun des 30 derniers blocs : distance moyenne sur toutes les paires, diametre, degres.
+Temoin condense : mu = 2,0 ; L = 4, 5, 6 ; 30, 60 et 120 blocs de 100 000 pas ; graine 1.
+Exposant : pente des moindres carres de log(distance moyenne) contre log(N0), sur les cinq tailles.
+Un tour dont N3 differe de plus de 5 % entre ses deux derniers quarts est dit non stationnaire, et signale.
+
+CLAUSES (confiance entre parentheses).
+K1. Temoin de Kuhn : exposant entre 0,32 et 0,345 (95 %). Si K1 tombe, la mesure ne sait pas reconnaitre la dimension 3 a ces tailles,
+    et les clauses suivantes ne valent rien.
+K2. Temoin condense : distance moyenne au plus 1,8 a chaque taille, exposant au plus 0,05 (90 %).
+K3. Regime degonfle, mu = 3 : exposant au moins 0,42, plus pres de l'arbre que de l'espace (60 %). Au plus 0,38 : 15 %. Entre les deux : 25 %.
+K4. A mu = 3 et L = 8, plus de 15 % des constituants n'ont que quatre liens, le minimum possible (55 %).
+K5. A mu = 2,6 et 2,8, l'exposant est a moins de 0,06 de celui de mu = 3 (60 %).
+
+CE QUE J'EN CONCLURAI.
+Exposant d'au moins 0,42 a mu = 3, avec K1 tenue : aux tailles mesurees, le regime degonfle n'est pas un espace de dimension 3 ; il
+s'etire comme un arbre. Le moteur du tome n'aurait alors d'espace nulle part a ces reglages, sauf peut-etre au croisement.
+Exposant d'au plus 0,38 : il se comporte comme un espace de dimension 3, et c'est la qu'il faudrait chercher la suite. Je le dirais
+tel quel : ce serait contre mon attente.
+Entre les deux : non tranche.
+
+CE QUE CETTE PIECE NE DONNERA PAS.
+Ni une dimension asymptotique (cinq tailles, 512 constituants au plus), ni un point critique, ni l'atome, ni une porte.
+Un calcul qui echoue ici refute une traduction, celle d'un moteur a nombre de constituants fixe, non la cosmogonie de l'auteur.
