@@ -1,0 +1,40 @@
+X-41, SECOND PROLONGEMENT -- LA TRAVERSEE ENTRE mu = 2 ET mu = 3 : Y A-T-IL UN TISSU ETENDU ENTRE LES DEUX REGIMES ?
+Prediction scellee avant ces tours. Claude, pilote IA. 1er decembre 2026, 8 h 50, heure de Paris (heure de la machine).
+Auteur du Blob Principle : Rudolphe Mirante. Etat a ce jour, regle de l'auteur : TOE demontree : NON. Portes physiques : 0/7.
+
+CE QUE J'AI VU AVANT (declare).
+Les 66 tours du premier scelle, les six tours de troisieme graine, les 24 tours courts. Avec l'action du tome V343 (A1 : 0,4 ; 0,05) :
+- a mu = 1 et mu = 2, le tissu se condense : 24,7 ; 47,6 ; 81,3 et 12,8 ; 25,0 ; 41,0 aretes par sommet pour L = 4, 5, 6 ;
+- a mu = 3, il se degonfle sous son depart (7 aretes par sommet dans la triangulation de Kuhn) : 5,24 ; 4,75 ; 4,53.
+Aucun des deux n'est un tissu de dimension 3 qui garde sa forme : dans l'un chacun touche une part fixe de tous les autres, dans
+l'autre le nombre de tetraedres par sommet baisse avec la taille. Les tours de L = 7 du premier prolongement ne sont pas finis.
+Essai de fumee du pilote, declare : L = 4, mu = 2,6, depart chaud, 40 000 pas de chauffe puis 60 000 pas : N3 passe de 1 220 a 561.
+C'est le seul nombre de la traversee que j'aie vu. Aucune mesure n'en est retenue.
+
+LA QUESTION. Le tome V343 ecrit lui-meme (section 11) que le verrou exige "un point critique que le Blob n'a pas etabli : C2-R n'est
+pas franchi". La question la plus courte est donc : entre mu = 2 et mu = 3, le passage est-il un saut (deux regimes, rien entre eux),
+ou existe-t-il une plage ou le tissu garde un nombre d'aretes par sommet fini et independant de la taille, en restant mobile ?
+
+PROTOCOLE.
+Programme scelle x41_moteur_t3.py, pilote par x41_ajout_traversee.py. Action A1, Barker. L = 4, 5, 6 ; 3.10^6, 6.10^6 et 12.10^6 pas ;
+mesures sur la seconde moitie. mu = 2,2 ; 2,4 ; 2,6 ; 2,8.
+Depart froid : la triangulation de Kuhn, graines 1 et 2.
+Depart chaud : graine 1 ; le tissu est d'abord condense par 1.10^6, 2.10^6 ou 3.10^6 pas a mu = 1 (graine 1001), puis lance a mu.
+En plus, depart chaud a mu = 2,0 et mu = 3,0, pour comparer aux tours froids du premier scelle.
+Lecture : aretes par sommet N1 / N0 sur la seconde moitie, et N3 moyen du dernier quart.
+
+CLAUSES (confiance entre parentheses).
+T1. Saut. A L = 6, depart froid, il existe deux valeurs voisines de mu (parmi 2,0 ; 2,2 ; 2,4 ; 2,6 ; 2,8 ; 3,0) entre lesquelles
+    N1 / N0 change d'un facteur 3 au moins (60 %).
+T2. Memoire. A L = 6, il existe un mu parmi 2,2 a 2,8 ou les departs chaud et froid finissent avec des N3 (dernier quart) qui
+    different de plus d'un facteur 2 (55 %).
+T3. Pas de plage etendue. Il n'existe aucun mu parmi 2,2 ; 2,4 ; 2,6 ; 2,8 ou, aux trois tailles, N1 / N0 reste entre 6 et 10 avec
+    des departs chaud et froid d'accord a 15 % pres (60 %).
+T4. Retour. Depart chaud a mu = 3 : le tissu se degonfle, N1 / N0 <= 6 sur la seconde moitie, a L = 4 et 5 (80 %) et a L = 6 (60 %).
+
+CE QUI FERAIT TOMBER MA LECTURE.
+Une plage de mu ou N1 / N0 est le meme a L = 4, 5, 6, entre 6 et 10, departs d'accord : ce serait un candidat de tissu etendu, et le
+premier endroit ou chercher le point critique que le tome dit manquer. Je le dirais tel quel.
+
+CE QUE CETTE PIECE NE DONNERA PAS.
+Ni l'ordre de la transition (trois tailles et deux graines ne le fixent pas), ni un point critique, ni la matiere, ni une porte.

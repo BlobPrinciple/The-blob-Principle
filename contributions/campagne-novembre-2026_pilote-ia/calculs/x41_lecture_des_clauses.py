@@ -9,6 +9,11 @@ Ecrit apres le scelle, avant la fin des tours. Trois lectures ajoutees apres le 
  clauses f...   : une ligne JSON par clause.
  master f...    : comparaison de l'action A1 (0,4 ; 0,05), Barker, aux tables du tome V343.
  echelle f...   : par action et par mu, aretes par sommet, densite, valence moyenne et n_c selon L, avec exposants.
+Parties ajoutees apres le versement de ce programme (commit c880d01), le 1er decembre :
+ clic f...          : enonce E3 (part fermee >= 1 - N3 / n4) et epaisseur du present rapportee a la taille du tissu (ouverts / N3).
+ expositions f...   : action A1, L = 5 : disparitions par pas et aretes de valence 3, contre la table "exposition" du tome V343.
+ prolongement f...  : clauses P1 a P4 de x41_prolongement_prediction.txt (L = 7 et troisieme graine).
+ duree f...         : clauses D1 a D4 de x41_contre_calculs_des_phrases_de_chatgpt_prediction.txt (les premiers fichiers : tours longs de reference).
 Claude, 1er decembre 2026."""
 import json, math, sys
 from collections import defaultdict
@@ -170,6 +175,69 @@ def partie_echelle(R):
                     e[k + '_exposant_en_L'] = a(math.log(x1 / x0) / math.log(Ls[-1] / Ls[0]), 3) if x0 and x1 and x0 > 0 and x1 > 0 else None
                 sortie(dict(partie='echelle (tours stationnaires)', action=act, mu=mu, par_L={str(L): T[L] for L in Ls}, **e))
 
+def partie_clic(R):
+    viol = [r for r in R if r['part_fermes'] < 1 - r['N3_final'] / r['simplexes_4_ajoutes'] - 1e-5]; G = defaultdict(list)   # 1e-5 : l'arrondi de part_fermes a cinq decimales
+    for r in R: G[(action(r), r['regle'], r['mu'])].append(r)
+    sortie(dict(partie='E3', tours=len(R), part_fermee_sous_la_borne=len(viol), ouverts_au_plus_N3=all(r['ouverts'] <= r['N3_final'] for r in R)))
+    for k in sorted(G):
+        v = G[k]
+        sortie(dict(partie='epaisseur du present', action=k[0], regle=k[1], mu=k[2], tours=len(v), ouverts_sur_N3=pl([a(r['ouverts'] / r['N3_final'], 3) for r in v]),
+                    par_L={str(L): pl([a(r['ouverts'] / r['N3_final'], 3) for r in v if r['L'] == L]) for L in (4, 5, 6, 7) if any(r['L'] == L for r in v)},
+                    ouverts_au_tiers_sur_ouverts_a_la_fin=pl([a(r['au_tiers_du_tour']['ouverts'] / r['ouverts'], 3) for r in v if stationnaire(r)])))
+
+def partie_expositions(R):
+    TOME = {3.0: (10843166, 88467), 1.0: (47090249, 106426)}
+    for mu in (3.0, 1.0):
+        for r in sorted((x for x in R if action(x) == 'A1' and x['regle'] == 'B' and x['L'] == 5 and x['mu'] == mu), key=lambda x: x['graine']):
+            fen = r['pas'] - r['pas'] // 2; d = r['disparitions_d_aretes'] / fen; n3 = r['valences_moyennes']['3']; e, m = TOME[mu]
+            sortie(dict(partie='expositions, A1, Barker, L = 5', mu=mu, graine=r['graine'], fenetre_en_pas=fen, disparitions=r['disparitions_d_aretes'], tome_disparitions=m, rapport_tome_sur_moi=a(m / r['disparitions_d_aretes']),
+                        aretes_de_valence_3_en_moyenne=n3, tome_exposition=e, disparitions_par_arete_de_valence_3_et_par_pas=a(d / n3, 8), tome_disparitions_sur_exposition=a(m / e, 6),
+                        pas_entre_deux_releves_si_meme_taux=a((m / e) / (d / n3), 2), fenetre_du_tome_si_meme_taux_en_pas=round(m / d),
+                        propositions_au_dessus_de_3=sum(w for k, w in r['exposition'].items() if int(k) >= 4), disparitions_au_dessus_de_3=0))
+
+def partie_prolongement(R):
+    G = defaultdict(list)
+    for r in R: G[(action(r), r['L'], r['mu'])].append(r)
+    def resume(v): return dict(tours=len(v), stationnaires=[stationnaire(x) for x in v], N3_quarts_3_et_4=[x['N3_par_quart'][2:] for x in v], rho=[x['rho'] for x in v], aretes_par_sommet=[x['aretes_par_sommet'] for x in v],
+                               valence_moyenne=[x['valence_moyenne'] for x in v], n_c_bilan=[a(nc_bilan(x)) for x in v], part_des_aretes_de_valence_3=[a(x['valences_moyennes'].get('3', 0) / x['N1_moyen']) for x in v])
+    v = [x for x in G[('A1', 7, 2.0)] if x['graine'] in (1, 2)]
+    sortie(dict(partie='P1', objet='A1, mu = 2, L = 7', **resume(v), tient=dict(rho_0_33_a_0_40=bool(v) and all(0.33 <= x['rho'] <= 0.40 for x in v), n_c_5_93_a_5_985=bool(v) and all(nc_bilan(x) is not None and 5.93 <= nc_bilan(x) <= 5.985 for x in v))))
+    v = [x for x in G[('A1', 7, 1.0)] if x['graine'] in (1, 2)]
+    sortie(dict(partie='P2', objet='A1, mu = 1, L = 7', **resume(v), tient=dict(rho_0_72_a_0_77=bool(v) and all(0.72 <= x['rho'] <= 0.77 for x in v),
+                n_c_au_plus_5_94_et_sous_la_valence_moyenne=bool(v) and all(nc_bilan(x) is not None and nc_bilan(x) <= 5.94 and nc_bilan(x) < x['valence_moyenne'] and x['valence_moyenne'] > 5.95 for x in v))))
+    v = [x for x in G[('A0', 7, 1.0)] if x['graine'] in (1, 2)]
+    sortie(dict(partie='P3', objet='A0, mu = 1, L = 7', **resume(v), tient=bool(v) and all(x['valence_moyenne'] >= 5.94 and nc_bilan(x) is not None and 4.90 <= nc_bilan(x) <= 5.06 for x in v)))
+    d = {}; ok = []
+    for mu in (1.0, 2.0):
+        for L in (4, 5, 6):
+            v12 = [nc_bilan(x) for x in G[('A1', L, mu)] if x['graine'] in (1, 2) and x['regle'] == 'B']; v3 = [nc_bilan(x) for x in G[('A1', L, mu)] if x['graine'] == 3 and x['regle'] == 'B']
+            if v12 and v3:
+                m = sum(v12) / len(v12); tous = v12 + v3; mt = sum(tous) / len(tous); et = (sum((y - mt) ** 2 for y in tous) / (len(tous) - 1) / len(tous)) ** 0.5
+                d['mu=%g L=%d' % (mu, L)] = dict(moyenne_des_graines_1_et_2=a(m), graine_3=a(v3[0]), ecart=a(v3[0] - m), trois_graines=[a(mt), a(et)], tome=MASTER_NC[(mu, L)], tome_erreur=MASTER_NC_ERR[(mu, L)], ecart_au_tome=a(mt - MASTER_NC[(mu, L)]))
+                ok.append(abs(v3[0] - m) <= 0.06)
+    sortie(dict(partie='P4', objet='troisieme graine, A1', detail=d, tient=bool(ok) and all(ok)))
+
+def partie_duree(R):
+    G = defaultdict(list)
+    for r in R:
+        if action(r) == 'A1' and r['regle'] == 'B': G[(r['L'], r['mu'], r['pas'])].append(r)
+    T = {}
+    for (L, mu, pas) in sorted(G):
+        v = G[(L, mu, pas)]; w = [nc_bilan(x) for x in v]
+        T[(L, mu, pas)] = dict(tours=len(v), n_c=[a(y) for y in w], moyenne=a(sum(w) / len(w)) if None not in w else None, stationnaires=[stationnaire(x) for x in v], rho=pl([x['rho'] for x in v]),
+                               N3_quart_4_sur_quart_3=pl([a(x['N3_par_quart'][3] / x['N3_par_quart'][2], 3) for x in v]))
+        if L in (5, 6): sortie(dict(partie='n_c selon la duree, A1, Barker', L=L, mu=mu, pas=pas, tome=MASTER_NC.get((mu, L)), **T[(L, mu, pas)]))
+    g = lambda L, mu, pas: T.get((L, mu, pas), {}).get('moyenne')
+    d1 = [x for x in G[(6, 1.0, 3000000)]]
+    sortie(dict(partie='D1', objet='3.10^6 pas, L = 6, mu = 1 : n_c > 5,96', n_c=[a(nc_bilan(x)) for x in d1], tient=bool(d1) and all(nc_bilan(x) > 5.96 for x in d1)))
+    e = {('L=%d mu=%g' % (L, mu)): a(g(L, mu, 3000000) - MASTER_NC[(mu, L)]) for L in (5, 6) for mu in (1.0, 2.0) if g(L, mu, 3000000) is not None}
+    sortie(dict(partie='D2', objet='3.10^6 pas : ecart au tome <= 0,03 aux quatre points', ecarts=e, tient=len(e) == 4 and all(abs(x) <= 0.03 for x in e.values())))
+    e = {('mu=%g' % mu): a(g(6, mu, 3000000) - g(6, mu, 1000000)) for mu in (1.0, 2.0) if g(6, mu, 3000000) is not None and g(6, mu, 1000000) is not None}
+    sortie(dict(partie='D3', objet='L = 6 : n_c bouge de plus de 0,05 entre 1.10^6 et 3.10^6 pas, aux deux mu', variation=e, reference_longue={('mu=%g' % mu): g(6, mu, 12000000) for mu in (1.0, 2.0)},
+                tient=len(e) == 2 and all(abs(x) > 0.05 for x in e.values())))
+    c = [x for pas in (1000000, 3000000) for mu in (1.0, 2.0) for x in G[(6, mu, pas)]]
+    sortie(dict(partie='D4', objet='aucun tour court stationnaire a L = 6', tours=len(c), stationnaires=sum(1 for x in c if stationnaire(x)), tient=bool(c) and not any(stationnaire(x) for x in c)))
+
 if __name__ == '__main__':
     R = lire(sys.argv[2:])
-    {'clauses': partie_clauses, 'master': partie_master, 'echelle': partie_echelle}[sys.argv[1]](R)
+    {'clauses': partie_clauses, 'master': partie_master, 'echelle': partie_echelle, 'clic': partie_clic, 'expositions': partie_expositions, 'prolongement': partie_prolongement, 'duree': partie_duree}[sys.argv[1]](R)
