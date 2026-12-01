@@ -1547,3 +1547,15 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/sommet_du_flux.out` | 24 666 |
 | X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/sommet_du_flux.py` | 1 192 |
 | X-41 (contre-audit indépendant : son code et ses sorties) | `x41_contre_audit/tours.out` | 62 552 |
+| X-42 (la dimension du régime dégonflé ; prédiction scellée avant tout calcul) | `x42_la_dimension_du_regime_degonfle_prediction.txt` | 4 472 |
+| X-42 (distance moyenne entre constituants : programme, témoin de Kuhn, 33 tours, bilan des clauses) | `x42_dimension.py` | 8 010 |
+| X-42 (distance moyenne entre constituants : programme, témoin de Kuhn, 33 tours, bilan des clauses) | `x42_dimension_kuhn.out` | 814 |
+| X-42 (distance moyenne entre constituants : programme, témoin de Kuhn, 33 tours, bilan des clauses) | `x42_dimension_mesures.out` | 21 151 |
+| X-42 (distance moyenne entre constituants : programme, témoin de Kuhn, 33 tours, bilan des clauses) | `x42_dimension_bilan.out` | 4 494 |
+| X-42 (ajout après lecture : la géométrie n'était pas à l'équilibre ; séries à deux départs) | `x42_ajout_thermalisation.py` | 2 416 |
+| X-42 (ajout après lecture : la géométrie n'était pas à l'équilibre ; séries à deux départs) | `x42_ajout_thermalisation.out` | 8 870 |
+| X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_prolongement_prediction.txt` | 3 284 |
+| X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_ajout_convergence.py` | 6 389 |
+| X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_tours_longs.out` | 61 826 |
+| X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_ajout_convergence.out` | 4 011 |
+| X-42 (prolongement scellé : tours de 20 à 120 millions de pas, critère de convergence, lecture descriptive ajoutée après) | `x42_ajout_convergence_descriptif.out` | 2 058 |

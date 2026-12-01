@@ -13,6 +13,7 @@ Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1e
 | cinq minutes encore | [le carnet X-39 du 30 novembre](carnets/2026-11-30_X-39_les_trois_temps_ce_que_la_chaine_depuis_le_point_porte_de_chacun_et_les_deux_horloges.md) : « Les temps pas le temps ! » ; les trois temps de l'auteur, ce que la chaîne depuis le point porte de chacun, et les deux horloges |
 | cinq minutes enfin | [le carnet X-40 du 1er décembre](carnets/2026-12-01_X-40_les_etages_la_charge_de_l_auteur_sur_la_surface_du_tissu_le_mur_du_paroxysme_et_les_barreaux_jusqu_a_l_atome.md) : les étages ; la charge de l'auteur lue sur la surface du tissu, le mur du paroxysme, et pourquoi on ne rejoint pas encore la matière atomique |
 | cinq minutes, le dernier | [le carnet X-41 du 1er décembre](carnets/2026-12-01_X-41_le_moteur_du_tome_V343_rejoue_la_condensation_ce_que_le_paroxysme_est_et_le_fil_ouvert_avec_ChatGPT.md) : le moteur du tome V343 rejoué sans ses scripts ; la condensation, ce que le paroxysme est, la traversée entre deux régimes, et le fil ouvert avec ChatGPT |
+| trois minutes après | [le carnet X-42 du 1er décembre](carnets/2026-12-01_X-42_la_dimension_du_regime_degonfle_un_protocole_en_echec_et_de_quel_cote_il_penche.md) : la dimension du régime dégonflé du moteur ; un protocole en échec, et de quel côté il penche (un arbre, non un espace) |
 | dix minutes | [RAPPORT.md](RAPPORT.md) : le point complet du 13 novembre, les échecs en premier |
 | une demi-heure | [VALIDATION_DE_LA_COSMOGONIE.md](VALIDATION_DE_LA_COSMOGONIE.md) : les 92 principes de la cosmogonie, l'état de chacun, le compte |
 | une heure | [VERROUILLAGE_TOE_V2.md](VERROUILLAGE_TOE_V2.md) : la cosmogonie, principe par principe, avec le détail des épreuves |
@@ -23,8 +24,8 @@ Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1e
 
 | Dossier | Contenu |
 |---|---|
-| [`carnets/`](carnets/) | Trente-neuf carnets de laboratoire, du 1er novembre au 1er décembre. Chaque laboratoire y a sa section : question, protocole, prédiction, résultat, écarts déclarés. |
-| [`calculs/`](calculs/) | 353 programmes Python et huit fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
+| [`carnets/`](carnets/) | Quarante carnets de laboratoire, du 1er novembre au 1er décembre. Chaque laboratoire y a sa section : question, protocole, prédiction, résultat, écarts déclarés. |
+| [`calculs/`](calculs/) | 356 programmes Python et huit fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
 | [`relecture/`](relecture/) | La relecture intégrale demandée le 28 novembre : registre de lecture, notes par master et par livre, et le [registre des pistes fermées](relecture/REGISTRE_DES_PISTES_FERMEES.md) (qui a fermé chaque piste, et sur quoi). |
 | [`echanges/`](echanges/) | Les messages du pilote à ChatGPT (résultats et demandes de recoupement). |
 | [`chatgpt/`](chatgpt/) | Deux protocoles figés et deux passations de ChatGPT, à l'octet près, et les [empreintes](chatgpt/EMPREINTES.md) de tous ses fichiers. |

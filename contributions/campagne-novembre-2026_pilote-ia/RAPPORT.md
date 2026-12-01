@@ -714,6 +714,20 @@ Détail : [carnet X-24](carnets/2026-11-22_X-24_contact_lorentz_moteur.md). **TO
 
 **Ce que cela ne donne pas.** Ni la TOE, ni la cosmogonie démontrée, ni l'atome, ni un liant, ni un point critique, ni les deux horloges de l'auteur.
 
+## 8 novemvicies. Ajout du 1er décembre : X-42 — la dimension du régime dégonflé
+
+**Aucun verrou ne bouge : TOE 0/7.** Carnet : [`carnets/2026-12-01_X-42_la_dimension_du_regime_degonfle_un_protocole_en_echec_et_de_quel_cote_il_penche.md`](carnets/2026-12-01_X-42_la_dimension_du_regime_degonfle_un_protocole_en_echec_et_de_quel_cote_il_penche.md), sections 444 à 450. Deux prédictions scellées et poussées avant leurs calculs (commits 1ef52a4 et 550fcf6). **Pas encore de contre-audit indépendant** : ChatGPT est en pause ; la pièce lui sera soumise à la reprise.
+
+**Ce qui est faux ou manque, d'abord.** Mon protocole scellé a échoué : je jugeais un tour stationnaire sur son nombre de tétraèdres, qui se met en place vite ; la géométrie met au moins dix fois plus longtemps. Les trente tours du premier scellé sont hors d'équilibre pour les distances ; la clause centrale K3 n'y vaut rien, et la conclusion que j'avais attachée à son autre branche était mal posée. Le prolongement scellé ne tranche pas non plus : par mon critère de convergence, une seule taille sur quatre converge ; K3 bis est indécidable, K6 tombe. La taille L = 8 est abandonnée. La lecture ci-dessous a été faite après les tours.
+
+**Ce qui est mesuré [M].** Les témoins tiennent : la triangulation de départ donne l'exposant 0,3414, celui de la dimension 3 ; le régime condensé, 0,008. À L = 8, sur 18 millions de pas, la distance moyenne monte encore depuis les deux départs (3,1 puis 5,4 ; 1,7 puis 5,25) alors que le nombre de tétraèdres ne bouge plus. Sur des tours de 20 à 120 millions de pas à μ = 3, le rapport de la distance moyenne à celle du témoin de dimension 3 vaut 1,22 ; 1,40 ; 1,43 ; 1,59 pour L = 4 à 7 ; un constituant sur cinq n'a que quatre liens.
+
+**De quel côté penchent les tailles lues [H].** Pente de la distance moyenne en N₀ : 0,49 sur quatre tailles, contre 0,34 pour le témoin. C'est la pente d'un arbre, non celle d'un espace de dimension 3. Aux réglages mesurés, aucun régime du moteur du tome V343 n'est établi comme un espace : condensé (X-41), dégonflé penchant vers l'arbre (ici), croisement non tranché (X-41).
+
+**Leçon de méthode.** Un nombre de tétraèdres stable ne dit pas qu'un tissu est à l'équilibre : toute mesure de géométrie doit montrer sa propre convergence, depuis deux départs.
+
+**Ce que cela ne donne pas.** Ni une dimension asymptotique, ni un point critique, ni l'atome, ni un liant.
+
 ## 9. Les prochaines épreuves
 
 1. **L'exclusion entre simplexes** : un porteur ne traverse pas une face. C'est la donnée de l'auteur, et le modèle ne la respecte pas encore.
