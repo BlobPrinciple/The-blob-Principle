@@ -77,12 +77,12 @@ Conséquence : la charge moyenne d'une arête, 6N₀/N₁, est strictement posit
 **E2 [T, identité de comptage]. Pour tout n ≥ 3 et toute fenêtre de pas de la marche :**
 (nombre de « +1 » reçus par les arêtes de valence n) − (nombre de « −1 » reçus par les arêtes de valence n + 1) = variation du nombre d'arêtes de valence au moins n + 1.
 Preuve. Une arête ne change de valence que d'une unité par mouvement ; elle naît et meurt à la valence 3. La frontière entre « au plus n » et « au moins n + 1 » n'est donc traversée que par ces deux sortes d'événements. ∎
-Je l'avais scellée « en régime stationnaire » ; elle est exacte à toute durée. Vérifiée à l'unité près sur 13 et 24 classes (`x41_ajout_identite_de_flux.out`).
+Je l'avais scellée « en régime stationnaire » ; elle est exacte à toute durée. Vérifiée à l'unité près sur 13, 24 et 16 classes, dans trois tours (`x41_ajout_identite_de_flux.out`).
 Conséquence. L'écart est borné par le nombre d'arêtes. Sur un tour long, le rapport détruit/créé de la classe n vaut donc (créé en n − 1)/(créé en n). **Le bilan de la classe n est positif quand le flux des « +1 » monte de la classe n − 1 à la classe n, négatif quand il descend. n_c est le point où cette montée s'arrête : une demi-classe au-dessus du sommet du flux** (le contre-auditeur mesure 0,51 dans tous ses tours ; je l'avais écrit « le sommet », à tort). « Positif sous n_c, négatif au-dessus » est ce que fait toute distribution à un seul sommet.
 
 **E3 [T]. La part des 4-simplexes fermés vaut au moins 1 − N₃/n₄**, où n₄ est le nombre de mouvements acceptés.
 Preuve. Un 4-simplexe ouvert a encore au moins un des tétraèdres qu'il a posés ; chaque tétraèdre présent a un seul auteur. Donc le nombre d'ouverts ne dépasse pas N₃. ∎
-Vérifiée sur les 66 tours du premier scellé. Conséquence : à N₀ fixé, N₃ est borné (le master le dit), et la part fermée tend vers 1 avec la durée, pour tout moteur local. **Elle mesure le rapport N₃/n₄ : la taille du tissu rapportée au nombre de mouvements faits.**
+Vérifiée sur les 78 tours du premier scellé et du prolongement. Conséquence : à N₀ fixé, N₃ est borné (le master le dit), et la part fermée tend vers 1 avec la durée, pour tout moteur local. **Elle mesure le rapport N₃/n₄ : la taille du tissu rapportée au nombre de mouvements faits.**
 
 ## 433. Le moteur, tel que je l'ai lu
 
@@ -107,7 +107,7 @@ Lecture de n_c. Le scellé prenait l'inversion du logarithme de détruit/créé,
 Deux graines à μ = 3, trois à μ = 1 et 2. Les neuf comptes s'accordent à 2,5 % près en moyenne de graines. Un relevé isolé du nombre d'ouverts fluctue davantage : 442 pour la graine 3 à μ = 2.
 Même le nombre de mouvements acceptés s'accorde, alors qu'il dépend du tirage et de l'acceptation. Parmi les lectures essayées, seule l'action (0,4 ; 0,05) avec Barker et un tirage à parts égales entre les deux mouvements redonne ces comptes. Avec Metropolis (témoin, action pure), le nombre de mouvements acceptés change de 24 % ; avec un tirage à un tiers – deux tiers (contre-auditeur), de 7 à 17 % ; la loi stationnaire, elle, ne change pas. Le tirage que le master décrit ailleurs, uniforme sur les mouvements légaux, n'a pas été essayé : je ne dis pas que mon tirage est « celui » de la session.
 
-**Les rapports démolition/construction à L = 5.** À μ = 3, le tome : positif au seul n = 3, puis 1,19 · 1,18 · 1,34 · 1,63 · 1,90 · 2,13 · 2,38 · 2,79 · 3,40. Moi, graine 2 : 1,22 · 1,20 · 1,34 · 1,61 · 1,91 · 2,13 · 2,38 · 2,71 · 2,91. À μ = 1, le tome : positif à 3, 4, 5, inversion à 6, puis 1,17 · 1,32 · 1,46 · 1,64 · 1,84 · 2,02 · 2,21. Moi, trois graines : même signes, puis 1,16 à 1,17 · 1,31 à 1,34 · 1,48 à 1,49 · 1,66 à 1,67 · 1,87 à 1,89 · 2,08 à 2,15 · 2,37 à 2,49. À μ = 3 les cinq premiers rapports s'accordent à 0,03 près sur les deux graines ; à μ = 1 les quatre premiers, sur les trois graines. Les classes rares s'écartent.
+**Les rapports démolition/construction à L = 5.** À μ = 3, le tome : positif au seul n = 3, puis 1,19 · 1,18 · 1,34 · 1,63 · 1,90 · 2,13 · 2,38 · 2,79 · 3,40. Moi, graine 2 : 1,22 · 1,20 · 1,34 · 1,61 · 1,91 · 2,13 · 2,38 · 2,71 · 2,91. À μ = 1, le tome : positif à 3, 4, 5, inversion à 6, puis 1,17 · 1,32 · 1,46 · 1,64 · 1,84 · 2,02 · 2,21. Moi, trois graines : mêmes signes, puis 1,16 à 1,17 · 1,31 à 1,34 · 1,48 à 1,49 · 1,66 à 1,67 · 1,87 à 1,89 · 2,08 à 2,15 · 2,37 à 2,49. À μ = 3 les cinq premiers rapports s'accordent à 0,03 près sur les deux graines ; à μ = 1 les quatre premiers, sur les trois graines. Les classes rares s'écartent.
 
 **Les expositions.** Le tome ne définit pas l'exposition. Si c'est le nombre d'arêtes de valence 3, relevé tous les k pas, alors k vaut 50,0 à 50,8 sur mes cinq tours de L = 5 : le même k aux deux μ. Et ses disparitions valent 1,07 à 1,10 fois les miennes : même taux par pas, fenêtre plus longue de 7 à 10 %. [H sur la définition ; M sur l'accord des taux]
 
@@ -215,7 +215,7 @@ Il dit aussi que ses vingt graines redonnent mes quatre séries du mur « balaya
 - U5, bilan de flux à 5 % : tient (plus grand écart 1,06 %, médian 0,05 %). C'est E2.
 - U6, A2 à μ = 2 : **tombe** trois fois, sur des tours non stationnaires.
 - U7, penchant pour A1, ρ ≥ 0,30 à μ = 2 : tient (0,41 ; 0,40 ; 0,38).
-- U8, Metropolis contre Barker : N₃ moyen à 0,4 % — tient ; n_c scellé indéfini, n_c « bilan » à 0,02 — tient.
+- U8, Metropolis contre Barker : N₃ moyen à 0,4 % — tient ; n_c scellé indéfini, n_c « bilan » à 0,01 — tient.
 
 **Prolongement** (L = 7, 36·10⁶ pas, deux graines ; troisième graine à L = 4, 5, 6).
 - P1, A1 à μ = 2 : ρ = 0,379 et 0,376 — tient ; n_c = 5,944 et 5,932 — tient.
