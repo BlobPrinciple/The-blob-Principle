@@ -1,0 +1,27 @@
+R2 — n_c, 2 000 000 de pas, graines 1, 2, 3 du programme de l'auteur
+  L = 4, mu = 1 : 5.80681 ; 5.75244 ; 5.71205 | moyenne 5.75710 ± 0.027
+  L = 4, mu = 2 : 5.64072 ; 5.60388 ; 5.59167 | moyenne 5.61209 ± 0.015
+  L = 5, mu = 1 : 5.88594 ; 5.86504 ; 5.88905 | moyenne 5.88001 ± 0.008
+  L = 5, mu = 2 : 5.80122 ; 5.78457 ; 5.78136 | moyenne 5.78905 ± 0.006
+  L = 6, mu = 1 : 5.98373 ; 5.99375 ; 6.05042 | moyenne 6.00930 ± 0.021
+  L = 6, mu = 2 : 5.90820 ; 5.86317 ; 5.88117 | moyenne 5.88418 ± 0.013
+R4 — clic, L = 4, 3 000 000 de pas, graine 1
+  mu = 3.00 : ajoutés 152999 (2->3 : 76436 ; 3->2 : 76563) ; fermés 99.89 % ; ouverts 173 ; délai médian 1870 | cibles : {'ajoutes': 152999, 'k2': 76436, 'k3': 76563, 'ouverts': 173, 'median': 1870}
+  mu = 2.00 : ajoutés 290732 (2->3 : 145575 ; 3->2 : 145157) ; fermés 99.83 % ; ouverts 500 ; délai médian 3151 | cibles : {'ajoutes': 290732, 'ouverts': 500, 'median': 3151}
+  mu = 1.00 : ajoutés 214598 (2->3 : 107871 ; 3->2 : 106727) ; fermés 99.55 % ; ouverts 971 ; délai médian 6831 | cibles : {'ajoutes': 214598, 'ouverts': 971, 'median': 6831}
+R1 — calcification, L = 5, 4 000 000 de pas, graine 1
+  mu = 3.00, n = 3 : exposition 10843166 (cible 10843166) ; disparitions 88467 (cible 88467)
+  mu = 3.00, n = 4 : exposition 9116311 (cible 9116311) ; disparitions 0 (cible 0)
+  mu = 3.00, n = 5 : exposition 7436932 (cible 7436932) ; disparitions 0 (cible 0)
+  mu = 3.00, n = 6 : exposition 5303004 (cible 5303004) ; disparitions 0 (cible 0)
+  mu = 3.00 : disparitions au-dessus de n = 3 : 0, sur 27576207 expositions (classes 4 à 11)
+  mu = 1.00, n = 3 : exposition 47090249 (cible 47090249) ; disparitions 106426 (cible 106426)
+  mu = 1.00 : disparitions au-dessus de n = 3 : 0, sur 321928574 expositions (classes 4 à 11)
+R3 — audit de durée, graine 1, mu = 1
+  L = 4 : 5.83806 (cible 5.83806) exact
+  L = 4 : 5.82956 (cible 5.82956) exact
+  L = 6 : 5.92168 (cible 5.92168) exact
+  L = 6 : 5.93444 (cible 5.93444) exact
+
+Bilan : R1 7/7 entiers exacts ; R2 18/18 valeurs exactes à la cinquième décimale ; R3 4/4 ; R4 11/11 entiers exacts.
+R TIENT (rejeu exact)

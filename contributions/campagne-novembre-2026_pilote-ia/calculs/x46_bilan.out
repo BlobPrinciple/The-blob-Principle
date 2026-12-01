@@ -1,0 +1,42 @@
+Tours lus : 144 (table) + 72 (longs). Erreurs : 0. Variété non fermée : 0. n_c indéfini : 0.
+Zéro destruction en classe 3 dans tous les tours : True
+
+TABLE — protocole du tome (2 000 000 de pas, premier cinquième écarté), 24 graines du pilote par cellule
+ L  mu | moyenne  éc.type  err.moy | tome(3 graines)  éc.type | tome − pilote | seuil S1 | S1    | N3 moyen | classe
+ 4  1 | 5.77651  0.03509  0.00716 | 5.75710          0.04755 | -0.01941      | 0.06447  | tient |   1499.8 | [5]
+ 4  2 | 5.60415  0.01874  0.00382 | 5.61209          0.02553 | +0.00794      | 0.03442  | tient |    739.0 | [5]
+ 5  1 | 5.85155  0.03717  0.00759 | 5.88001          0.01306 | +0.02846      | 0.06828  | tient |   5620.1 | [5]
+ 5  2 | 5.80330  0.02084  0.00425 | 5.78905          0.01066 | -0.01425      | 0.03829  | tient |   2579.8 | [5]
+ 6  1 | 6.00935  0.03786  0.00773 | 6.00930          0.03596 | -0.00005      | 0.06956  | tient |  14764.8 | [5, 6]
+ 6  2 | 5.87862  0.02710  0.00553 | 5.88418          0.02267 | +0.00556      | 0.04979  | tient |   5297.3 | [5]
+S1 : 6 cellules sur 6 où la moyenne du tome est à moins de trois écarts types de la différence. Prédit : au moins 4. -> TIENT
+S3 : moyenne des six écarts (tome − pilote, même protocole) = +0.00138 (prédit : entre −0,03 et +0,03) ; plus grand écart en valeur absolue = 0.02846 (prédit : au plus 0,08). -> TIENT
+
+DURÉES LONGUES — 6 graines du pilote par cellule et par durée
+ L  mu | durée courte : moyenne  éc.type | durée longue : moyenne  éc.type  err.moy | doublement | stable
+ 4  1 | 12 M : 5.82444  0.02004 | 24 M : 5.83002  0.00645  0.00263 | +0.00558   | oui
+ 4  2 | 12 M : 5.62056  0.01030 | 24 M : 5.62129  0.00497  0.00203 | +0.00073   | oui
+ 5  1 | 10 M : 5.87114  0.01972 | 20 M : 5.89598  0.02084  0.00851 | +0.02484   | NON
+ 5  2 | 10 M : 5.83376  0.01090 | 20 M : 5.83843  0.00672  0.00274 | +0.00467   | oui
+ 6  1 | 10 M : 5.89558  0.00833 | 20 M : 5.90749  0.00885  0.00361 | +0.01192   | oui
+ 6  2 | 10 M : 5.89734  0.00904 | 20 M : 5.90645  0.01106  0.00452 | +0.00911   | oui
+
+S2 — effet de la durée : moyenne à 2 000 000 de pas moins moyenne à la durée longue
+ 4  1 | -0.05351 ± 0.00763 | bande prédite [-0.06 ; +0.02] | tient
+ 4  2 | -0.01714 ± 0.00433 | bande prédite [-0.06 ; +0.02] | tient
+ 5  1 | -0.04443 ± 0.01140 | bande prédite [-0.06 ; +0.02] | tient   (durée longue non stable au doublement)
+ 5  2 | -0.03513 ± 0.00506 | bande prédite [-0.06 ; +0.02] | tient
+ 6  1 | +0.10186 ± 0.00853 | bande prédite [+0.03 ; +0.15] | tient
+ 6  2 | -0.02783 ± 0.00714 | bande prédite [-0.06 ; +0.02] | tient
+S2 : 6 cellules sur 6 dans leur bande. Prédit : au moins 5. -> TIENT
+
+S4 : valeur longue à mu = 1 : L = 4 : 5.83002 (bande 5,80 à 5,86 ; audit de l'auteur, graine 1 : 5,83806 et 5,82956) tient ; L = 6 : 5.90749 (bande 5,86 à 5,96 ; audit : 5,92168 et 5,93444) tient. -> TIENT
+S5 : lecture du tome moins lecture « bilan » de X-41, sur les 72 tours longs : de -0.02789 à -0.00611, moyenne -0.01297 (prédit : entre −0,02 et 0). -> TOMBE
+
+Sans clause — écart type d'une graine à l'autre à 2 000 000 de pas : pilote (24 graines) contre tome (3 graines)
+ 4  1 | pilote 0.03509 | tome 0.04755
+ 4  2 | pilote 0.01874 | tome 0.02553
+ 5  1 | pilote 0.03717 | tome 0.01306
+ 5  2 | pilote 0.02084 | tome 0.01066
+ 6  1 | pilote 0.03786 | tome 0.03596
+ 6  2 | pilote 0.02710 | tome 0.02267

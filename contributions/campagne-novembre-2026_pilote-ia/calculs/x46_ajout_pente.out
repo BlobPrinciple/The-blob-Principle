@@ -1,0 +1,9 @@
+mu = 1
+  tome, 3 graines, 2 000 000 de pas                : 6 − n_c = +0.24290, +0.11999, -0.00930 : pas de pente (un écart négatif ou nul)
+  pilote, 24 graines, 2 000 000 de pas             : 6 − n_c = +0.22349, +0.14845, -0.00935 : pas de pente (un écart négatif ou nul)
+  pilote, 6 graines, 24 / 20 / 20 millions de pas  : 6 − n_c = 0.16998, 0.10402, 0.09251 : pente log-log -1.526
+mu = 2
+  tome, 3 graines, 2 000 000 de pas                : 6 − n_c = 0.38791, 0.21095, 0.11582 : pente log-log -2.972
+  pilote, 24 graines, 2 000 000 de pas             : 6 − n_c = 0.39585, 0.19670, 0.12138 : pente log-log -2.923
+  pilote, 6 graines, 24 / 20 / 20 millions de pas  : 6 − n_c = 0.37871, 0.16157, 0.09355 : pente log-log -3.462
+Rappel : à L = 6 le tissu grossit encore entre mes deux fenêtres longues (1,8 % à mu = 1 ; 7,0 % à mu = 2) : aucune de ces pentes n'est celle d'un régime stationnaire.

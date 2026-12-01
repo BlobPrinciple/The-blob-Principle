@@ -1,0 +1,12 @@
+X-46 — Empreintes de la reconstruction hors laboratoire des programmes du tome V343 (non versés : ce sont les programmes de l'auteur)
+Reconstruits par le pilote d'après le texte d'une séance du Projet de l'auteur (septembre 2026) ; les deux retouches du coureur appliquées comme la séance les a faites.
+Compilation : g++ -O3 -march=native ; g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 ; ldd (Ubuntu GLIBC 2.39-0ubuntu8.12) 2.39 ; processeur : Intel(R) Xeon(R) Processor @ 2.10GHz.
+
+SHA-256 des sources reconstruits (octets) :
+b5a763d292eab6f4fc6e758369a9abc84f359721c4b899140d82af4ae204cd3f  calc.cpp  (5499 octets)
+2785447b1de8d3ea5f4809ef473a1eb0ccae9ab069128c4b1db17d1973262c7e  cyc.cpp  (5797 octets)
+5e7d0b57fb0854da7f3669536266ad3a434c72c9de25529faff0d1d20e82df4b  cyc2.cpp  (5725 octets)
+42f594aab77e30f5e99e6215a35cc1012504a4bcd3cff66f8bdce127f1d75ff2  clic.cpp  (6307 octets)
+
+Rôles : calc.cpp = calcification ; cyc.cpp = cycle (construit et démoli par classe) ; cyc2.cpp = coureur du paroxysme (lecture de n_c) ; clic.cpp = clic.
+Ces empreintes sont celles de ma reconstruction, non celles des fichiers de la séance : l'espacement peut différer, le comportement est le même au chiffre près (voir x46_rejeu_lecture.out).

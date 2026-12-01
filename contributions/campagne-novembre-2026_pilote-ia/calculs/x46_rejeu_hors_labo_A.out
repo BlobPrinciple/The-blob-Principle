@@ -1,0 +1,87 @@
+# R2 — n_c, 2 000 000 de pas, graines 1 2 3 (sortie : L mu graine n_c puis rapports des classes 4 à 9)
+4 1.00 1 5.80681 0.61099 0.85777 1.03406 1.19621 1.38463 1.54480
+4 1.00 2 5.75244 0.60892 0.86918 1.04304 1.20631 1.36637 1.53187
+4 1.00 3 5.71205 0.59670 0.87931 1.04881 1.19542 1.38050 1.56060
+4 2.00 1 5.64072 0.58441 0.85314 1.08235 1.33371 1.59011 1.89191
+4 2.00 2 5.60388 0.59230 0.85427 1.09559 1.34353 1.59592 1.93047
+4 2.00 3 5.59167 0.59138 0.86531 1.09295 1.33923 1.59459 1.93097
+5 1.00 1 5.88594 0.62643 0.87192 1.01649 1.14892 1.30463 1.45646
+5 1.00 2 5.86504 0.61545 0.86763 1.02065 1.16540 1.32106 1.44403
+5 1.00 3 5.88905 0.61949 0.87212 1.01596 1.15167 1.31579 1.47002
+5 2.00 1 5.80122 0.59159 0.84763 1.03780 1.22913 1.42885 1.64916
+5 2.00 2 5.78457 0.59157 0.84868 1.04155 1.22721 1.42693 1.64374
+5 2.00 3 5.78136 0.59364 0.84571 1.04317 1.23280 1.41324 1.62562
+6 1.00 1 5.98373 0.62847 0.86375 1.00225 1.12111 1.24699 1.37770
+6 1.00 2 5.99375 0.62548 0.87495 1.00079 1.11370 1.23915 1.36202
+6 1.00 3 6.05042 0.62691 0.87020 0.99340 1.12428 1.24914 1.35627
+6 2.00 1 5.90820 0.60336 0.84622 1.01554 1.18707 1.37384 1.61289
+6 2.00 2 5.86317 0.59992 0.85034 1.02372 1.19000 1.37066 1.54913
+6 2.00 3 5.88117 0.61063 0.84695 1.02064 1.20492 1.35989 1.56865
+# R4 — clic, L = 4, 3 000 000 de pas, graine 1
+L=4 mu=3.00 steps=3000000
+ 4-simplexes ajoutes a l'histoire : 152999
+ par nb de tetraedres colles k : k=1(1->4):0  k=2(2->3):76436  k=3(3->2):76563  k=4(4->1):0
+ FERMES (les 5 tetraedres recouverts) : 152826  soit 99.89%
+ encore OUVERTS (frontiere/present)   : 173
+ delai de fermeture : median=1870  moyenne=3454.0  min=1  max=147184
+
+L=4 mu=2.00 steps=3000000
+ 4-simplexes ajoutes a l'histoire : 290732
+ par nb de tetraedres colles k : k=1(1->4):0  k=2(2->3):145575  k=3(3->2):145157  k=4(4->1):0
+ FERMES (les 5 tetraedres recouverts) : 290232  soit 99.83%
+ encore OUVERTS (frontiere/present)   : 500
+ delai de fermeture : median=3151  moyenne=4851.4  min=1  max=74480
+
+L=4 mu=1.00 steps=3000000
+ 4-simplexes ajoutes a l'histoire : 214598
+ par nb de tetraedres colles k : k=1(1->4):0  k=2(2->3):107871  k=3(3->2):106727  k=4(4->1):0
+ FERMES (les 5 tetraedres recouverts) : 213627  soit 99.55%
+ encore OUVERTS (frontiere/present)   : 971
+ delai de fermeture : median=6831  moyenne=12906.6  min=1  max=494364
+
+# hors scellé — cycle, L = 5, 4 000 000 de pas, graine 1 (la séance en cite les rapports)
+=== CYCLE : construction vs demolition par charge n_e ===
+ L=5 mu=3.00
+ n_e |  exposition  | taux CONSTRUIT | taux DEMOLIT | bilan (c-d) | ratio d/c
+   3 |     10843166 |       0.019710 |     0.000000 |   +0.019710 |   0.0000
+   4 |      9116311 |       0.019758 |     0.023444 |   -0.003686 |   1.1866   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   5 |      7436932 |       0.020571 |     0.024222 |   -0.003651 |   1.1775   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   6 |      5303004 |       0.021463 |     0.028850 |   -0.007387 |   1.3442   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   7 |      3096097 |       0.022609 |     0.036760 |   -0.014151 |   1.6259   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   8 |      1558358 |       0.023694 |     0.044917 |   -0.021224 |   1.8958   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   9 |       690499 |       0.025066 |     0.053476 |   -0.028410 |   2.1334   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  10 |       275305 |       0.026385 |     0.062898 |   -0.036512 |   2.3838   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  11 |        99701 |       0.026088 |     0.072878 |   -0.046790 |   2.7935   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  12 |        33666 |       0.028961 |     0.077289 |   -0.048328 |   2.6687   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  13 |        10694 |       0.026837 |     0.091173 |   -0.064335 |   3.3972   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+
+=== CYCLE : construction vs demolition par charge n_e ===
+ L=5 mu=2.00
+ n_e |  exposition  | taux CONSTRUIT | taux DEMOLIT | bilan (c-d) | ratio d/c
+   3 |     23352564 |       0.005277 |     0.000000 |   +0.005277 |   0.0000
+   4 |     35526762 |       0.005950 |     0.003450 |   +0.002499 |   0.5799
+   5 |     37642744 |       0.006636 |     0.005601 |   +0.001035 |   0.8440
+   6 |     32997037 |       0.007314 |     0.007561 |   -0.000247 |   1.0338   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   7 |     25215052 |       0.007832 |     0.009561 |   -0.001729 |   1.2207   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   8 |     16887815 |       0.008220 |     0.011686 |   -0.003466 |   1.4217   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   9 |      9920286 |       0.008565 |     0.013984 |   -0.005419 |   1.6327   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  10 |      5151706 |       0.008802 |     0.016484 |   -0.007682 |   1.8728   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  11 |      2362915 |       0.008924 |     0.019179 |   -0.010255 |   2.1491   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  12 |       956928 |       0.008980 |     0.022022 |   -0.013042 |   2.4523   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  13 |       350626 |       0.009295 |     0.024490 |   -0.015196 |   2.6349   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+
+=== CYCLE : construction vs demolition par charge n_e ===
+ L=5 mu=1.00
+ n_e |  exposition  | taux CONSTRUIT | taux DEMOLIT | bilan (c-d) | ratio d/c
+   3 |     47090249 |       0.001857 |     0.000000 |   +0.001857 |   0.0000
+   4 |     68512930 |       0.002078 |     0.001273 |   +0.000805 |   0.6127
+   5 |     69882721 |       0.002373 |     0.002034 |   +0.000339 |   0.8570
+   6 |     61198033 |       0.002644 |     0.002708 |   -0.000064 |   1.0242   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   7 |     47878222 |       0.002888 |     0.003378 |   -0.000490 |   1.1695   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   8 |     33666897 |       0.003102 |     0.004106 |   -0.001004 |   1.3237   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+   9 |     21662736 |       0.003296 |     0.004819 |   -0.001523 |   1.4620   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  10 |     12489682 |       0.003486 |     0.005716 |   -0.002230 |   1.6398   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  11 |      6637353 |       0.003571 |     0.006561 |   -0.002991 |   1.8376   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  12 |      3218315 |       0.003642 |     0.007361 |   -0.003719 |   2.0212   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+  13 |      1415590 |       0.003745 |     0.008280 |   -0.004535 |   2.2107   <- DEMOLIT PLUS QU'IL NE CONSTRUIT
+
