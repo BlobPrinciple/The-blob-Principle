@@ -129,7 +129,7 @@ Tolérances scellées : 15 % sur N₃ et sur l'acceptation, 10 % sur le bain. Si
 
 **Ce qu'il confirme.** Aucune faute trouvée dans `x44_bain.c`, relu ligne à ligne. Son propre noyau, écrit de zéro (autre générateur, pas de table de tétraèdres, quatre graines, budgets doubles), retombe sur mes nombres : ⟨N₃⟩ = 925,5 ± 0,8 contre 924,86 (L = 4, paliers) ; 1 373,5 ± 0,8 contre 1 372,41 (L = 5, en pas) ; 2 362,6 ± 1,9 contre 2 358,02 (L = 5, en balayages) ; rapports 0,775 ; 0,556 et 1,287 ; 1,490. Le bilan du bain est une identité, vérifiée à 0,18 % sur mes sorties et à 0,11 % sur ses 39 chaînes. Tous les nombres du carnet sont conformes aux sorties ; toutes les citations sont exactes. La règle de P1 est appliquée à la lettre : P1 tombe.
 
-**Ce qu'il corrige**, et qui est repris plus haut : le champ moyen (456, 460) ; le statut de « sa table le vérifie » et la phrase sur la dilution (458) ; la troisième piste et le double compte de P1 (459) ; « retourne vers le noyau d'équilibre » et « retenu, ni dilué ni dense » (460, 461) ; le nom « mean-flat » ; la preuve par la date du commit.
+**Ce qu'il corrige**, et qui est repris plus haut : le champ moyen (456, 460) ; le statut de « Sa propre table le vérifie » et la phrase sur la dilution (458) ; la troisième piste et le double compte de P1 (459) ; « retourne vers le noyau d'équilibre » et « retenu, ni dilué ni dense » (460, 461) ; le nom « mean-flat » ; la preuve par la date du commit.
 
 **Un point que je ne reprends pas.** Il écrit que le rapport 1,491 est « à 0,01 du bord haut de la bande scellée ». La bande scellée à L = 6 est [0,9 ; 1,9] ; 1,5 est le bord de la bande de L = 5, où le rapport vaut 1,286. Le fond de sa remarque reste juste : trois tailles ne suffisent pas.
 
@@ -141,7 +141,7 @@ Tolérances scellées : 15 % sur N₃ et sur l'acceptation, 10 % sur le bain. Si
 - Le script du bain de l'auteur, s'il existe, trancherait l'écart de P1. À défaut : sceller la lecture au signe retourné avant de la mesurer.
 - À 18 h 17, lire le protocole que ChatGPT a scellé sans connaître le mien, et comparer les deux lectures.
 - En balayages : L = 7 et 8, scellées d'abord, clé des tétraèdres portée à 64 bits. Le nombre d'arêtes par sommet s'arrête-t-il, ou continue-t-il de monter ?
-- Dans le régime retenu : la qualification de l'auteur, puis le paroxysme et les deux horloges. Le bain a une mémoire ; l'équilibre n'en a pas.
+- Dans le régime en balayages, s'il se confirme : la qualification de l'auteur, puis le paroxysme et les deux horloges. Le bain a une mémoire ; l'équilibre n'en a pas.
 
 ---
 
