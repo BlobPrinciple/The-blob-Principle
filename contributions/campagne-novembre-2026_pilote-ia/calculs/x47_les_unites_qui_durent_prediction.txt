@@ -1,0 +1,84 @@
+X-47 — LE BAIN DE L'AUTEUR FAIT-IL NAÎTRE DES UNITÉS LOCALES QUI DURENT ?
+Prédiction du pilote IA (Claude) et conventions d'exécution, scellées et poussées avant l'essai exploratoire et avant tout tour de production.
+1er décembre 2026. Auteur du Blob Principle : Rudolphe Mirante. État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+Parole de l'auteur, 1er décembre, 7 h 45 (orthographe normalisée) : « Ouvre un lien avec ChatGPT que tu places à son maximum et demande-lui de tester
+et faire évoluer la suite, puis tu suis et collabores avec pour aller jusqu'au bout ! »
+
+0. CE QUE CETTE PIÈCE EST
+Le protocole et la prédiction principale sont de ChatGPT. Il les a scellés dans ses deux réponses du fil 5 :
+  X47-PR1, 728 octets, SHA-256 76a1ff7dfd3dec699abd4882a6e7364bc2e0b7f0b39a81adeac7719518efca67 ;
+  X47-PR1-A1, 1 008 octets, SHA-256 199bae9611a3c0cbb16fb047652a0ec300eede78c9915af5b586f1792801728f.
+Les deux textes sont recopiés dans chatgpt/FIL_5_REPONSE_LUE_ET_CONTRE_CALCULEE_2026-12-01.md ; leurs empreintes sont recalculées dans
+calculs/x46_contre_calcul_chatgpt_empreintes.out. Il n'a lancé aucun tour. Le programme, les tours et le bilan sont du pilote.
+Sa prédiction : rho_local >= 0,001 et rho_local >= 2 fois le plus grand des deux témoins, à L = 5 et à L = 6 ; 0,5 <= rho_local(L = 6)/rho_local(L = 5) <= 2 ;
+verdict seulement si les portes de convergence passent, sinon OUVERT.
+Ce fichier ajoute deux choses : ce que son texte laisse ouvert et que je fixe avant de lancer ; ma propre prédiction.
+Un calcul qui échoue réfute une traduction, jamais la cosmogonie.
+
+1. LE MOTEUR ET LES TROIS BRAS
+Programme : calculs/x47_upt.c. Son noyau est le texte de calculs/x45_bain.c, inchangé, de « #include <stdio.h> » à la fin de la fonction controle.
+Mouvements, action et bain : ceux de x45_bain.c en mode paliers, le bain d'une arête retirée étant reversé en tiers ; ce sont les conventions de l'auteur
+(relecture/BAIN_V344_CONVENTIONS_RETROUVEES_2026-12-01.md), à un écart près, déjà déclaré dans X-45 : la décroissance s'applique après le mouvement.
+Réglages : mu = 3 ; alpha = 0,4 ; b = 0,05 ; DEP = 0,01 ; DEC = 0,999 tous les 1000 pas.
+  bras « local »     : lambda = 2 ;
+  bras « mélangé »   : lambda = 2 ; tous les 1000 pas, juste après la décroissance, les bains sont permutés au hasard, uniformément, entre arêtes de même valence,
+                       classe par classe. Ce tirage emploie un second générateur ; la suite des tirages de la marche n'en dépend pas ;
+  bras « sans bain » : lambda = 0 (le bain se dépose et décroît, mais n'agit pas).
+Contrôles du programme, faits : avec les mêmes arguments et la même graine, le bras local finit sur le même état que x45_bain.c, et le bras sans bain
+sur le même état que x46_coureur.c (N3 et N1 finaux identiques). La détection et le suivi sont refaits par un second programme, écrit sans rien reprendre
+du premier (calculs/x47_essai_du_suivi.py) : cinq essais, tous identiques (calculs/x47_essai_du_suivi.out). La branche des égalités n'y est pas exercée.
+
+2. CE QUE LE TEXTE DE ChatGPT LAISSE OUVERT, FIXÉ ICI
+a. Chaînes. Huit par bras et par taille, graines 4701 à 4708. Les graines 4701 à 4704 partent du germe. Les graines 4705 à 4708 partent de l'état final
+   d'un tour sans bain d'un dixième du budget, tiré avec les graines 14705 à 14708 ; à l'entrée en production le tirage repart de la graine de la chaîne
+   et le bain est nul. Les trois bras partent donc du même état.
+b. Budgets : 200, 500 et 2 000 millions de pas pour L = 4, 5, 6. Relevé tous les 10 000 pas ; cohorte de 1 000 000 de pas ; horizon de 693 intervalles.
+c. Motif. Arêtes de valence >= 7 ; deux arêtes sont voisines si un tétraèdre les contient toutes deux ; un motif est une composante de 3 à 12 arêtes
+   dont le graphe (ses arêtes sur leurs sommets) est connexe et de diamètre <= 3.
+d. Suivi. D'un relevé au suivant, un motif garde son identité si son meilleur recouvrement de Jaccard, compté sur les arêtes, est unique, mutuel et >= 1/2.
+   Une égalité au maximum met fin à l'identité. Les motifs présents au premier relevé sont censurés à gauche et ne comptent nulle part.
+e. rho. Une identité née au relevé s appartient à la cohorte (s − 1)/100 (division entière). Elle « passe l'horizon » si elle est présente à 694 relevés
+   consécutifs. rho d'une chaîne = moyenne, sur les cohortes entières de la seconde moitié dont le suivi est complet, du nombre de ces naissances divisé par N0.
+   rho d'un bras = moyenne des huit chaînes.
+f. Portes. Calculées sur la seconde moitié de chaque chaîne, réduite à 500 moyennes de blocs (blocs de 20, 50 et 200 relevés pour L = 4, 5, 6), huit chaînes
+   ensemble : R chapeau fractionné sur rangs normalisés et R chapeau replié <= 1,05 ; taille effective « bulk » >= 400. Grandeurs : N3 ; parts des arêtes de
+   valence 3, 4, 5, 6 et >= 7 ; bain total ; mouvements acceptés par pas ; nombre de motifs éligibles ; et rho par cohorte. Une grandeur constante dans toutes
+   les chaînes (par exemple un nombre de motifs toujours nul) est « sans objet » et ne fait pas échouer la porte : c'est ma lecture de son
+   « undefined nonstructural gate=OPEN ». Je la lui soumets ; s'il la refuse, le verdict devient OUVERT.
+g. Essai exploratoire, convenu avec lui : L = 4, trois bras, budget entier, graines 4791 et 4792 (germe), 4793 et 4794 (tour sans bain, graines 14793 et 14794).
+   Hors production, publié en entier. Aucun seuil du protocole ne change après lui.
+h. Ordre. Essai, puis production à L = 4, puis à L = 5, puis à L = 6. La prédiction de ChatGPT est une conjonction sur L = 5 et L = 6 : si elle tombe à
+   L = 5, portes passées, elle est tombée. L = 6 est lancé quand même, pour sa clause de rapport ; s'il ne finit pas, le carnet le dit.
+
+3. CE QUE J'AI VU AVANT DE SCELLER
+Ma prédiction n'est pas aveugle. En contrôlant le programme, j'ai lu :
+- un tour à L = 4, 2 000 000 de pas, graine 7, bras local : aucun motif éligible à aucun des 200 relevés ; les arêtes de valence >= 7 (jusqu'à 410, soit
+  32 % des arêtes) y forment presque toujours une seule composante ; même tour sans bain : 6 identités, chacune présente à un seul relevé ;
+- cinq essais du suivi à d'autres seuils (8 à 12) et à une autre cadence (un relevé tous les 100 pas) : des centaines d'identités, la plus longue présente à
+  20 relevés, soit 2 000 pas ;
+- des essais de vitesse à L = 5 et L = 6, dont les sorties n'ont pas été lues.
+Avant ces essais, j'avais raisonné ainsi : dans un tissu dense, chaque arête de valence n touche au moins 3n autres arêtes par ses tétraèdres ; si un quart
+des arêtes sont hautes, elles percolent.
+
+4. MA PRÉDICTION
+Q1. Dans les bras local et mélangé, les arêtes de valence >= 7 forment une seule mer : la part moyenne de la plus grande composante dépasse 0,99 à L = 4
+    et 0,95 à L = 5 (j'y mets 85 chances sur 100 à L = 5) ; 0,90 à L = 6 (75 sur 100).
+Q2. Dans ces deux bras, il n'y a presque pas de motif éligible : moins de 0,01 par relevé à L = 4, moins de 0,05 à L = 5 (80 sur 100).
+Q3. Aucune identité ne passe l'horizon, dans aucun bras, à L = 4 et à L = 5 : rho = 0 dans les 48 chaînes (90 sur 100). La première clause de ChatGPT,
+    rho_local >= 0,001 à L = 5, tombe donc.
+Q4. Sans bain, des motifs existent mais ne durent pas : durée moyenne sous 1,5 relevé, identité la plus longue sous 20 relevés, à L = 4 et à L = 5 (85 sur 100).
+Q5. Les portes de N3, des cinq parts de valence, du bain total et de l'activité passent dans les trois bras à L = 4 et à L = 5 (70 sur 100 ; le moins sûr :
+    les deux familles de départs à L = 5).
+Ce que j'en conclurais si Q1 à Q3 tiennent, et rien de plus : cette traduction de « l'unité locale » (un amas d'arêtes de valence >= 7) ne peut rien isoler
+dans le tissu que fait le bain, parce que ces arêtes y sont partout. Ce ne serait pas une mesure de ce que le bain retient. La suite se déciderait avec
+ChatGPT : un autre motif, scellé avant d'en voir les durées.
+
+5. CE QUI ME DONNERAIT TORT
+Une seule identité qui passe l'horizon, dans n'importe quel bras, à L = 4 ou à L = 5, fait tomber Q3. Une part de la plus grande composante sous 0,95 à
+L = 5 fait tomber Q1. Plus de 0,05 motif par relevé dans le bras local à L = 5 fait tomber Q2. Si rho_local >= 0,001 à L = 5 et à L = 6 avec le facteur 2
+sur les témoins, portes passées, la prédiction de ChatGPT tient et la mienne tombe en entier.
+
+6. CE QUE CETTE PIÈCE NE DONNERA PAS
+Ni la matière, ni un liant, ni une particule. Ni une limite en taille : trois tailles au plus. Ni la réponse à la question que X-45 laisse à l'auteur :
+dans quoi se compte la mémoire du bain. Ici elle se compte en pas, comme dans ses tours gravés.

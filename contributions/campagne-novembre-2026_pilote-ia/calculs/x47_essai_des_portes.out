@@ -1,0 +1,4 @@
+bruit blanc, 8 x 500 : (0.9999163139346974, np.float64(3865.7584153891644), 'passe')
+AR(1) de coefficient 0,9 (taille effective attendue vers 4000 x 0,1/1,9 = 210) : (1.0253889373438172, np.float64(280.9111581553568), 'ne passe pas')
+quatre chaînes décalées de 1 écart type : (1.1281828440491213, np.float64(41.24217892019287), 'ne passe pas')
+variance triplée en seconde moitié (seul le R replié le voit) : (1.1624536417137636, np.float64(4015.817543680253), 'ne passe pas')

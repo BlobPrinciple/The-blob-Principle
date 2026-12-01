@@ -1,0 +1,27 @@
+X-47 — contrôle indépendant de la détection et du suivi (x47_essai_du_suivi.py), cinq essais à L = 4, mu = 3, relevés tous les 100 pas, horizon de 5 intervalles, cohortes de 20 relevés.
+Ces essais servent à éprouver le programme ; leurs seuils et leur cadence ne sont pas ceux du protocole.
+
+lambda = 2, mélange = 0, seuil = 12, graine = 21, départ sans bain de 0 pas :
+(a) détection : 505 relevés identiques sur 505 contrôlés (13 motifs éligibles en tout dans ces relevés)
+(b) suivi : identique sur 10 grandeurs ; identités 74, décès 74, durée max 20, survivants 7, égalités côté C 0
+CONTRÔLE RÉUSSI
+
+lambda = 2, mélange = 0, seuil = 10, graine = 22, départ sans bain de 0 pas :
+(a) détection : 505 relevés identiques sur 505 contrôlés (91 motifs éligibles en tout dans ces relevés)
+(b) suivi : identique sur 10 grandeurs ; identités 760, décès 759, durée max 18, survivants 63, égalités côté C 0
+CONTRÔLE RÉUSSI
+
+lambda = 0, mélange = 0, seuil = 8, graine = 23, départ sans bain de 0 pas :
+(a) détection : 505 relevés identiques sur 505 contrôlés (62 motifs éligibles en tout dans ces relevés)
+(b) suivi : identique sur 10 grandeurs ; identités 531, décès 531, durée max 19, survivants 43, égalités côté C 0
+CONTRÔLE RÉUSSI
+
+lambda = 2, mélange = 0, seuil = 9, graine = 24, départ sans bain de 0 pas :
+(a) détection : 505 relevés identiques sur 505 contrôlés (37 motifs éligibles en tout dans ces relevés)
+(b) suivi : identique sur 10 grandeurs ; identités 399, décès 399, durée max 12, survivants 16, égalités côté C 0
+CONTRÔLE RÉUSSI
+
+lambda = 2, mélange = 1, seuil = 11, graine = 25, départ sans bain de 300000 pas :
+(a) détection : 505 relevés identiques sur 505 contrôlés (47 motifs éligibles en tout dans ces relevés)
+(b) suivi : identique sur 10 grandeurs ; identités 297, décès 297, durée max 20, survivants 38, égalités côté C 0
+CONTRÔLE RÉUSSI
