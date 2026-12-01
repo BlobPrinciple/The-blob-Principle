@@ -1,0 +1,743 @@
+{
+"carnet": "2026-12-01_X-40_les_etages_la_charge_de_l_auteur_sur_la_surface_du_tissu_le_mur_du_paroxysme_et_les_barreaux_jusqu_a_l_atome.md",
+"passages": 52,
+"trouves": 47,
+"non_trouves": [
+{
+"ligne": 7,
+"section": null,
+"debut": "Vas-y et attaque les étages supérieurs pour voir quand on re",
+"longueur": 86,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 22,
+"section": 416,
+"debut": "Brins",
+"longueur": 5,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 26,
+"section": 416,
+"debut": "aucun anneau, dans aucun tirage",
+"longueur": 31,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 215,
+"section": 424,
+"debut": "tout continue",
+"longueur": 13,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 215,
+"section": 424,
+"debut": "presque tout gèle",
+"longueur": 17,
+"sources": [],
+"sources_sans_casse": []
+}
+],
+"detail": [
+{
+"ligne": 7,
+"section": null,
+"debut": "Vas-y et attaque les étages supérieurs pour voir quand on re",
+"longueur": 86,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 9,
+"section": null,
+"debut": "Étages",
+"longueur": 6,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 15,
+"section": 416,
+"debut": "ne dispose pas de la table de correspondance",
+"longueur": 44,
+"sources": [
+"livre",
+"prediction"
+],
+"sources_sans_casse": [
+"livre",
+"prediction"
+]
+},
+{
+"ligne": 15,
+"section": 416,
+"debut": "Le corpus ne dérive ni les portées ni les intensités",
+"longueur": 52,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 17,
+"section": 416,
+"debut": "un observateur de matière verrait une loi de puissance là où",
+"longueur": 94,
+"sources": [
+"X-39",
+"master"
+],
+"sources_sans_casse": [
+"X-39",
+"master"
+]
+},
+{
+"ligne": 22,
+"section": 416,
+"debut": "Brins",
+"longueur": 5,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 22,
+"section": 416,
+"debut": "C'est la logique même des filaments du début !",
+"longueur": 46,
+"sources": [
+"parole_17_nov"
+],
+"sources_sans_casse": [
+"parole_17_nov"
+]
+},
+{
+"ligne": 24,
+"section": 416,
+"debut": "jamais par trois",
+"longueur": 16,
+"sources": [
+"X-25",
+"prediction"
+],
+"sources_sans_casse": [
+"X-25",
+"prediction"
+]
+},
+{
+"ligne": 26,
+"section": 416,
+"debut": "aucun anneau, dans aucun tirage",
+"longueur": 31,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 37,
+"section": 417,
+"debut": "Le même mécanisme se répète à chaque étage, seules la brique",
+"longueur": 82,
+"sources": [
+"armature"
+],
+"sources_sans_casse": [
+"armature"
+]
+},
+{
+"ligne": 37,
+"section": 417,
+"debut": "C'est ce que le corpus a fini par appeler G0, la porte de re",
+"longueur": 132,
+"sources": [
+"armature"
+],
+"sources_sans_casse": [
+"armature"
+]
+},
+{
+"ligne": 37,
+"section": 417,
+"debut": "Contrat G0, état 11.15 [OPEN].",
+"longueur": 30,
+"sources": [
+"armature"
+],
+"sources_sans_casse": [
+"armature"
+]
+},
+{
+"ligne": 37,
+"section": 417,
+"debut": "calcification",
+"longueur": 13,
+"sources": [
+"X-39",
+"livre",
+"master",
+"parole_17_nov",
+"prediction"
+],
+"sources_sans_casse": [
+"X-39",
+"livre",
+"master",
+"parole_17_nov",
+"prediction"
+]
+},
+{
+"ligne": 37,
+"section": 417,
+"debut": "paroxysme",
+"longueur": 9,
+"sources": [
+"X-25",
+"livre",
+"master",
+"prediction"
+],
+"sources_sans_casse": [
+"X-25",
+"livre",
+"master",
+"prediction"
+]
+},
+{
+"ligne": 39,
+"section": 417,
+"debut": "Le Blob ne sait pas faire correspondre une configuration pré",
+"longueur": 91,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 39,
+"section": 417,
+"debut": "Deux tétraèdres qui partagent une face tiennent mieux qu'un ",
+"longueur": 118,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 39,
+"section": 417,
+"debut": "une brique, un liant, un assemblage plus grand qui devient b",
+"longueur": 76,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 39,
+"section": 417,
+"debut": "chaque étage est une strate de calcification",
+"longueur": 44,
+"sources": [
+"X-39",
+"livre"
+],
+"sources_sans_casse": [
+"X-39",
+"livre"
+]
+},
+{
+"ligne": 39,
+"section": 417,
+"debut": "Le Blob ne dérive pas la masse du proton. Il ne dérive pas l",
+"longueur": 83,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 39,
+"section": 417,
+"debut": "Si elle ne peut pas être construite, le Blob a tort sur ce p",
+"longueur": 86,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 41,
+"section": 417,
+"debut": "L'interaction forte serait le liant du premier étage",
+"longueur": 52,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 41,
+"section": 417,
+"debut": "L'électromagnétisme serait le liant des atomes et des molécu",
+"longueur": 63,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 41,
+"section": 417,
+"debut": "Le corpus ne dérive ni les portées ni les intensités.",
+"longueur": 53,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 43,
+"section": 417,
+"debut": "au-delà d'un certain degré de fermeture, plus aucune arête n",
+"longueur": 71,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 43,
+"section": 417,
+"debut": "il existe un degré de fermeture au-delà duquel la structure ",
+"longueur": 73,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 43,
+"section": 417,
+"debut": "là où il y a du volume calcifié, la division ne passe plus l",
+"longueur": 146,
+"sources": [
+"X-39",
+"livre"
+],
+"sources_sans_casse": [
+"X-39",
+"livre"
+]
+},
+{
+"ligne": 45,
+"section": 417,
+"debut": "Le cycle de la matière : charge locale, calcification, ferme",
+"longueur": 72,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 45,
+"section": 417,
+"debut": "Cette section grave quatre mesures issues directement de la ",
+"longueur": 82,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 45,
+"section": 417,
+"debut": "L'auteur pose : mitose exponentielle et éternelle · freinage",
+"longueur": 271,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 47,
+"section": 417,
+"debut": "Une arête ne peut donc disparaître que si n_e = 3.",
+"longueur": 50,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 47,
+"section": 417,
+"debut": "Zéro disparition sur 322 millions d'expositions au-dessus de",
+"longueur": 69,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 48,
+"section": 417,
+"debut": "n_c → 6 dans la limite thermodynamique",
+"longueur": 38,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 49,
+"section": 417,
+"debut": "Le cycle naissance–mort de la matière est ainsi porté par un",
+"longueur": 115,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 50,
+"section": 417,
+"debut": "Le volume d'espace-temps est le compte des Δ⁴ fermés. Le pré",
+"longueur": 94,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 52,
+"section": 417,
+"debut": "un observateur de matière verrait une loi de puissance là où",
+"longueur": 94,
+"sources": [
+"X-39",
+"master"
+],
+"sources_sans_casse": [
+"X-39",
+"master"
+]
+},
+{
+"ligne": 52,
+"section": 417,
+"debut": "taux de fermeture des K₄ contre compte de mitoses, cinq tail",
+"longueur": 103,
+"sources": [
+"X-39",
+"master"
+],
+"sources_sans_casse": [
+"X-39",
+"master"
+]
+},
+{
+"ligne": 54,
+"section": 417,
+"debut": "C'est la logique même des filaments du début ! Puis d'une ra",
+"longueur": 290,
+"sources": [
+"parole_17_nov"
+],
+"sources_sans_casse": [
+"parole_17_nov"
+]
+},
+{
+"ligne": 111,
+"section": 419,
+"debut": "retour",
+"longueur": 6,
+"sources": [
+"X-39",
+"armature",
+"livre",
+"master",
+"parole_17_nov",
+"prediction"
+],
+"sources_sans_casse": [
+"X-39",
+"armature",
+"livre",
+"master",
+"parole_17_nov",
+"prediction"
+]
+},
+{
+"ligne": 160,
+"section": 421,
+"debut": "aucune naissance n'est permise ensuite",
+"longueur": 38,
+"sources": [
+"prediction"
+],
+"sources_sans_casse": [
+"prediction"
+]
+},
+{
+"ligne": 160,
+"section": 421,
+"debut": "8 ou 10 constituants",
+"longueur": 20,
+"sources": [
+"prediction"
+],
+"sources_sans_casse": [
+"prediction"
+]
+},
+{
+"ligne": 179,
+"section": 421,
+"debut": "continue",
+"longueur": 8,
+"sources": [
+"X-25",
+"armature",
+"livre",
+"master",
+"parole_17_nov"
+],
+"sources_sans_casse": [
+"X-25",
+"armature",
+"livre",
+"master",
+"parole_17_nov"
+]
+},
+{
+"ligne": 179,
+"section": 421,
+"debut": "en dessous",
+"longueur": 10,
+"sources": [
+"X-39",
+"livre",
+"master"
+],
+"sources_sans_casse": [
+"X-39",
+"livre",
+"master"
+]
+},
+{
+"ligne": 215,
+"section": 424,
+"debut": "l'effet inverse",
+"longueur": 15,
+"sources": [
+"master"
+],
+"sources_sans_casse": [
+"master"
+]
+},
+{
+"ligne": 215,
+"section": 424,
+"debut": "tout continue",
+"longueur": 13,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 215,
+"section": 424,
+"debut": "presque tout gèle",
+"longueur": 17,
+"sources": [],
+"sources_sans_casse": []
+},
+{
+"ligne": 217,
+"section": 424,
+"debut": "L'interaction forte serait le liant du premier étage",
+"longueur": 52,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 219,
+"section": 424,
+"debut": "Le Blob ne dérive pas la masse du proton. Il ne dérive pas l",
+"longueur": 83,
+"sources": [
+"livre"
+],
+"sources_sans_casse": [
+"livre"
+]
+},
+{
+"ligne": 221,
+"section": 424,
+"debut": "ouvert",
+"longueur": 6,
+"sources": [
+"X-25",
+"X-39",
+"armature",
+"livre",
+"master",
+"parole_17_nov",
+"prediction"
+],
+"sources_sans_casse": [
+"X-25",
+"X-39",
+"armature",
+"livre",
+"master",
+"parole_17_nov",
+"prediction"
+]
+},
+{
+"ligne": 221,
+"section": 424,
+"debut": "hors champ",
+"longueur": 10,
+"sources": [
+"X-39"
+],
+"sources_sans_casse": [
+"X-39"
+]
+},
+{
+"ligne": 221,
+"section": 424,
+"debut": "ne tient pas",
+"longueur": 12,
+"sources": [
+"X-39",
+"livre",
+"master"
+],
+"sources_sans_casse": [
+"X-39",
+"livre",
+"master"
+]
+},
+{
+"ligne": 221,
+"section": 424,
+"debut": "mesuré",
+"longueur": 6,
+"sources": [
+"X-25",
+"X-39",
+"armature",
+"livre",
+"master",
+"parole_17_nov"
+],
+"sources_sans_casse": [
+"X-25",
+"X-39",
+"armature",
+"livre",
+"master",
+"parole_17_nov"
+]
+},
+{
+"ligne": 221,
+"section": 424,
+"debut": "tient en partie",
+"longueur": 15,
+"sources": [
+"X-39"
+],
+"sources_sans_casse": [
+"X-39"
+]
+}
+],
+"nombres_V343_dans_le_master": {
+"152 999": 1,
+"290 732": 1,
+"99,55": 1,
+"99,89": 1,
+"1 870": 2,
+"6 831": 2,
+"322 millions": 3,
+"152999": 0,
+"290732": 0,
+"1870": 1,
+"6831": 0,
+"322": 54
+}
+}

@@ -1,6 +1,6 @@
 # Campagne de novembre 2026 — guide du dossier
 
-> **TOE démontrée : NON** · portes physiques 0/7 · aucun statut du programme modifié par ce versement. Dans le registre du pilote, une ligne change d'état le 30 novembre : B33, de « réfuté » à « sous condition » (X-38). La ligne B23 y est réécrite le même jour : les trois temps de l'auteur, et non un temps unique (X-39).
+> **TOE démontrée : NON** · portes physiques 0/7 · aucun statut du programme modifié par ce versement. Dans le registre du pilote, une ligne change d'état le 30 novembre : B33, de « réfuté » à « sous condition » (X-38). La ligne B23 y est réécrite le même jour : les trois temps de l'auteur, et non un temps unique (X-39). Le 1er décembre (X-40), deux lignes y sont ajoutées, C14 et C15, pour le tome V343 du master, et la case de la ligne C9 pour le tissu de contact change ; aucune ligne ne change d'état. Ces changements du registre attendent la validation de l'auteur.
 
 Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1er et le 13 novembre 2026 : ce qui a été pensé, calculé, prédit, réfuté et retiré. Rien n'a été trié pour faire bonne figure.
 
@@ -11,8 +11,9 @@ Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1e
 | cinq minutes | [POINT_COMPLET_2026-11-28.md](POINT_COMPLET_2026-11-28.md) : le point le plus récent (refondu le 28 novembre à 16 h : une cosmogonie, ses dernières versions dont l'armature V347.2, les tentatives rangées comme tentatives) |
 | cinq minutes de plus | [le carnet X-38 du 30 novembre](carnets/2026-11-30_X-38_la_chaine_depuis_le_point_premiere_fermeture_rang_3_tissu_sans_depart_et_hauteur.md) : la chaîne depuis un seul constituant, sous des hypothèses nommées ; ce qui est faux ou retiré en tête |
 | cinq minutes encore | [le carnet X-39 du 30 novembre](carnets/2026-11-30_X-39_les_trois_temps_ce_que_la_chaine_depuis_le_point_porte_de_chacun_et_les_deux_horloges.md) : « Les temps pas le temps ! » ; les trois temps de l'auteur, ce que la chaîne depuis le point porte de chacun, et les deux horloges |
+| cinq minutes enfin | [le carnet X-40 du 1er décembre](carnets/2026-12-01_X-40_les_etages_la_charge_de_l_auteur_sur_la_surface_du_tissu_le_mur_du_paroxysme_et_les_barreaux_jusqu_a_l_atome.md) : les étages ; la charge de l'auteur lue sur la surface du tissu, le mur du paroxysme, et pourquoi on ne rejoint pas encore la matière atomique |
 | dix minutes | [RAPPORT.md](RAPPORT.md) : le point complet du 13 novembre, les échecs en premier |
-| une demi-heure | [VALIDATION_DE_LA_COSMOGONIE.md](VALIDATION_DE_LA_COSMOGONIE.md) : les 90 principes de la cosmogonie, l'état de chacun, le compte |
+| une demi-heure | [VALIDATION_DE_LA_COSMOGONIE.md](VALIDATION_DE_LA_COSMOGONIE.md) : les 92 principes de la cosmogonie, l'état de chacun, le compte |
 | une heure | [VERROUILLAGE_TOE_V2.md](VERROUILLAGE_TOE_V2.md) : la cosmogonie, principe par principe, avec le détail des épreuves |
 | une journée | les [carnets](carnets/), dans l'ordre des dates |
 | l'envie de vérifier | [calculs/](calculs/) et la section « Comment vérifier » du rapport |
@@ -21,8 +22,8 @@ Ce dossier réunit tout ce que la campagne d'audit croisé a produit entre le 1e
 
 | Dossier | Contenu |
 |---|---|
-| [`carnets/`](carnets/) | Trente-sept carnets de laboratoire, du 1er au 30 novembre. Chaque laboratoire y a sa section : question, protocole, prédiction, résultat, écarts déclarés. |
-| [`calculs/`](calculs/) | 336 programmes Python et huit fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
+| [`carnets/`](carnets/) | Trente-huit carnets de laboratoire, du 1er novembre au 1er décembre. Chaque laboratoire y a sa section : question, protocole, prédiction, résultat, écarts déclarés. |
+| [`calculs/`](calculs/) | 343 programmes Python et huit fichiers Lean, leurs sorties, les prédictions écrites avant calcul et les déclarations d'exécution. [Index](calculs/INDEX.md). |
 | [`relecture/`](relecture/) | La relecture intégrale demandée le 28 novembre : registre de lecture, notes par master et par livre, et le [registre des pistes fermées](relecture/REGISTRE_DES_PISTES_FERMEES.md) (qui a fermé chaque piste, et sur quoi). |
 | [`echanges/`](echanges/) | Les messages du pilote à ChatGPT (résultats et demandes de recoupement). |
 | [`chatgpt/`](chatgpt/) | Deux protocoles figés et deux passations de ChatGPT, à l'octet près, et les [empreintes](chatgpt/EMPREINTES.md) de tous ses fichiers. |

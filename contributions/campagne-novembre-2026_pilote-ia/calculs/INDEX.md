@@ -1454,3 +1454,49 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q5.out` | 604 |
 | X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q6.out` | 737 |
 | X-39 (contre-audit indépendant : code écrit à neuf et sorties) | `x39_contre_audit/q7_20x13.out` | 8 387 |
+| X-40 (les étages : la charge de l'auteur sur la surface du tissu, le mur du paroxysme, les barreaux ; prédiction scellée avant calcul) | `x40_les_etages_prediction.txt` | 10 984 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_etages.py` | 30 982 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_S3_7.out` | 393 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_paliers_6.out` | 5 031 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_T35_1_15.out` | 136 407 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_T35_16_15.out` | 135 816 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_T35_bilan.out` | 3 286 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_T46.out` | 1 028 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_mur_1_10.out` | 21 467 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_mur_11_10.out` | 17 889 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_mur_bilan.out` | 5 904 |
+| X-40 (programme, qui importe x38_chaine.py, et ses sorties par clause) | `x40_barreaux.out` | 1 364 |
+| X-40 (ajout non scellé : toutes les histoires du mur synchrone ; programme et sortie) | `x40_ajout_mur_synchrone.py` | 3 836 |
+| X-40 (ajout non scellé : toutes les histoires du mur synchrone ; programme et sortie) | `x40_ajout_mur_synchrone_12.out` | 790 |
+| X-40 (ajout non scellé : le mur asynchrone prolongé à 400 balayages et la forme des brins ; programme et sorties) | `x40_ajout_mur_long.py` | 10 176 |
+| X-40 (ajout non scellé : le mur asynchrone prolongé à 400 balayages et la forme des brins ; programme et sorties) | `x40_ajout_mur_long_1_10.out` | 26 580 |
+| X-40 (ajout non scellé : le mur asynchrone prolongé à 400 balayages et la forme des brins ; programme et sorties) | `x40_ajout_mur_long_11_10.out` | 21 346 |
+| X-40 (ajout non scellé : le mur asynchrone prolongé à 400 balayages et la forme des brins ; programme et sorties) | `x40_ajout_mur_long_bilan.out` | 3 270 |
+| X-40 (ajout non scellé : le mur asynchrone prolongé à 400 balayages et la forme des brins ; programme et sorties) | `x40_ajout_mur_forme_1_7.out` | 4 380 |
+| X-40 (ajout non scellé : une naissance qui ferme deux anneaux, et T45 sur des ensembles tirés au hasard ; programme et sorties) | `x40_ajout_deux_anneaux.py` | 6 607 |
+| X-40 (ajout non scellé : une naissance qui ferme deux anneaux, et T45 sur des ensembles tirés au hasard ; programme et sorties) | `x40_ajout_deux_anneaux_construit.out` | 1 007 |
+| X-40 (ajout non scellé : une naissance qui ferme deux anneaux, et T45 sur des ensembles tirés au hasard ; programme et sorties) | `x40_ajout_deux_anneaux_hasard_1_6.out` | 4 294 |
+| X-40 (ajout non scellé : le barreau de l'atome sous le mur ; programme et sorties) | `x40_ajout_barreaux_mur.py` | 5 134 |
+| X-40 (ajout non scellé : le barreau de l'atome sous le mur ; programme et sorties) | `x40_ajout_barreaux_mur_1_20.out` | 23 910 |
+| X-40 (ajout non scellé : le barreau de l'atome sous le mur ; programme et sorties) | `x40_ajout_barreaux_mur_bilan.out` | 1 109 |
+| X-40 (contre-audit indépendant : rapport versé tel quel) | `x40_contre_audit_rapport.md` | 12 479 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/S3_7.out` | 427 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/T35c_10x13.out` | 26 914 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/T44_10x12.out` | 827 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/T46.out` | 1 194 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/barreaux.out` | 1 328 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/barreaux_mur.out` | 447 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/bilanmur.out` | 4 362 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/ca40.py` | 44 449 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/ca40_citations.py` | 3 142 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/citations.out` | 10 349 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/construit.out` | 910 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/hasard_ancetres_8x2500.out` | 6 700 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/hasard_avide_4x1500.out` | 2 912 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/hasard_cousines_10x3000.out` | 9 469 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/mur_R_10x80.out` | 18 611 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/mur_six_20x80.out` | 31 228 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/mur_six_6x400.out` | 25 530 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/mur_six_anciens_5x80.out` | 6 252 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/mur_six_jeunes_5x80.out` | 6 238 |
+| X-40 (contre-audit indépendant : code écrit à neuf et sorties) | `x40_contre_audit/paliers_6.out` | 4 500 |
