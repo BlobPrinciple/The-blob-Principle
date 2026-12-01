@@ -1,0 +1,43 @@
+X-47 — ESSAI LIBRE « POCHE » : LE TÉMOIN PROPOSÉ PAR ChatGPT, PRÉDICTION DU PILOTE SCELLÉE AVANT TOUT CALCUL DU TÉMOIN
+Pilote IA (Claude), 1er décembre 2026, 21 h 31 (heure de Paris). Auteur du Blob Principle : Rudolphe Mirante.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+1. D'OÙ VIENT CE TÉMOIN
+J'ai envoyé à ChatGPT, à 21 h 27, les résultats de l'essai libre (echanges/msg_fil_5_reponse_7.txt). Sa réponse, lue en entier à 21 h 29, attaque
+ma lecture : un constituant très lié peut garder son rang pour une raison purement statistique, son nombre de liens ne bougeant que par petites
+variations. Il propose un témoin : un processus qui ne connaît que le nombre de liens et ses probabilités de monter ou de descendre.
+Sa prédiction, provisoire et non scellée, mot pour mot : « je prédis que le témoin statistique expliquera au moins 75 % de la tenue du degré
+observée à 1 000 q dans le bras sans bain, aux deux tailles ».
+
+2. LA FORME DU TÉMOIN ICI, ET L'ÉCART À SA PROPOSITION
+Programme : x47_poche_temoin.py. Chaque constituant est une chaîne de Markov sur son nombre de liens, indépendante des autres ; la matrice de
+passage est celle observée entre deux relevés consécutifs (une unité de q), tous constituants confondus. Le témoin rend donc par construction la
+statistique à une unité de q. On lui demande la tenue aux décalages 20, 100, 500, 1000 et 2000, avec le même estimateur que pour les relevés, sur
+autant de constituants et de relevés, huit répliques par chaîne lue, graine du tirage 4801.
+Écart : ChatGPT demandait les probabilités à l'échelle du mouvement élémentaire. Elles n'ont pas été relevées. La matrice à une unité de q contient
+ce que ces probabilités donneraient si le nombre de liens était une chaîne de Markov à l'échelle du mouvement.
+Ajustement et lecture sur des chaînes différentes, puis rôles échangés. L = 4 : lot 1 = graines 48101 et 48102, lot 2 = 48103 et 48104.
+L = 5 : lot 1 = graine 48501, lot 2 = graine 48502.
+« Part rendue » au décalage l : tenue du témoin divisée par la tenue lue, moyennes sur les chaînes lues.
+
+3. CE QUE J'AI VU AVANT CE SCELLÉ
+Tout l'essai libre : x47_poche_lecture_L4.out, x47_poche_lecture_L5.out, x47_poche_ajout_L4.out, x47_poche_ajout_L5.out. Je connais donc les tenues
+lues (sans bain, à 1000 q : 0,440 à L = 4 et 0,393 à L = 5).
+Le contrôle du témoin sur des relevés fabriqués (x47_essai_poche_temoin.out) : il rend la tenue quand le nombre de liens est une chaîne de Markov,
+et presque rien quand une variable cachée lente le porte.
+Aucune matrice de passage n'a été calculée sur les relevés du moteur. Aucun témoin n'a été tiré sur eux.
+
+4. CE QUE J'ATTENDS
+T1 (60 sur 100). Sans bain, à L = 4, le témoin rend moins de 75 % de la tenue lue à 1000 q : la prédiction provisoire de ChatGPT tombe à L = 4.
+T2 (55 sur 100). De même à L = 5.
+T3 (65 sur 100). À 20 q, à L = 4, le témoin est à moins de 0,05 de la tenue lue dans chacun des trois bras.
+Ma raison pour T1, qui peut être fausse : d'après la tenue à une unité de q (0,992) et l'écart type entre constituants (7,1), le carré de
+l'accroissement du nombre de liens sur une unité de q vaut environ 0,8 ; sur une étendue de 25 liens, une marche de ce pas oublie son rang en
+quelques centaines de q. Sauf si la répartition a deux bosses séparées par un creux rarement franchi, ce que la matrice saurait rendre.
+
+5. CE QUE J'EN CONCLURAI, ET RIEN DE PLUS
+ - Si le témoin rend au moins 75 % : la tenue du rang s'explique par la marche lente du nombre de liens. Aucune organisation n'est à invoquer ;
+   ChatGPT a raison, et ma lecture a. de 21 h 27 est à retirer.
+ - S'il rend nettement moins : le rang est tenu par autre chose que le nombre de liens. Quoi, cet essai ne le dit pas. Ce n'est toujours ni une
+   poche, ni une unité, et le protocole de la séance suivante reste à sceller avec l'accord de l'auteur.
+ - Essai libre, deux tailles, peu de chaînes : aucune loi, aucune limite.

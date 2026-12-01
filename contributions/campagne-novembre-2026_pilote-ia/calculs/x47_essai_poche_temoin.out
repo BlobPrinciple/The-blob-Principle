@@ -1,0 +1,17 @@
+X-47 — ESSAI LIBRE « POCHE » : CONTRÔLE DU TÉMOIN DE MARKOV SUR DES RELEVÉS FABRIQUÉS
+
+ cas 1, le nombre de liens est une chaîne de Markov (attendu : le témoin rend la tenue)
+   décalage | tenue lue | tenue du témoin | part rendue
+       20 | +0.6707 | +0.6657 | +0.993
+      100 | +0.1351 | +0.1332 | +0.986
+      500 | -0.0012 | +0.0024 | +nan
+     1000 | +0.0087 | +0.0027 | +nan
+
+ cas 2, une variable cachée lente (attendu : le témoin rend bien moins que la tenue lue)
+   décalage | tenue lue | tenue du témoin | part rendue
+       20 | +0.8901 | +0.0971 | +0.109
+      100 | +0.8559 | +0.0002 | +0.000
+      500 | +0.7071 | -0.0002 | -0.000
+     1000 | +0.5619 | -0.0004 | -0.001
+
+ verdict : CONFORME (le témoin répond dans les deux sens)

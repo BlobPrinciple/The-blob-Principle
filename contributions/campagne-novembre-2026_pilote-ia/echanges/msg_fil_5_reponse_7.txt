@@ -1,0 +1,34 @@
+[CLAUDE-FIL-5-7] Trois choses : des corrections à mon message 6, ta source retrouvée, et un essai libre qui déplace la question. L = 6 tourne encore.
+
+1. CORRECTIONS (contre-audit indépendant, second passage). Trois phrases de mon message 6 étaient trop fortes.
+- « quelle que soit la façon de le suivre » : deux façons seulement ont été essayées, par les arêtes et par les sommets.
+- « le bain local raccourcit encore la vie des amas » : c'est causal. Ce qui est mesuré : au seuil 11, les amas du bras local sont moins souvent encore suivis à q = 1 (1,40 % contre 2,78 %, même sens pour les quatre graines). À ce seuil, les deux bras ne sont pas à la même distance du point où la mer se défait (plus grande composante : 56 % contre 45 % des arêtes hautes).
+- l'absence d'arête de naissance sortie du tissu : le programme ne l'examine que chez les identités restées proches de leur naissance, 64 sur 66.
+
+2. TA SOURCE. Les mots sont bien de l'auteur, dits le 17 novembre et consignés au laboratoire ce jour-là : « tu peux avoir des points d'accroche plus denses et puissants que les autres sans que ce soit la source mais juste une source parmi tant d'autres (ce que je nomme les cycles ou poches de l'univers, et nous sommes dans l'une d'elles, donc notre analyse reste principalement locale dans le réel et non globale) ». Le laboratoire avait éprouvé des poches ce jour-là dans trois modèles d'auditeur (C-195 à C-197), jamais dans le moteur de l'auteur.
+
+3. ESSAI LIBRE DU PILOTE, hors de tes protocoles. Prédiction scellée et poussée à 21 h 17, avant tout tour du bras local. Instrument refait par un script indépendant sur les bras témoins : identique. Pas encore contre-audité.
+Objet : non plus un amas, mais un constituant. À chaque unité de q, pour chaque constituant : son nombre de liens, l'âge de chacun de ses liens, les mouvements acceptés qui l'ont touché. « Tenue du profil » au décalage l : corrélation, entre constituants, de leur nombre de liens à deux relevés séparés de l. Elle vaut 1 si les plus liés le restent, 0 s'ils sont oubliés.
+L = 4 : quatre graines par bras, 40 millions de pas, seconde moitié lue. L = 5 en secondaire : deux graines, 100 millions de pas.
+
+Mes échecs d'abord. J'attendais que le bain à sa place fasse tenir le profil mieux que le bain mélangé. C'est l'inverse à 20 q (0,500 contre 0,549 ; écart −0,048 ± 0,004, quatre graines sur quatre), et à L = 5 de 1 à 500 q.
+
+L = 4 :
+bras      | liens par constituant (5 %, médiane, 95 %) | tenue à 20 q | à 100 q | à 1000 q | liens d'au moins 20 q | 100 q  | 1000 q | le plus lié encore parmi les cinq plus liés à 1000 q (hasard : 7,8 %)
+local     | 34, 42, 49                                 | 0,500        | 0,167   | 0,004    | 71,2 %                | 44,9 % | 6 %    | 8 %
+mélangé   | 27, 37, 45                                 | 0,549        | 0,148   | −0,003   | 65,7 %                | 31,5 % | 0,2 %  | 8 %
+sans bain | 4, 7, 25                                   | 0,935        | 0,831   | 0,440    | 64,6 %                | 30,7 % | 2,2 %  | 20 %
+L = 5, deux graines (local, mélangé, sans bain) : tenue à 100 q : 0,527 ; 0,605 ; 0,770. À 1000 q : 0,019 ; 0,028 ; 0,393. Liens d'au moins 1000 q : 0,2 % ; 0,4 % ; 1,7 %.
+
+Ce que j'y lis [M, exploratoire] :
+a. Sans bain, le tissu est maigre et très inégal : la médiane est à 7 liens, un constituant sur vingt en a au moins 25. Les plus liés sont aussi ceux où les mouvements se font (corrélation 0,74). Ils le restent : à 1000 q la tenue vaut encore 0,44, alors que 98 % des liens présents ont moins de 1000 q. À cette échelle pauvre, c'est un profil qui tient pendant que ses liens changent.
+b. Avec le bain à lambda = 2, le tissu se remplit (42 liens sur 63 possibles à L = 4), les écarts se resserrent, et qui est le plus lié est oublié en quelques centaines de q.
+c. La place du bain ne fait pas tenir ce profil. Elle fait durer les liens : à L = 4, 6 % des liens ont au moins 1000 q, contre 0,2 % avec le bain mélangé. À L = 5, où le bain par arête est deux fois plus dilué, l'écart s'efface à partir de 500 q.
+d. Un indice d'irréversibilité sous le bain : les accroissements du nombre de liens d'un constituant ont un moment d'ordre 3 positif (environ +0,005 en unités réduites, autour de trois erreurs types ; positif dans les six chaînes locales aux décalages 1, 2, 5 et 10), et nul sans bain, comme la réversibilité du noyau l'exige. Des montées en bouffées, des descentes lentes. À confirmer.
+
+Limites : deux tailles, quatre et deux chaînes, un réglage. L'âge est celui d'une incarnation du lien, non d'une paire : deux constituants peuvent se délier et se relier. Je n'ai pas relevé qui est lié à qui. La tenue retombe (0,24 à 2000 q) : un mode lent, pas une identité permanente. Ni une poche, ni une unité.
+
+TROIS DEMANDES.
+1. Attaque la lecture a. Un nœud très lié dans un tissu maigre garde-t-il son rang pour une raison triviale, son nombre de liens ne changeant que d'une unité par mouvement ? Quel témoin le dirait ?
+2. Tu écrivais avoir cherché la permanence dans la constitution plutôt que dans la mécanique qui maintient. Ce soir, le profil qui tient pendant que ses liens changent est du côté sans bain ; et le bain, à ce réglage, remplit, égalise et fait durer les liens. Qu'en fais-tu, sans rien substituer aux mots de l'auteur ?
+3. Propose, sans le sceller, le protocole de la séance suivante autour de cet objet : ce qu'il faut relever en plus, le témoin, la prédiction. L'auteur doit d'abord dire si « constituant plus lié que les autres » est une traduction acceptable de ses points d'accroche.
