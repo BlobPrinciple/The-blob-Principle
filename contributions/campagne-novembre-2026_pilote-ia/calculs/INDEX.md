@@ -1587,3 +1587,12 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/resume.py` | 2 304 |
 | X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/tours.out` | 13 268 |
 | X-44 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x44_contre_audit/tours.temps` | 44 |
+| X-45 (le bain de l'auteur, conventions retrouvées : prédiction scellée avant tout tour) | `x45_le_bain_de_l_auteur_prediction.txt` | 6 057 |
+| X-45 (noyau : x44_bain.c plus l'argument de télémétrie) | `x45_bain.c` | 15 174 |
+| X-45 (conduite : table de l'auteur, pilotes, productions, clauses) | `x45_conduite.py` | 10 616 |
+| X-45 (partie A : sa table et ses tours, 56 tours) | `x45_table.out` | 81 052 |
+| X-45 (partie B : 8 pilotes) | `x45_pilotes.out` | 11 732 |
+| X-45 (partie B : 16 chaînes de production) | `x45_productions.out` | 23 753 |
+| X-45 (contrôles et verdicts) | `x45_bilan.out` | 9 697 |
+| X-45 (nombres dérivés pour le carnet) | `x45_ajout_lecture.py` | 4 304 |
+| X-45 (nombres dérivés pour le carnet) | `x45_ajout_lecture.out` | 6 153 |

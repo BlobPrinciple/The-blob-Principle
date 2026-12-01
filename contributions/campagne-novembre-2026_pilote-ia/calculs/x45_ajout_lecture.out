@@ -1,0 +1,303 @@
+{
+ "A1_ecarts_a_sa_table_en_pour_cent": {
+  "0.5": {
+   "N3": -0.83,
+   "bain": 1.6,
+   "acceptation": 5.4
+  },
+  "1.0": {
+   "N3": -0.44,
+   "bain": -0.01,
+   "acceptation": 0.91
+  },
+  "2.0": {
+   "N3": -0.41,
+   "bain": 0.76,
+   "acceptation": 1.49
+  }
+ },
+ "A2_ecarts_a_ses_tours_en_pour_cent": {
+  "3 M": [
+   1175.82,
+   1176.65,
+   -0.07
+  ],
+  "9 M": [
+   1269.86,
+   1274.22,
+   -0.34
+  ],
+  "12 M": [
+   1275.11,
+   1275.885,
+   -0.06
+  ],
+  "27 M": [
+   1280.02,
+   1279.35,
+   0.05
+  ]
+ },
+ "A2_bain_12M": [
+  0.84269,
+  0.8373,
+  0.64
+ ],
+ "effet_de_sa_telemetrie_sur_N3_en_pour_cent": {
+  "A-lam0.5-6M": 0.03,
+  "A-lam1.0-6M": -0.09,
+  "A-lam2.0-6M": -0.07,
+  "A-lam2.0-3M": -0.5,
+  "A-lam2.0-9M": -0.04,
+  "A-lam2.0-12M": -0.04,
+  "A-lam2.0-27M": -0.05
+ },
+ "mesures_par_tour_a_12M_sa_telemetrie": {
+  "obtenues": [
+   4851,
+   4862,
+   4816,
+   4884
+  ],
+  "attendues": 22500,
+  "chez_l_auteur": "4 781 à 4 987"
+ },
+ "etendue_entre_graines_en_pour_cent": {
+  "A-lam0.5-6M-tel1": 0.65,
+  "A-lam1.0-6M-tel1": 1.04,
+  "A-lam2.0-6M-tel1": 0.41,
+  "A-lam2.0-3M-tel1": 0.67,
+  "A-lam2.0-9M-tel1": 0.18,
+  "A-lam2.0-12M-tel1": 0.3,
+  "A-lam2.0-27M-tel1": 0.48
+ },
+ "partie_B": {
+  "F1-pas-lam2-L4": {
+   "N1_sur_N0": 20.9461,
+   "N3_par_depart": [
+    1277.293,
+    1275.815
+   ],
+   "bain_par_arete": 0.83906,
+   "bain_total": 1124.53,
+   "acceptation": 0.11298,
+   "mu_moins_lambda_bain": 1.322,
+   "valence_moyenne": 5.7135,
+   "distance_moyenne": 1.335,
+   "ESS": [
+    135.8,
+    150.0
+   ],
+   "tau_pilote_en_pas": 48234,
+   "pas_par_chaine": 15000000,
+   "N1_sur_N0_du_pilote": 20.9906,
+   "ecart_pilote_production_en_pour_cent": 0.21,
+   "pas_du_pilote": 400000000
+  },
+  "F1-pas-lam2-L5": {
+   "N1_sur_N0": 22.0851,
+   "N3_par_depart": [
+    2639.073,
+    2632.195
+   ],
+   "bain_par_arete": 0.37199,
+   "bain_total": 1026.64,
+   "acceptation": 0.10271,
+   "mu_moins_lambda_bain": 2.256,
+   "valence_moyenne": 5.7283,
+   "distance_moyenne": 1.6442,
+   "ESS": [
+    122.3,
+    121.6
+   ],
+   "tau_pilote_en_pas": 216601,
+   "pas_par_chaine": 55000000,
+   "N1_sur_N0_du_pilote": 22.097,
+   "ecart_pilote_production_en_pour_cent": 0.05,
+   "pas_du_pilote": 1600000000
+  },
+  "F1-pas-lam2-L6": {
+   "N1_sur_N0": 16.774,
+   "N3_par_depart": [
+    3407.08,
+    3407.323
+   ],
+   "bain_par_arete": 0.27936,
+   "bain_total": 1011.84,
+   "acceptation": 0.10123,
+   "mu_moins_lambda_bain": 2.441,
+   "valence_moyenne": 5.6423,
+   "distance_moyenne": 1.9519,
+   "ESS": [
+    123.4,
+    121.0
+   ],
+   "tau_pilote_en_pas": 366645,
+   "pas_par_chaine": 95000000,
+   "N1_sur_N0_du_pilote": 16.7671,
+   "ecart_pilote_production_en_pour_cent": -0.04,
+   "pas_du_pilote": 3200000000
+  },
+  "F2-balayage-lam2-L5": {
+   "N1_sur_N0": 31.9111,
+   "N3_par_depart": [
+    3867.588,
+    3860.198
+   ],
+   "bain_par_arete": 0.49734,
+   "bain_total": 1983.54,
+   "acceptation": 0.10162,
+   "mu_moins_lambda_bain": 2.005,
+   "valence_moyenne": 5.812,
+   "distance_moyenne": 1.4861,
+   "ESS": [
+    66.7,
+    89.3
+   ],
+   "tau_pilote_en_pas": 268055,
+   "pas_par_chaine": 70000000,
+   "N1_sur_N0_du_pilote": 31.9714,
+   "ecart_pilote_production_en_pour_cent": 0.19,
+   "pas_du_pilote": 1600000000
+  },
+  "F2-balayage-lam2-L6": {
+   "N1_sur_N0": 41.1381,
+   "N3_par_depart": [
+    8665.15,
+    8674.54
+   ],
+   "bain_par_arete": 0.37361,
+   "bain_total": 3319.55,
+   "acceptation": 0.09839,
+   "mu_moins_lambda_bain": 2.253,
+   "valence_moyenne": 5.8541,
+   "distance_moyenne": 1.6172,
+   "ESS": [
+    111.8,
+    113.9
+   ],
+   "tau_pilote_en_pas": 707399,
+   "pas_par_chaine": 180000000,
+   "N1_sur_N0_du_pilote": 41.2092,
+   "ecart_pilote_production_en_pour_cent": 0.17,
+   "pas_du_pilote": 3200000000
+  },
+  "F3-balayage-lam0.5-L4": {
+   "N1_sur_N0": 10.7278,
+   "N3_par_depart": [
+    621.16,
+    624.0
+   ],
+   "bain_par_arete": 1.5771,
+   "bain_total": 1081.61,
+   "acceptation": 0.10883,
+   "mu_moins_lambda_bain": 2.211,
+   "valence_moyenne": 5.4407,
+   "distance_moyenne": 1.6829,
+   "ESS": [
+    55.9,
+    157.6
+   ],
+   "tau_pilote_en_pas": 53080,
+   "pas_par_chaine": 15000000,
+   "N1_sur_N0_du_pilote": 10.7719,
+   "ecart_pilote_production_en_pour_cent": 0.41,
+   "pas_du_pilote": 400000000
+  },
+  "F3-balayage-lam0.5-L5": {
+   "N1_sur_N0": 13.0833,
+   "N3_par_depart": [
+    1511.463,
+    1509.362
+   ],
+   "bain_par_arete": 1.24733,
+   "bain_total": 2038.36,
+   "acceptation": 0.10445,
+   "mu_moins_lambda_bain": 2.376,
+   "valence_moyenne": 5.5414,
+   "distance_moyenne": 1.8686,
+   "ESS": [
+    114.4,
+    124.1
+   ],
+   "tau_pilote_en_pas": 169993,
+   "pas_par_chaine": 45000000,
+   "N1_sur_N0_du_pilote": 13.079,
+   "ecart_pilote_production_en_pour_cent": -0.03,
+   "pas_du_pilote": 1600000000
+  },
+  "F3-balayage-lam0.5-L6": {
+   "N1_sur_N0": 14.7053,
+   "N3_par_depart": [
+    2950.97,
+    2969.74
+   ],
+   "bain_par_arete": 1.07476,
+   "bain_total": 3412.22,
+   "acceptation": 0.10114,
+   "mu_moins_lambda_bain": 2.463,
+   "valence_moyenne": 5.592,
+   "distance_moyenne": 2.0182,
+   "ESS": [
+    120.5,
+    60.9
+   ],
+   "tau_pilote_en_pas": 453288,
+   "pas_par_chaine": 115000000,
+   "N1_sur_N0_du_pilote": 14.7389,
+   "ecart_pilote_production_en_pour_cent": 0.23,
+   "pas_du_pilote": 3200000000
+  }
+ },
+ "rapports": {
+  "par_pas_lambda_2": [
+   1.0544,
+   0.8008,
+   0.7595
+  ],
+  "par_balayage_lambda_2": [
+   1.5235,
+   1.964,
+   1.2891
+  ],
+  "par_balayage_lambda_0.5": [
+   1.2196,
+   1.124
+  ],
+  "si_N1_sur_N0_croissait_comme_N0": [
+   1.953,
+   1.728
+  ]
+ },
+ "borne_du_bain_total_DEP_fois_K": {
+  "par_paliers": 9995.0,
+  "continu_par_pas": 9995.0
+ },
+ "L4_lambda_2_stationnaire": {
+  "N3_deux_departs": [
+   1277.293,
+   1275.815
+  ],
+  "moyenne": 1276.55,
+  "auteur_noyau_corrige": 1277.22,
+  "bain": 0.83906,
+  "bain_auteur": 0.84641
+ },
+ "exposant_de_la_distance_en_N0_entre_L4_et_L6": {
+  "par_pas_lambda_2": 0.312,
+  "par_balayage_lambda_2": 0.158,
+  "par_balayage_lambda_0.5": 0.149
+ },
+ "budget": {
+  "tours_de_la_table": 56,
+  "pas_de_la_table": 552000000,
+  "pilotes": 8,
+  "pas_des_pilotes": 15200000000,
+  "chaines_de_production": 16,
+  "pas_des_productions": 1180000000,
+  "ESS_min_max": [
+   55.9,
+   157.6
+  ]
+ }
+}

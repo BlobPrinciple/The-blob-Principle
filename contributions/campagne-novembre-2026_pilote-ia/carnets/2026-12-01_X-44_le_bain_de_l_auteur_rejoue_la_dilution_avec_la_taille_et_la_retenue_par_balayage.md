@@ -6,6 +6,8 @@ Auteur du Blob Principle : Rudolphe Mirante. La cosmogonie lui appartient et n'a
 
 Parole de l'auteur, 30 novembre, 17 h 42 (orthographe normalisée) : « Pousse au maximum possible et va au-delà de tout ce que tu as fait à ce jour. Je veux que tu démontres la cosmogonie. » Cette pièce ne démontre pas la cosmogonie.
 
+**Erratum du 1er décembre, 15 h (X-45).** Ce carnet écrit que le dépôt et la décroissance du bain ne sont fixés nulle part. C'est faux : ils l'étaient dans une séance passée du Projet de l'auteur (DEP = 0,01 ; DEC = 0,999), que je n'avais pas cherchée. Les valeurs prises ici, (1 ; 0,9), décrivent un noyau voisin, non son bain. Lire [X-45](2026-12-01_X-45_le_bain_de_l_auteur_avec_ses_conventions_retrouvees_sa_table_rejouee_et_la_taille.md). Le texte ci-dessous est laissé tel quel.
+
 Sections 456 à 462. Statuts : [T] démontré, [M] mesuré, [H] hypothèse, [OPEN] ouvert, [FAIL] échec. Un calcul qui échoue réfute une traduction, jamais la cosmogonie.
 
 ---

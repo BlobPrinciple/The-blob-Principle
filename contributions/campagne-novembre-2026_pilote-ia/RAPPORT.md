@@ -752,6 +752,18 @@ Détail : [carnet X-24](carnets/2026-11-22_X-24_contact_lorentz_moteur.md). **TO
 
 **Ce que cela ne donne pas.** Ni criticité mesurée, ni dimension, ni matière. Une question pour l'auteur : dans quoi se compte la mémoire du bain.
 
+## 8 duotricies. Ajout du 1er décembre : X-45 — le bain de l'auteur, avec ses conventions retrouvées
+
+**Aucun verrou ne bouge : TOE 0/7.** Carnet : [`carnets/2026-12-01_X-45_le_bain_de_l_auteur_avec_ses_conventions_retrouvees_sa_table_rejouee_et_la_taille.md`](carnets/2026-12-01_X-45_le_bain_de_l_auteur_avec_ses_conventions_retrouvees_sa_table_rejouee_et_la_taille.md), sections 463 à 468. Prédiction scellée et poussée avant tout tour à ces valeurs (commit 008a574). Contre-audit demandé.
+
+**Ce qui est faux ou manque, d'abord.** X-44 écrivait que le dépôt et la décroissance du bain n'étaient fixés nulle part : ils l'étaient, dans une séance passée du Projet de l'auteur, que je n'avais pas cherchée. Mes valeurs de X-44 étaient fausses d'un facteur cent chacune. Je n'ai pas le fichier source : le noyau est rebâti sur ses sept conventions. Mon hypothèse d'un palier en balayages est contredite. Trois tailles ; aucune limite mesurée.
+
+**Est-ce son noyau [M].** Avec DEP = 0,01 et DEC = 0,999, sa table du tome V344 est rendue, neuf nombres sur neuf (volumes à 0,8 % près au plus), ainsi que ses tours gravés à λ = 2 : 1 175,82 contre 1 176,65 ; 1 269,86 contre 1 274,22 ; 1 280,02 contre 1 279,35. Sa télémétrie d'alors, qu'il a retirée, déplace le volume de moins de 0,1 % dès 6 millions de pas.
+
+**La taille [M], arêtes par sommet pour L = 4, 5, 6.** Demi-vie en pas, λ = 2 : 20,95 ; 22,09 ; 16,77 — le bain cède à L = 6. [T] Le bain total ne dépasse jamais DEP·K = 9 995 : tel qu'il est écrit, son biais moyen s'éteint quand le tissu grandit. Demi-vie en balayages, variante du pilote : 20,95 ; 31,91 ; 41,14 à λ = 2 et 10,73 ; 13,08 ; 14,71 à λ = 0,5 — le tissu gonfle avec la taille, de moins en moins vite, sans arrêt vu.
+
+**Ce que cela ne donne pas.** Ni criticité, ni dimension, ni matière. La question reste à l'auteur : dans quoi se compte la mémoire du bain.
+
 ## 9. Les prochaines épreuves
 
 1. **L'exclusion entre simplexes** : un porteur ne traverse pas une face. C'est la donnée de l'auteur, et le modèle ne la respecte pas encore.
