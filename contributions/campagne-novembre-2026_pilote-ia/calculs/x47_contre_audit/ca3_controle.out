@@ -1,0 +1,8 @@
+X-47, contre-audit, troisième passage : sorties de ca3_controle.sh.
+- Tour court (L = 4, bras local, graine 4848, 300 000 pas) : x47_poche.c contre x47_upt.c, tous les champs du premier programme identiques ;
+  285 relevés écrits, q final 540,165.
+- ca3_controle.py, à partir de la seule trace : 285 relevés refaits ; pas des relevés identiques ; écart maximal sur q : 0 ; écarts sur les
+  12 comptes d'âge : 0 ; sur les tétraèdres : 0 ; sur les mouvements par constituant : 0 ; écart relatif maximal sur le bain porté : 5,9e-08
+  (précision du float32).
+- Chaîne de production L = 4, local, graine 48101, rejouée (7 s) : fichier binaire identique octet pour octet à celui du dossier de travail ;
+  ligne JSON identique à celle de x47_poche.out.gz.

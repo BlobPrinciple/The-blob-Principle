@@ -1673,3 +1673,82 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-46 (partie R : lecture du rejeu hors laboratoire) | `x46_rejeu_lecture.out` | 2 424 |
 | X-46 (partie R : lecture du rejeu hors laboratoire) | `x46_rejeu_lecture.py` | 6 647 |
 | X-46 (partie S : 144 tours au protocole du tome) | `x46_table.out` | 177 113 |
+| X-47 (prédiction du pilote sur X47-PR2 et X47-PR3, scellée avant de lire la production) | `x47_PR2_PR3_prediction.txt` | 7 242 |
+| X-47 (prédiction du pilote sur X47-PR4, scellée avant tout tour sur ses graines) | `x47_PR4_prediction.txt` | 5 702 |
+| X-47 (nombres dérivés : voisins, bain par arête, durées en changements par arête) | `x47_ajout_lecture.out` | 4 924 |
+| X-47 (nombres dérivés : voisins, bain par arête, durées en changements par arête) | `x47_ajout_lecture.py` | 4 467 |
+| X-47 (bilan de X47-PR1) | `x47_bilan.out` | 25 069 |
+| X-47 (bilan de X47-PR2 et de X47-PR3) | `x47_bilan2.out` | 9 398 |
+| X-47 (conduite scellée : campagne, portes de convergence, bilan de X47-PR1) | `x47_conduite.py` | 13 148 |
+| X-47 (conduite : fenêtres, identité des programmes, bilan de X47-PR2 et X47-PR3) | `x47_conduite2.py` | 10 838 |
+| X-47 (conduite et bilan de X47-PR4) | `x47_conduite4.py` | 5 051 |
+| X-47 (essai libre : conduite des tours) | `x47_conduite_poche.py` | 1 633 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca2_citations.out` | 3 599 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca2_citations.py` | 1 255 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca2_pr4_rejeu.out` | 1 314 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca2_pr4_rejeu.sh` | 677 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca3_citations.out` | 6 441 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca3_controle.out` | 767 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca3_controle.py` | 4 435 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca3_controle.sh` | 740 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca3_poche.out` | 12 610 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca3_poche.py` | 6 499 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca4_L6.out` | 6 608 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca4_L6.py` | 3 446 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca4_citations.out` | 8 016 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca4_temoin_mouvement.out` | 1 050 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca_bilans_rejoues.out` | 25 664 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca_essais_courts.out` | 744 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca_essais_courts.sh` | 1 017 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca_recalcul.out` | 17 134 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca_recalcul.py` | 10 548 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca_tour.out` | 2 048 |
+| X-47 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x47_contre_audit/ca_tour.py` | 3 465 |
+| X-47 (contre-audit indépendant : rapport, deuxième passage) | `x47_contre_audit_2_rapport.md` | 5 187 |
+| X-47 (contre-audit indépendant : rapport, troisième passage, essai libre) | `x47_contre_audit_3_rapport.md` | 5 400 |
+| X-47 (contre-audit indépendant : rapport, quatrième passage, L = 6) | `x47_contre_audit_4_rapport.md` | 4 693 |
+| X-47 (contre-audit indépendant : rapport, premier passage) | `x47_contre_audit_rapport.md` | 5 947 |
+| X-47 (essai exploratoire, graines 4791 à 4794) | `x47_essai.out.gz` | 164 205 |
+| X-47 (contrôle indépendant de l'instrument des fenêtres) | `x47_essai_des_fenetres.out` | 1 715 |
+| X-47 (contrôle indépendant de l'instrument des fenêtres) | `x47_essai_des_fenetres.py` | 3 287 |
+| X-47 (contrôle des portes de convergence sur des séries fabriquées) | `x47_essai_des_portes.out` | 483 |
+| X-47 (contrôle indépendant de la détection et du suivi des motifs) | `x47_essai_du_suivi.out` | 1 956 |
+| X-47 (contrôle indépendant de la détection et du suivi des motifs) | `x47_essai_du_suivi.py` | 6 166 |
+| X-47 (essai libre : contrôle indépendant de l'instrument par constituant) | `x47_essai_poche.out` | 1 871 |
+| X-47 (essai libre : contrôle indépendant de l'instrument par constituant) | `x47_essai_poche.py` | 6 037 |
+| X-47 (essai libre : contrôle des estimateurs sur des relevés fabriqués) | `x47_essai_poche_lecture.out` | 1 485 |
+| X-47 (essai libre : contrôle des estimateurs sur des relevés fabriqués) | `x47_essai_poche_lecture.py` | 3 750 |
+| X-47 (essai libre : contrôle du témoin sur des relevés fabriqués) | `x47_essai_poche_temoin.out` | 762 |
+| X-47 (essai libre : contrôle du témoin sur des relevés fabriqués) | `x47_essai_poche_temoin.py` | 2 233 |
+| X-47 (contrôle indépendant de l'instrument de X47-PR4) | `x47_essai_pr4.out` | 2 601 |
+| X-47 (contrôle indépendant de l'instrument de X47-PR4) | `x47_essai_pr4.py` | 6 193 |
+| X-47 (identité des sorties des deux programmes sur 48 chaînes) | `x47_identite.out` | 563 |
+| X-47 (prédiction du pilote et conventions, scellées avant l'essai exploratoire) | `x47_les_unites_qui_durent_prediction.txt` | 8 920 |
+| X-47 (essai libre : le premier programme plus un relevé par constituant) | `x47_poche.c` | 27 010 |
+| X-47 (essai libre : sorties des dix-huit tours) | `x47_poche.out.gz` | 243 104 |
+| X-47 (essai libre : ajouts après lecture, non scellés) | `x47_poche_ajout.py` | 4 633 |
+| X-47 (essai libre : ajouts après lecture, non scellés) | `x47_poche_ajout_L4.out` | 5 038 |
+| X-47 (essai libre : ajouts après lecture, non scellés) | `x47_poche_ajout_L5.out` | 4 152 |
+| X-47 (essai libre : lecture des relevés par constituant) | `x47_poche_lecture.py` | 6 127 |
+| X-47 (essai libre : lecture des relevés par constituant) | `x47_poche_lecture_L4.out` | 7 732 |
+| X-47 (essai libre : lecture des relevés par constituant) | `x47_poche_lecture_L5.out` | 7 541 |
+| X-47 (essai libre : attentes du pilote, scellées avant tout tour du bras local) | `x47_poche_prediction.txt` | 7 073 |
+| X-47 (essai libre : témoin de Markov sur le nombre de liens, proposé par ChatGPT) | `x47_poche_temoin.py` | 4 074 |
+| X-47 (essai libre : témoin de Markov sur le nombre de liens, proposé par ChatGPT) | `x47_poche_temoin_L4.out` | 3 758 |
+| X-47 (essai libre : témoin de Markov sur le nombre de liens, proposé par ChatGPT) | `x47_poche_temoin_L5.out` | 3 397 |
+| X-47 (essai libre : témoin à l'échelle du mouvement élémentaire) | `x47_poche_temoin_mouvement.py` | 5 268 |
+| X-47 (essai libre : témoin à l'échelle du mouvement élémentaire) | `x47_poche_temoin_mouvement_L4.out` | 1 266 |
+| X-47 (essai libre : témoin à l'échelle du mouvement élémentaire) | `x47_poche_temoin_mouvement_L5.out` | 1 023 |
+| X-47 (essai libre : attente du pilote sur le témoin à l'échelle du mouvement, scellée avant son calcul) | `x47_poche_temoin_mouvement_prediction.txt` | 3 200 |
+| X-47 (essai libre : attentes du pilote sur le témoin, scellées avant tout calcul du témoin) | `x47_poche_temoin_prediction.txt` | 4 075 |
+| X-47 (programme de X47-PR4 : le premier plus l'horloge q et le suivi par sommets) | `x47_pr4.c` | 32 669 |
+| X-47 (X47-PR4 : huit tours) | `x47_pr4.out.gz` | 99 273 |
+| X-47 (bilan de X47-PR4) | `x47_pr4_bilan.out` | 4 071 |
+| X-47 (production, second programme, L = 4 : 24 chaînes) | `x47_production2_L4.out.gz` | 332 124 |
+| X-47 (production, second programme, L = 5 : 24 chaînes) | `x47_production2_L5.out.gz` | 344 769 |
+| X-47 (production, second programme, L = 6 : 24 chaînes) | `x47_production2_L6.out.gz` | 362 346 |
+| X-47 (production, premier programme, L = 4 : 24 chaînes) | `x47_production_L4.out.gz` | 328 533 |
+| X-47 (production, premier programme, L = 5 : 24 chaînes) | `x47_production_L5.out.gz` | 341 115 |
+| X-47 (profil statique par seuil de valence) | `x47_profil.out` | 8 138 |
+| X-47 (programme scellé : moteur du bain, trois bras, suivi des motifs de X47-PR1) | `x47_upt.c` | 22 779 |
+| X-47 (second programme : le premier plus les fenêtres de X47-PR2) | `x47_upt2.c` | 28 333 |

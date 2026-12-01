@@ -1,0 +1,35 @@
+1. LE TISSU, par taille et par bras (seconde moitié des chaînes)
+ L  bras      |    N3     |   N1    | voisins par constituant | part des paires liées | part des arêtes de valence >= 7 | bain total | bain par arête | activité | pas entre deux changements de valence d'une arête
+ 4  local     |    1280.0 |  1344.0 |                    42.0 |                 0.667 |                          0.3109 |     1125.2 |          0.837 |   0.1126 |       1326
+ 4  melange   |    1102.4 |  1166.4 |                    36.4 |                 0.579 |                          0.3059 |      924.6 |          0.793 |   0.0926 |       1400
+ 4  sans_bain |     269.1 |   333.1 |                    10.4 |                 0.165 |                          0.1548 |      506.6 |          1.521 |   0.0507 |        730
+ 5  local     |    2638.5 |  2763.5 |                    44.2 |                 0.357 |                          0.3144 |     1019.9 |          0.369 |   0.1021 |       3007
+ 5  melange   |    2279.3 |  2404.3 |                    38.5 |                 0.310 |                          0.3076 |      988.4 |          0.411 |   0.0989 |       2700
+ 5  sans_bain |     468.9 |   593.9 |                     9.5 |                 0.077 |                          0.1466 |      545.1 |          0.918 |   0.0546 |       1209
+ 6  local     |    3407.7 |  3623.7 |                    33.6 |                 0.156 |                          0.2995 |     1010.3 |          0.279 |   0.1011 |       3981
+ 6  melange   |    2850.8 |  3066.8 |                    28.4 |                 0.132 |                          0.2885 |      995.0 |          0.324 |   0.0996 |       3421
+ 6  sans_bain |     764.7 |   980.7 |                     9.1 |                 0.042 |                          0.1404 |      562.8 |          0.574 |   0.0563 |       1934
+
+2. RAPPORT N3 LOCAL / N3 MÉLANGÉ, par famille de départs et par moitié de la fenêtre mesurée
+ L = 4 : départs du germe 1.1615 ; départs d'un tour sans bain 1.1608 ; troisième quart des chaînes 1.1613 ; dernier quart 1.1610
+ L = 5 : départs du germe 1.1579 ; départs d'un tour sans bain 1.1572 ; troisième quart des chaînes 1.1581 ; dernier quart 1.1570
+ L = 6 : départs du germe 1.1954 ; départs d'un tour sans bain 1.1953 ; troisième quart des chaînes 1.1952 ; dernier quart 1.1954
+
+3. SURVIE DES AMAS (fenêtres de X47-PR2 ; seuils 11, 11, 9) : part des naissances encore suivies après k intervalles de 100 pas
+ L = 4, local     : 0.691 0.489 0.349 0.250 0.190 0.141 0.109 0.083 0.063 0.049 | demi-vie lue : 195 pas ; en changements de valence par arête : 0.147
+ L = 4, melange   : 0.738 0.556 0.413 0.310 0.235 0.180 0.136 0.105 0.082 0.064 | demi-vie lue : 239 pas ; en changements de valence par arête : 0.171
+ L = 4, sans_bain : 0.658 0.456 0.327 0.236 0.178 0.134 0.104 0.081 0.063 0.052 | demi-vie lue : 178 pas ; en changements de valence par arête : 0.244
+ L = 5, local     : 0.861 0.748 0.646 0.564 0.492 0.427 0.371 0.321 0.284 0.250 | demi-vie lue : 488 pas ; en changements de valence par arête : 0.162
+ L = 5, melange   : 0.856 0.734 0.632 0.549 0.479 0.416 0.359 0.310 0.271 0.237 | demi-vie lue : 470 pas ; en changements de valence par arête : 0.174
+ L = 5, sans_bain : 0.764 0.595 0.475 0.382 0.310 0.256 0.216 0.184 0.156 0.132 | demi-vie lue : 279 pas ; en changements de valence par arête : 0.231
+ L = 6, local     : 0.901 0.813 0.735 0.669 0.606 0.552 0.501 0.451 0.414 0.375 | demi-vie lue : 702 pas ; en changements de valence par arête : 0.176
+ L = 6, melange   : 0.892 0.792 0.703 0.630 0.565 0.504 0.453 0.412 0.374 0.337 | demi-vie lue : 607 pas ; en changements de valence par arête : 0.178
+ L = 6, sans_bain : 0.837 0.714 0.613 0.527 0.457 0.398 0.348 0.309 0.272 0.242 | demi-vie lue : 439 pas ; en changements de valence par arête : 0.227
+
+4. LES DEUX TAILLES À NOMBRE ÉGAL DE CHANGEMENTS PAR ARÊTE [descriptif]
+ local     : 1 000 pas à L = 5 valent 441 pas à L = 4 en changements par arête ; survie à L = 4 après 441 pas : 0.226 ; survie à L = 5 après 1 000 pas : 0.250
+ local     : 1 000 pas à L = 6 valent 755 pas à L = 5 en changements par arête ; survie à L = 5 après 755 pas : 0.344 ; survie à L = 6 après 1 000 pas : 0.375
+ melange   : 1 000 pas à L = 5 valent 519 pas à L = 4 en changements par arête ; survie à L = 4 après 519 pas : 0.225 ; survie à L = 5 après 1 000 pas : 0.237
+ melange   : 1 000 pas à L = 6 valent 789 pas à L = 5 en changements par arête ; survie à L = 5 après 789 pas : 0.316 ; survie à L = 6 après 1 000 pas : 0.337
+ sans_bain : 1 000 pas à L = 5 valent 604 pas à L = 4 en changements par arête ; survie à L = 4 après 604 pas : 0.133 ; survie à L = 5 après 1 000 pas : 0.132
+ sans_bain : 1 000 pas à L = 6 valent 625 pas à L = 5 en changements par arête ; survie à L = 5 après 625 pas : 0.246 ; survie à L = 6 après 1 000 pas : 0.242

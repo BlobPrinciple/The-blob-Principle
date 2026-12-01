@@ -1,0 +1,59 @@
+L = 6 : 24 chaînes ; variété non fermée : 0 ; seuil 7
+
+=== X47-PR1 et X47-PR3, L = 6 : 24 chaînes
+ local    : N3 moyen  3407.666 (chaînes 3402.7 à 3412.6) ; plus grande composante 1.00000, bloc minimal 1.0000 ; composantes par relevé (chaînes) 1.001 à 1.001
+            motifs par relevé (seconde moitié) 0.00000 ; identités 28 (censurées 2) ; décès 26 ; durée moyenne pondérée par décès 1.000 ; plus longue 1 ; survivants 0 ; naissances des cohortes retenues 0 ; cohortes retenues 993 (de 1000 à 1992) ; rho 0.000000 ; égalités 0
+            identités par chaîne [0, 0, 1, 1, 10, 6, 3, 7] ; durées log2 sommées [26, 0, 0, 0]
+ melange  : N3 moyen  2850.812 (chaînes 2848.1 à 2852.8) ; plus grande composante 1.00000, bloc minimal 1.0000 ; composantes par relevé (chaînes) 1.001 à 1.002
+            motifs par relevé (seconde moitié) 0.00000 ; identités 28 (censurées 1) ; décès 27 ; durée moyenne pondérée par décès 1.000 ; plus longue 1 ; survivants 0 ; naissances des cohortes retenues 0 ; cohortes retenues 993 (de 1000 à 1992) ; rho 0.000000 ; égalités 0
+            identités par chaîne [0, 0, 1, 0, 6, 5, 9, 7] ; durées log2 sommées [27, 0, 0, 0]
+ sans_bain: N3 moyen   764.738 (chaînes 764.4 à 765.1) ; plus grande composante 0.94204, bloc minimal 0.7855 ; composantes par relevé (chaînes) 2.033 à 2.048
+            motifs par relevé (seconde moitié) 0.17667 ; identités 272430 (censurées 0) ; décès 272427 ; durée moyenne pondérée par décès 1.044 ; plus longue 5 ; survivants 0 ; naissances des cohortes retenues 134382 ; cohortes retenues 993 (de 1000 à 1992) ; rho 0.000000 ; égalités 0
+            identités par chaîne [33745, 33435, 34387, 33944, 34674, 34251, 34435, 33559] ; durées log2 sommées [261362, 11006, 59, 0]
+ local / mélangé = 1.1953 ; par paires de même graine : moyenne 1.1953, écart type 0.0014, de 1.1937 à 1.1978
+   famille germe (4701-4704) : local / mélangé = 1.1954 ; mélangé / sans bain = 3.727
+   famille tour sans bain (4705-4708) : local / mélangé = 1.1953 ; mélangé / sans bain = 3.728
+   blocs 0-249 : local / mélangé = 1.1952 ; mélangé / sans bain = 3.728
+   blocs 250-499 : local / mélangé = 1.1954 ; mélangé / sans bain = 3.728
+   N3_quarts identiques au premier ? N3 moyen de la seconde moitié contre moyenne des quarts 3 et 4 : écart max 0.0003
+  local : arêtes de valence >= 7 1085.4 ; part 0.2995 ; relevés par chaîne 200000 ; identités 28 ; vues une seule fois 26 ; bain par arête 0.279
+  melange : arêtes de valence >= 7 884.8 ; part 0.2885 ; relevés par chaîne 200000 ; identités 28 ; vues une seule fois 27 ; bain par arête 0.324
+  sans_bain : arêtes de valence >= 7 137.7 ; part 0.1404 ; relevés par chaîne 200000 ; identités 272430 ; vues une seule fois 261362 ; bain par arête 0.574
+
+--- portes, L = 6 : R chapeau et taille effective, version d'ici / arviz 1.3.0 ; seuils 1,05 et 400
+  local     N3          R 1.0028 / 1.0028 ; ESS  3710.1 /  3682.9 ; passe / passe | ESS/R avec 250, 100, 50 blocs :   2098/1.005 ;    869/1.012 ;    224/1.026 | blocs vides : 0
+  local     bain_total  R 1.0110 / 1.0110 ; ESS  1403.6 /  1399.7 ; passe / passe | ESS/R avec 250, 100, 50 blocs :   1071/1.013 ;    507/1.022 ;    176/1.039 | blocs vides : 0
+  melange   N3          R 1.0017 / 1.0017 ; ESS  2808.1 /  2792.5 ; passe / passe | ESS/R avec 250, 100, 50 blocs :   1495/1.002 ;    673/1.005 ;    410/1.006 | blocs vides : 0
+  melange   bain_total  R 1.0046 / 1.0046 ; ESS  1158.3 /  1155.6 ; passe / passe | ESS/R avec 250, 100, 50 blocs :    859/1.005 ;    486/1.006 ;    335/1.007 | blocs vides : 0
+  sans_bain N3          R 1.0065 / 1.0065 ; ESS  1396.9 /  1393.0 ; passe / passe | ESS/R avec 250, 100, 50 blocs :    905/1.009 ;    489/1.015 ;    314/1.022 | blocs vides : 0
+  sans_bain bain_total  R 1.0072 / 1.0072 ; ESS  1000.1 /   998.2 ; passe / passe | ESS/R avec 250, 100, 50 blocs :    765/1.008 ;    480/1.010 ;    332/1.013 | blocs vides : 0
+
+=== X47-PR2, L = 6 : 24 chaînes avec fenêtres
+ local     seuil 11 : naissances 6365 ; survivants 2386 ; S = 0.37486 ; adéquation True ; 10 010 relevés par chaîne : True ; présents à k+10 = survivants : True ; égalités 0
+            courbe de survie (k+1 … k+10) : 0.901 0.813 0.735 0.669 0.606 0.552 0.501 0.451 0.414 0.375
+            S par chaîne : 0.3788 0.3764 0.3784 0.3529 0.3622 0.3764 0.3639 0.4096
+ melange   seuil 11 : naissances 6323 ; survivants 2129 ; S = 0.33671 ; adéquation True ; 10 010 relevés par chaîne : True ; présents à k+10 = survivants : True ; égalités 0
+            courbe de survie (k+1 … k+10) : 0.892 0.792 0.703 0.630 0.565 0.504 0.453 0.412 0.374 0.337
+            S par chaîne : 0.3574 0.3360 0.3338 0.3463 0.3232 0.3290 0.3407 0.3251
+ sans_bain seuil 9 : naissances 11345 ; survivants 2741 ; S = 0.24160 ; adéquation True ; 10 010 relevés par chaîne : True ; présents à k+10 = survivants : True ; égalités 2
+            courbe de survie (k+1 … k+10) : 0.837 0.714 0.613 0.527 0.457 0.398 0.348 0.309 0.272 0.242
+            S par chaîne : 0.2620 0.2321 0.2383 0.2520 0.2243 0.2328 0.2424 0.2481
+ S local / S mélangé = 1.113 ; chaînes où S local < S mélangé (même graine) : 0 sur 8 ; test des rangs signés (Wilcoxon, bilatéral) p = 0.0078
+ S local >= 0,02 : True ; S local >= 2 S mélangé : False ; écart >= 0,01 : True
+
+=== demi-vies, L = 6 : bras | demi-vie en pas (bras) | pas entre deux changements d'une arête | en changements | par chaîne : moyenne ± erreur
+  local     |    702 |   3981 | 0.176 | 0.176 ± 0.002 (de 0.168 à 0.187)
+  melange   |    607 |   3421 | 0.178 | 0.178 ± 0.003 (de 0.168 à 0.188)
+  sans_bain |    439 |   1934 | 0.227 | 0.227 ± 0.002 (de 0.216 à 0.237)
+
+=== demi-vies, L = 4 : bras | demi-vie en pas (bras) | pas entre deux changements d'une arête | en changements | par chaîne : moyenne ± erreur
+  local     |    195 |   1326 | 0.147 | 0.147 ± 0.002 (de 0.141 à 0.158)
+  melange   |    239 |   1400 | 0.171 | 0.171 ± 0.004 (de 0.152 à 0.194)
+  sans_bain |    178 |    730 | 0.244 | 0.244 ± 0.004 (de 0.235 à 0.268)
+
+=== demi-vies, L = 5 : bras | demi-vie en pas (bras) | pas entre deux changements d'une arête | en changements | par chaîne : moyenne ± erreur
+  local     |    488 |   3007 | 0.162 | 0.163 ± 0.001 (de 0.153 à 0.166)
+  melange   |    470 |   2700 | 0.174 | 0.174 ± 0.003 (de 0.163 à 0.184)
+  sans_bain |    279 |   1209 | 0.231 | 0.230 ± 0.003 (de 0.216 à 0.241)
+
+ bras à bain, trois tailles, chaînes entières : relevés 4320000 ; identités 77

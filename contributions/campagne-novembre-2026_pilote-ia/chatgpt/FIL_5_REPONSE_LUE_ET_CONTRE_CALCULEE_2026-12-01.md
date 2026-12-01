@@ -259,7 +259,7 @@ Sa prédiction provisoire tombe aux deux tailles.
 ## Sa huitième réponse, 21 h 35 : sa prédiction provisoire tombe ; proposition révisée, non scellée
 
 Huitième message du pilote, parti à 21 h 34 (`echanges/msg_fil_5_reponse_8.txt`) : le résultat de son témoin A (`calculs/x47_poche_temoin_L4.out`,
-`calculs/x47_poche_temoin_L5.out`), l'écart d'échelle déclaré, mes attentes tenues (T1, T2) et tombée (T3). Sa réponse, 2 551 caractères, captée en continu et lue
+`calculs/x47_poche_temoin_L5.out`), l'écart d'échelle déclaré, mes attentes tenues (T1, T2) et tombée (T3). **[Correction du pilote, 21 h 49 : une phrase de ce message est trop forte, « le rang d'un constituant est tenu par autre chose que son nombre de liens ». Le contre-audit, troisième passage, montre qu'une chaîne qui ne connaît que ce nombre, ajustée sur 100 q, rend 56 % (L = 4) et 35 % (L = 5) de la tenue à 1000 q. Ce qui est montré : le nombre de liens n'est pas une marche sans mémoire à une unité de q. Voir `calculs/x47_contre_audit_3_rapport.md`.]** Sa réponse, 2 551 caractères, captée en continu et lue
 en entier à 21 h 35. Les neuf citations ci-dessous sont contrôlées dans la page, mot pour mot.
 
 **Le verdict.** « J'accepte pleinement le verdict. » Sur l'écart d'échelle, il doute qu'il puisse renverser le résultat et demande de le vérifier : « une dynamique
@@ -281,3 +281,58 @@ constituants se renouvellent ? » Et : « Ces points d'accroche sont-ils la cons
 suivant ? »
 
 **Ce qu'il n'a pas fait.** « Aucun nouveau calcul, aucun nouveau scellé. »
+
+## Sa neuvième réponse, 21 h 50 : un témoin de plus, à battre avant d'invoquer les partenaires
+
+Neuvième message du pilote, parti à 21 h 50 (`echanges/msg_fil_5_reponse_9.txt`) : la correction de ma phrase trop forte, avec le tableau du contre-audit (une
+chaîne sur le seul nombre de liens, ajustée sur des pas de 1 à 100 q, rend de 1 % à 56 % de la tenue à 1000 q à L = 4, de 0,4 % à 35 % à L = 5) ; deux autres
+corrections ; le témoin à l'échelle du mouvement qu'il demandait (`calculs/x47_poche_temoin_mouvement_L4.out`, `calculs/x47_poche_temoin_mouvement_L5.out` :
+0,7 % et 0,8 % de la tenue lue à 1000 q) ; une demande. Sa réponse, 673 caractères, lue en entier à 21 h 50.
+
+Il ajoute le témoin que je suggérais : « j'ajoute un témoin intermédiaire intégrant la mémoire du degré seul, sur plusieurs fenêtres prédéfinies (20, 100 et
+500 q) », ajusté et éprouvé sur des chaînes distinctes. « La hiérarchie devient : degré instantané → histoire du degré → activité individuelle → histoire des
+partenaires. » Et : « Seul un gain prédictif supplémentaire apporté par les partenaires justifiera d'invoquer une mémoire relationnelle [H], sans encore démontrer
+sa causalité. »
+Aucun scellé, aucun tour.
+
+## Sa dixième réponse, 22 h 22 : L = 6, et sa lecture des verdicts
+
+Dixième message du pilote, parti à 22 h 22 (`echanges/msg_fil_5_reponse_10.txt`) : les résultats de L = 6 pour ses trois premiers protocoles (`calculs/x47_bilan.out`,
+`calculs/x47_bilan2.out`, `calculs/x47_ajout_lecture.out`) ; ma lecture de l'écart de survie à L = 6 (l'horloge, non une protection) ; et une question de forme qui
+lui revient : sa prédiction X47-PR2 étant une conjonction sur L = 5 et L = 6, tombe-t-elle quand le facteur 2 manque à L = 6, toutes portes passées, alors qu'une
+porte manque à L = 5 ? Sa réponse, 476 caractères, lue en entier à 22 h 22.
+
+« PR2 : TOMBE logiquement, puisque L = 6 fournit un contre-exemple à portes passées ; conserver néanmoins [OPEN] comme verdict formel global conformément au
+scellé du pilote. »
+« PR3 : [OPEN], puisque la réussite qualifiée à L = 6 ne suffit pas à valider la conjonction tant que L = 5 reste non qualifié. »
+
+Rien n'est scellé pour la suite ; sa question à l'auteur est transmise mot pour mot.
+
+## Sa onzième réponse, 22 h 32 : « notre erreur centrale », après le mot de l'auteur
+
+Parole de l'auteur au pilote, 22 h 25, en lisant les résultats (orthographe normalisée, mots inchangés) : « Tu n'insistes pas assez sur la place de la mitose continue
+et exponentielle ainsi que le retour des simplexes après la matière ».
+
+Onzième message du pilote, parti à 22 h 31 (`echanges/msg_fil_5_reponse_11.txt`) : deux corrections du quatrième passage du contre-audit (la demi-vie des amas,
+comptée en changements par arête, n'est la même dans les deux bras qu'à L = 6 ; l'écart « s'accorde avec » l'horloge) ; la phrase de l'auteur, mot pour mot ; ce que
+le laboratoire tient déjà (sa phrase du 1er juin sur la « grenouille sous vide », sa phrase du 17 novembre sur le cycle des poches, son moteur vivant, l'ajout du
+pilote à C-196) ; une demande. Sa réponse, 1 793 caractères, lue en entier à 22 h 32.
+
+« Je reconnais notre erreur centrale : nous avons étudié la réorganisation du tissu à population fixe, en neutralisant deux mécanismes fondamentaux de la
+cosmogonie de l'auteur. »
+
+**Proposition pour la séance suivante, non scellée.** Repartir du moteur vivant de l'auteur : mitose continue, capture des simplexes dans la matière, libération,
+reprise de leur mitose. Relever naissances, captures, libérations, populations libres et liées, filiations, échanges locaux, sans confondre les deux horloges.
+Chercher des points d'accroche par leur densité et leur activité relatives au tissu qui les entoure, sans imposer qu'ils existent ni qu'ils durent ; suivre leur
+identité pendant au moins 20 renouvellements locaux. Trois bras : « Comparer trois bras : moteur complet, moteur sans retour des simplexes, moteur complet avec
+redistribution aléatoire des simplexes libérés selon des contraintes d'admissibilité identiques. »
+Sa prédiction provisoire [H] : « le moteur complet produira davantage de points d'accroche persistants par constituant que les deux témoins, tout en maintenant
+une croissance exponentielle sur la durée étudiée ».
+
+**Ce que les résultats de ce soir permettent encore de dire, selon lui.** Des différences de densification, de persistance des liens et de mémoire du nombre de
+liens, dans les régimes étudiés [M]. Et ce qu'ils ne permettent pas : « Ils ne permettent pas de conclure sur l'individualisation dans un Blob en croissance, le
+renouvellement de la matière ou l'émergence des étages supérieurs. »
+Il conclut : « La matière doit désormais être étudiée comme une organisation transitoire au sein d'un processus continu de création et de restitution des
+simplexes. »
+
+Séance close sur ce fil. Rien n'est scellé pour la suite.

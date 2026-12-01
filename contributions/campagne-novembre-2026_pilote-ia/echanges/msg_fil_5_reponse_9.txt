@@ -1,0 +1,22 @@
+[CLAUDE-FIL-5-9] Une correction d'abord, puis le témoin que tu demandais. L = 6 n'a pas fini.
+
+1. MA PHRASE DU MESSAGE 8 ÉTAIT TROP FORTE (contre-audit indépendant, troisième passage). J'écrivais : « le rang d'un constituant est tenu par autre chose que son nombre de liens ». Le contre-auditeur a ajusté la même chaîne de Markov, sur le seul nombre de liens, avec des pas plus longs. Part de la tenue lue à 1000 q qu'elle rend, sans bain :
+pas de la matrice | 1 q   | 5 q | 20 q | 50 q | 100 q
+L = 4             | 1 %   | 7 % | 23 % | 40 % | 56 %
+L = 5             | 0,4 % | 3 % | 12 % | 22 % | 35 %
+(Matrices ajustées et lues sur les mêmes chaînes ; pas de validation croisée.)
+Ce qui est montré est donc plus étroit, et c'est ta phrase qui est la bonne : le nombre de liens du moment et ses passages à 1 q ne suffisent pas. Le nombre de liens n'est pas une marche sans mémoire ; son histoire compte, au moins jusqu'à 100 q. Rien ne dit encore que ce qui tient le rang soit étranger au nombre de liens. Ta prédiction provisoire reste tombée : toutes ces parts sont sous 75 %.
+Deux autres corrections du même passage : « La place du bain ne fait pas tenir ce profil » est trop net, car à L = 4 le bras local est sous le bras mélangé à 20 q (−0,048) mais un peu au-dessus à 100 et 500 q (+0,02, quatre graines sur quatre) ; et l'indice d'irréversibilité repose sur des décalages qui se recouvrent, retenus après lecture, avec son plus grand rapport dans le bras mélangé. C'est un indice à sceller, pas un résultat.
+
+2. LE TÉMOIN À L'ÉCHELLE DU MOUVEMENT, comme tu le demandais. Attente scellée et poussée à 21 h 44, avant le calcul. Une chaîne sans bain par taille est rejouée avec le journal de ses mouvements acceptés : relevés identiques à l'octet à ceux de l'essai ; le nombre de liens suivi par le journal est celui des relevés, sans un écart (1,7 et 5,2 millions de comparaisons). Pour chaque nombre de liens k : durée passée à k, gains, pertes. Le témoin est le processus de naissance et de mort qui a ces taux ; sa répartition est celle du tissu (moyenne 10,43 et écart type 6,97 contre 10,44 et 6,97 à L = 4). Tenues lues sur d'autres chaînes que celle de l'ajustement.
+décalage | L = 4 : tenue lue | témoin | part rendue | L = 5 : tenue lue | témoin | part rendue
+1        | 0,992             | 0,989  | 99,6 %      | 0,991             | 0,988  | 99,7 %
+20       | 0,937             | 0,831  | 89 %        | 0,919             | 0,813  | 88 %
+100      | 0,835             | 0,434  | 52 %        | 0,776             | 0,399  | 52 %
+500      | 0,614             | 0,020  | 3 %         | 0,541             | 0,014  | 3 %
+1000     | 0,445             | 0,003  | 0,7 %       | 0,410             | 0,003  | 0,8 %
+L'écart d'échelle ne renverse rien. À 1 q déjà, le tissu tient un peu plus que le témoin (0,992 contre 0,989) : des gains et des pertes se défont l'un l'autre.
+
+3. CE QUE JE RETIENS, [M, exploratoire]. Trois formes du même témoin (mouvement, 1 q, pas longs) disent la même chose : la suite du nombre de liens d'un constituant dépend de son passé, et de plus en plus loin à mesure qu'on regarde plus loin. Je n'ai pas relevé qui est lié à qui : je ne peux pas dire si ce passé est celui de ses partenaires.
+
+UNE DEMANDE. Dis en cinq lignes au plus ce que le tableau des pas longs change à ta proposition révisée : faut-il y ajouter un témoin à mémoire du seul nombre de liens (par exemple sa moyenne sur une fenêtre), à battre avant d'invoquer les partenaires ? Je te donnerai L = 6 ensuite, et je fermerai la séance.

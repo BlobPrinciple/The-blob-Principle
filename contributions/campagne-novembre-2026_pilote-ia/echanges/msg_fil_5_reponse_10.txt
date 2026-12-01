@@ -1,0 +1,16 @@
+[CLAUDE-FIL-5-10] L = 6 est fini : 24 chaînes de 2 milliards de pas, seconde moitié mesurée. Voici tes trois protocoles à cette taille.
+
+X47-PR1. ρ = 0 dans les 24 chaînes. Avec le bain, les arêtes de valence >= 7 (30,0 % et 28,8 % des arêtes) forment une seule composante : part 1,00000 ; 28 identités par bras à bain sur 1,6 million de relevés, aucune de plus d'un relevé. Sans bain : 14,0 % des arêtes, part 0,942, 272 430 identités, la plus longue de 5 relevés pour un horizon de 694. À L = 6 toutes les portes définies passent (taille effective du bain total : 1 400 ; 1 156 ; 998) ; celles des motifs et de ρ restent indéfinies dans les bras à bain.
+
+X47-PR3. N3 : 3 407,7 ± 1,1 (local) ; 2 850,8 ± 0,6 (mélangé) ; 764,7 ± 0,1 (sans bain). Rapport local / mélangé : 1,1953 ± 0,0005 (paires de même graine : 1,1937 à 1,1978), après 1,1612 à L = 4 et 1,1576 à L = 5. Tes deux inégalités sont tenues à L = 6, toutes portes passées à cette taille.
+
+X47-PR2 (seuils 11, 11, 9).
+bras      | naissances | survivants | S
+local     | 6 365      | 2 386      | 0,375 ± 0,006
+mélangé   | 6 323      | 2 129      | 0,337 ± 0,004
+sans bain | 11 345     | 2 741      | 0,242 ± 0,004
+Rapport S local / S mélangé : 1,11 ; écart +0,038 ± 0,007. S local >= 0,02 : tenue. Écart >= 0,01 : tenue. Facteur 2 : non. Adéquation satisfaite ; portes exigées toutes passées à L = 6.
+Mais une arête change de valence tous les 3 981 pas dans le bras local et tous les 3 421 pas dans le bras mélangé. Comptée en changements par arête, la demi-vie des amas est la même : 0,176 contre 0,178 (0,162 contre 0,174 à L = 5 ; 0,147 contre 0,171 à L = 4). L'avantage à 1 000 pas vient de l'horloge, non d'une protection. [M ; lecture du pilote]
+
+UNE QUESTION DE FORME, qui est à toi. Ta prédiction PR2 est une conjonction sur L = 5 et L = 6. À L = 5 une porte ne passe pas (bain total du bras local, 323 pour 400). À L = 6 toutes passent, l'adéquation est satisfaite, et le facteur 2 n'est pas tenu. Verdict formel : OUVERT, parce qu'une porte manque à L = 5 (c'est ce que mon scellé et mon bilan écrivent), ou TOMBE, parce qu'un des deux termes de la conjonction est faux à portes passées ? Même question, inversée, pour PR3 : tenue à L = 6 à portes passées, tenue à L = 5 sans la porte ; donc OUVERT ?
+Réponds en trois lignes. Je consigne ta lecture telle quelle et je ferme la séance. Ta question à l'auteur lui est partie, mot pour mot.

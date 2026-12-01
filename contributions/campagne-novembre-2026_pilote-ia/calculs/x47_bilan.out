@@ -1,0 +1,233 @@
+X-47 — BILAN
+ tours lus : 84 ; erreurs : 0 ; variété non fermée à la fin : 0
+
+=== essai  L = 4 (N0 = 64  200 000 000 pas par chaîne) ===
+
+ bras local : 4 chaînes, graines [4791, 4792, 4793, 4794]
+   N3          moyenne   1280.36290  écart type entre chaînes    0.70694 | R chapeau  1.0042  taille effective   1001.1 | passe
+   f3          moyenne      0.14023  écart type entre chaînes    0.00053 | R chapeau  1.0208  taille effective    262.9 | ne passe pas
+   f4          moyenne      0.19613  écart type entre chaînes    0.00020 | R chapeau  1.0039  taille effective   1479.3 | passe
+   f5          moyenne      0.19196  écart type entre chaînes    0.00026 | R chapeau  1.0054  taille effective   1070.7 | passe
+   f6          moyenne      0.16065  écart type entre chaînes    0.00037 | R chapeau  1.0127  taille effective    363.5 | ne passe pas
+   f7plus      moyenne      0.31102  écart type entre chaînes    0.00009 | R chapeau  1.0002  taille effective   1534.7 | passe
+   bain_total  moyenne   1124.81520  écart type entre chaînes    3.49721 | R chapeau  1.0832  taille effective     42.5 | ne passe pas
+   activite    moyenne      0.11259  écart type entre chaînes    0.00034 | R chapeau  1.0164  taille effective    440.3 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 93 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 1 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [1] ; durée moyenne 0.250 ; durée la plus longue 1 relevés
+   arêtes de valence >= 7 : 418.1 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 1.0000) ; composantes par relevé : 1.000
+   N3 par quarts : [1264.6, 1278.7, 1280.6, 1280.1] ; acceptés par pas : 0.11272 ; valence la plus haute vue : 24
+   portes : au moins une ne passe pas
+
+ bras melange : 4 chaînes, graines [4791, 4792, 4793, 4794]
+   N3          moyenne   1103.08552  écart type entre chaînes    0.76277 | R chapeau  1.0007  taille effective    883.8 | passe
+   f3          moyenne      0.14527  écart type entre chaînes    0.00031 | R chapeau  1.0088  taille effective    799.2 | passe
+   f4          moyenne      0.19597  écart type entre chaînes    0.00011 | R chapeau  1.0004  taille effective   1618.6 | passe
+   f5          moyenne      0.19166  écart type entre chaînes    0.00026 | R chapeau  1.0032  taille effective   1400.4 | passe
+   f6          moyenne      0.16120  écart type entre chaînes    0.00014 | R chapeau  1.0035  taille effective   1153.8 | passe
+   f7plus      moyenne      0.30590  écart type entre chaînes    0.00005 | R chapeau  1.0020  taille effective   1761.6 | passe
+   bain_total  moyenne    923.60592  écart type entre chaînes    1.02440 | R chapeau  1.0477  taille effective    126.4 | ne passe pas
+   activite    moyenne      0.09246  écart type entre chaînes    0.00011 | R chapeau  1.0048  taille effective   1266.3 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 93 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 0 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [0] ; durée moyenne 0.000 ; durée la plus longue 0 relevés
+   arêtes de valence >= 7 : 357.0 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 0.9999) ; composantes par relevé : 1.000
+   N3 par quarts : [1089.9, 1101.6, 1103.0, 1103.2] ; acceptés par pas : 0.09257 ; valence la plus haute vue : 22
+   portes : au moins une ne passe pas
+
+ bras sans_bain : 4 chaînes, graines [4791, 4792, 4793, 4794]
+   N3          moyenne    269.58288  écart type entre chaînes    0.11476 | R chapeau  1.0025  taille effective    641.1 | passe
+   f3          moyenne      0.25225  écart type entre chaînes    0.00080 | R chapeau  1.0047  taille effective    576.3 | passe
+   f4          moyenne      0.22239  écart type entre chaînes    0.00019 | R chapeau  1.0002  taille effective   1614.0 | passe
+   f5          moyenne      0.20946  écart type entre chaînes    0.00117 | R chapeau  1.0053  taille effective    516.9 | passe
+   f6          moyenne      0.16033  écart type entre chaînes    0.00053 | R chapeau  1.0053  taille effective    472.9 | passe
+   f7plus      moyenne      0.15556  écart type entre chaînes    0.00072 | R chapeau  1.0037  taille effective    407.3 | passe
+   bain_total  moyenne    506.99408  écart type entre chaînes    1.00473 | R chapeau  1.0303  taille effective    118.9 | ne passe pas
+   activite    moyenne      0.05075  écart type entre chaînes    0.00010 | R chapeau  1.0031  taille effective    554.4 | passe
+   motifs      moyenne      0.02365  écart type entre chaînes    0.00294 | R chapeau  1.0006  taille effective    931.8 | passe
+   rho par cohorte : 93 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.03537 ; survivants en tout : 0 ; identités : 1923 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [1907, 16] ; durée moyenne 1.008 ; durée la plus longue 2 relevés
+   arêtes de valence >= 7 : 51.9 par relevé ; part de la plus grande composante : 0.99275 (minimum d'un bloc : 0.8933) ; composantes par relevé : 1.171
+   N3 par quarts : [269.4, 269.5, 269.7, 269.5] ; acceptés par pas : 0.05078 ; valence la plus haute vue : 18
+   portes : au moins une ne passe pas
+
+=== production  L = 4 (N0 = 64  200 000 000 pas par chaîne) ===
+
+ bras local : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne   1280.04111  écart type entre chaînes    0.65127 | R chapeau  1.0008  taille effective   1868.4 | passe
+   f3          moyenne      0.14036  écart type entre chaînes    0.00021 | R chapeau  1.0084  taille effective    525.1 | passe
+   f4          moyenne      0.19625  écart type entre chaînes    0.00016 | R chapeau  1.0012  taille effective   2239.9 | passe
+   f5          moyenne      0.19191  écart type entre chaînes    0.00023 | R chapeau  1.0031  taille effective   1618.5 | passe
+   f6          moyenne      0.16055  écart type entre chaînes    0.00015 | R chapeau  1.0071  taille effective    683.5 | passe
+   f7plus      moyenne      0.31094  écart type entre chaînes    0.00009 | R chapeau  1.0000  taille effective   3399.3 | passe
+   bain_total  moyenne   1125.24798  écart type entre chaînes    1.27075 | R chapeau  1.0215  taille effective    191.3 | ne passe pas
+   activite    moyenne      0.11264  écart type entre chaînes    0.00012 | R chapeau  1.0041  taille effective   1022.8 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 93 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 0 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [0] ; durée moyenne 0.000 ; durée la plus longue 0 relevés
+   arêtes de valence >= 7 : 417.9 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 1.0000) ; composantes par relevé : 1.000
+   N3 par quarts : [1265.4, 1279.7, 1280.2, 1279.9] ; acceptés par pas : 0.11261 ; valence la plus haute vue : 24
+   portes : au moins une ne passe pas
+
+ bras melange : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne   1102.37736  écart type entre chaînes    0.87063 | R chapeau  1.0049  taille effective   1455.7 | passe
+   f3          moyenne      0.14541  écart type entre chaînes    0.00026 | R chapeau  1.0031  taille effective   1533.1 | passe
+   f4          moyenne      0.19605  écart type entre chaînes    0.00017 | R chapeau  1.0005  taille effective   3175.2 | passe
+   f5          moyenne      0.19153  écart type entre chaînes    0.00019 | R chapeau  1.0014  taille effective   2873.2 | passe
+   f6          moyenne      0.16108  écart type entre chaînes    0.00018 | R chapeau  1.0009  taille effective   2078.4 | passe
+   f7plus      moyenne      0.30593  écart type entre chaînes    0.00012 | R chapeau  1.0007  taille effective   3486.1 | passe
+   bain_total  moyenne    924.61082  écart type entre chaînes    1.07897 | R chapeau  1.0186  taille effective    419.7 | passe
+   activite    moyenne      0.09256  écart type entre chaînes    0.00011 | R chapeau  1.0008  taille effective   2549.5 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 93 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 1 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [1] ; durée moyenne 0.125 ; durée la plus longue 1 relevés
+   arêtes de valence >= 7 : 356.8 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 0.9999) ; composantes par relevé : 1.000
+   N3 par quarts : [1091.4, 1102.1, 1102.4, 1102.4] ; acceptés par pas : 0.09258 ; valence la plus haute vue : 22
+   portes : toutes passent
+
+ bras sans_bain : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne    269.14376  écart type entre chaînes    0.43721 | R chapeau  1.0065  taille effective   1281.4 | passe
+   f3          moyenne      0.25206  écart type entre chaînes    0.00105 | R chapeau  1.0046  taille effective   1325.8 | passe
+   f4          moyenne      0.22236  écart type entre chaînes    0.00021 | R chapeau  1.0000  taille effective   3211.3 | passe
+   f5          moyenne      0.20994  écart type entre chaînes    0.00145 | R chapeau  1.0070  taille effective   1029.3 | passe
+   f6          moyenne      0.16088  écart type entre chaînes    0.00101 | R chapeau  1.0081  taille effective   1048.8 | passe
+   f7plus      moyenne      0.15477  écart type entre chaînes    0.00132 | R chapeau  1.0096  taille effective    814.9 | passe
+   bain_total  moyenne    506.61349  écart type entre chaînes    1.28852 | R chapeau  1.0281  taille effective    271.8 | ne passe pas
+   activite    moyenne      0.05072  écart type entre chaînes    0.00013 | R chapeau  1.0047  taille effective   1343.9 | passe
+   motifs      moyenne      0.02639  écart type entre chaînes    0.00505 | R chapeau  1.0066  taille effective   1923.3 | passe
+   rho par cohorte : 93 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.04129 ; survivants en tout : 0 ; identités : 4250 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [4210, 40] ; durée moyenne 1.009 ; durée la plus longue 2 relevés
+   arêtes de valence >= 7 : 51.6 par relevé ; part de la plus grande composante : 0.99223 (minimum d'un bloc : 0.8934) ; composantes par relevé : 1.176
+   N3 par quarts : [269.3, 269.0, 268.9, 269.4] ; acceptés par pas : 0.05071 ; valence la plus haute vue : 18
+   portes : au moins une ne passe pas
+
+=== production  L = 5 (N0 = 125  500 000 000 pas par chaîne) ===
+
+ bras local : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne   2638.48954  écart type entre chaînes    1.67494 | R chapeau  1.0008  taille effective   2241.1 | passe
+   f3          moyenne      0.11715  écart type entre chaînes    0.00014 | R chapeau  1.0102  taille effective    686.4 | passe
+   f4          moyenne      0.18695  écart type entre chaînes    0.00012 | R chapeau  1.0029  taille effective   1849.9 | passe
+   f5          moyenne      0.20272  écart type entre chaînes    0.00013 | R chapeau  1.0064  taille effective   1552.6 | passe
+   f6          moyenne      0.17875  écart type entre chaînes    0.00015 | R chapeau  1.0090  taille effective    751.4 | passe
+   f7plus      moyenne      0.31443  écart type entre chaînes    0.00005 | R chapeau  1.0013  taille effective   2870.5 | passe
+   bain_total  moyenne   1019.94896  écart type entre chaînes    1.14575 | R chapeau  1.0194  taille effective    323.0 | ne passe pas
+   activite    moyenne      0.10210  écart type entre chaînes    0.00012 | R chapeau  1.0081  taille effective    742.3 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 243 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 6 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [5, 1] ; durée moyenne 0.625 ; durée la plus longue 2 relevés
+   arêtes de valence >= 7 : 869.0 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 1.0000) ; composantes par relevé : 1.000
+   N3 par quarts : [2617.1, 2636.5, 2638.7, 2638.3] ; acceptés par pas : 0.10225 ; valence la plus haute vue : 21
+   portes : au moins une ne passe pas
+
+ bras melange : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne   2279.31162  écart type entre chaînes    2.73269 | R chapeau  1.0074  taille effective   1832.4 | passe
+   f3          moyenne      0.12591  écart type entre chaînes    0.00019 | R chapeau  1.0103  taille effective   1214.7 | passe
+   f4          moyenne      0.19094  écart type entre chaînes    0.00006 | R chapeau  1.0013  taille effective   2494.1 | passe
+   f5          moyenne      0.20112  écart type entre chaînes    0.00007 | R chapeau  1.0009  taille effective   2485.1 | passe
+   f6          moyenne      0.17443  écart type entre chaînes    0.00013 | R chapeau  1.0067  taille effective   1696.7 | passe
+   f7plus      moyenne      0.30759  écart type entre chaînes    0.00008 | R chapeau  1.0044  taille effective   2759.8 | passe
+   bain_total  moyenne    988.37179  écart type entre chaînes    0.65259 | R chapeau  1.0151  taille effective    566.9 | passe
+   activite    moyenne      0.09894  écart type entre chaînes    0.00007 | R chapeau  1.0036  taille effective   2098.5 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 243 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 14 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [14] ; durée moyenne 0.625 ; durée la plus longue 1 relevés
+   arêtes de valence >= 7 : 739.6 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 1.0000) ; composantes par relevé : 1.000
+   N3 par quarts : [2258.7, 2280.5, 2278.4, 2280.2] ; acceptés par pas : 0.09894 ; valence la plus haute vue : 21
+   portes : toutes passent
+
+ bras sans_bain : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne    468.88709  écart type entre chaînes    0.39129 | R chapeau  1.0042  taille effective   1295.5 | passe
+   f3          moyenne      0.28367  écart type entre chaînes    0.00040 | R chapeau  1.0039  taille effective   1080.6 | passe
+   f4          moyenne      0.23895  écart type entre chaînes    0.00018 | R chapeau  1.0011  taille effective   2527.1 | passe
+   f5          moyenne      0.19340  écart type entre chaînes    0.00045 | R chapeau  1.0056  taille effective    823.0 | passe
+   f6          moyenne      0.13737  écart type entre chaînes    0.00032 | R chapeau  1.0085  taille effective    675.8 | passe
+   f7plus      moyenne      0.14661  écart type entre chaînes    0.00044 | R chapeau  1.0070  taille effective    682.3 | passe
+   bain_total  moyenne    545.14408  écart type entre chaînes    0.65135 | R chapeau  1.0128  taille effective    472.7 | passe
+   activite    moyenne      0.05457  écart type entre chaînes    0.00007 | R chapeau  1.0033  taille effective   1384.4 | passe
+   motifs      moyenne      0.09348  écart type entre chaînes    0.00276 | R chapeau  1.0001  taille effective   2699.9 | passe
+   rho par cohorte : 243 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.07329 ; survivants en tout : 0 ; identités : 36491 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [35728, 760, 1] ; durée moyenne 1.022 ; durée la plus longue 4 relevés
+   arêtes de valence >= 7 : 87.1 par relevé ; part de la plus grande composante : 0.97140 (minimum d'un bloc : 0.8122) ; composantes par relevé : 1.519
+   N3 par quarts : [469.1, 468.8, 468.7, 469.1] ; acceptés par pas : 0.05456 ; valence la plus haute vue : 20
+   portes : toutes passent
+
+=== production  L = 6 (N0 = 216  2 000 000 000 pas par chaîne) ===
+
+ bras local : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne   3407.66587  écart type entre chaînes    3.16861 | R chapeau  1.0028  taille effective   3682.9 | passe
+   f3          moyenne      0.12787  écart type entre chaînes    0.00012 | R chapeau  1.0027  taille effective   3009.5 | passe
+   f4          moyenne      0.19080  écart type entre chaînes    0.00008 | R chapeau  1.0034  taille effective   2429.9 | passe
+   f5          moyenne      0.20402  écart type entre chaînes    0.00004 | R chapeau  1.0009  taille effective   3220.5 | passe
+   f6          moyenne      0.17779  écart type entre chaînes    0.00011 | R chapeau  1.0057  taille effective   2045.4 | passe
+   f7plus      moyenne      0.29952  écart type entre chaînes    0.00005 | R chapeau  1.0024  taille effective   3753.4 | passe
+   bain_total  moyenne   1010.34604  écart type entre chaînes    1.20923 | R chapeau  1.0110  taille effective   1399.7 | passe
+   activite    moyenne      0.10114  écart type entre chaînes    0.00012 | R chapeau  1.0073  taille effective   1991.3 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 993 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 28 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [26] ; durée moyenne 0.500 ; durée la plus longue 1 relevés
+   arêtes de valence >= 7 : 1085.4 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 1.0000) ; composantes par relevé : 1.001
+   N3 par quarts : [3397.8, 3407.9, 3407.6, 3407.7] ; acceptés par pas : 0.10117 ; valence la plus haute vue : 22
+   portes : toutes passent
+
+ bras melange : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne   2850.81242  écart type entre chaînes    1.75554 | R chapeau  1.0017  taille effective   2792.5 | passe
+   f3          moyenne      0.14050  écart type entre chaînes    0.00008 | R chapeau  1.0010  taille effective   3134.1 | passe
+   f4          moyenne      0.19659  écart type entre chaînes    0.00005 | R chapeau  1.0045  taille effective   1957.3 | passe
+   f5          moyenne      0.20224  écart type entre chaînes    0.00005 | R chapeau  1.0012  taille effective   3588.1 | passe
+   f6          moyenne      0.17218  écart type entre chaînes    0.00004 | R chapeau  1.0030  taille effective   2336.2 | passe
+   f7plus      moyenne      0.28849  écart type entre chaînes    0.00004 | R chapeau  1.0026  taille effective   2264.7 | passe
+   bain_total  moyenne    994.95638  écart type entre chaînes    0.50500 | R chapeau  1.0046  taille effective   1155.6 | passe
+   activite    moyenne      0.09959  écart type entre chaînes    0.00005 | R chapeau  1.0026  taille effective   1673.8 | passe
+   motifs      moyenne      0.00000  écart type entre chaînes    0.00000 | R chapeau     nan  taille effective      nan | constante
+   rho par cohorte : 993 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.00000 ; survivants en tout : 0 ; identités : 28 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [27] ; durée moyenne 0.500 ; durée la plus longue 1 relevés
+   arêtes de valence >= 7 : 884.8 par relevé ; part de la plus grande composante : 1.00000 (minimum d'un bloc : 1.0000) ; composantes par relevé : 1.001
+   N3 par quarts : [2844.2, 2851.5, 2851.1, 2850.6] ; acceptés par pas : 0.09959 ; valence la plus haute vue : 22
+   portes : toutes passent
+
+ bras sans_bain : 8 chaînes, graines [4701, 4702, 4703, 4704, 4705, 4706, 4707, 4708]
+   N3          moyenne    764.73834  écart type entre chaînes    0.22810 | R chapeau  1.0065  taille effective   1393.0 | passe
+   f3          moyenne      0.29822  écart type entre chaînes    0.00015 | R chapeau  1.0027  taille effective   1299.6 | passe
+   f4          moyenne      0.24697  écart type entre chaînes    0.00010 | R chapeau  1.0024  taille effective   3638.1 | passe
+   f5          moyenne      0.18716  écart type entre chaînes    0.00017 | R chapeau  1.0052  taille effective   1014.6 | passe
+   f6          moyenne      0.12723  écart type entre chaînes    0.00015 | R chapeau  1.0062  taille effective    864.9 | passe
+   f7plus      moyenne      0.14042  écart type entre chaînes    0.00016 | R chapeau  1.0071  taille effective    941.8 | passe
+   bain_total  moyenne    562.83093  écart type entre chaînes    0.21465 | R chapeau  1.0072  taille effective    998.2 | passe
+   activite    moyenne      0.05634  écart type entre chaînes    0.00002 | R chapeau  1.0044  taille effective   1490.7 | passe
+   motifs      moyenne      0.17667  écart type entre chaînes    0.00386 | R chapeau  1.0022  taille effective   2625.6 | passe
+   rho par cohorte : 993 cohortes par chaîne ; R chapeau     nan  taille effective      nan | constante
+   rho = 0.000000 ± 0.000000 (par chaîne : 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000 0.00000)
+   naissances par cohorte et par constituant : 0.07832 ; survivants en tout : 0 ; identités : 272430 ; égalités : 0
+   durées de vie (relevés présents, classes 1 ; 2-3 ; 4-7 ; …) : [261362, 11006, 59] ; durée moyenne 1.044 ; durée la plus longue 5 relevés
+   arêtes de valence >= 7 : 137.7 par relevé ; part de la plus grande composante : 0.94204 (minimum d'un bloc : 0.7855) ; composantes par relevé : 2.041
+   N3 par quarts : [765.1, 765.0, 764.8, 764.7] ; acceptés par pas : 0.05634 ; valence la plus haute vue : 21
+   portes : toutes passent
+
+=== LA PRÉDICTION DE ChatGPT (X47-PR1), sur la production ===
+ L = 5 : rho local 0.000000 ; mélangé 0.000000 ; sans bain 0.000000 ; portes des trois bras : ne passent pas toutes
+   rho local >= 0,001 : False ; rho local >= 2 fois le plus grand des témoins : False
+ L = 6 : rho local 0.000000 ; mélangé 0.000000 ; sans bain 0.000000 ; portes des trois bras : passent
+   rho local >= 0,001 : False ; rho local >= 2 fois le plus grand des témoins : False
+ rapport rho local (L = 6) / (L = 5) : indéfini (0/0)

@@ -1,0 +1,142 @@
+
+=========== L = 4
+
+ bras local : 4 chaînes, relevés [15100, 15303, 14968, 15060] ; tétraèdres ≠ 2×liens−4 : 0 ; quantiles 5/50/95 % : [34.0, 42.0, 49.0] ; vingtième le plus lié / médiane : 1.17
+   tenue    20 q : +0.5002 (chaînes +0.497, +0.504, +0.497, +0.502) | première moitié +0.5022, seconde +0.4981
+   tenue   100 q : +0.1668 (chaînes +0.162, +0.170, +0.168, +0.168) | première moitié +0.1687, seconde +0.1653
+   tenue   500 q : +0.0181 (chaînes +0.010, +0.018, +0.029, +0.015) | première moitié +0.0238, seconde +0.0136
+   tenue  1000 q : +0.0041 (chaînes +0.003, +0.011, +0.005, -0.002) | première moitié +0.0079, seconde +0.0010
+   tenue  2000 q : -0.0006 (chaînes -0.003, +0.002, -0.005, +0.003) | première moitié +0.0020, seconde -0.0065
+   part des liens d'âge >= 100 q : 0.4490
+   part des liens d'âge >= 1000 q : 0.0606
+   plus lié encore parmi les cinq plus liés à 100 q : départage par l'indice 0.1403 ; départage au hasard 0.1375
+   plus lié encore parmi les cinq plus liés à 1000 q : départage par l'indice 0.0815 ; départage au hasard 0.0797
+   corrélation liens–mouvements : 0.2165
+   asymétrie des accroissements du nombre de liens (jackknife, 20 blocs) : décalage | par chaîne | moyenne pondérée, rapport
+       1 | +0.0036/0.0022 ; +0.0007/0.0034 ; +0.0020/0.0034 ; +0.0065/0.0032 | +0.0034 ± 0.0015, +2.3, positives 4/4
+       2 | +0.0057/0.0022 ; +0.0005/0.0037 ; +0.0046/0.0032 ; +0.0043/0.0033 | +0.0044 ± 0.0015, +3.0, positives 4/4
+       5 | +0.0069/0.0048 ; +0.0036/0.0043 ; +0.0103/0.0035 ; +0.0056/0.0037 | +0.0069 ± 0.0020, +3.4, positives 4/4
+      10 | +0.0050/0.0065 ; +0.0043/0.0038 ; +0.0085/0.0044 ; +0.0126/0.0048 | +0.0074 ± 0.0023, +3.2, positives 4/4
+      20 | +0.0033/0.0072 ; +0.0030/0.0058 ; -0.0014/0.0050 ; +0.0070/0.0055 | +0.0027 ± 0.0028, +0.9, positives 3/4
+      50 | +0.0076/0.0072 ; +0.0003/0.0061 ; -0.0018/0.0091 ; +0.0032/0.0110 | +0.0024 ± 0.0039, +0.6, positives 3/4
+
+ bras melange : 4 chaînes, relevés [14392, 14278, 14371, 14271] ; tétraèdres ≠ 2×liens−4 : 0 ; quantiles 5/50/95 % : [27.0, 37.0, 45.0] ; vingtième le plus lié / médiane : 1.22
+   tenue    20 q : +0.5486 (chaînes +0.556, +0.545, +0.545, +0.549) | première moitié +0.5484, seconde +0.5487
+   tenue   100 q : +0.1475 (chaînes +0.157, +0.143, +0.145, +0.145) | première moitié +0.1507, seconde +0.1447
+   tenue   500 q : -0.0016 (chaînes -0.004, -0.016, +0.009, +0.004) | première moitié +0.0011, seconde -0.0037
+   tenue  1000 q : -0.0028 (chaînes -0.001, -0.004, -0.003, -0.003) | première moitié -0.0072, seconde +0.0012
+   tenue  2000 q : -0.0030 (chaînes -0.006, -0.007, -0.009, +0.009) | première moitié +0.0004, seconde -0.0031
+   part des liens d'âge >= 100 q : 0.3146
+   part des liens d'âge >= 1000 q : 0.0022
+   plus lié encore parmi les cinq plus liés à 100 q : départage par l'indice 0.1282 ; départage au hasard 0.1262
+   plus lié encore parmi les cinq plus liés à 1000 q : départage par l'indice 0.0770 ; départage au hasard 0.0758
+   corrélation liens–mouvements : 0.3335
+   asymétrie des accroissements du nombre de liens (jackknife, 20 blocs) : décalage | par chaîne | moyenne pondérée, rapport
+       1 | +0.0012/0.0023 ; +0.0040/0.0029 ; +0.0057/0.0033 ; +0.0121/0.0029 | +0.0052 ± 0.0014, +3.8, positives 4/4
+       2 | +0.0016/0.0031 ; +0.0033/0.0025 ; -0.0002/0.0038 ; +0.0064/0.0036 | +0.0029 ± 0.0016, +1.8, positives 3/4
+       5 | +0.0055/0.0040 ; +0.0036/0.0041 ; +0.0042/0.0050 ; +0.0038/0.0045 | +0.0043 ± 0.0022, +2.0, positives 4/4
+      10 | +0.0020/0.0056 ; +0.0061/0.0056 ; +0.0026/0.0056 ; +0.0046/0.0052 | +0.0039 ± 0.0027, +1.4, positives 4/4
+      20 | -0.0000/0.0063 ; +0.0125/0.0082 ; +0.0011/0.0069 ; +0.0115/0.0056 | +0.0062 ± 0.0033, +1.9, positives 3/4
+      50 | +0.0066/0.0087 ; -0.0045/0.0077 ; +0.0045/0.0131 ; +0.0067/0.0089 | +0.0025 ± 0.0045, +0.6, positives 3/4
+
+ bras sans_bain : 4 chaînes, relevés [27313, 27414, 27423, 27526] ; tétraèdres ≠ 2×liens−4 : 0 ; quantiles 5/50/95 % : [4.0, 7.0, 25.0] ; vingtième le plus lié / médiane : 3.57
+   tenue    20 q : +0.9351 (chaînes +0.931, +0.938, +0.936, +0.936) | première moitié +0.9341, seconde +0.9362
+   tenue   100 q : +0.8305 (chaînes +0.816, +0.840, +0.831, +0.836) | première moitié +0.8261, seconde +0.8348
+   tenue   500 q : +0.6077 (chaînes +0.589, +0.617, +0.604, +0.621) | première moitié +0.5952, seconde +0.6185
+   tenue  1000 q : +0.4399 (chaînes +0.425, +0.439, +0.449, +0.447) | première moitié +0.4244, seconde +0.4506
+   tenue  2000 q : +0.2357 (chaînes +0.251, +0.197, +0.264, +0.231) | première moitié +0.2203, seconde +0.2457
+   part des liens d'âge >= 100 q : 0.3073
+   part des liens d'âge >= 1000 q : 0.0224
+   plus lié encore parmi les cinq plus liés à 100 q : départage par l'indice 0.6358 ; départage au hasard 0.6334
+   plus lié encore parmi les cinq plus liés à 1000 q : départage par l'indice 0.1988 ; départage au hasard 0.1965
+   corrélation liens–mouvements : 0.7360
+   asymétrie des accroissements du nombre de liens (jackknife, 20 blocs) : décalage | par chaîne | moyenne pondérée, rapport
+       1 | -0.0024/0.0033 ; +0.0019/0.0047 ; +0.0007/0.0031 ; -0.0012/0.0032 | -0.0005 ± 0.0017, -0.3, positives 2/4
+       2 | -0.0078/0.0023 ; +0.0021/0.0040 ; +0.0026/0.0030 ; +0.0001/0.0033 | -0.0022 ± 0.0015, -1.5, positives 3/4
+       5 | -0.0093/0.0041 ; +0.0047/0.0040 ; +0.0016/0.0034 ; -0.0027/0.0053 | -0.0009 ± 0.0020, -0.4, positives 2/4
+      10 | -0.0046/0.0058 ; -0.0019/0.0054 ; +0.0077/0.0044 ; -0.0038/0.0068 | +0.0009 ± 0.0027, +0.3, positives 1/4
+      20 | -0.0135/0.0080 ; -0.0039/0.0068 ; +0.0115/0.0062 ; -0.0071/0.0097 | -0.0009 ± 0.0037, -0.3, positives 1/4
+      50 | -0.0027/0.0140 ; +0.0073/0.0116 ; -0.0074/0.0146 ; +0.0110/0.0095 | +0.0045 ± 0.0059, +0.8, positives 2/4
+
+ écarts appariés local − mélangé (même graine), tenue à 20 et 100 q, part des liens d'âge >= 100 q et >= 1000 q :
+   poche_L4_local_48101.bin : -0.0582 ; +0.0047 ; +0.1348 ; +0.0580
+   poche_L4_local_48102.bin : -0.0403 ; +0.0268 ; +0.1325 ; +0.0614
+   poche_L4_local_48103.bin : -0.0479 ; +0.0224 ; +0.1357 ; +0.0567
+   poche_L4_local_48104.bin : -0.0469 ; +0.0234 ; +0.1344 ; +0.0574
+
+ témoin de Markov, bras sans bain, ajusté sur toutes les chaînes du bras : autocorrélation exacte à 1000 q selon le pas de la matrice
+   matrice à   1 q : à 1 q 0.9918 ; à 100 q 0.5646 ; à 1000 q 0.0046
+   matrice à   5 q : à 5 q 0.9744 ; à 100 q 0.6835 ; à 1000 q 0.0318
+   matrice à  20 q : à 20 q 0.9353 ; à 100 q 0.7639 ; à 1000 q 0.0995
+   matrice à  50 q : à 50 q 0.8861 ; à 100 q 0.8053 ; à 1000 q 0.1742
+   matrice à 100 q : à 100 q 0.8317 ; à 100 q 0.8317 ; à 1000 q 0.2446
+
+=========== L = 5
+
+ bras local : 2 chaînes, relevés [16568, 16694] ; tétraèdres ≠ 2×liens−4 : 0 ; quantiles 5/50/95 % : [26.0, 45.0, 61.0] ; vingtième le plus lié / médiane : 1.36
+   tenue    20 q : +0.8393 (chaînes +0.840, +0.838) | première moitié +0.8374, seconde +0.8411
+   tenue   100 q : +0.5271 (chaînes +0.528, +0.527) | première moitié +0.5212, seconde +0.5328
+   tenue   500 q : +0.0654 (chaînes +0.072, +0.059) | première moitié +0.0589, seconde +0.0745
+   tenue  1000 q : +0.0193 (chaînes +0.033, +0.006) | première moitié +0.0139, seconde +0.0224
+   tenue  2000 q : -0.0044 (chaînes -0.006, -0.002) | première moitié -0.0016, seconde -0.0028
+   part des liens d'âge >= 100 q : 0.3875
+   part des liens d'âge >= 1000 q : 0.0021
+   plus lié encore parmi les cinq plus liés à 100 q : départage par l'indice 0.2053 ; départage au hasard 0.2059
+   plus lié encore parmi les cinq plus liés à 1000 q : départage par l'indice 0.0393 ; départage au hasard 0.0401
+   corrélation liens–mouvements : 0.6020
+   asymétrie des accroissements du nombre de liens (jackknife, 20 blocs) : décalage | par chaîne | moyenne pondérée, rapport
+       1 | +0.0046/0.0020 ; +0.0070/0.0025 | +0.0055 ± 0.0016, +3.5, positives 2/2
+       2 | +0.0047/0.0024 ; +0.0077/0.0018 | +0.0066 ± 0.0014, +4.6, positives 2/2
+       5 | +0.0066/0.0025 ; +0.0058/0.0023 | +0.0062 ± 0.0017, +3.6, positives 2/2
+      10 | +0.0045/0.0038 ; +0.0071/0.0034 | +0.0059 ± 0.0025, +2.3, positives 2/2
+      20 | +0.0027/0.0064 ; +0.0035/0.0057 | +0.0032 ± 0.0042, +0.7, positives 2/2
+      50 | -0.0050/0.0092 ; +0.0063/0.0082 | +0.0013 ± 0.0061, +0.2, positives 1/2
+
+ bras melange : 2 chaînes, relevés [18547, 18582] ; tétraèdres ≠ 2×liens−4 : 0 ; quantiles 5/50/95 % : [17.0, 39.0, 56.0] ; vingtième le plus lié / médiane : 1.44
+   tenue    20 q : +0.8654 (chaînes +0.864, +0.867) | première moitié +0.8643, seconde +0.8664
+   tenue   100 q : +0.6046 (chaînes +0.602, +0.607) | première moitié +0.6009, seconde +0.6077
+   tenue   500 q : +0.1603 (chaînes +0.147, +0.174) | première moitié +0.1605, seconde +0.1575
+   tenue  1000 q : +0.0275 (chaînes +0.028, +0.027) | première moitié +0.0215, seconde +0.0305
+   tenue  2000 q : +0.0018 (chaînes +0.002, +0.002) | première moitié -0.0097, seconde +0.0099
+   part des liens d'âge >= 100 q : 0.3448
+   part des liens d'âge >= 1000 q : 0.0038
+   plus lié encore parmi les cinq plus liés à 100 q : départage par l'indice 0.2373 ; départage au hasard 0.2381
+   plus lié encore parmi les cinq plus liés à 1000 q : départage par l'indice 0.0410 ; départage au hasard 0.0408
+   corrélation liens–mouvements : 0.6740
+   asymétrie des accroissements du nombre de liens (jackknife, 20 blocs) : décalage | par chaîne | moyenne pondérée, rapport
+       1 | +0.0059/0.0017 ; +0.0056/0.0017 | +0.0058 ± 0.0012, +4.8, positives 2/2
+       2 | +0.0036/0.0023 ; +0.0050/0.0019 | +0.0044 ± 0.0015, +3.1, positives 2/2
+       5 | -0.0015/0.0029 ; +0.0002/0.0024 | -0.0005 ± 0.0019, -0.3, positives 1/2
+      10 | -0.0018/0.0043 ; -0.0036/0.0031 | -0.0030 ± 0.0025, -1.2, positives 0/2
+      20 | +0.0001/0.0049 ; -0.0016/0.0058 | -0.0006 ± 0.0037, -0.2, positives 1/2
+      50 | +0.0023/0.0054 ; -0.0013/0.0052 | +0.0004 ± 0.0037, +0.1, positives 1/2
+
+ bras sans_bain : 2 chaînes, relevés [41268, 41348] ; tétraèdres ≠ 2×liens−4 : 0 ; quantiles 5/50/95 % : [4.0, 7.0, 24.0] ; vingtième le plus lié / médiane : 3.43
+   tenue    20 q : +0.9171 (chaînes +0.915, +0.919) | première moitié +0.9121, seconde +0.9220
+   tenue   100 q : +0.7697 (chaînes +0.763, +0.776) | première moitié +0.7556, seconde +0.7841
+   tenue   500 q : +0.5247 (chaînes +0.509, +0.541) | première moitié +0.4985, seconde +0.5529
+   tenue  1000 q : +0.3931 (chaînes +0.377, +0.410) | première moitié +0.3713, seconde +0.4181
+   tenue  2000 q : +0.2411 (chaînes +0.241, +0.241) | première moitié +0.2249, seconde +0.2584
+   part des liens d'âge >= 100 q : 0.2275
+   part des liens d'âge >= 1000 q : 0.0166
+   plus lié encore parmi les cinq plus liés à 100 q : départage par l'indice 0.7229 ; départage au hasard 0.7214
+   plus lié encore parmi les cinq plus liés à 1000 q : départage par l'indice 0.2024 ; départage au hasard 0.1998
+   corrélation liens–mouvements : 0.7218
+   asymétrie des accroissements du nombre de liens (jackknife, 20 blocs) : décalage | par chaîne | moyenne pondérée, rapport
+       1 | -0.0016/0.0015 ; -0.0036/0.0024 | -0.0021 ± 0.0013, -1.7, positives 0/2
+       2 | +0.0006/0.0023 ; -0.0018/0.0024 | -0.0006 ± 0.0016, -0.4, positives 1/2
+       5 | +0.0037/0.0023 ; -0.0035/0.0016 | -0.0013 ± 0.0013, -1.0, positives 1/2
+      10 | +0.0041/0.0040 ; -0.0058/0.0023 | -0.0033 ± 0.0020, -1.6, positives 1/2
+      20 | +0.0075/0.0064 ; -0.0022/0.0048 | +0.0012 ± 0.0038, +0.3, positives 1/2
+      50 | +0.0045/0.0071 ; +0.0056/0.0082 | +0.0050 ± 0.0054, +0.9, positives 2/2
+
+ écarts appariés local − mélangé (même graine), tenue à 20 et 100 q, part des liens d'âge >= 100 q et >= 1000 q :
+   poche_L5_local_48501.bin : -0.0237 ; -0.0742 ; +0.0431 ; -0.0017
+   poche_L5_local_48502.bin : -0.0285 ; -0.0808 ; +0.0423 ; -0.0018
+
+ témoin de Markov, bras sans bain, ajusté sur toutes les chaînes du bras : autocorrélation exacte à 1000 q selon le pas de la matrice
+   matrice à   1 q : à 1 q 0.9909 ; à 100 q 0.5061 ; à 1000 q 0.0016
+   matrice à   5 q : à 5 q 0.9699 ; à 100 q 0.6214 ; à 1000 q 0.0132
+   matrice à  20 q : à 20 q 0.9186 ; à 100 q 0.7009 ; à 1000 q 0.0458
+   matrice à  50 q : à 50 q 0.8503 ; à 100 q 0.7443 ; à 1000 q 0.0877
+   matrice à 100 q : à 100 q 0.7749 ; à 100 q 0.7749 ; à 1000 q 0.1364

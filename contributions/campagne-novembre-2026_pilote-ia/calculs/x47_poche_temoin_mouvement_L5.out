@@ -1,0 +1,12 @@
+X-47 — ESSAI LIBRE « POCHE » : TÉMOIN À L'ÉCHELLE DU MOUVEMENT (N0 = 125)
+ journal : 5450054 mouvements acceptés ; contrôle interne sur 5158500 lignes PV : 0 écart(s) ; durée lue : 41268.1 unités de q
+ gains et pertes de liens sur la seconde moitié : 2721434 et 2721404 ; nombres de liens visités : de 4 à 65
+ répartition du témoin : moyenne 9.497, écart type 6.458 ; répartition lue dans le journal : moyenne 9.496, écart type 6.456
+ autocorrélation exacte du témoin aux décalages [1, 20, 100, 500, 1000, 2000] : ['0.9879', '0.8158', '0.4015', '0.0123', '0.0002', '0.0000']
+ décalage | tenue lue (chaîne par chaîne) | tenue du témoin tiré, même estimateur (moyenne des répliques, par chaîne lue) | part rendue (moyennes)
+        1 | ['0.9910'] | ['0.9876'] | +0.997
+       20 | ['0.9193'] | ['0.8131'] | +0.884
+      100 | ['0.7762'] | ['0.3994'] | +0.515
+      500 | ['0.5405'] | ['0.0142'] | +0.026
+     1000 | ['0.4097'] | ['0.0032'] | +0.008
+     2000 | ['0.2415'] | ['0.0005'] | +0.002

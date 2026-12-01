@@ -1,0 +1,9 @@
+X-47, contre-audit, quatrième passage : le témoin à l'échelle du mouvement.
+- Relevés rejoués avec journal : fichier de L = 4 (sans bain, graine 48101) et de L = 5 (sans bain, graine 48501) identiques octet pour octet
+  aux relevés de l'essai (cmp).
+- Heures : commit du scellé 93ebe53 à 21 h 44 min 56 s, poussé à 21 h 44 min 59 s ; journal de L = 4 créé à 21 h 44 min 59 s (fin 21 h 45 min 07 s) ;
+  journal de L = 5 créé à 21 h 45 min 30 s. Le scellé précède le calcul, de quelques secondes.
+- Sorties versées relues : 0 écart sur 1 748 032 et 5 158 500 lignes PV ; part rendue à 1000 q : 0,007 (L = 4, témoin 0,0030 contre 0,4448 lu)
+  et 0,008 (L = 5, 0,0032 contre 0,4097) ; à 1 q : 0,9886 contre 0,9921 et 0,9876 contre 0,9910.
+- Construction : seuls les deux sommets opposés d'un mouvement gagnent ou perdent un lien ; la durée de chaque mouvement est portée par l'état
+  d'avant ; départ du germe à 14 liens par constituant et N1 = 7 N0 ; générateur de naissance et de mort, exponentielle exacte : conforme.
