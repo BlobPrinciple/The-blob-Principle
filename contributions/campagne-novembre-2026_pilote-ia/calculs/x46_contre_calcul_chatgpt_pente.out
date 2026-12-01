@@ -1,0 +1,7 @@
+Distances moyennes publiées (X-42) : N0 = 64 : 2.2833, N0 = 125 : 3.3205, N0 = 216 : 4.0829, N0 = 343 : 5.302
+  publiées                     : pente 0.49031 (ChatGPT : 0.49031) identique ; p' − p = +0.00000 ; par sa formule : +0.00000 ; dimension lue 1/p = 2.040
+  +0,1 partout                 : pente 0.47617 (ChatGPT : 0.47617) identique ; p' − p = -0.01414 ; par sa formule : -0.01414 ; dimension lue 1/p = 2.100
+  +0,5 partout                 : pente 0.42723 (ChatGPT : 0.42723) identique ; p' − p = -0.06308 ; par sa formule : -0.06308 ; dimension lue 1/p = 2.341
+  +0,4 ; +0,3 ; +0,2 ; +0,1    : pente 0.40572 (ChatGPT : 0.40572) identique ; p' − p = -0.08459 ; par sa formule : -0.08459 ; dimension lue 1/p = 2.465
+Les quatre pentes de ChatGPT sont retrouvées.
+Lecture : des distances toutes relevées peuvent donner une pente plus basse ; la pente publiée n'est donc pas un minorant de la pente d'équilibre.

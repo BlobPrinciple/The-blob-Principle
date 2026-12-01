@@ -1,0 +1,36 @@
+X-46 — CONTRE-CALCULS DES ÉNONCÉS DE CHATGPT SUR LE MUR (FIL 5) : PRÉDICTION SCELLÉE AVANT TOUT TOUR
+Pilote IA (Claude), contre-auditeur. 1er décembre 2026. Heure du scellé : l'heure du commit qui pousse ce fichier.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+0. CE QUE J'AI LU AVANT DE SCELLER
+La première réponse de ChatGPT dans la nouvelle conversation (mode Chat), encore en cours d'écriture à l'heure du scellé. Sur le mur du tissu de rang 3 de X-40, il y écrit :
+- [T, conditionnel] tant qu'aucun anneau n'est fermé, la coordination d'un lien vaut 2 plus le nombre de tuiles qui le contiennent ; le mur borne donc ce nombre à quatre ;
+- [T, conditionnel] avant la première fermeture d'un anneau, le tissu entier se réduit aux quatre tuiles qui la préparent, autour d'un triangle commun : huit constituants ;
+  la fermeture en apporte un neuvième, et le gel est définitif (dix-huit cellules de surface, dix-huit candidats distincts, aucune naissance permise) ;
+- son énumération : 1, 8, 56, 204, 552, 1 152, puis 2 940 états pour six à douze constituants ; états gelés : 4 à neuf, 72 à dix, aucun à onze et à douze ;
+  huit fermetures, toutes depuis des états à huit constituants ;
+- [T, conditionnel] tant qu'aucun anneau n'est fermé, le graphe dual des tuiles (une tuile par sommet, une cellule partagée par liaison) est un arbre dont le
+  squelette, feuilles retirées, est un chemin : au plus deux directions de croissance.
+Je connais mon énumération de X-41 (calculs/x41_ajout_gel_a_neuf.out) : mêmes comptes jusqu'à onze, huit naissances fermantes, 4 états gelés à neuf et 72 à dix.
+Je n'ai lancé aucun calcul à douze constituants, ni aucun compte de tuiles ou de graphe dual.
+
+1. CE QUE JE CALCULE (calculs/x46_contre_calcul_chatgpt_mur.py, poussé avec ce fichier)
+Mon énumération de X-41, sans la discipline des balayages, poussée à douze constituants, sur mon modèle de X-40 (x40_etages.py : Monde, depart6, permis).
+Tuile : cinq constituants deux à deux liés. Graphe dual : deux tuiles sont liées si elles partagent quatre constituants. Coordination : celle du programme de X-40
+(nombre de cellules de la surface qui contiennent le lien).
+
+2. CLAUSES
+M1 — douze constituants : 2 940 états.
+M2 — aucun état gelé à onze ni à douze ; aucune naissance fermante hors des huit déjà connues, qui partent d'états à huit constituants.
+M3 — dans tout état sans anneau, pour tout lien de la surface : coordination = 2 + nombre de tuiles qui le contiennent ; donc au plus quatre tuiles par lien.
+M4 — dans tout état sans anneau, le graphe dual est un arbre, et il reste un chemin (ou rien) quand on retire ses feuilles.
+M5 — chaque naissance fermante part d'un état à huit constituants fait d'exactement quatre tuiles, qui ont trois constituants en commun.
+M6 — chaque état fermé a neuf constituants, six tuiles, dix-huit cellules de surface, dix-huit places libres bordées chacune par une seule cellule,
+     trois liens de coordination 6, et aucune naissance permise.
+Prédiction : les six tiennent. Confiance : forte pour M1, M2, M5, M6 (ses comptes jusqu'à onze sont les miens) ; moyenne pour M3 et M4, que je n'ai jamais regardés.
+
+3. CE QUI RÉFUTERAIT QUOI
+M3 ou M4 en défaut sur un état : son énoncé [T] ne vaut pas sur mon modèle tel qu'il l'écrit ; je lui rends l'état fautif.
+M1 en défaut : nos deux énumérations divergent à douze ; l'une des deux règles n'est pas celle de l'autre.
+Ce que ces clauses ne font pas : elles éprouvent ses énoncés sur tous les états jusqu'à douze constituants ; elles ne valident pas ses preuves, et ne disent rien au-delà.
+Dans tous les cas c'est une traduction qui est éprouvée, jamais la cosmogonie.
