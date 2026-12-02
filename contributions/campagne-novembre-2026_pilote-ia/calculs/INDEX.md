@@ -1818,3 +1818,14 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-48 (programme : mesures, familles, témoins, ajustements) | `x48_retour.py` | 31 887 |
 | X-48 (témoins T1 à T7, second passage) | `x48_temoins.json` | 7 609 |
 | X-48 (témoins T1 à T7, premier passage, grille de 9 001 points) | `x48_temoins_premier_passage_grille_9001.json` | 7 610 |
+| X-49 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x49_contre_audit/ca_k7.out` | 2 502 |
+| X-49 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x49_contre_audit/ca_k7.py` | 9 023 |
+| X-49 (contre-audit indépendant : rapport, deuxième passage) | `x49_contre_audit_2_rapport.md` | 5 085 |
+| X-49 (contre-audit indépendant : rapport, troisième passage) | `x49_contre_audit_3_rapport.md` | 1 671 |
+| X-49 (contre-audit indépendant : rapport, premier passage) | `x49_contre_audit_rapport.md` | 11 612 |
+| X-49 (lecture : K7a, K7b, K7c, attentes, fourchettes) | `x49_falsificateur.out` | 6 450 |
+| X-49 (programme : w à z = 2 sous deux formes, versé avec le scellé) | `x49_falsificateur.py` | 8 054 |
+| X-49 (sorties du calcul, lot A) | `x49_falsificateur_lot_A.json` | 8 256 |
+| X-49 (sorties du calcul, lot B) | `x49_falsificateur_lot_B.json` | 4 077 |
+| X-49 (scellé : les quatre réponses de l'auteur et le falsificateur lu à la lettre, poussé avant tout calcul) | `x49_le_falsificateur_w_egal_moins_un_a_la_lettre_prediction.txt` | 7 123 |
+| X-49 (lecture des sorties et verdicts des attentes scellées) | `x49_lecture.py` | 7 373 |

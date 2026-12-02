@@ -1,0 +1,22 @@
+# python3 -I ca_k7.py <calculs> <desi_bao_dr2> <sn_data> S1 S2:desy5 S2:union3 S5:union3  (passage interrompu pendant S2:union3, au-delà de vingt minutes : non achevé)
+== S1
+   Lambda : chi2 = 10.2710
+   K7a w0waCDM : meilleur (-0.1788 ; -2.7167) w(2) = -1.9900 ; chi2 5.6186 ; gain sur Lambda -4.652 (1.66 sigma à 2 param.) ; contrainte : chi2 8.5271 (libre -0.2404) ; écart -1.705 ; fins des départs [5.619, 5.619, 5.619, 5.619, 5.619]
+   K7b paliers : meilleur (-0.4246 ; -0.1174) w(2) (w_haut) = -0.1174 ; chi2 5.4986 ; gain sur Lambda -4.772 (1.69 sigma à 2 param.) ; contrainte : chi2 9.0963 (libre -0.9291) ; écart +1.897 ; fins des départs [5.499, 5.499, 5.499, 5.499, 5.499]
+      w_bas = -0.4246
+== S2:desy5
+   Lambda : chi2 = 1658.9648
+   K7a w0waCDM : meilleur (-0.7825 ; -0.7259) w(2) = -1.2664 ; chi2 1645.4491 ; gain sur Lambda -13.516 (3.25 sigma à 2 param.) ; contrainte : chi2 1646.6483 (libre -0.2443) ; écart -1.095 ; fins des départs [1645.449, 1645.449, 1645.449, 1645.449, 1654.251]
+   K7b paliers : meilleur (-0.7622 ; -0.4011) w(2) (w_haut) = -0.4011 ; chi2 1646.5252 ; gain sur Lambda -12.440 (3.09 sigma à 2 param.) ; contrainte : chi2 1648.4575 (libre -0.8887) ; écart +1.390 ; fins des départs [1646.525, 1646.525, 1646.525, 1646.525, 1646.525]
+      w_bas = -0.7622
+# python3 -I ca_k7.py <calculs> <desi_bao_dr2> <sn_data> S5:union3 S4  (1 min 20 s)
+== S5:union3
+   Lambda : chi2 = 43.8409
+   K7a w0waCDM : meilleur (-0.6847 ; -0.9977) w(2) = -1.3498 ; chi2 29.8099 ; gain sur Lambda -14.031 (3.32 sigma à 2 param.) ; contrainte : chi2 39.8465 (libre -0.1551) ; écart -3.168 ; fins des départs [29.81, 29.81, 29.81, 29.81, 29.81]
+   K7b paliers : meilleur (-0.9224 ; -1.4820) w(2) (w_haut) = -1.4820 ; chi2 34.2082 ; gain sur Lambda -9.633 (2.65 sigma à 2 param.) ; contrainte : chi2 41.5126 (libre -0.9502) ; écart -2.703 ; fins des départs [34.208, 34.208, 34.208, 34.208, 34.208]
+      w_bas = -0.9224
+== S4
+   Lambda : chi2 = 15.3622
+   K7a w0waCDM : meilleur (-0.4434 ; -1.6507) w(2) = -1.5439 ; chi2 7.1295 ; gain sur Lambda -8.233 (2.40 sigma à 2 param.) ; contrainte : chi2 15.3212 (libre -0.0068) ; écart -2.862 ; fins des départs [7.13, 7.13, 7.13, 7.13, 7.13]
+   K7b paliers : meilleur (-0.9601 ; -1.4277) w(2) (w_haut) = -1.4277 ; chi2 10.0916 ; gain sur Lambda -5.271 (1.80 sigma à 2 param.) ; contrainte : chi2 15.3094 (libre -1.0066) ; écart -2.284 ; fins des départs [10.092, 10.092, 10.092, 10.092, 10.092]
+      w_bas = -0.9601
