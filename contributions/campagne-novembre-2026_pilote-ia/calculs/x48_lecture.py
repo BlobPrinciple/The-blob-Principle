@@ -39,6 +39,9 @@ for co in ORDRE:
     if fichier(co).exists():
         B[co] = json.loads(fichier(co).read_text())
 print('Combinaisons lues :', ', '.join(B), '| route de r_d :', route, '| theta_* a priori :', theta)
+MENTION = ('route de remplacement pour r_d, HORS SCELLE sur ce point' if route == 'formule'
+           else 'route de r_d ecrite au scelle, dont le facteur de calage (0,9758) sort de la porte de 0,3 % : NON CLASSEE a la lettre')
+print('S3, S4 et S5 :', MENTION, '(x48_ecart_declare_avant_les_temoins.txt).')
 print()
 print('1. REFERENCES (chi2 de Lambda ; gain = chi2 du modele moins chi2 de Lambda)')
 print('%-16s %10s %9s | %8s %18s %7s | %8s %8s %7s' % ('combinaison', 'chi2 L', 'Omega_m', 'w', 'un ecart-type', 'gain', 'w0', 'wa', 'gain'))
@@ -79,8 +82,8 @@ print()
 print('5. ATTENTES SCELLEES DU PILOTE (section 8.2 du scelle) ET SIGNES DE LA TRADUCTION (section 8.1)')
 
 
-def dit(nom, ok, detail):
-    print(' %-4s %-7s %s' % (nom, 'TENUE' if ok is True else ('FAUSSE' if ok is False else 'n.d.'), detail))
+def dit(nom, ok, detail, ancre=False):
+    print(' %-4s %-7s %s%s' % (nom, 'TENUE' if ok is True else ('FAUSSE' if ok is False else 'n.d.'), detail, (' [' + MENTION + ']') if ancre else ''))
 
 
 def sg(o):
@@ -104,33 +107,35 @@ if len(s2) == 4:
 if 'S3' in B:
     o = B['S3']['R1m']
     dl = o.get('demi_largeur')
-    dit('E3', sg(o) < 1.5 and dl is not None and 0.003 <= dl <= 0.012, 'S3, R1m : eps = %.5f ; ecart %.2f sigma ; demi-largeur %s (attendu : moins de 1,5 sigma ; entre 0,003 et 0,012)' % (o['meilleur'], sg(o), f(dl, 5)))
+    dit('E3', sg(o) < 1.5 and dl is not None and 0.003 <= dl <= 0.012, 'S3, R1m : eps = %.5f ; ecart %.2f sigma ; demi-largeur %s (attendu : moins de 1,5 sigma ; entre 0,003 et 0,012)' % (o['meilleur'], sg(o), f(dl, 5)), True)
 if 'S4' in B:
     o, g = B['S4']['R1m'], B['S4']['R1t']
-    dit('E4', o['meilleur'] > 0 and 0.5 <= sg(o) <= 3.0 and g['meilleur'] > 0, 'S4, R1m : eps = %.5f ; ecart %.2f sigma ; R1t : g = %.4f (attendu : eps > 0 entre 0,5 et 3 sigma ; g > 0)' % (o['meilleur'], sg(o), g['meilleur']))
+    dit('E4', o['meilleur'] > 0 and 0.5 <= sg(o) <= 3.0 and g['meilleur'] > 0, 'S4, R1m : eps = %.5f ; ecart %.2f sigma ; R1t : g = %.4f (attendu : eps > 0 entre 0,5 et 3 sigma ; g > 0)' % (o['meilleur'], sg(o), g['meilleur']), True)
     f1 = o.get('f_1090', {})
     if f1.get('deux_bas') is not None and f1.get('deux_haut') is not None:
-        dit('E8', -0.08 <= f1['deux_bas'] and f1['deux_haut'] <= 0.08, 'S4, R1m : f(1090) a deux ecarts-types dans [%.4f ; %.4f] (attendu : dans [-0,08 ; +0,08])' % (f1['deux_bas'], f1['deux_haut']))
+        dit('E8', -0.08 <= f1['deux_bas'] and f1['deux_haut'] <= 0.08, 'S4, R1m : f(1090) a deux ecarts-types dans [%.4f ; %.4f] (attendu : dans [-0,08 ; +0,08])' % (f1['deux_bas'], f1['deux_haut']), True)
 s5 = [c for c in B if c.startswith('S5:')]
 if len(s5) == 4:
     e = [B[c]['R1m'] for c in s5]
     dit('E5', all(sg(x) < 2.5 for x in e), 'S5, R1m : eps = %s ; ecarts %s sigma (attendu : moins de 2,5 sigma partout)' % (
-        ' ; '.join('%.5f' % x['meilleur'] for x in e), ' ; '.join('%.2f' % sg(x) for x in e)))
+        ' ; '.join('%.5f' % x['meilleur'] for x in e), ' ; '.join('%.2f' % sg(x) for x in e)), True)
     r = [B[c]['R2'] for c in s5]
     w = [B[c]['w0wa'] for c in s5]
     a = all(x['meilleur'][1] > 0 > x['meilleur'][0] for x in r)
     b_ = all(-18.0 <= x['gain'] <= -3.0 for x in r)
     c_ = all(x['gain'] <= 0.5 * y['gain'] for x, y in zip(r, w))
     dit('E6', a and b_ and c_, 'S5, R2 : (aujourd\'hui ; ancien) = %s ; gains %s ; gains de w0wa %s' % (
-        ' , '.join('(%.4f ; %.5f)' % tuple(x['meilleur']) for x in r), ' ; '.join('%.2f' % x['gain'] for x in r), ' ; '.join('%.2f' % y['gain'] for y in w)))
+        ' , '.join('(%.4f ; %.5f)' % tuple(x['meilleur']) for x in r), ' ; '.join('%.2f' % x['gain'] for x in r), ' ; '.join('%.2f' % y['gain'] for y in w)), True)
     print('      detail : ancien > 0 > aujourd\'hui partout : %s ; gains entre -18 et -3 : %s ; au moins la moitie du gain de w0wa : %s' % (a, b_, c_))
 tous = [(c, m, B[c][m]['gain']) for c in B for m in ('R1m', 'R1t', 'R2') if m in B[c]]
 if tous:
     pire1 = min((x for x in tous if x[1] != 'R2'), key=lambda x: x[2], default=None)
     pire2 = min((x for x in tous if x[1] == 'R2'), key=lambda x: x[2], default=None)
     ok = (pire1 is None or pire1[2] > -25.0) and (pire2 is None or pire2[2] > -28.74)
-    dit('E7', ok, 'plus grand gain a un parametre : %s ; a deux parametres : %s (5 sigma : -25 et -28,74)' % (
-        None if pire1 is None else '%.2f (%s, %s)' % (pire1[2], pire1[0], pire1[1]), None if pire2 is None else '%.2f (%s, %s)' % (pire2[2], pire2[0], pire2[1])))
+    complet = all(c in B and all(m in B[c] for m in ('R1m', 'R1t', 'R2')) for c in ORDRE)
+    dit('E7', ok if complet else None, '%splus grand gain a un parametre : %s ; a deux parametres : %s (5 sigma : -25 et -28,74)' % (
+        '' if complet else 'PARTIEL, des combinaisons manquent ; ',
+        None if pire1 is None else '%.2f (%s, %s)' % (pire1[2], pire1[0], pire1[1]), None if pire2 is None else '%.2f (%s, %s)' % (pire2[2], pire2[0], pire2[1])), True)
 anc = [c for c in B if c[:2] in ('S4', 'S5')]
 if anc:
     v = []
@@ -138,9 +143,10 @@ if anc:
         gw = B[c]['w0wa']['gain']
         for m in ('R1m', 'R1t'):
             if m in B[c]:
-                v.append((c, m, B[c][m]['gain'], gw, B[c][m]['gain'] <= 0.5 * gw))
-    dit('E9', not any(x[4] for x in v), 'S4 et S5 : une famille a un parametre rend-elle plus de la moitie du gain de w0wa ? %s' % (
-        ' ; '.join('%s %s %.2f/%.2f' % (c, m, g, gw) for c, m, g, gw, k in v if k) or 'aucune'))
+                v.append((c, m, B[c][m]['gain'], gw, B[c][m]['gain'] < 0.5 * gw))
+    complet9 = all(c in B and all(m in B[c] for m in ('R1m', 'R1t')) for c in ORDRE if c[:2] in ('S4', 'S5'))
+    dit('E9', (not any(x[4] for x in v)) if (complet9 or any(x[4] for x in v)) else None, 'S4 et S5 : une famille a un parametre rend-elle plus de la moitie du gain de w0wa ? %s' % (
+        ' ; '.join('%s %s %.2f/%.2f' % (c, m, g, gw) for c, m, g, gw, k in v if k) or 'aucune'), True)
 print()
 print(' Signes de la traduction T-A (section 8.1) :')
 for co, b in B.items():
@@ -153,3 +159,30 @@ for co, b in B.items():
         n, a_ = b['R2']['meilleur']
         l.append('C2 (ancien < 0 < aujourd\'hui) : %s' % ('oui' if a_ < 0 < n else 'non'))
     print('  %-16s %s' % (co, ' | '.join(l)))
+
+# ------------------------------------------------------------------ l'autre route de r_d, et l'autre arrondi de theta_*, a cote
+autre = 'EH' if route == 'formule' else 'formule'
+print()
+print('6. A COTE : route %s pour r_d (S3 a S5), et arrondi 0,010410 de theta_* (S4)' % autre)
+
+
+def lit(co, r, t):
+    nom = co.replace(':', '_') + '_%s_%s' % (r, t)
+    fch = rep / ('x48_familles_%s.json' % nom)
+    return json.loads(fch.read_text()) if fch.exists() else None
+
+
+print('%-16s %-18s %10s %8s | %10s %8s | %22s %8s' % ('combinaison', 'variante', 'eps (R1m)', 'sigma', 'g (R1t)', 'sigma', 'R2 (aujourd. ; ancien)', 'gain'))
+for co in ORDRE:
+    if co[:2] not in ('S3', 'S4', 'S5'):
+        continue
+    for etiq, r, t in ((route + ', ' + theta, route, theta), (autre + ', ' + theta, autre, theta), (route + ', 0.010410', route, '0.010410')):
+        if t == '0.010410' and theta == '0.010410':
+            continue
+        x = lit(co, r, t)
+        if x is None:
+            continue
+        a = ('%10.5f %8.2f' % (x['R1m']['meilleur'], x['R1m']['sigma_ecart_a_la_reference'])) if 'R1m' in x else '%10s %8s' % ('', '')
+        g_ = ('%10.4f %8.2f' % (x['R1t']['meilleur'], x['R1t']['sigma_ecart_a_la_reference'])) if 'R1t' in x else '%10s %8s' % ('', '')
+        r2 = ('(%8.4f ; %8.5f) %8.2f' % (x['R2']['meilleur'][0], x['R2']['meilleur'][1], x['R2']['gain'])) if 'R2' in x else ''
+        print('%-16s %-18s %s | %s | %s' % (co, etiq, a, g_, r2))

@@ -106,6 +106,13 @@ def _echange(modele, p, m0, V0, xg, rad=None, gh=None):
         m = m0 * a ** -(3.0 + e)
         V = V0 - e / (3.0 + e) * m0 * (a ** -(3.0 + e) - 1.0)
         return m, V
+    if modele.startswith('R1m@'):
+        # retour tardif : l'echange ne commence qu'a z_on (complement K5) ; avant, matiere en a^-3 et V constant
+        e, a_on = p[0], 1.0 / (1.0 + float(modele[4:]))
+        ac = np.maximum(a, a_on)
+        m = m0 * ac ** -(3.0 + e) * (a / ac) ** -3.0
+        V = V0 - e / (3.0 + e) * m0 * (ac ** -(3.0 + e) - 1.0)
+        return m, V
     if modele == 'R2':
         e_now, e_old = p
         ea = e_old - e_now
@@ -433,8 +440,8 @@ class Combinaison:
 
 
 # ------------------------------------------------------------------ ajustements
-BORNES = dict(w=[(-3.0, 1.0)], R1m=[(-2.0, 2.0)], R1t=[(-3.0, 3.0)])
-BORNES_ANCRE = dict(w=[(-3.0, 1.0)], R1m=[(-0.1, 0.1)], R1t=[(-1.2, 1.2)])
+BORNES = {'w': [(-3.0, 1.0)], 'R1m': [(-2.0, 2.0)], 'R1t': [(-3.0, 3.0)], 'R1m@10': [(-2.0, 2.0)], 'R1m@3': [(-2.0, 2.0)]}
+BORNES_ANCRE = {'w': [(-3.0, 1.0)], 'R1m': [(-0.1, 0.1)], 'R1t': [(-1.2, 1.2)], 'R1m@10': [(-0.4, 0.4)], 'R1m@3': [(-0.8, 0.8)]}
 
 
 def ajuste_1(co, modele, ref, x_ref=0.0, npts=17):
@@ -692,7 +699,7 @@ def cmd_fabrique(rep_bao, rep_sn, cache, sortie):
     print(json.dumps(b, indent=1))
 
 
-def cmd_familles(rep_bao, rep_sn, cache, sortie, nom, route='formule', theta='0.010411'):
+def cmd_familles(rep_bao, rep_sn, cache, sortie, nom, route='formule', theta='0.010411', modeles='tous'):
     t0 = time.time()
     etage = nom.split(':')[0]
     jeu = nom.split(':')[1] if ':' in nom else None
@@ -702,15 +709,19 @@ def cmd_familles(rep_bao, rep_sn, cache, sortie, nom, route='formule', theta='0.
     b = dict(combinaison=nom, route_rd=route if co.ancre else None, theta_a_priori=float(theta) if etage in ('S4', 'S5') else None,
              Lambda=ref, Omega_m_Lambda=om_de_desi(co, ref['nuis']))
     ecrit = lambda: pathlib.Path(sortie).write_text(json.dumps(b, indent=1))
+    veut = lambda mo: modeles == 'tous' or mo in modeles.split(',')
+    b['modeles_calcules'] = modeles
     # references
-    w = ajuste_1(co, 'w', ref, x_ref=-1.0)
-    b['w'] = w
-    dd = [([-0.45, -1.7], [0.1, 0.4]), ([-0.8, -0.6], [0.1, 0.4]), ([-1.0, 0.0], [0.1, 0.4])]
-    o = ajuste_2(co, 'w0wa', ref, dd, borne_desi)
-    b['w0wa'] = o
+    if veut('w'):
+        b['w'] = ajuste_1(co, 'w', ref, x_ref=-1.0)
+    if veut('w0wa'):
+        dd = [([-0.45, -1.7], [0.1, 0.4]), ([-0.8, -0.6], [0.1, 0.4]), ([-1.0, 0.0], [0.1, 0.4])]
+        b['w0wa'] = ajuste_2(co, 'w0wa', ref, dd, borne_desi)
     ecrit()
     # familles a un parametre
-    for mo in ('R1m', 'R1t'):
+    for mo in ['R1m', 'R1t'] + ([] if modeles == 'tous' else [x for x in modeles.split(',') if x.startswith('R1m@')]):
+        if not veut(mo):
+            continue
         o = ajuste_1(co, mo, ref)
         o['f_2.33'] = {}
         o['f_1090'] = {}
@@ -724,6 +735,11 @@ def cmd_familles(rep_bao, rep_sn, cache, sortie, nom, route='formule', theta='0.
         b[mo] = o
         ecrit()
     # R2 : (taux d'aujourd'hui, taux ancien)
+    if not veut('R2'):
+        b['duree_s'] = time.time() - t0
+        ecrit()
+        print(nom, 'fini en %.0f s' % b['duree_s'])
+        return
     if co.ancre:
         dd2 = [([0.0, 0.0], [0.05, 0.005]), ([-0.3, 0.01], [0.05, 0.005]), ([0.3, -0.01], [0.05, 0.005])]
         pas, lo, hi = [0.05, 0.004], [-3.0, -0.3], [3.0, 0.3]

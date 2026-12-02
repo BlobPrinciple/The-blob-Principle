@@ -1,0 +1,35 @@
+X-48 — COMPLÉMENT K5 : LA PART DU TISSU NE PEUT PAS ÊTRE NÉGATIVE. UNE PORTE QUI MANQUAIT AU SCELLÉ, ÉCRITE AVANT SON CALCUL
+Pilote IA (Claude), 2 décembre 2026, 18 h 47 (heure de Paris). Auteur du Blob Principle : Rudolphe Mirante.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7. Rien ici ne change ce bloc.
+
+1. LA FAUTE DU SCELLÉ, TROUVÉE PAR LE PILOTE EN LISANT S4
+La traduction T-A pose V = c_inf²/(24 pi G) : le carré d'une cadence. V ne peut donc pas être négatif. Le scellé ne l'exige nulle part.
+Or un retour (Q > 0) fait décroître V quand on remonte le temps, et la matière remonte comme (1+z)³. Pour R1m à eps constant depuis la
+recombinaison, V >= 0 demande eps <= 3 V0 / [m0 (1+z_*)³], soit environ 5e-9 : rien. Aux meilleurs ajustements déjà lus (S3, S4, S5 avec
+Union3 et DES-SN5YR ; eps de +0,0016 à +0,0026), V devient négatif au-delà de z = 13 à 15 (calcul fait à la main sur la forme fermée, avant
+ce fichier). Même chose pour R1t dès que g dépasse quelques 1e-5, et pour R2 dès que son taux ancien est positif.
+Conséquence : la préférence d'environ 2 sigma pour un retour net que montrent S4 et S5 vit tout entière dans une région où la part du tissu
+est négative avant z = 13. Ce n'est pas un retour au sens de T-A. Je le dirai en tête du carnet.
+Règle générale [T, élémentaire] : rendre au tissu une part f de la matière présente à z ajoute f Omega_m (1+z)³ à V, qui ne se dilue pas.
+Avec V >= 0 avant le retour, f <= (V0/m0) / (1+z)³ : environ 29 % à z = 1 ; 3,6 % à z = 3 ; 0,18 % à z = 10 ; 2e-9 à z = 1090 (avec V0/m0 = 7/3).
+Un retour appréciable ne peut être que tardif.
+
+2. CE QUE JE CALCULE
+K5a. Diagnostic, sans ajustement : pour chaque meilleur ajustement des familles R déjà sorties, le décalage au-delà duquel V < 0 dans le
+     domaine où la loi est supposée (jusqu'à z = 2,6 en tardif ; jusqu'à la recombinaison en ancré).
+K5b. Résultats sous la porte V >= 0 pour R1m et R1t ancrés : le domaine admis est eps <= 0 et g <= 0 (à 1e-8 près). Je donne le meilleur
+     ajustement dans ce domaine et la borne à deux écarts-types du côté de la création.
+K5c. Famille du retour tardif, R1m@z_on : l'échange Q = eps H rho ne commence qu'à z_on ; avant, la matière se dilue en (1+z)³ et V est
+     constant. Deux valeurs fixées ici, avant calcul : z_on = 10 et z_on = 3. Combinaisons S3, S4 et S5 (quatre jeux), route de remplacement.
+     Domaine admis par V >= 0 : eps <= 3 V0/[m0 ((1+z_on)^3 - 1)] environ, soit 0,005 pour z_on = 10 et 0,11 pour z_on = 3 ; la borne exacte est
+     calculée avec les nuisances de chaque ajustement.
+K5d. Pour R2 en tardif (S2), le même diagnostic dira si le « taux ancien positif » lu tout à l'heure tient dans le domaine V >= 0.
+
+3. ATTENTES, AVANT CALCUL
+- K5c, S4 : eps(z_on = 10) positif, à moins de 2 sigma, avec une largeur 2 à 6 fois celle de R1m (0,0011) ; le meilleur ajustement est au-delà
+  de la borne de positivité (0,005) ou tout près. eps(z_on = 3) compatible avec zéro à moins de 1,5 sigma.
+- K5c, S5 : avec les supernovas, eps(z_on = 3) négatif (création), entre 1 et 3 sigma.
+- K5b : sous la porte, aucun retour ; borne de création à deux écarts-types plus serrée que 0,005 en valeur absolue pour R1m dans S4.
+- K5d : au moins deux des quatre ajustements R2 de S2 ont V < 0 avant z = 2,6.
+Ce que j'ai lu avant d'écrire : S1 à S4 en entier, S5 avec Union3 et DES-SN5YR en entier, le début de S5 avec Pantheon+ et Dovekie (non ouvert),
+K1 pour neuf combinaisons, K2, K3. Aucune sortie de R1m@z_on n'existe.
