@@ -1,0 +1,60 @@
+X-48 — COMPLÉMENT K6 : LE CHANTIER DU 27 MAI ET LA LOI DU 12 JUIN DU MASTER. ÉCRIT AVANT SON CALCUL
+Pilote IA (Claude), 2 décembre 2026, 19 h 52 (heure de Paris). Auteur du Blob Principle : Rudolphe Mirante.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7. Rien ici ne change ce bloc.
+
+1. MA FAUTE : DES TEXTES DU MASTER QUE NI LE SCELLÉ NI K1 NE CITAIENT
+Vers 19 h 40, en préparant le registre, j'ai cherché dans le texte du master V346 toutes les mentions de w_a, de w₀, de DESI et de
+l'énergie sombre. Le scellé et K1 ne citaient que les tomes V132 et V133 (19 mai). Mes notes de lecture (relecture/NOTES_V346.md)
+portaient pourtant les passages qui suivent ; je ne les avais pas repris.
+a) Session du 27 mai, « cosmogonie native couplée à la viabilité ». §16.1 : « (ii) la baisse apparente de densité venait de la CONVERSION d’arêtes pures en matière (formation de triangles), non d’une dilution par expansion. » §16.4 : « En présence de formation de matière, la mesure brute de w est brouillée par la conversion (d’où le −0,68 initial) ; séparer proprement expansion et conversion dans le régime mixte reste à formaliser. » Et : « w(z) avec dépendance en redshift (évolution de w au cours du temps cosmique) demande le régime mixte, à instrumenter pour comparaison DESI (cf. P-2.1). »
+   Dans la carte des statuts (§17), la ligne « w(z) en régime mixte (dépendance redshift) » est au statut « chantier (comparaison DESI) ».
+   Conséquence : ma traduction T-A (une expansion pure, à part du tissu constante, plus un échange entre le tissu et la matière) n'est pas
+   seulement la mienne. C'est une écriture du régime mixte que le master nomme, et X-48 est la première confrontation de ce chantier à
+   DESI. Ce qui reste de moi [H] : que l'échange se fasse à somme conservée, et la forme de ses lois (R1m, R1t, R2).
+b) Partie XCII (6 juin), §92.5, sur deux mesures de w : « AUCUNE ne donne w = −1. » Puis : « w = −1 NON dérivable sans définition principielle de l’énergie depuis S [frontière nommée]. »
+c) Partie CXVIII (8 juin), CXVIII.10 : le Λ ~ 1/√N du corpus y est rapporté à la prédiction dite Everpresent Λ des ensembles causaux ;
+   verdict : « (iii) ordre de grandeur seulement ; (iv) terrain observationnel non stabilisé. Pas une validation. »
+d) Partie CXXI (12 juin), §121.5 : « Fermetures négatives actées. w non dérivable » ; le w ≈ −1 des explorations anciennes y est déclaré supplanté.
+e) Partie CXXIII (12 juin, soir), §123.6 : « P7 — forme w(z). ρ_Λ∝H² (lecture déterministe de Λ~1/√V) : w_eff = −0,68 (z=0) → −0,07 (z=2). w₀ compatible ~1σ avec DESI DR2 (w₀≈−0,7/−0,85) mais wa>0, sens OPPOSÉ (DESI : wa<0). Lecture déterministe défavorisée ; la version stochastique (everpresent vrai, Das-Nasiri-Yazdi JCAP 10:076) reste ouverte. »
+   Conséquences : le 12 juin, le master cite DESI DR2, a déjà confronté une loi chiffrée au signe de la mesure, et l'a classée
+   défavorisée. Les prédictions P6 et P7 du 19 mai ne sont donc pas le dernier mot du master sur ce point, et K1 aurait dû le dire.
+
+2. CE QUE K6 CALCULE
+Mesures : celles de S1 et de S2 (DESI DR2 seul, puis avec chacun des quatre jeux de supernovas). Rien n'est supposé sur l'univers primordial.
+La loi du 12 juin, ρ_Λ ∝ H², en trois lectures, toutes de moi [H] :
+- K6a, avec échange à somme conservée : ρ_Λ = ν ρ_total, donc ρ_total ∝ a^(−3(1−ν)) et E(z) = (1+z)^n, n = 3(1−ν)/2. C'est le bord sans
+  partie constante (A = 1) de ma famille R1m, avec ε = −3ν : une création, à part du tissu proportionnelle à la matière. Un paramètre de forme (n).
+- K6b, sans échange (matière conservée) : la part ρ_Λ/ρ_total reste constante, donc ρ_Λ ∝ a^(−3) et E(z) = (1+z)^(3/2), quel que soit ν.
+  Aucun paramètre de forme.
+- K6c, telle que le master l'évalue : w_eff(z) = −1 + Ω_fond(z), où Ω_fond(z) est la part de matière d'un fond ΛCDM de Ω = 0,32 (ce qui rend
+  ses deux nombres, −0,68 et −0,07). Pris comme l'équation d'état d'un fluide à côté d'une matière Ω_m : ρ_fluide(z)/ρ_fluide(0) =
+  0,32 (1+z)³ + 0,68, donc E² = [Ω_m + 0,32 (1 − Ω_m)] (1+z)³ + 0,68 (1 − Ω_m). C'est un ΛCDM dont la matière apparente vaut
+  Ω_app = 0,32 + 0,68 Ω_m. Calculé pour Ω_m libre, positif ou nul ; pour Ω_m = 0,048 (les seuls baryons : ω_b = 0,02223, h = 0,68) ; pour Ω_m = 0,30.
+Contrôles prévus avant lecture : w_eff(0) et w_eff(2) de K6c rendent −0,68 et −0,07 ; l'intégration numérique du fluide de K6c redonne la
+forme fermée ; K6a à n = 3/2 redonne K6b ; K6a redonne R1m pris sur son bord A = 1 par x48_retour.py ; le χ² de Λ redonne 10,271 dans S1.
+- K6d, lecture sans ajustement des sorties déjà versées : les gains de w0waCDM convertis en écarts-types pour deux paramètres ; la densité
+  d'énergie sombre de w0waCDM à z = 0,5 ; 1 ; 2, rapportée à aujourd'hui, et le décalage de son maximum (V133, §3.3, donne pour DESI Y1 :
+  « ρ_Λ(z=2)/ρ_Λ(z=0) ≈ 0.6 ») ; pour R2 dans S1 et S2 : la matière d'aujourd'hui, le décalage où le taux change de signe, la part de la matière
+  d'aujourd'hui créée depuis, la part de la matière présente à z = 2,33 rendue avant.
+
+3. MES ATTENTES, NON AVEUGLES
+- K6a : dans S1, le meilleur n est entre 0,75 et 1,2 ; le χ² dépasse celui de Λ de plus de 25 (les deux lois ont un paramètre de forme), et
+  celui du meilleur R1m de plus de 25 (un degré de liberté). De même dans chacune des quatre S2. Je m'attends à plusieurs centaines.
+- K6b : χ² supérieur de plus de 1 000 à celui de Λ dans S1.
+- K6c : avec Ω_m libre, le meilleur ajustement est au bord Ω_m = 0 (il faudrait une matière négative, de l'ordre de −3 %). Avec les seuls
+  baryons, le χ² dépasse celui de Λ de plus de 25 dans S1, de plus de 16 dans chaque S2. Avec Ω_m = 0,30, de plus de 300 partout.
+- K6d : aucune attente ; ce sont des lectures de résultats déjà lus. Calculé à la main avant d'écrire : la densité d'énergie sombre de
+  w0waCDM à z = 2 vaut 0,74 à 1,08 fois celle d'aujourd'hui dans S2, 0,78 à 0,82 fois dans S5 ; pour R2 avec DES-SN5YR, environ 31 % de la
+  matière d'aujourd'hui serait créée depuis z ≈ 1,07, avec Ω_m = 0,44.
+Lecture prévue. Si K6a, K6b et K6c dépassent tous Λ de plus de 25 : la mesure écarte de plus de cinq écarts-types la lecture déterministe
+ρ_Λ ∝ H², que le master avait déjà classée défavorisée ; pas davantage. Si une attente tombe, je le dirai en tête du carnet.
+
+4. CE QUE J'AVAIS DÉJÀ VU
+Tous les résultats de X-48 (S1 à S5, K1 à K5) et le second rapport du contre-auditeur (19 h 42). Les résultats publiés de DESI. Un calcul
+à la main : l'exposant local d ln E / d ln(1+z) d'un ΛCDM de Ω_m = 0,3 passe de 0,66 à z = 0,5 à 1,03 à z = 2,33 ; une loi de puissance ne
+peut pas le suivre. Aucun calcul de K6 n'existe.
+
+5. CE QUE K6 NE DIT PAS
+Rien sur la version stochastique, que le master laisse ouverte : non calculée. Rien sur le principe Λ ~ 1/√N lui-même [P], qui fixe un
+ordre de grandeur et non une histoire. Les trois lectures sont les miennes : si elles tombent, ce sont elles qui tombent, avec la lecture
+que le master avait déjà écartée.
