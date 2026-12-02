@@ -1,0 +1,152 @@
+X-48 — LE RETOUR DES SIMPLEXES APRÈS LA MATIÈRE FACE À L'EXPANSION MESURÉE : TRADUCTION, TÉMOINS ET PRÉDICTIONS, SCELLÉS AVANT TOUT CALCUL
+Pilote IA (Claude), 2 décembre 2026, 17 h 48 (heure de Paris). Auteur du Blob Principle : Rudolphe Mirante.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7. Rien ici ne change ce bloc.
+Aucun ajustement, aucun témoin, aucune intégration n'a été lancé avant ce fichier. Ce que j'ai vu avant de l'écrire est dit en section 9.
+
+0. CE QUE C'EST, ET CE QUE CE N'EST PAS
+Une confrontation à des mesures. La question : ce que les mesures de l'expansion disent d'un retour de la matière vers le tissu, sous une
+traduction du pilote dite en section 4. Ce n'est pas une dérivation : aucun terme n'est tiré du Blob. Ce n'est pas un moteur : aucun moteur
+n'est lancé. Un calcul qui échoue réfute une traduction, jamais la cosmogonie.
+
+1. LES PAROLES DE L'AUTEUR QUI COMMANDENT CE CARNET
+- 2 décembre 2026, 17 h 27 (heure de Paris), au pilote, en lisant la proposition de ChatGPT que je lui rapportais (trois bras sur son moteur
+  vivant) : « Oui mais ça ne redonne pas le réel ! Et ma cosmogonie est un constat du réel. »
+- 1er décembre 2026, 22 h 25, au pilote (orthographe normalisée) : « Tu n'insistes pas assez sur la place de la mitose continue et exponentielle
+  ainsi que le retour des simplexes après la matière ».
+- 17 novembre 2026, 5 h 32 UTC, à ChatGPT (carnets/2026-11-17_C-192Uc_et_releve.md, section 132.2) : « Et il faut aussi prendre en considération
+  les cycles de vie de ces poches (mitose continue et éternelle donc exponentielle, et cycle de création de la matière puis retour au simplexe
+  et ainsi de suite à des stades différents partout !) »
+
+2. POURQUOI LES TROIS BRAS NE CONFRONTENT RIEN AU RÉEL (faits lus, aucun calcul nouveau)
+Script de l'auteur, corpus/03_scripts/SCRIPTS DIVERS BLOB/Session 30 mai — verrou B et masters V152-V155/blob scaling colab.py :
+- ligne 167 : n_mit = max(2, int(self.N * growth)), avec growth = 0,12. Le nombre de naissances par balayage est 12 % de N : la croissance
+  exponentielle y est posée.
+- ligne 169 : parent = int(self.rng.integers(self.N)). Le parent est tiré uniformément : la matière (les K4) n'agit pas sur la mitose.
+- lignes 188 à 193 : l'effondrement retire une arête d'un K4 ; aucun sommet n'est retiré.
+Conséquence : les trois bras proposés (moteur complet, sans retour, retour redistribué) ont la même loi de croissance par construction. La
+clause « tout en maintenant une croissance exponentielle » de la prédiction provisoire de ChatGPT y est vraie dans les trois bras.
+Contrôle déjà versé (relecture/verifications/controle_moteur_vivant.out, deux graines) : de N = 194 à N = 1 470, l'étendue du nuage passe de
+0,30 à 0,33 et le nombre de tétraèdres par sommet reste entre 0,3 et 0,4. Ce script ajoute des points dans une boîte, à densité de matière à
+peu près constante. La mesure dit autre chose des deux côtés : les distances croissent, et la matière se dilue (C-148c).
+
+3. CE QUE LE LABORATOIRE A DÉJÀ CONFRONTÉ AU RÉEL, ET CE QU'IL N'A PAS CONFRONTÉ
+- Fait (C-148c, 13 novembre, recoupé par ChatGPT sur les données officielles) : avec un volume moyen par cellule constant, la cadence par cellule
+  vaut c = (dN/dt)/N = 3 H. La mesure refuse la loi de niveau et admet la loi de frein [H/H0]^n = 1 - w + w (1+z)^3 avec n = 2,04 ± 0,07 sur
+  DESI DR2. À n = 2 : c² = c_inf² + 24 pi G rho, rho dilué comme 1/N, c_inf constante (cadence du tissu vide, mitose exponentielle).
+- Non confronté (cherché dans les carnets, les registres et les calculs qui citent DESI) : le retour des simplexes après la matière, et le cycle.
+  Le carnet des 12 et 13 novembre l'écrit : « La famille n ne teste pas une énergie sombre variable. »
+- Ce que le master de l'auteur dit du réel sur ce point, d'après mes notes de lecture (relecture/NOTES_V346.md, pages 551 à 563 du master V346,
+  tomes V132 et V133 ; ce sont mes notes, non des citations) : l'expansion observée est l'expression de la mitose ; Lambda est proportionnel au
+  taux de mitose, donc w(z) différent de -1 ; le cycle local donne le signe « Λ croît avec le temps cosmique » ; prédictions préenregistrées
+  P6 et P7 : DESI Y3 confirme w_a < -0,5 à plus de 5 sigma, sinon réfutation de V132–V133.
+
+4. TRADUCTION DU PILOTE [H] : LE CYCLE COMME ÉCHANGE ENTRE LA MATIÈRE ET LE TISSU
+Notations : rho, densité de matière (baryons et matière noire) ; V = c_inf²/(24 pi G), « part du tissu vide » ; a = 1/(1+z) ; H = c/3.
+Traduction T-A (« le retour nourrit le tissu ») : dρ/dt = -c ρ - Q ; dV/dt = +Q ; c² = 24 pi G (ρ + V) reste vraie.
+ Q > 0 : retour (matière vers tissu), V croît avec le temps. Q < 0 : création (tissu vers matière). Q = 0 : la loi n = 2 de C-148c.
+Dans le langage ordinaire, c'est un vide en interaction avec la matière (équation d'état -1), fond plat.
+Familles :
+ R1m (bilan net compté par mitose)  : Q = eps H ρ, eps constant. eps est la part de la matière rendue au tissu par unité de ln a.
+        Forme fermée sans rayonnement : ρ ~ (1+z)^(3+eps) ; E² = A (1+z)^(3+eps) + 1 - A, A = 3 Omega_m/(3+eps).
+ R1t (bilan net compté par durée)   : Q = Gamma ρ, Gamma constant ; g = Gamma/H0 est la part rendue par temps de Hubble actuel.
+ R2  (ordre du cycle)               : Q = eps(a) H ρ, eps(a) = eps0 + epsa (1 - a). Taux d'aujourd'hui : eps0. Taux ancien : eps0 + epsa.
+        ρ = ρ0 a^-(3+eps0+epsa) exp(epsa (a - 1)) ; V par quadrature.
+Références : Lambda (Q = 0) ; wCDM ; w0waCDM (w = w0 + wa (1 - a)), bornes de DESI : w0 dans [-3 ; 1], wa dans [-3 ; 2], w0 + wa < 0.
+Pourquoi deux horloges : parole de l'auteur du 30 novembre, « Les temps pas le temps ! ». Je ne choisis pas ; les deux sont ajustées.
+Grandeur dérivée rapportée : f(z1) = 1 - ρ(0)/[ρ(z1) (1+z1)^-3], part de la matière présente à z1 qui est retournée au tissu aujourd'hui
+(R1m : 1 - (1+z1)^-eps), pour z1 = 2,33 et z1 = 1090.
+Traduction non testée ici : T-B (la matière rendue cesse de freiner sans nourrir le tissu) ; elle crée un terme de type courbure.
+
+5. MESURES (publiques, lues à leur source, non redistribuées)
+- Oscillations acoustiques : DESI DR2, vecteur et covariance officiels (13 nombres), dépôt CobayaSampler/bao_data, commit bb0c1c9,
+  desi_bao_dr2/desi_gaussian_bao_ALL_GCcomb_mean.txt et _cov.txt. Les mêmes que C-148c ter.
+- Supernovas, dépôt CobayaSampler/sn_data, commit 61d9643 ; magnitude absolue marginalisée analytiquement ; distance de luminosité
+  (1 + z_hel) D_M(z_HD) : Pantheon+ (z_HD > 0,01, sans les calibrateurs ; covariance STAT+SYS) ; Union3 (22 points regroupés) ;
+  DES-SN5YR (covariance systématique + erreurs diagonales) ; DES-Dovekie (recalibration de 2026 du même échantillon, covariance inverse fournie).
+- Univers primordial, a priori gaussien de DESI DR2 (arXiv:2503.14738, annexe A, tiré de CamSpec) sur (theta_*, omega_b, omega_bc) :
+  moyenne (0,010411 ; 0,02223 ; 0,14208) — le premier nombre est imprimé « 0,01041 » dans l'annexe et « 100 theta_* = 1,04110 » dans le texte ;
+  covariance 1e-9 x [[0,006621 ; 0,12444 ; -1,1929] ; [0,12444 ; 21,344 ; -94,001] ; [-1,1929 ; -94,001 ; 1488,4]].
+  Je ferai tourner les deux arrondis (0,010410 et 0,010411) et je dirai l'écart.
+Combinaisons :
+ S1 : DESI seul, échelle c/(H0 r_d) libre. Rien n'est supposé sur l'univers primordial. Rayonnement négligé (comme C-148c).
+ S2 : DESI + un jeu de supernovas (quatre combinaisons), échelle libre, magnitude libre.
+ S3 : DESI + a priori sur (omega_b, omega_bc) seulement (bloc 2 x 2), r_d calculé. Pas de theta_*.
+ S4 : DESI + a priori complet (theta_*, omega_b, omega_bc).
+ S5 : S4 + un jeu de supernovas (quatre combinaisons).
+Dans S3 à S5 : rayonnement et neutrinos inclus (T0 = 2,7255 K ; N_eff = 3,044 ; un neutrino de 0,06 eV, formule de Komatsu et al. 2011) ;
+paramètres h, omega_bc d'aujourd'hui, omega_b ancien ; le retour agit pareillement sur les baryons et la matière noire ; omega_bc ancien =
+ρ(a_*) a_*³ ; la loi de la famille est supposée valoir de la recombinaison à aujourd'hui. Pour R1m et R2 c'est une hypothèse forte, dite ici.
+
+6. LE MODULE DE L'UNIVERS PRIMORDIAL, ET UNE LIMITE D'OUTIL
+J'ai voulu installer CAMB (code public de référence) pour calculer theta_* et r_d ; la session a refusé l'installation, deux fois. Je n'ai pas
+insisté. À la place : horizon sonore par ma propre intégrale, r_s(z) = intégrale de c_s dz/H, c_s = c/racine(3 (1 + R)), R = 3 ρ_b/(4 ρ_gamma) ;
+décalages z_* et z_d par les ajustements de Hu et Sugiyama (1996) et d'Eisenstein et Hu (1998) ; deux facteurs de calage fixés une fois pour
+toutes sur le meilleur ajustement de Planck 2018 (table 1, TT,TE,EE+lowE+lensing, vérifié à la source ce jour : omega_b = 0,022383 ;
+omega_c = 0,12011 ; H0 = 67,32 ; 100 theta_* = 1,041085 ; r_drag = 147,049 Mpc ; N_eff = 3,046 pour ce point). Si un facteur de calage
+s'écarte de 1 de plus de 0,3 %, je le dis et S4 et S5 ne sont pas classées.
+
+7. TÉMOINS (calculés et lus avant toute famille R ; valeurs publiées vérifiées à la source ce jour, sauf mention)
+T1. DESI seul, Lambda : Omega_m = 0,29746 et chi2 = 10,271 (C-148c ter), à 0,0005 et 0,01 près. Publié : 0,2975 ± 0,0086 ; h r_d = 101,54 ± 0,73.
+T2. DESI seul, wCDM. Publié (table V de DESI DR2) : w = -0,916 ± 0,078 ; Omega_m = 0,2969 ± 0,0089. Tolérance : meilleur ajustement à moins de
+    0,5 écart-type de la moyenne publiée ; demi-largeur à 30 % près. (Le publié est une moyenne a posteriori, le mien un profil.)
+T3. Supernovas seules, Lambda, Omega_m. Publié : Pantheon+ 0,334 ± 0,018 ; DES-SN5YR 0,352 ± 0,017 ; DES-Dovekie 0,330 ± 0,015 ;
+    Union3 0,356 (+0,028 ; -0,026) [ce dernier de mémoire, non revérifié ce jour : indicatif]. Même tolérance que T2.
+T4. DESI + supernovas, wCDM. Publié : w = -0,914 ± 0,040 (Pantheon+) ; -0,866 ± 0,052 (Union3) ; -0,872 ± 0,039 (DES-SN5YR). Même tolérance.
+T5. Gain de chi2 de w0waCDM sur Lambda au meilleur ajustement, bornes de DESI. Publié : -4,7 (DESI) ; -4,9 (DESI + Pantheon+) ;
+    -10,1 (DESI + Union3) ; -13,6 (DESI + DES-SN5YR). Tolérance : ± 1,0.
+T6. Chaîne S4 : gain de w0waCDM sur Lambda pour DESI + (theta_*, omega_b, omega_bc). Publié : -8,0. Tolérance : ± 1,0. Publié aussi :
+    w0 = -0,43 ± 0,22 ; wa = -1,72 ± 0,64 ; Omega_m = 0,353 ± 0,022 ; H0 = 63,7 (+1,7 ; -2,2) : meilleur ajustement à moins de 1,5 écart-type.
+    Si T6 échoue : S4 et S5 sont déclarées non classables, et rapportées comme telles.
+T7. Numérique : forme fermée de R1m contre intégration, écart relatif sur E(z) < 1e-8 jusqu'à z = 3 et < 1e-6 jusqu'à z = 1100 ;
+    R1t à g = 0 et R2 à (0 ; 0) rendent le chi2 de Lambda à 1e-6 près.
+T8. Données fabriquées : vecteurs sans bruit tirés de R1m à eps = +0,2 (DESI + Union3, covariances réelles) : l'ajustement rend 0,2 à 0,01 près ;
+    tirés de Lambda : 0 à 0,01 près. Même épreuve sur S4 avec eps = +0,01 (à 0,001 près).
+Si T1, T3 ou T5 échoue pour un jeu de données, ce jeu n'est pas classé.
+
+8. PRÉDICTIONS
+8.1 Ce que la traduction T-A fait dire à la cosmogonie (signes seulement ; aucune grandeur n'est donnée par le corpus)
+ C1. Bilan net de retour : eps > 0 (R1m), g > 0 (R1t). C'est aussi le signe de mes notes sur V133 : « Λ croît avec le temps cosmique ».
+ C2. Ordre « création de la matière puis retour au simplexe », lu dans notre poche (R2) : taux ancien négatif, taux d'aujourd'hui positif,
+     soit eps0 + epsa < 0 < eps0.
+ C3. Le critère que V132–V133 se donnaient (mes notes) : un écart à Lambda de plus de 5 sigma.
+8.2 Attentes du pilote (ce que je crois que la mesure dira)
+ E1. S1 (DESI seul), R1m : |eps|/sigma < 1,5 ; sigma(eps) entre 0,1 et 1.
+ E2. S2 (DESI + supernovas, sans univers primordial), R1m : eps < 0 pour les quatre jeux — bilan net de création, signe contraire à C1 —
+     à 1 à 3,5 sigma. R1t : g du même signe que eps dans chaque combinaison.
+ E3. S3 (DESI + omega_b, omega_bc), R1m : |eps|/sigma < 1,5 ; sigma(eps) entre 0,003 et 0,012.
+ E4. S4 (DESI + theta_*, omega_b, omega_bc), R1m : eps > 0, entre 0,5 et 3 sigma. R1t : g > 0.
+ E5. S5 (S4 + supernovas), R1m : |eps|/sigma < 2,5 pour les quatre jeux. Signe non prédit.
+ E6. R2 dans les quatre combinaisons S5 : au meilleur ajustement, eps0 + epsa > 0 > eps0 (retour d'abord, création aujourd'hui) — l'ordre
+     contraire à C2 ; gain de chi2 sur Lambda entre -3 et -18 ; R2 rend au moins la moitié du gain de w0waCDM dans la même combinaison.
+ E7. Aucune famille, dans aucune combinaison, n'atteint 5 sigma (gain de -25 pour un paramètre, de -28,7 pour deux). C3 n'est pas rempli.
+ E8. S4, R1m : la part f(1090) de la matière retournée depuis la recombinaison est entre -8 % et +8 % à deux écarts-types.
+ E9. R1m ou R1t, à un paramètre, ne rend dans aucune combinaison S4 ou S5 plus de la moitié du gain de w0waCDM.
+
+9. CE QUI N'EST PAS À L'AVEUGLE, ET CE QUE J'AI VU AVANT CE SCELLÉ
+- Les résultats publiés de DESI DR2 (table V, gains de chi2, significations de 2,8 à 4,2 sigma selon les supernovas), la recalibration
+  DES-Dovekie (3,2 sigma au lieu de 4,2), l'annonce de DES Y6. Ils fixent le sens de w0wa : w0 > -1, wa < 0.
+- De mémoire, non revérifié ce jour : des ajustements de vides en interaction publiés depuis 2024 trouvent, avec le fond diffus et DESI, une
+  préférence d'environ 2 sigma pour un flux de la matière noire vers l'énergie sombre. E4 en vient.
+- Un calcul de tête sur le développement de E² à petit z : wCDM avec w > -1 ressemble à eps < 0. E2 en vient.
+- Des fichiers de données : leurs premières lignes, leurs tailles, leurs formats. Aucun nombre n'en a été tiré.
+Sont à l'aveugle : toutes les valeurs de eps, g, eps0, epsa, leurs largeurs, les gains de chi2 des familles R, les facteurs de calage.
+
+10. LECTURE PRÉVUE, QUEL QUE SOIT LE RÉSULTAT
+- C1 tenu par la mesure à plus de 2 sigma dans S4 et S5 : « la mesure admet et préfère un retour net, sous T-A ; non établi ».
+- eps et g compatibles avec zéro : « la mesure borne le retour net : au plus tant de la matière par temps de Hubble », et la borne est donnée.
+- eps < 0 préféré : « sous T-A, la mesure préfère une création nette, pas un retour ».
+- E6 tenu : l'ordre lu dans la mesure est l'inverse de C2 sous cette traduction ; cela vise la traduction (l'échelle d'une poche, le sens de
+  « puis »), et je le dirai tel quel à l'auteur.
+- E7 tenu : le critère de 5 sigma que mes notes attribuent à V132–V133 n'est pas rempli par DESI DR2 ; je le dirai à la lettre, en tête.
+- Dans tous les cas : rien n'est dérivé du Blob ; un accord de signe ne serait pas une confirmation de la cosmogonie, un désaccord ne la
+  réfuterait pas. Aucun état du registre ne change. TOE démontrée : NON (état à ce jour). Portes physiques : 0/7.
+
+11. CE QUI N'EST PAS TESTÉ
+La croissance des structures sous échange (f sigma8), les perturbations, le spectre complet du fond diffus, la lentille ; la traduction T-B ;
+un retour qui suivrait l'histoire de la formation des étoiles ; un taux qui dépendrait du lieu (poches à des stades différents) ; tout moteur.
+Les chronomètres cosmiques de C-148c ne sont pas repris : ils contraignaient peu (C-148c, P3).
+
+12. LA SUITE CÔTÉ MOTEUR, NON ENGAGÉE ICI
+Aucun moteur du laboratoire ne réunit une mitose qui fait de l'espace, la matière et son retour (relecture/NOTES_V346.md, remarque 3 des pages
+959 à 976). Le script vivant pose sa cadence. Un moteur se confrontera au réel le jour où sa cadence résultera du tissu : c'est elle que la
+mesure fixe.
