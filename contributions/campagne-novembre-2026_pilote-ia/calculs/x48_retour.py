@@ -138,7 +138,7 @@ def _echange(modele, p, m0, V0, xg, rad=None, gh=None):
 
 
 XT = np.linspace(-math.log(1.0 + 2.6), 0.0, 1201)          # grille tardive
-XA = np.linspace(-math.log(1.0 + 1150.0), 0.0, 9001)       # grille ancree
+XA = np.linspace(-math.log(1.0 + 1150.0), 0.0, 2401)       # grille ancree (9001 points au premier passage des temoins : memes nombres)
 
 
 def fond_tardif(modele, p, Om):
@@ -224,25 +224,25 @@ class Sn:
             self.zhd, self.zhel, self.mu, self.Winv = d['zhd'], d['zhel'], d['mu'], d['Winv']
         else:
             if nom == 'pantheonplus':
-                f = rep / 'PantheonPlus' / 'Pantheon+SH0ES.dat'
-                T = np.genfromtxt(f, names=True, dtype=None, encoding=None)
-                zhd, zhel, mu = T['zHD'].astype(float), T['zHEL'].astype(float), T['m_b_corr'].astype(float)
+                T = self._colonnes(rep / 'PantheonPlus' / 'Pantheon+SH0ES.dat', None)
+                zhd, zhel, mu = T['zHD'], T['zHEL'], T['m_b_corr']
                 cov = self._carre(rep / 'PantheonPlus' / 'Pantheon+SH0ES_STAT+SYS.cov')
                 k = zhd > 0.01
                 zhd, zhel, mu, cov = zhd[k], zhel[k], mu[k], cov[np.ix_(k, k)]
                 Winv = np.linalg.inv(cov)
             elif nom == 'union3':
-                T = np.genfromtxt(rep / 'Union3' / 'lcparam_full.txt', names=True, dtype=None, encoding=None, comments=None)
-                zhd, zhel, mu = T['zcmb'].astype(float), T['zhel'].astype(float), T['mb'].astype(float)
+                L = [l.split() for l in (rep / 'Union3' / 'lcparam_full.txt').read_text().splitlines() if l.strip() and not l.startswith('#')]
+                # colonnes : nom, zcmb, zhel, dz, mb, ... (l'en-tete annonce une colonne de plus que les lignes n'en portent)
+                zhd, zhel, mu = (np.array([float(l[k]) for l in L]) for k in (1, 2, 4))
                 Winv = np.linalg.inv(self._carre(rep / 'Union3' / 'mag_covmat.txt'))
             elif nom == 'desy5':
-                T = np.genfromtxt(rep / 'DESY5' / 'DES-SN5YR_HD.csv', names=True, delimiter=',', dtype=None, encoding=None)
-                zhd, zhel, mu = T['zHD'].astype(float), T['zHEL'].astype(float), T['MU'].astype(float)
-                cov = self._carre(rep / 'DESY5' / 'covsys_000.txt') + np.diag(T['MUERR_FINAL'].astype(float) ** 2)
+                T = self._colonnes(rep / 'DESY5' / 'DES-SN5YR_HD.csv', ',')
+                zhd, zhel, mu = T['zHD'], T['zHEL'], T['MU']
+                cov = self._carre(rep / 'DESY5' / 'covsys_000.txt') + np.diag(T['MUERR_FINAL'] ** 2)
                 Winv = np.linalg.inv(cov)
             elif nom == 'dovekie':
-                T = np.genfromtxt(rep / 'DES-Dovekie' / 'DES-Dovekie_HD.csv', names=True, delimiter=',', dtype=None, encoding=None)
-                zhd, zhel, mu = T['zHD'].astype(float), T['zHEL'].astype(float), T['MU'].astype(float)
+                T = self._colonnes(rep / 'DES-Dovekie' / 'DES-Dovekie_HD.csv', ',')
+                zhd, zhel, mu = T['zHD'], T['zHEL'], T['MU']
                 d = np.load(rep / 'DES-Dovekie' / 'covtot_inv_000.npz')
                 n = int(d['nsn'][0])
                 Winv = np.zeros((n, n))
@@ -257,6 +257,20 @@ class Sn:
         self.n = len(self.zhd)
         self.W1 = self.Winv.sum(axis=1)
         self.S = float(self.W1.sum())
+
+    @staticmethod
+    def _colonnes(f, sep):
+        """Colonnes numeriques d'une table a en-tete ; les colonnes non numeriques sont ignorees."""
+        L = [l.split(sep) for l in pathlib.Path(f).read_text().splitlines() if l.strip() and not l.startswith('#')]
+        noms, lignes = [n.strip() for n in L[0]], L[1:]
+        assert all(len(l) == len(noms) for l in lignes), 'table irreguliere'
+        T = {}
+        for k, n in enumerate(noms):
+            try:
+                T[n] = np.array([float(l[k]) for l in lignes])
+            except ValueError:
+                pass
+        return T
 
     @staticmethod
     def _carre(f):
@@ -399,8 +413,8 @@ class Combinaison:
             return float(r.fun), list(p_fixe), [float(r.x)]
         u = np.zeros(nl + len(n0))
         best = None
-        for _ in range(4):
-            r = minimize(f, u, method='Nelder-Mead', options=dict(xatol=1e-6, fatol=1e-9, maxiter=6000, maxfev=6000))
+        for _ in range(3):
+            r = minimize(f, u, method='Nelder-Mead', options=dict(xatol=1e-5, fatol=1e-8, maxiter=6000, maxfev=6000))
             if best is not None and best.fun - r.fun < 1e-7:
                 if r.fun < best.fun:
                     best = r

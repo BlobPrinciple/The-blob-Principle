@@ -1,0 +1,23 @@
+
+== S1 : Lambda chi2 = 10.2710, Omega_m = 0.29746
+   w    meilleur -0.91190 (Omega_m 0.29769) ; un écart-type [-0.99113 ; -0.83605] ; demi-largeur 0.07754 ; chi2 9.0410 ; gain -1.2300 ; écart à la référence +1.109 sigma ; minima locaux sur la grille : 1
+   R1m  meilleur -0.06354 (Omega_m 0.31701) ; un écart-type [-0.14781 ; +0.02134] ; demi-largeur 0.08458 ; chi2 9.7096 ; gain -0.5614 ; écart à la référence -0.749 sigma ; minima locaux sur la grille : 1
+
+== S2:union3 : Lambda chi2 = 38.8138, Omega_m = 0.30372
+   w    meilleur -0.86488 (Omega_m 0.29778) ; un écart-type [-0.91652 ; -0.81393] ; demi-largeur 0.05130 ; chi2 32.1417 ; gain -6.6721 ; écart à la référence +2.583 sigma ; minima locaux sur la grille : 1
+   R1m  meilleur -0.13674 (Omega_m 0.34468) ; un écart-type [-0.20424 ; -0.06840] ; demi-largeur 0.06792 ; chi2 34.8608 ; gain -3.9530 ; écart à la référence -1.988 sigma ; minima locaux sur la grille : 1
+
+== S2:desy5 : Lambda chi2 = 1658.9648, Omega_m = 0.31028
+   w    meilleur -0.87070 (Omega_m 0.29777) ; un écart-type [-0.90924 ; -0.83262] ; demi-largeur 0.03831 ; chi2 1648.0892 ; gain -10.8756 ; écart à la référence +3.298 sigma ; minima locaux sur la grille : 1
+   R1m  meilleur -0.15628 (Omega_m 0.35258) ; un écart-type [-0.21143 ; -0.10054] ; demi-largeur 0.05545 ; chi2 1651.2626 ; gain -7.7023 ; écart à la référence -2.775 sigma ; minima locaux sur la grille : 1
+
+   w    meilleur -0.91190 (Omega_m 0.29769) ; un écart-type [-0.99113 ; -0.83605] ; demi-largeur 0.07754 ; chi2 9.0410 ; gain -1.2300 ; écart à la référence +1.109 sigma ; minima locaux sur la grille : 1
+   R1m  meilleur -0.06354 (Omega_m 0.31701) ; un écart-type [-0.14781 ; +0.02134] ; demi-largeur 0.08458 ; chi2 9.7096 ; gain -0.5614 ; écart à la référence -0.749 sigma ; minima locaux sur la grille : 1
+
+== S2:pantheonplus : Lambda chi2 = 1416.1392, Omega_m = 0.30421
+   w    meilleur -0.91306 (Omega_m 0.29753) ; un écart-type [-0.95325 ; -0.87330] ; demi-largeur 0.03997 ; chi2 1411.5255 ; gain -4.6137 ; écart à la référence +2.148 sigma ; minima locaux sur la grille : 1
+   R1m  meilleur -0.10773 (Omega_m 0.33325) ; un écart-type [-0.16535 ; -0.04936] ; demi-largeur 0.05800 ; chi2 1412.7719 ; gain -3.3673 ; écart à la référence -1.835 sigma ; minima locaux sur la grille : 1
+
+== S2:dovekie : Lambda chi2 = 1645.2778, Omega_m = 0.30605
+   w    meilleur -0.90785 (Omega_m 0.29714) ; un écart-type [-0.94572 ; -0.87052] ; demi-largeur 0.03760 ; chi2 1639.4969 ; gain -5.7809 ; écart à la référence +2.404 sigma ; minima locaux sur la grille : 1
+   R1m  meilleur -0.11107 (Omega_m 0.33451) ; un écart-type [-0.16564 ; -0.05594] ; demi-largeur 0.05485 ; chi2 1641.2612 ; gain -4.0166 ; écart à la référence -2.004 sigma ; minima locaux sur la grille : 1

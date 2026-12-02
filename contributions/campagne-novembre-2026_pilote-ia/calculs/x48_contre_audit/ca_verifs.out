@@ -1,0 +1,7 @@
+1. Planck 2018 : z_* (Hu-Sugiyama) = 1091.84 ; z_d (Eisenstein-Hu) = 1020.70 (Planck : 1089,9 et 1059,9) ; omega_nu d'un neutrino de 0,06 eV par 0,06/93,14 = 0.000644
+2. DESI + Pantheon+ avec les calibrateurs (1590) : R1m eps = -0.10773 [-0.16535 ; -0.04936] ; gain -3.367 ; -1.835 sigma
+2. DESI + Pantheon+ sans (1580) : R1m eps = -0.10957 [-0.16720 ; -0.05118] ; gain -3.481 ; -1.866 sigma
+3. S1 w0wa : grille, minimum en (-0.20 ; -2.60) ; poli en (-0.1788 ; -2.7167) ; chi2 5.6186 ; gain -4.6524
+3. S1 R2   : grille, minimum en (-2.25 ; +4.33) ; poli en (-2.3483 ; +4.5264) soit (aujourd hui ; ancien) = (-2.3483 ; +2.1780) ; chi2 5.8930 ; gain -4.3781
+3. S2:union3 w0wa : grille, minimum en (-0.70 ; -1.00) ; poli en (-0.6960 ; -1.0059) ; chi2 28.7831 ; gain -10.0306
+3. S2:union3 R2   : grille, minimum en (-1.25 ; +2.33) ; poli en (-1.5116 ; +2.9208) soit (aujourd hui ; ancien) = (-1.5116 ; +1.4092) ; chi2 28.3772 ; gain -10.4366

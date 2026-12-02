@@ -1,0 +1,155 @@
+#!/usr/bin/env python3
+"""X-48 -- Lecture des sorties de x48_retour.py : tables, puis verdicts des attentes scellees.  (Claude, 2 decembre 2026)
+
+Usage : python3 -I x48_lecture.py <dossier des sorties x48_familles_*.json> [route] [theta]
+Ne fait aucun ajustement : lit et met en forme. Les seuils de 5 sigma : gain de chi2 de -25 (un parametre), de -28,74 (deux parametres).
+"""
+import json
+import math
+import pathlib
+import sys
+
+rep = pathlib.Path(sys.argv[1])
+route = sys.argv[2] if len(sys.argv) > 2 else 'formule'
+theta = sys.argv[3] if len(sys.argv) > 3 else '0.010411'
+JEUX = ['pantheonplus', 'union3', 'desy5', 'dovekie']
+ORDRE = ['S1'] + ['S2:' + j for j in JEUX] + ['S3', 'S4'] + ['S5:' + j for j in JEUX]
+
+
+def fichier(co):
+    nom = co.replace(':', '_')
+    if co[:2] in ('S3', 'S4', 'S5'):
+        nom += '_%s_%s' % (route, theta)
+    return rep / ('x48_familles_%s.json' % nom)
+
+
+def f(x, n=4):
+    return 'n.d.' if x is None else ('%.' + str(n) + 'f') % x
+
+
+def sig2(gain):
+    """Ecart en ecarts-types pour deux parametres, d'apres le gain de chi2 (loi du chi2 a deux degres de liberte)."""
+    from scipy.stats import chi2, norm
+    p = chi2.sf(max(-gain, 0.0), 2)
+    return float(norm.isf(p / 2.0)) if p > 0 else float('inf')
+
+
+B = {}
+for co in ORDRE:
+    if fichier(co).exists():
+        B[co] = json.loads(fichier(co).read_text())
+print('Combinaisons lues :', ', '.join(B), '| route de r_d :', route, '| theta_* a priori :', theta)
+print()
+print('1. REFERENCES (chi2 de Lambda ; gain = chi2 du modele moins chi2 de Lambda)')
+print('%-16s %10s %9s | %8s %18s %7s | %8s %8s %7s' % ('combinaison', 'chi2 L', 'Omega_m', 'w', 'un ecart-type', 'gain', 'w0', 'wa', 'gain'))
+for co, b in B.items():
+    if 'w0wa' not in b:
+        continue
+    w, o = b['w'], b['w0wa']
+    print('%-16s %10.3f %9.4f | %8.4f [%7s ; %7s] %7.2f | %8.3f %8.3f %7.2f' % (
+        co, b['Lambda']['chi2'], b['Omega_m_Lambda'], w['meilleur'], f(w['un'][0], 3), f(w['un'][1], 3), w['gain'], o['meilleur'][0], o['meilleur'][1], o['gain']))
+print()
+for mo, nomp, titre in (('R1m', 'eps', '2. R1m : Q = eps H rho (bilan net compte par mitose). eps > 0 : retour ; eps < 0 : creation'),
+                        ('R1t', 'g', '3. R1t : Q = Gamma rho, g = Gamma/H0 (bilan net compte par duree). g > 0 : retour')):
+    print(titre)
+    print('%-16s %9s %21s %21s %7s %7s | %8s %19s | %8s %19s' % ('combinaison', nomp, 'un ecart-type', 'deux ecarts-types', 'gain', 'sigma', 'f(2,33)', 'a deux e.-t.', 'f(1090)', 'a deux e.-t.'))
+    for co, b in B.items():
+        if mo not in b:
+            continue
+        o = b[mo]
+        f2, f1 = o.get('f_2.33', {}), o.get('f_1090', {})
+        print('%-16s %9.5f [%9s ; %9s] [%9s ; %9s] %7.2f %7.2f | %8s [%8s ; %8s] | %8s [%8s ; %8s]' % (
+            co, o['meilleur'], f(o['un'][0], 5), f(o['un'][1], 5), f(o['deux'][0], 5), f(o['deux'][1], 5), o['gain'], o['sigma_ecart_a_la_reference'],
+            f(f2.get('meilleur')), f(f2.get('deux_bas')), f(f2.get('deux_haut')), f(f1.get('meilleur')), f(f1.get('deux_bas')), f(f1.get('deux_haut'))))
+    print()
+print('4. R2 : eps(a) = eps0 + epsa (1 - a). Taux d\'aujourd\'hui eps0 ; taux ancien eps0 + epsa')
+print('%-16s %10s %21s | %10s %21s | %7s %7s | %s' % ('combinaison', 'aujourd.', 'un ecart-type', 'ancien', 'un ecart-type', 'gain', 'sigma', 'part du gain de w0wa'))
+for co, b in B.items():
+    if 'R2' not in b:
+        continue
+    o = b['R2']
+    ta, tn = o.get('taux_aujourdhui', {}), o.get('taux_ancien', {})
+    ua, un = ta.get('un', [None, None]), tn.get('un', [None, None])
+    part = o['gain'] / b['w0wa']['gain'] if b['w0wa']['gain'] < 0 else float('nan')
+    print('%-16s %10.5f [%9s ; %9s] | %10.5f [%9s ; %9s] | %7.2f %7.2f | %.2f' % (
+        co, o['meilleur'][0], f(ua[0], 5), f(ua[1], 5), o['meilleur'][1], f(un[0], 5), f(un[1], 5), o['gain'], sig2(o['gain']), part))
+print()
+
+# ------------------------------------------------------------------ verdicts des attentes scellees
+print('5. ATTENTES SCELLEES DU PILOTE (section 8.2 du scelle) ET SIGNES DE LA TRADUCTION (section 8.1)')
+
+
+def dit(nom, ok, detail):
+    print(' %-4s %-7s %s' % (nom, 'TENUE' if ok is True else ('FAUSSE' if ok is False else 'n.d.'), detail))
+
+
+def sg(o):
+    return abs(o['sigma_ecart_a_la_reference'])
+
+
+if 'S1' in B:
+    o = B['S1']['R1m']
+    dl = o.get('demi_largeur')
+    dit('E1', sg(o) < 1.5 and dl is not None and 0.1 <= dl <= 1.0, 'S1, R1m : eps = %.4f ; ecart %.2f sigma ; demi-largeur %s (attendu : moins de 1,5 sigma ; entre 0,1 et 1)' % (o['meilleur'], sg(o), f(dl)))
+s2 = [c for c in B if c.startswith('S2:')]
+if len(s2) == 4:
+    e = [B[c]['R1m'] for c in s2]
+    g = [B[c]['R1t'] for c in s2]
+    a = all(x['meilleur'] < 0 for x in e)
+    b_ = all(1.0 <= sg(x) <= 3.5 for x in e)
+    c_ = all((x['meilleur'] > 0) == (y['meilleur'] > 0) for x, y in zip(e, g))
+    dit('E2', a and b_ and c_, 'S2, R1m : eps = %s ; ecarts %s sigma ; g = %s (attendu : eps < 0 partout, 1 a 3,5 sigma, g du meme signe)' % (
+        ' ; '.join('%.3f' % x['meilleur'] for x in e), ' ; '.join('%.2f' % sg(x) for x in e), ' ; '.join('%.3f' % y['meilleur'] for y in g)))
+    print('      detail : signe %s ; fourchette %s ; meme signe %s' % (a, b_, c_))
+if 'S3' in B:
+    o = B['S3']['R1m']
+    dl = o.get('demi_largeur')
+    dit('E3', sg(o) < 1.5 and dl is not None and 0.003 <= dl <= 0.012, 'S3, R1m : eps = %.5f ; ecart %.2f sigma ; demi-largeur %s (attendu : moins de 1,5 sigma ; entre 0,003 et 0,012)' % (o['meilleur'], sg(o), f(dl, 5)))
+if 'S4' in B:
+    o, g = B['S4']['R1m'], B['S4']['R1t']
+    dit('E4', o['meilleur'] > 0 and 0.5 <= sg(o) <= 3.0 and g['meilleur'] > 0, 'S4, R1m : eps = %.5f ; ecart %.2f sigma ; R1t : g = %.4f (attendu : eps > 0 entre 0,5 et 3 sigma ; g > 0)' % (o['meilleur'], sg(o), g['meilleur']))
+    f1 = o.get('f_1090', {})
+    if f1.get('deux_bas') is not None and f1.get('deux_haut') is not None:
+        dit('E8', -0.08 <= f1['deux_bas'] and f1['deux_haut'] <= 0.08, 'S4, R1m : f(1090) a deux ecarts-types dans [%.4f ; %.4f] (attendu : dans [-0,08 ; +0,08])' % (f1['deux_bas'], f1['deux_haut']))
+s5 = [c for c in B if c.startswith('S5:')]
+if len(s5) == 4:
+    e = [B[c]['R1m'] for c in s5]
+    dit('E5', all(sg(x) < 2.5 for x in e), 'S5, R1m : eps = %s ; ecarts %s sigma (attendu : moins de 2,5 sigma partout)' % (
+        ' ; '.join('%.5f' % x['meilleur'] for x in e), ' ; '.join('%.2f' % sg(x) for x in e)))
+    r = [B[c]['R2'] for c in s5]
+    w = [B[c]['w0wa'] for c in s5]
+    a = all(x['meilleur'][1] > 0 > x['meilleur'][0] for x in r)
+    b_ = all(-18.0 <= x['gain'] <= -3.0 for x in r)
+    c_ = all(x['gain'] <= 0.5 * y['gain'] for x, y in zip(r, w))
+    dit('E6', a and b_ and c_, 'S5, R2 : (aujourd\'hui ; ancien) = %s ; gains %s ; gains de w0wa %s' % (
+        ' , '.join('(%.4f ; %.5f)' % tuple(x['meilleur']) for x in r), ' ; '.join('%.2f' % x['gain'] for x in r), ' ; '.join('%.2f' % y['gain'] for y in w)))
+    print('      detail : ancien > 0 > aujourd\'hui partout : %s ; gains entre -18 et -3 : %s ; au moins la moitie du gain de w0wa : %s' % (a, b_, c_))
+tous = [(c, m, B[c][m]['gain']) for c in B for m in ('R1m', 'R1t', 'R2') if m in B[c]]
+if tous:
+    pire1 = min((x for x in tous if x[1] != 'R2'), key=lambda x: x[2], default=None)
+    pire2 = min((x for x in tous if x[1] == 'R2'), key=lambda x: x[2], default=None)
+    ok = (pire1 is None or pire1[2] > -25.0) and (pire2 is None or pire2[2] > -28.74)
+    dit('E7', ok, 'plus grand gain a un parametre : %s ; a deux parametres : %s (5 sigma : -25 et -28,74)' % (
+        None if pire1 is None else '%.2f (%s, %s)' % (pire1[2], pire1[0], pire1[1]), None if pire2 is None else '%.2f (%s, %s)' % (pire2[2], pire2[0], pire2[1])))
+anc = [c for c in B if c[:2] in ('S4', 'S5')]
+if anc:
+    v = []
+    for c in anc:
+        gw = B[c]['w0wa']['gain']
+        for m in ('R1m', 'R1t'):
+            if m in B[c]:
+                v.append((c, m, B[c][m]['gain'], gw, B[c][m]['gain'] <= 0.5 * gw))
+    dit('E9', not any(x[4] for x in v), 'S4 et S5 : une famille a un parametre rend-elle plus de la moitie du gain de w0wa ? %s' % (
+        ' ; '.join('%s %s %.2f/%.2f' % (c, m, g, gw) for c, m, g, gw, k in v if k) or 'aucune'))
+print()
+print(' Signes de la traduction T-A (section 8.1) :')
+for co, b in B.items():
+    l = []
+    if 'R1m' in b:
+        l.append('C1 par mitose : eps %s 0 (%.2f sigma)' % ('>' if b['R1m']['meilleur'] > 0 else '<', sg(b['R1m'])))
+    if 'R1t' in b:
+        l.append('par duree : g %s 0 (%.2f sigma)' % ('>' if b['R1t']['meilleur'] > 0 else '<', sg(b['R1t'])))
+    if 'R2' in b:
+        n, a_ = b['R2']['meilleur']
+        l.append('C2 (ancien < 0 < aujourd\'hui) : %s' % ('oui' if a_ < 0 < n else 'non'))
+    print('  %-16s %s' % (co, ' | '.join(l)))

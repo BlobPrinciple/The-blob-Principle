@@ -1,0 +1,70 @@
+X-48 — COMPLÉMENTS : LE CRITÈRE DU MASTER LU À LA LETTRE, LA TABLE DE V126, ET CE QUE LE CONTRE-AUDIT DEMANDE. ÉCRIT AVANT LEUR CALCUL
+Pilote IA (Claude), 2 décembre 2026, 18 h 28 (heure de Paris). Auteur du Blob Principle : Rudolphe Mirante.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7. Rien ici ne change ce bloc.
+
+0. POURQUOI CE FICHIER
+Le contre-auditeur (calculs/x48_contre_audit_rapport.md, premier passage, 18 h 19) relève que la clause C3 du scellé déforme le critère du
+master, et que rien ne calcule le critère tel qu'il est écrit. Il a raison. J'ai rouvert le texte du master
+(corpus/00_master_courant/BLOB_PRINCIPLE_MASTER_V346_complet.pdf, tomes V132 et V133 ; citations ci-dessous mot pour mot, retours à la ligne retirés).
+Ce fichier n'est pas un scellé à l'aveugle : je dis en section 5 ce que j'ai déjà lu.
+
+1. CE QUE LE MASTER ÉCRIT, ET DEUX RECTIFICATIONS DE MES PROPRES TEXTES
+- V132, §4.3 : « Prédiction pré-enregistrée P6 : - DESI Y3 confirme w_a < -0.5 avec >5σ confidence → succès Blob - DESI Y3 retourne à w_a ≈ 0
+  (cohérent ΛCDM) → réfutation V132 ».
+- V133, §3.4 : « P7 : DESI Y3 (fin 2026) confirme w_a < -0.5 à >5σ → victoire Blob qualitative. DESI Y3 retourne à w_a ≈ 0 (ΛCDM exact) →
+  réfutation V132-V133. »
+- V133, §3.2 : « Si les régions vieillissent (Ω³ → effondrement → Ω⁰) en moyenne au cours du temps cosmique, alors : - Plus de régions atteignent
+  leur phase Ω¹ (jeunes) avec t - Taux global Ω¹ augmente - Λ croît avec t cosmique ». Et §3.3 : « Le Blob V133 ne fournit pas encore d’amplitude
+  calculée. »
+Rectification 1 : mes notes de lecture (relecture/NOTES_V346.md, pages 551 à 563) résumaient P6 et P7 par « sinon réfutation ». Le texte a deux
+branches : succès si w_a < -0,5 à plus de 5 sigma ; réfutation si DESI Y3 retourne à w_a ≈ 0. Entre les deux, il ne dit rien.
+Rectification 2 : la clause C3 du scellé (« un écart à Lambda de plus de 5 sigma ») n'est pas le critère du master. E7 reste ce qu'elle est : une
+attente du pilote sur les familles R. Elle ne lit pas P6 ni P7.
+Fait de calendrier, à dire : le master date V132 du 19 mai 2026 (« V132 (Cosmogonie cyclique-locale, 19 mai) ») et annonce le résultat
+« attendu dans <6 mois ». Les résultats de DESI sur trois ans de données (DR2) sont publics depuis le 19 mars 2025. P6 et P7 n'ont donc pas été
+écrites avant la mesure.
+
+2. K1 — P6 ET P7 LUES À LA LETTRE, SUR MA CHAÎNE
+Pour chaque combinaison (S1 ; S2 x 4 ; S3 ; S4 ; S5 x 4 ; les deux routes de r_d pour S3 à S5), dans w0waCDM avec les bornes de DESI :
+ a) la valeur de w_a au meilleur ajustement ;
+ b) branche « succès » : de combien d'écarts-types la mesure place w_a sous -0,5, soit la racine de [chi2 minimal à w_a = -0,5 fixé (w0 et
+    nuisances libres) moins chi2 minimal], comptée positive si le meilleur w_a est sous -0,5 ;
+ c) branche « réfutation » : de combien d'écarts-types la mesure écarte w_a = 0, soit la racine de [chi2 minimal de wCDM moins chi2 minimal de
+    w0waCDM].
+Attentes : b) inférieur à 2,5 partout ; c) entre 0,5 et 3,5 ; donc aucune des deux branches n'est réalisée par DESI DR2 : ni succès, ni réfutation.
+Je rapporterai à côté les valeurs publiées avec le fond diffus complet, que ma chaîne ne contient pas.
+
+3. K2 — LA TABLE DE V126 POUR DESI Y3
+Le master (tome V126, « §II — PRÉDICTIONS COSMOLOGIQUES POUR DESI Y3 ») donne « Cosmologie Blob V126 » : Ω_m = 0,298 ; H_0 = 67,95 ; horizon
+sonore par Eisenstein-Hu 154,6 Mpc contre 149,9 pour Planck (H_0 = 67,4 et Ω_m = 0,315, retrouvés d'après sa table) ; et : « Prédiction
+falsifiable : DESI Y3 devrait observer d_A/r_s 3% sous ΛCDM-Planck et H·r_s 2-3% sur ΛCDM-Planck. Précision DESI Y3 attendue : ~1-2%. »
+Statut dans le master : le module est encore cité le 27 juin (V244) ; le tableau de bord du 7 juin avertit par ailleurs qu'aucun accord avec
+Planck à 1 % n'existe et que les valeurs-cibles ne doivent pas être relues comme des mesures du Blob. Je ne présente donc rien ici comme un succès
+ou un échec « du Blob » : je confronte une table écrite à treize nombres mesurés. Et V126 est daté du 19 mai 2026, après DR2.
+Calcul, sur les treize nombres officiels de DESI DR2, fond plat de constante cosmologique à Ω_m = 0,298 :
+ lecture A (nombres imprimés) : c/(H_0 r_s) = 299 792,458/(67,95 x 154,6) ;
+ lecture B (ce que la phrase dit : un écart relatif à Planck) : h r_d = 98,993 x (67,95 x 154,6)/(67,4 x 149,9), où 98,993 Mpc est le point de
+   Planck 2018 vérifié ce jour (H0 = 67,32 ; r_drag = 147,049) ;
+ référence : le point de Planck 2018 lui-même (Ω_m = 0,3158 ; h r_d = 98,993) ; et le meilleur ajustement (chi2 = 10,271).
+ Mesure directe du décalage : un seul facteur (1 + d) appliqué aux distances de Planck (D_M, D_H et D_V ensemble), ajusté sur les treize nombres ;
+ puis deux facteurs séparés, un pour D_M et D_V, un pour D_H. V126 annonce environ -3 % pour d_A/r_s et +2 à +3 % pour H·r_s, soit -2 à -3 %
+ pour D_H/r_d.
+Attentes : chi2 de la lecture B entre 25 et 50 (10,3 au meilleur ajustement) ; lecture A au-dessus de 100 ; point de Planck entre 20 et 45 ;
+décalage commun mesuré entre -3 % et -1 %, du signe annoncé, d'amplitude inférieure à celle de la table.
+
+4. K3 ET K4 — DEMANDES DU CONTRE-AUDIT
+K3. Le témoin T7 a été contrôlé jusqu'à z = 2,5 (la grille tardive s'arrête à 2,6) alors que le scellé écrit z = 3. Je le refais jusqu'à z = 3
+    sur une grille à part.
+K4. La route de r_d écrite au scellé (Eisenstein et Hu) tourne pour toutes les combinaisons ancrées, S5 comprises, et sera lue à côté de la
+    route de remplacement.
+Déclaration : à 18 h 13, après lecture des sorties de S1, de S2 et du début de S3 (références et R1m, route de remplacement), j'ai allégé le
+programme pour le temps de calcul : grille ancrée de 9 001 à 2 401 points, trois relances de Nelder–Mead au lieu de quatre, tolérances de 1e-5 et
+1e-8 au lieu de 1e-6 et 1e-9 ; auparavant, trois corrections de lecture de fichiers (Union3, DES-SN5YR, DES-Dovekie) faites avant toute sortie.
+Les témoins ont été repassés après l'allègement : écarts de 2e-5 au plus avec le premier passage, que je verse aussi. Le programme du commit
+b17cec4 n'est donc pas celui qui a produit les sorties ; celui qui les a produites est versé avec ce fichier.
+
+5. CE QUE J'AI LU AVANT D'ÉCRIRE CE FICHIER
+Les sorties complètes de S1 et de S2 (quatre jeux de supernovas) ; le début de S3 par la route de remplacement (références, R1m) ; tous les
+témoins ; le rapport du contre-auditeur. Les valeurs publiées de w_a par DESI, par DES (Dovekie) et leurs significations. Pour K2, un calcul de
+tête à partir de Ω_m = 0,2975 ± 0,0086, h r_d = 101,54 ± 0,73 et de leur corrélation de -0,92 : mes attentes en viennent.
+Je n'ai lu aucune sortie de S4 ni de S5, ni aucun profil de w_a.
