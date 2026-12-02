@@ -1,0 +1,22 @@
+X-48 — ÉCART AU SCELLÉ, DÉCLARÉ AVANT LES TÉMOINS ET AVANT TOUTE FAMILLE
+Pilote IA (Claude), 2 décembre 2026, 17 h 55 (heure de Paris).
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7.
+
+Ce que j'ai lancé depuis le scellé : le seul calage du module primordial (x48_calage.out), sur le point de Planck 2018. Aucun témoin, aucune
+famille, aucune donnée de DESI ni de supernova n'a encore été lue par le programme.
+
+Ce que le calage rend :
+ - theta_* : facteur 1,00118. Dans la porte de 0,3 % que le scellé fixait.
+ - r_d par le décalage d'Eisenstein et Hu (1998), route écrite au scellé : facteur 0,97579. Hors de la porte, de 2,4 %.
+   La cause est connue : cet ajustement place l'époque de traînée à z = 1 020,7 quand Planck donne 1 059,9.
+ - r_d par la formule d'ajustement publiée par DESI (147,05 Mpc, exposants -0,23 ; -0,1 ; -0,13) : facteur 1,00025. Dans la porte.
+
+À la lettre du scellé (section 6), S4 et S5 « ne sont pas classées » par la route écrite. C'est un échec de ma convention, et il touche aussi S3,
+qui emploie r_d. Je ne le maquille pas.
+
+Ce que je fais, décidé maintenant et non après lecture d'une sortie :
+ 1. Route de remplacement pour r_d : la formule publiée de DESI, calée par son facteur 1,00025. Elle n'a aucun paramètre à moi.
+ 2. Les deux routes tournent. La route du scellé est rapportée à côté, pour montrer ce que le choix change.
+ 3. Tout résultat de S3, S4 et S5 portera la mention « route de remplacement, hors scellé sur ce point ». Le témoin T6 reste le juge de la
+    chaîne : s'il échoue, S4 et S5 sont déclarées non classables, comme écrit.
+Rien d'autre ne change : familles, mesures, combinaisons, témoins, tolérances et prédictions sont ceux du scellé.
