@@ -1,0 +1,63 @@
+X-49 — LES QUATRE RÉPONSES DE L'AUTEUR ; LE FALSIFICATEUR w = −1 LU À LA LETTRE. SCELLÉ, ÉCRIT AVANT TOUT CALCUL
+Pilote IA (Claude), 2 décembre 2026, 20 h 27 (heure de Paris). Auteur du Blob Principle : Rudolphe Mirante.
+État à ce jour, règle de l'auteur : TOE démontrée : NON. Portes physiques : 0/7. Rien ici ne change ce bloc.
+
+1. LA PAROLE DE L'AUTEUR (20 h 19), EN RÉPONSE AUX QUATRE POINTS DU COMPTE RENDU DE X-48
+Mes quatre points, tels qu'envoyés :
+ 1. « Une question fixe ce qui reste de moi dans la traduction : quand la matière se forme, ce qu'elle gagne est-il exactement ce que le tissu perd, et le lui rend-elle en retournant au simplexe ? »
+ 2. « Le falsificateur w = −1 : ton master a retiré la valeur le 8 juin, mais l'écart avec DESI reste. Le garder ou non. »
+ 3. « CAMB : la session a refusé deux fois d'installer ce code public de cosmologie, que je voulais pour l'horizon sonore. Je n'ai pas insisté ; mon module le remplace, calé sur Planck. À toi d'autoriser ou non. »
+ 4. « ChatGPT est déconnecté dans le navigateur de l'app : rien ne lui est relayé. Connecte-toi, ou dis-moi d'utiliser ton Chrome. »
+Ses réponses (orthographe normalisée) : « 1 - oui. 2 - à tester. 3 - j'autorise si ça respecte la cosmogonie. 4 - tu vas te connecter à bot, il attend que tu lui connectes le Blob et d'autres projets. Tu vas lui faire lancer des discussions complémentaires, c'est un agent fort et intelligent et nous avons beaucoup discuté. »
+Source : la conversation de l'auteur avec le pilote ; aucune autre pièce ne porte ces messages.
+
+2. CE QUE CHAQUE RÉPONSE CHANGE
+ 1. « oui ». La conservation dans l'échange entre le tissu et la matière est désormais la parole de l'auteur : ce que la matière gagne en se
+    formant est exactement ce que le tissu perd, et elle le lui rend en retournant au simplexe. Dans X-48 (section 492), c'était une hypothèse
+    du pilote. Restent du pilote : l'écriture en densités continues et la forme des lois (R1m, R1t, R2). Sur la part du tissu positive : dans
+    le master (27 mai, §16.2), l'énergie sombre est une densité d'arêtes pures (« la mitose double localement à taux constant, donc ρ_Λ reste invariante ») ; une telle densité ne peut pas être négative. Le
+    complément V ≥ 0 de X-48 suit donc de cette lecture [lecture du pilote, à faire relire].
+ 2. « à tester ». Le falsificateur reste, et il est éprouvé ici à la lettre (section 3).
+ 3. « j'autorise si ça respecte la cosmogonie ». Jugement du pilote, à faire relire. CAMB calcule la physique du plasma primordial du modèle
+    standard (recombinaison, horizon sonore). Dans X-48 il n'aurait servi qu'aux combinaisons ancrées S3 à S5. Or le postulat de V132 est
+    « Il n’y a jamais eu de Big Bang. », et V132 range la structure des pics acoustiques parmi ses « Points non examinés ici, ouverts pour V133+ », avec la question « origine combinatoire ? ». L'ancrage sur l'univers
+    primordial est donc une hypothèse du modèle standard, étrangère à la cosmogonie. X-48 ne l'a pas dit : faute à déclarer en tête du
+    carnet. Conséquences : je n'installe pas CAMB ; les combinaisons qui ne supposent rien de l'univers primordial (S1, S2) sont celles qui
+    respectent la cosmogonie ; S3 à S5 ne sont qu'une lecture à côté, sous l'hypothèse standard. (S1 et S2 supposent seulement qu'une même
+    règle comobile existe d'un décalage à l'autre ; sa longueur est laissée libre.)
+ 4. ChatGPT. La session y est fermée dans le navigateur de l'application (vérifié à 20 h 22). Je ne saisis aucun mot de passe : rien n'est
+    relayé tant que l'auteur ne s'y est pas connecté. Je lis « bot » comme ChatGPT [H, à confirmer par l'auteur].
+
+3. CE QUE X-49 CALCULE : LE FALSIFICATEUR À LA LETTRE
+Texte du master (chapitre 2, §2.6, prédiction P-2.1, w(z = 2) = −1,001 ± 0,001) : « Si la mesure donne 𝑤(𝑧 = 2) incompatible avec −1.001 à plus de 5σ, la prédiction Blob est réfutée. » Cette prédiction est, le 8 juin (Partie CXVII),
+« retiré du registre des prédictions actives — w n’est pas dérivable de S ». L'auteur, le 2 décembre : « à tester ».
+DESI ne mesure pas w à z = 2 : il faut une forme pour w(z). Deux formes, sur les mesures de X-48 (DESI DR2, quatre jeux de supernovas) :
+ - K7a, w0waCDM (bornes de DESI) : w(z = 2) = w0 + 2 w_a / 3. Meilleur ajustement ; écart à −1,001, w_a et nuisances libres ; intervalle à un
+   écart-type pour S1 et S2.
+ - K7b, deux paliers : w_bas pour z < 1, w_haut pour z > 1, bornes −3 et 1. Meilleur ajustement ; écart de w_haut à −1,001, w_bas et nuisances
+   libres ; intervalle de w_haut pour S1 et S2.
+ - K7c, lectures sans ajustement de sorties versées de X-48 : w constant et son écart à −1 ; w0waCDM contre Λ.
+Combinaisons. S1 et S2 (quatre jeux) : rien n'est supposé de l'univers primordial ; ce sont elles qui portent la lecture. S3, S4 et S5
+(quatre jeux), route de remplacement : données à côté, sous l'hypothèse standard, sans intervalle (temps de calcul).
+Programme : calculs/x49_falsificateur.py, versé avec ce scellé ; il reprend les mesures, les fonds et le minimiseur de x48_retour.py sans le
+modifier. Contrôles faits avant ce scellé, sans aucun ajustement (20 h 25) : les deux écritures redonnent w0waCDM, wCDM et Λ à 1e-13 près.
+
+4. MES ATTENTES, NON AVEUGLES
+ - K7a. Le meilleur w(z = 2) est sous −1,001 dans les onze combinaisons : je le sais déjà, calculé à la main sur les meilleurs ajustements
+   versés (de −1,03 à −1,99). L'écart à −1,001 est sous 5 partout : à la lettre, le falsificateur n'est pas déclenché. Je l'attends entre
+   0,3 et 3,8, et à moins de 0,5 de l'écart « w_a non nul » de K1 dans chaque combinaison (S1 : 1,85 ; S2 : 0,49 ; 1,83 ; 1,62 ; 1,17 ;
+   S3 : 1,97 ; S4 : 2,77 ; S5 : 2,64 ; 3,64 ; 3,74 ; 3,08).
+ - K7b. w_bas au-dessus de −1 et w_haut sous −1 dans les quatre S2 et les quatre S5. Écart de w_haut à −1,001 sous 3,5 partout. w_haut à sa
+   borne −3 dans au moins une combinaison.
+ - K7c. Aucune attente : ce sont des nombres déjà lus (w constant à 0,1 à 3,3 écarts-types de −1 ; w0waCDM contre Λ, 1,5 à 3,9).
+Lecture prévue. Si tous les écarts de K7a et de K7b sont sous 5 : à la lettre de sa propre clause, le falsificateur n'est pas déclenché par
+DESI DR2 dans ma chaîne, et je donnerai la fourchette des écarts. Ce ne sera pas une confirmation : la mesure préfère une autre histoire
+que w = −1, à 1,5 à 3,9 écarts-types (X-48). Si un écart dépasse 5, je le dirai en tête. La ligne E6 du registre ne change pas d'état.
+
+5. CE QUE J'AVAIS DÉJÀ VU
+Tout X-48, dont K1 (w_a) et K6d (densités d'énergie sombre). Les résultats publiés de DESI. Aucun ajustement de X-49 n'existe ; seuls les
+contrôles d'identité ont tourné.
+
+6. CE QUE X-49 NE DIT PAS
+Rien sur w à z = 2 hors de ces deux formes. Rien de dérivé du Blob : le master tient w pour non dérivable de sa fonctionnelle. Rien sur
+l'origine de la règle acoustique dans la cosmogonie, que V132 laisse ouverte.
