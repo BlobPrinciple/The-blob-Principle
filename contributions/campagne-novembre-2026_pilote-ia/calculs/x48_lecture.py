@@ -66,16 +66,22 @@ for mo, nomp, titre in (('R1m', 'eps', '2. R1m : Q = eps H rho (bilan net compte
             f(f2.get('meilleur')), f(f2.get('deux_bas')), f(f2.get('deux_haut')), f(f1.get('meilleur')), f(f1.get('deux_bas')), f(f1.get('deux_haut'))))
     print()
 print('4. R2 : eps(a) = eps0 + epsa (1 - a). Taux d\'aujourd\'hui eps0 ; taux ancien eps0 + epsa')
-print('%-16s %10s %21s | %10s %21s | %7s %7s | %s' % ('combinaison', 'aujourd.', 'un ecart-type', 'ancien', 'un ecart-type', 'gain', 'sigma', 'part du gain de w0wa'))
+print('%-16s %10s %21s %6s | %10s %21s %6s | %7s %7s | %5s | %s' % ('combinaison', 'aujourd.', 'un ecart-type', 'ecart', 'ancien', 'un ecart-type', 'ecart', 'gain', 'sigma', 'part', 'z ou le taux change de signe'))
 for co, b in B.items():
     if 'R2' not in b:
         continue
     o = b['R2']
     ta, tn = o.get('taux_aujourdhui', {}), o.get('taux_ancien', {})
     ua, un = ta.get('un', [None, None]), tn.get('un', [None, None])
-    part = o['gain'] / b['w0wa']['gain'] if b['w0wa']['gain'] < 0 else float('nan')
-    print('%-16s %10.5f [%9s ; %9s] | %10.5f [%9s ; %9s] | %7.2f %7.2f | %.2f' % (
-        co, o['meilleur'][0], f(ua[0], 5), f(ua[1], 5), o['meilleur'][1], f(un[0], 5), f(un[1], 5), o['gain'], sig2(o['gain']), part))
+    part = o['gain'] / b['w0wa']['gain'] if ('w0wa' in b and b['w0wa']['gain'] < 0) else float('nan')
+    ea = (math.sqrt(max(ta['chi2_a_zero'] - o['chi2'], 0.0)) if 'chi2_a_zero' in ta else float('nan'))
+    en = (math.sqrt(max(tn['chi2_a_zero'] - o['chi2'], 0.0)) if 'chi2_a_zero' in tn else float('nan'))
+    e0, eo = o['meilleur']
+    zc = (1.0 / (1.0 + e0 / (eo - e0)) - 1.0) if (e0 * eo < 0) else None
+    print('%-16s %10.5f [%9s ; %9s] %6.2f | %10.5f [%9s ; %9s] %6.2f | %7.2f %7.2f | %5.2f | %s' % (
+        co, e0, f(ua[0], 5), f(ua[1], 5), ea, eo, f(un[0], 5), f(un[1], 5), en, o['gain'], sig2(o['gain']), part, 'aucun' if zc is None else '%.2f' % zc))
+print('   « ecart » : distance a zero du taux, en ecarts-types (racine de la difference de chi2, l\'autre taux et les nuisances etant minimises).')
+print('   « part » : gain de R2 rapporte au gain de w0waCDM dans la meme combinaison. « sigma » : pour deux parametres.')
 print()
 
 # ------------------------------------------------------------------ verdicts des attentes scellees
@@ -114,11 +120,12 @@ if 'S4' in B:
     f1 = o.get('f_1090', {})
     if f1.get('deux_bas') is not None and f1.get('deux_haut') is not None:
         dit('E8', -0.08 <= f1['deux_bas'] and f1['deux_haut'] <= 0.08, 'S4, R1m : f(1090) a deux ecarts-types dans [%.4f ; %.4f] (attendu : dans [-0,08 ; +0,08])' % (f1['deux_bas'], f1['deux_haut']), True)
-s5 = [c for c in B if c.startswith('S5:')]
+s5 = [c for c in B if c.startswith('S5:') and 'R1m' in B[c]]
 if len(s5) == 4:
     e = [B[c]['R1m'] for c in s5]
     dit('E5', all(sg(x) < 2.5 for x in e), 'S5, R1m : eps = %s ; ecarts %s sigma (attendu : moins de 2,5 sigma partout)' % (
         ' ; '.join('%.5f' % x['meilleur'] for x in e), ' ; '.join('%.2f' % sg(x) for x in e)), True)
+if len(s5) == 4 and all('R2' in B[c] and 'w0wa' in B[c] for c in s5):
     r = [B[c]['R2'] for c in s5]
     w = [B[c]['w0wa'] for c in s5]
     a = all(x['meilleur'][1] > 0 > x['meilleur'][0] for x in r)
@@ -140,6 +147,8 @@ anc = [c for c in B if c[:2] in ('S4', 'S5')]
 if anc:
     v = []
     for c in anc:
+        if 'w0wa' not in B[c]:
+            continue
         gw = B[c]['w0wa']['gain']
         for m in ('R1m', 'R1t'):
             if m in B[c]:

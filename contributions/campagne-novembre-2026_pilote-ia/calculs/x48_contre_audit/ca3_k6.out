@@ -1,0 +1,27 @@
+S1               Lambda 10.271 (Om 0.2975) | K6a n = 1.0959, moins L 86.69 | K6b moins L 1409.91 | K6c Om libre >= 0 : 0.0000, moins L 6.30 (Om = 0 : 6.30 ; matière apparente voulue 0.2975) ; baryons 33.80 ; 0,30 350.74
+S2:pantheonplus  Lambda 1416.139 (Om 0.3042) | K6a n = 1.0554, moins L 245.08 | K6b moins L 2105.19 | K6c Om libre >= 0 : 0.0000, moins L 3.76 (Om = 0 : 3.76 ; matière apparente voulue 0.3042) ; baryons 32.16 ; 0,30 436.29
+S2:union3        Lambda 38.814 (Om 0.3037) | K6a n = 1.0792, moins L 132.14 | K6b moins L 1676.89 | K6c Om libre >= 0 : 0.0000, moins L 3.59 (Om = 0 : 3.59 ; matière apparente voulue 0.3037) ; baryons 29.23 ; 0,30 376.63
+S2:desy5         Lambda 1658.965 (Om 0.3103) | K6a n = 1.0529, moins L 227.50 | K6b moins L 2156.00 | K6c Om libre >= 0 : 0.0000, moins L 1.45 (Om = 0 : 1.45 ; matière apparente voulue 0.3103) ; baryons 25.19 ; 0,30 425.84
+S2:dovekie       Lambda 1645.278 (Om 0.3060) | K6a n = 1.0439, moins L 279.12 | K6b moins L 2333.43 | K6c Om libre >= 0 : 0.0000, moins L 3.18 (Om = 0 : 3.18 ; matière apparente voulue 0.3060) ; baryons 32.29 ; 0,30 471.27
+
+K6d, w0waCDM : rho_DE(z)/rho_DE(0) à z = 0,5 ; 1 ; 2 et z du maximum
+  S1               1.508 1.143 0.443 | max à z = 0.43
+  S2:desy5         1.113 1.032 0.800 | max à z = 0.43
+  S2:dovekie       1.077 1.015 0.837 | max à z = 0.41
+  S2:pantheonplus  1.091 1.109 1.086 | max à z = 1.04
+  S2:union3        1.164 1.050 0.740 | max à z = 0.43
+  S5:desy5         1.123 1.036 0.787 | max à z = 0.43
+  S5:dovekie       1.083 1.000 0.784 | max à z = 0.39
+  S5:pantheonplus  1.068 1.002 0.822 | max à z = 0.39
+  S5:union3        1.182 1.081 0.776 | max à z = 0.46
+
+K6d, R2 : changement de signe, part de la matière d'aujourd'hui créée depuis, part de la matière de z = 2,33 rendue avant, Omega_m
+  S2:desy5         signe à z = 1.07 ; créée depuis 31.2 % ; rendue avant (de z = 2,33) 10.0 % ; Omega_m 0.437
+  S2:dovekie       signe à z = 1.06 ; créée depuis 24.5 % ; rendue avant (de z = 2,33) 7.9 % ; Omega_m 0.395
+  S2:pantheonplus  signe à z = 1.12 ; créée depuis 21.1 % ; rendue avant (de z = 2,33) 5.5 % ; Omega_m 0.380
+  S2:union3        signe à z = 1.07 ; créée depuis 38.4 % ; rendue avant (de z = 2,33) 12.7 % ; Omega_m 0.492
+  S4               signe à z = 9.24 ; créée depuis 3.2 % ; rendue avant (de z = 2,33) 0.4 % ; Omega_m 0.307
+  S5:desy5         signe à z = 15.66 ; créée depuis 10.9 % ; rendue avant (de z = 2,33) 2.1 % ; Omega_m 0.340
+  S5:dovekie       signe à z = 13.98 ; créée depuis 7.9 % ; rendue avant (de z = 2,33) 1.4 % ; Omega_m 0.327
+  S5:pantheonplus  signe à z = 13.59 ; créée depuis 7.3 % ; rendue avant (de z = 2,33) 1.3 % ; Omega_m 0.324
+  S5:union3        signe à z = 14.30 ; créée depuis 8.3 % ; rendue avant (de z = 2,33) 1.5 % ; Omega_m 0.329

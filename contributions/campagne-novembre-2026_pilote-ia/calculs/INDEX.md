@@ -1752,3 +1752,69 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-47 (profil statique par seuil de valence) | `x47_profil.out` | 8 138 |
 | X-47 (programme scellé : moteur du bain, trois bras, suivi des motifs de X47-PR1) | `x47_upt.c` | 22 779 |
 | X-47 (second programme : le premier plus les fenêtres de X47-PR2) | `x47_upt2.c` | 28 333 |
+| X-48 (calage du module de l'univers primordial sur le point de Planck 2018) | `x48_calage.out` | 400 |
+| X-48 (complément K5, écrit avant son calcul : la part du tissu ne peut pas être négative) | `x48_complement_K5_la_part_du_tissu_ne_peut_pas_etre_negative.txt` | 3 625 |
+| X-48 (complément K6, écrit avant son calcul : le chantier du 27 mai et la loi du 12 juin du master) | `x48_complement_K6_le_chantier_du_27_mai_et_la_loi_du_12_juin_du_master.txt` | 7 349 |
+| X-48 (compléments K1, K2, K3 : sorties) | `x48_complements.json` | 13 110 |
+| X-48 (compléments K1, K2, K3 : lecture) | `x48_complements.out` | 4 564 |
+| X-48 (programme des compléments K1, K2, K3) | `x48_complements.py` | 7 094 |
+| X-48 (lecture des compléments K1, K2, K3) | `x48_complements_lecture.py` | 4 780 |
+| X-48 (compléments K1 à K4, écrits avant leur calcul : P6 et P7 du master, table de V126) | `x48_complements_prediction.txt` | 6 996 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca2_k2.out` | 435 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca2_k2.py` | 2 281 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca2_k5.out` | 1 156 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca2_k5.py` | 6 915 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca3_citations_master.out` | 2 917 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca3_citations_master.py` | 887 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca3_k6.out` | 2 827 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca3_k6.py` | 3 286 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca_contre_calcul.out` | 2 820 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca_contre_calcul.py` | 6 623 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca_verifs.out` | 938 |
+| X-48 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x48_contre_audit/ca_verifs.py` | 4 641 |
+| X-48 (contre-audit indépendant : rapport, deuxième passage) | `x48_contre_audit_2_rapport.md` | 7 804 |
+| X-48 (contre-audit indépendant : rapport, troisième passage) | `x48_contre_audit_3_rapport.md` | 7 792 |
+| X-48 (contre-audit indépendant : rapport, quatrième passage) | `x48_contre_audit_4_rapport.md` | 2 515 |
+| X-48 (contre-audit indépendant : rapport, premier passage) | `x48_contre_audit_rapport.md` | 8 303 |
+| X-48 (écart au scellé déclaré avant les témoins : route de l'horizon sonore) | `x48_ecart_declare_avant_les_temoins.txt` | 1 789 |
+| X-48 (témoin T8 : données fabriquées) | `x48_fabrique.json` | 881 |
+| X-48 (ajustements, S1 : DESI seul) | `x48_familles_S1.json` | 11 405 |
+| X-48 (ajustements, S2 : DESI et supernovas, jeu desy5) | `x48_familles_S2_desy5.json` | 13 245 |
+| X-48 (ajustements, S2 : DESI et supernovas, jeu dovekie) | `x48_familles_S2_dovekie.json` | 13 054 |
+| X-48 (ajustements, S2 : DESI et supernovas, jeu pantheonplus) | `x48_familles_S2_pantheonplus.json` | 13 188 |
+| X-48 (ajustements, S2 : DESI et supernovas, jeu union3) | `x48_familles_S2_union3.json` | 13 002 |
+| X-48 (ajustements, S3, route du scellé) | `x48_familles_S3_EH_0.010411.json` | 12 758 |
+| X-48 (ajustements, S3, route de remplacement) | `x48_familles_S3_formule_0.010411.json` | 12 671 |
+| X-48 (ajustements, S4, route du scellé) | `x48_familles_S4_EH_0.010411.json` | 13 108 |
+| X-48 (ajustements, S4, route de remplacement, second arrondi de θ*) | `x48_familles_S4_formule_0.010410.json` | 13 375 |
+| X-48 (ajustements, S4, route de remplacement) | `x48_familles_S4_formule_0.010411.json` | 13 116 |
+| X-48 (ajustements, S5, jeu desy5, route du scellé : R1m et R1t) | `x48_familles_S5_desy5_EH_0.010411.json` | 8 936 |
+| X-48 (ajustements, S5, jeu desy5, route de remplacement) | `x48_familles_S5_desy5_formule_0.010411.json` | 14 136 |
+| X-48 (ajustements, S5, jeu dovekie, route du scellé : R1m et R1t) | `x48_familles_S5_dovekie_EH_0.010411.json` | 8 940 |
+| X-48 (ajustements, S5, jeu dovekie, route de remplacement) | `x48_familles_S5_dovekie_formule_0.010411.json` | 14 856 |
+| X-48 (ajustements, S5, jeu pantheonplus, route du scellé : R1m et R1t) | `x48_familles_S5_pantheonplus_EH_0.010411.json` | 9 214 |
+| X-48 (ajustements, S5, jeu pantheonplus, route de remplacement) | `x48_familles_S5_pantheonplus_formule_0.010411.json` | 13 730 |
+| X-48 (ajustements, S5, jeu union3, route du scellé : R1m et R1t) | `x48_familles_S5_union3_EH_0.010411.json` | 9 503 |
+| X-48 (ajustements, S5, jeu union3, route de remplacement) | `x48_familles_S5_union3_formule_0.010411.json` | 14 119 |
+| X-48 (complément K5 : diagnostic de positivité et résultats sous la porte) | `x48_k5.json` | 31 755 |
+| X-48 (complément K5 : lecture) | `x48_k5.out` | 11 934 |
+| X-48 (programme du complément K5) | `x48_k5.py` | 7 300 |
+| X-48 (complément K5 : retour tardif, combinaison S3) | `x48_k5_S3.json` | 8 886 |
+| X-48 (complément K5 : retour tardif, combinaison S4) | `x48_k5_S4.json` | 8 159 |
+| X-48 (complément K5 : retour tardif, combinaison S5_desy5) | `x48_k5_S5_desy5.json` | 8 941 |
+| X-48 (complément K5 : retour tardif, combinaison S5_dovekie) | `x48_k5_S5_dovekie.json` | 9 634 |
+| X-48 (complément K5 : retour tardif, combinaison S5_pantheonplus) | `x48_k5_S5_pantheonplus.json` | 9 037 |
+| X-48 (complément K5 : retour tardif, combinaison S5_union3) | `x48_k5_S5_union3.json` | 8 434 |
+| X-48 (lecture du complément K5) | `x48_k5_lecture.py` | 3 440 |
+| X-48 (programme du complément K6) | `x48_k6.py` | 13 420 |
+| X-48 (complément K6 : sorties) | `x48_k6_loi_du_12_juin.json` | 13 692 |
+| X-48 (complément K6 : lecture) | `x48_k6_loi_du_12_juin.out` | 6 061 |
+| X-48 (scellé : traduction, témoins et prédictions, poussé avant tout calcul) | `x48_le_retour_des_simplexes_face_a_l_expansion_mesuree_prediction.txt` | 15 765 |
+| X-48 (lecture des ajustements et verdicts des attentes scellées) | `x48_lecture.py` | 11 757 |
+| X-48 (lecture des ajustements, route de remplacement) | `x48_lecture_route_de_remplacement.out` | 12 551 |
+| X-48 (lecture des ajustements, route du scellé) | `x48_lecture_route_du_scelle.out` | 11 373 |
+| X-48 (sortie partielle du premier passage, grille de 9 001 points) | `x48_premier_passage_grille_9001_S3_route_de_remplacement.json` | 12 479 |
+| X-48 (sortie partielle du premier passage, grille de 9 001 points) | `x48_premier_passage_grille_9001_S4_route_du_scelle.json` | 8 174 |
+| X-48 (programme : mesures, familles, témoins, ajustements) | `x48_retour.py` | 31 887 |
+| X-48 (témoins T1 à T7, second passage) | `x48_temoins.json` | 7 609 |
+| X-48 (témoins T1 à T7, premier passage, grille de 9 001 points) | `x48_temoins_premier_passage_grille_9001.json` | 7 610 |

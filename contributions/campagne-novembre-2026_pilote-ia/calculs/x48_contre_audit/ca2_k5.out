@@ -1,0 +1,10 @@
+1. S4, R1m au meilleur ajustement (eps = 0.00255, h = 0.6906, omega_bc = 0.13954) : V0/m0 = 2.4132 ; V = 0 à z = 13.13 ; V(z_*)/V0 = -4.658e+05
+   borne de R1m depuis z_* = 1090 : eps <= 5.575e-09
+   porte de R1m@10 aux nuisances de son meilleur ajustement : eps <= 0.00556 ; part rendue depuis z_on à la porte : 1.32 %
+   porte de R1m@3 aux nuisances de son meilleur ajustement : eps <= 0.10767 ; part rendue depuis z_on à la porte : 13.87 %
+2. Règle « f <= (V0/m0)/(1+z)^3 » (V0/m0 = 7/3) contre la part f admise par V >= 0 quand Q = eps H rho court de z à aujourd'hui :
+   z =     1 : règle 29.2 % ; retour étalé (R1m depuis z) : eps <= 0.7146, f <= 39.1 %
+   z =     3 : règle 3.65 % ; retour étalé (R1m depuis z) : eps <= 0.09977, f <= 12.9 %
+   z =    10 : règle 0.175 % ; retour étalé (R1m depuis z) : eps <= 0.005207, f <= 1.24 %
+   z =  1090 : règle 1.8e-07 % ; retour étalé (R1m depuis z) : eps <= 5.39e-09, f <= 3.77e-06 %
+3. S4, R1m@3, ma chaîne : chi2 de Lambda 15.3622 (nuisances 0.68388, 0.13977, 0.02241) ; eps = +0.03083 [+0.00721 ; +0.05459] ; gain -1.7072 ; écart +1.307 sigma ; un seul minimum sur la grille : True

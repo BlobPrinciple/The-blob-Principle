@@ -38,6 +38,9 @@ if 'K2' in b:
     print('    chi2 de V126, lecture B (ecart relatif a Planck)              : %8.3f   ; h r_d = %.2f Mpc' % (k['chi2_lecture_B'], k['h_rd_lecture_B']))
     print('    chi2 de V126, lecture A (nombres imprimes)                    : %8.3f   ; h r_d = %.2f Mpc' % (k['chi2_lecture_A'], k['h_rd_lecture_A']))
     print('    chi2 du point de Planck 2018 (Omega_m = 0,3158)               : %8.3f   ; h r_d = %.2f Mpc' % (k['chi2_point_de_Planck'], k['h_rd_Planck']))
+    import math
+    print('    echelle de V126 (lecture B) contre l\'echelle mesuree, la forme etant fixee a Omega_m = 0,298 : %+.2f %% ; %.2f ecarts-types' % (
+        100 * (k['h_rd_lecture_B'] / k['h_rd_mesure_a_Omega_m_0.298'] - 1.0), math.sqrt(k['chi2_lecture_B'] - k['chi2_forme_V126_echelle_libre'])))
     d = k['decalage_commun']
     print('    decalage commun mesure par rapport a Planck                   : %+.2f %% +/- %.2f %%   (chi2 %.2f)' % (100 * d['valeur'], 100 * d['erreur'], d['chi2']))
     s = k['decalages_separes']

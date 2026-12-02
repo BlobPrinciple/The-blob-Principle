@@ -1,0 +1,66 @@
+K6. LA LOI P7 DU 12 JUIN DU MASTER (rho_Lambda proportionnel a H^2), TROIS LECTURES DU PILOTE, SUR S1 ET S2
+CONTROLES
+  K6c_w_eff_a_z=0                                                -0.68
+  K6c_w_eff_a_z=2                                                -0.0729614
+  K6c_fluide_integre_contre_forme_fermee_ecart_relatif_max       1.77636e-14
+  K6a_a_n=1,5_moins_K6b                                          0
+  K6a_moins_R1m_sur_son_bord_(eps=-1,2)                          0
+  chi2 de Lambda recalcule ici contre la sortie versee : S1 9.15e-13 ; S2:pantheonplus -4.69e-09 ; S2:union3 -1.47e-09 ; S2:desy5 -4.62e-09 ; S2:dovekie 1.47e-08
+
+K6a, avec echange a somme conservee : E = (1+z)^n (bord A = 1 de R1m, eps = 2n - 3, nu = 1 - 2n/3)
+combinaison           chi2 L  Omega_m     n, un ecart-type       nu      eps |       chi2      moins L    moins R1m
+S1                    10.271   0.2975  1.0959 [1.0856;1.1062]    0.269   -0.808 |     96.966        86.69        87.26
+S2:pantheonplus     1416.139   0.3042  1.0554 [1.0459;1.0650]    0.296   -0.889 |   1661.223       245.08       248.45
+S2:union3             38.814   0.3037  1.0792 [1.0693;1.0891]    0.281   -0.842 |    170.956       132.14       136.10
+S2:desy5            1658.965   0.3103  1.0529 [1.0434;1.0623]    0.298   -0.894 |   1886.462       227.50       235.20
+S2:dovekie          1645.278   0.3060  1.0439 [1.0346;1.0533]    0.304   -0.912 |   1924.393       279.12       283.13
+
+K6b, sans echange : E = (1+z)^(3/2)
+S1                 chi2      1420.18   moins L      1409.91
+S2:pantheonplus    chi2      3521.33   moins L      2105.19
+S2:union3          chi2      1715.71   moins L      1676.89
+S2:desy5           chi2      3814.97   moins L      2156.00
+S2:dovekie         chi2      3978.70   moins L      2333.43
+
+K6c, telle que le master l'evalue : LambdaCDM de matiere apparente 0,32 + 0,68 Omega_m
+combinaison        matiere qu'il faudrait | Omega_m libre >= 0 : moins L | baryons seuls (0.0481) : moins L |     Omega_m = 0,30 : moins L
+S1                                -0.0331 |                         6.30 |                        33.80 |                       350.74
+S2:pantheonplus                   -0.0232 |                         3.76 |                        32.16 |                       436.29
+S2:union3                         -0.0239 |                         3.59 |                        29.23 |                       376.63
+S2:desy5                          -0.0143 |                         1.45 |                        25.19 |                       425.84
+S2:dovekie                        -0.0205 |                         3.18 |                        32.29 |                       471.27
+
+ATTENTES DU COMPLEMENT K6 (ecrites avant le calcul, non aveugles)
+ K6a  n de S1 entre 0,75 et 1,2 : True (n = 1.0959)
+ K6a  chi2 superieur a Lambda de plus de 25 partout : True (de 86.7 a 279.1)
+ K6a  chi2 superieur au meilleur R1m de plus de 25 partout : True (de 87.3 a 283.1)
+ K6a  « plusieurs centaines » : False
+ K6b  S1 : chi2 superieur a Lambda de plus de 1 000 : True (1409.9)
+ K6c  meilleur ajustement au bord Omega_m = 0 partout : True ; matiere qu'il faudrait : de -0.033 a -0.014
+ K6c  baryons seuls : plus de 25 dans S1 : True (33.8) ; plus de 16 dans chaque S2 : True (32.2 ; 29.2 ; 25.2 ; 32.3)
+ K6c  Omega_m = 0,30 : plus de 300 partout : True (de 351 a 471)
+
+K6d. LECTURES SANS AJUSTEMENT DES SORTIES VERSEES
+w0waCDM : gain, ecarts-types pour deux parametres, densite d'energie sombre rapportee a aujourd'hui, decalage de son maximum
+combinaison              w0       wa     gain   sigma |    z=0,5      z=1      z=2 | z du max
+S1                   -0.179   -2.717    -4.65    1.66 |    1.508    1.143    0.443 |     0.43
+S2:pantheonplus      -0.891   -0.215    -4.86    1.71 |    1.091    1.109    1.086 |     1.04
+S2:union3            -0.696   -1.006   -10.03    2.71 |    1.164    1.050    0.740 |     0.43
+S2:desy5             -0.782   -0.726   -13.52    3.25 |    1.113    1.032    0.800 |     0.43
+S2:dovekie           -0.843   -0.536    -7.16    2.20 |    1.077    1.015    0.837 |     0.41
+S3                   -0.520   -1.401    -3.87    1.46 |    1.325    1.206    0.793 |     0.52
+S4                   -0.443   -1.651    -8.23    2.40 |    1.377    1.222    0.737 |     0.51
+S5:pantheonplus      -0.852   -0.527    -7.78    2.32 |    1.068    1.002    0.822 |     0.39
+S5:union3            -0.685   -0.998   -14.03    3.32 |    1.182    1.081    0.776 |     0.46
+S5:desy5             -0.765   -0.782   -18.25    3.87 |    1.123    1.036    0.787 |     0.43
+S5:dovekie           -0.820   -0.647   -11.03    2.88 |    1.083    1.000    0.784 |     0.39
+
+R2 sans univers primordial : ce que l'ajustement echange (meilleur ajustement, sans intervalle)
+combinaison        aujourd.   ancien   sigma  Omega_m |  z signe creee depuis   rendue avant |    V max      a z    V(2,33)  V min<=2,33 |     Om R1m  Om Lambda
+S1                   -2.348    2.178    1.59   0.6647 |    1.078        0.530          0.188 |    3.138     1.08     -2.106       -2.070 |     0.3170     0.2975
+S2:pantheonplus      -0.719    0.641    1.86   0.3799 |    1.122        0.211          0.055 |    1.292     1.12      0.607        0.612 |     0.3333     0.3042
+S2:union3            -1.512    1.409    2.78   0.4919 |    1.073        0.384          0.127 |    1.785     1.07     -0.312       -0.298 |     0.3447     0.3037
+S2:desy5             -1.168    1.088    3.26   0.4372 |    1.073        0.312          0.100 |    1.521     1.07      0.099        0.108 |     0.3526     0.3103
+S2:dovekie           -0.883    0.833    2.23   0.3947 |    1.060        0.245          0.079 |    1.345     1.06      0.337        0.343 |     0.3345     0.3060
+  « creee depuis » : part de la matiere d'aujourd'hui creee depuis le changement de signe du taux. « rendue avant » : part de la matiere presente a z = 2,33 rendue au tissu avant ce changement.
+  V : part du tissu, rapportee a sa valeur d'aujourd'hui. « V min<=2,33 » : son minimum sur le domaine des mesures (z <= 2,33).

@@ -1,0 +1,47 @@
+K1. P6 ET P7 DU MASTER (V132, V133) LUES A LA LETTRE SUR w_a, DANS w0waCDM (bornes de DESI)
+    succes  : w_a < -0,5 a plus de 5 sigma.   refutation : retour a w_a = 0.
+combinaison|route|theta                 w0     w_a  w_a a un ecart-type |    sous -0,5 |  w_a non nul | gain / L
+S1                                  -0.179  -2.717 [    n.d. ;   -1.263] |   1.52 sigma |   1.85 sigma |    -4.65
+S2:pantheonplus                     -0.891  -0.215 [  -0.644 ;    0.225] |  -0.66 sigma |   0.49 sigma |    -4.86
+S2:union3                           -0.696  -1.006 [  -1.556 ;   -0.462] |   0.93 sigma |   1.83 sigma |   -10.03
+S2:desy5                            -0.782  -0.726 [  -1.176 ;   -0.281] |   0.51 sigma |   1.62 sigma |   -13.52
+S2:dovekie                          -0.843  -0.536 [  -0.993 ;   -0.080] |   0.08 sigma |   1.17 sigma |    -7.16
+S3|EH|None                          -0.519  -1.403 [  -2.266 ;   -0.649] |   1.21 sigma |   1.97 sigma |    -3.90
+S3|formule|None                     -0.520  -1.401 [  -2.268 ;   -0.644] |   1.21 sigma |   1.97 sigma |    -3.87
+S4|EH|0.010411                      -0.450  -1.629 [  -2.406 ;   -0.955] |   1.77 sigma |   2.71 sigma |    -7.85
+S4|formule|0.01041                  -0.438  -1.669 [  -2.447 ;   -0.995] |   1.84 sigma |   2.80 sigma |    -8.41
+S4|formule|0.010411                 -0.443  -1.651 [  -2.427 ;   -0.979] |   1.81 sigma |   2.77 sigma |    -8.23
+S5:pantheonplus|formule|0.010411    -0.852  -0.527 [  -0.752 ;   -0.317] |   0.13 sigma |   2.64 sigma |    -7.78
+S5:union3|formule|0.010411          -0.685  -0.998 [  -1.318 ;   -0.698] |   1.70 sigma |   3.64 sigma |   -14.03
+S5:desy5|formule|0.010411           -0.765  -0.782 [  -1.027 ;   -0.553] |   1.24 sigma |   3.74 sigma |   -18.25
+S5:dovekie|formule|0.010411         -0.820  -0.647 [  -0.889 ;   -0.421] |   0.64 sigma |   3.08 sigma |   -11.03
+    plus grand ecart sous -0,5 : 1.84 sigma (seuil du succes : 5) ; w_a = 0 ecarte de 0.49 a 3.74 sigma.
+    attentes ecrites avant calcul : moins de 2,5 partout -> TENUE ; entre 0,5 et 3,5 -> FAUSSE
+
+K2. LA TABLE DU TOME V126 POUR DESI Y3, SUR LES TREIZE NOMBRES OFFICIELS DE DESI DR2
+    chi2 au meilleur ajustement (Lambda plat, echelle libre)      :   10.271
+    chi2 de la forme de V126 (Omega_m = 0,298) a echelle libre    :   10.275   ; h r_d mesure a cette forme : 101.50 Mpc
+    chi2 de V126, lecture B (ecart relatif a Planck)              :   35.538   ; h r_d = 102.93 Mpc
+    chi2 de V126, lecture A (nombres imprimes)                    :  159.394   ; h r_d = 105.05 Mpc
+    chi2 du point de Planck 2018 (Omega_m = 0,3158)               :   31.868   ; h r_d = 98.99 Mpc
+    echelle de V126 (lecture B) contre l'echelle mesuree, la forme etant fixee a Omega_m = 0,298 : +1.41 % ; 5.03 ecarts-types
+    decalage commun mesure par rapport a Planck                   : -1.14 % +/- 0.27 %   (chi2 14.50)
+    decalages separes : transverse (D_M, D_V) -1.46 % +/- 0.41 % ; radial (D_H) -0.56 % +/- 0.61 % ; correlation -0.35
+    annonce de V126 aux memes redshifts (lecture B)               : transverse -2.85 % ; radial -1.88 %
+    z      grandeur        mesure  erreur | mes/Planck   erreur |  V126 (B)
+    0.295  DV_over_rs       7.942   0.076 |     -1.51 %    0.94 % |    -3.33 %
+    0.510  DM_over_rs      13.588   0.168 |     +0.57 %    1.25 % |    -3.22 %
+    0.510  DH_over_rs      21.863   0.429 |     -3.91 %    1.88 % |    -2.62 %
+    0.706  DM_over_rs      17.351   0.180 |     -2.05 %    1.02 % |    -3.04 %
+    0.706  DH_over_rs      19.455   0.334 |     -3.59 %    1.65 % |    -2.28 %
+    0.934  DM_over_rs      21.576   0.162 |     -1.97 %    0.74 % |    -2.86 %
+    0.934  DH_over_rs      17.641   0.201 |     +0.37 %    1.14 % |    -1.98 %
+    1.321  DM_over_rs      27.601   0.325 |     -1.77 %    1.16 % |    -2.63 %
+    1.321  DH_over_rs      14.176   0.225 |     +0.75 %    1.60 % |    -1.63 %
+    1.484  DM_over_rs      30.512   0.764 |     +0.72 %    2.52 % |    -2.55 %
+    1.484  DH_over_rs      12.817   0.518 |     -0.52 %    4.02 % |    -1.53 %
+    2.330  DH_over_rs       8.632   0.101 |     +0.14 %    1.17 % |    -1.23 %
+    2.330  DM_over_rs      38.989   0.532 |     -0.55 %    1.36 % |    -2.28 %
+    attentes ecrites avant calcul : lecture B entre 25 et 50 -> TENUE ; lecture A au-dessus de 100 -> TENUE ; Planck entre 20 et 45 -> TENUE ; decalage commun entre -3 % et -1 % -> TENUE
+
+K3. TEMOIN T7 JUSQU'A z = 3 : ecart relatif maximal sur E, forme fermee de R1m contre integration : eps=-0.3 : 9.6e-14 ; eps=0.05 : 1.1e-13 ; eps=0.4 : 7.4e-14
