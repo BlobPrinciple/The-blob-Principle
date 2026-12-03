@@ -1,0 +1,50 @@
+X-50, SECOND SCELLÉ — PRÉDICTION ÉCRITE AVANT CALCUL
+La capture d'un fil sur la trame de la bissection généalogique (règle 3-2-1 de C-136c)
+
+Écrite par le pilote IA (Claude) le 3 décembre 2026, après les calculs du premier scellé de X-50
+(commit 385e743) et avant tout calcul de capture. Aucun programme de capture n'existe à cet instant.
+
+CE QUE J'AI VU AVANT DE SCELLER
+- Les sorties du premier scellé : x50_variete_scission.out, x50_petit_monde.out et son extension.
+- Le message de Dot à l'auteur, lu ce matin dans leur discussion : son moteur R0 suit capture et libération ;
+  avec le contrôle des liens, sa plus grande composante n'a que 7 cellules actives sur 92.
+- Aucun calcul de capture sur la trame, ni de moi ni d'un autre.
+
+LA PAROLE ÉPROUVÉE (auteur, 12 novembre 2026)
+« Oui, elle bloque selon moi la mitose, et cela crée une tension constante qui est grandissante et maintenue par
+les liants au début ; et ces liants s'effritent avec le temps, ou dissipation, et amènent ainsi progressivement à
+un temps de structure, ou montée en création, puis effondrement progressif jusqu'à désolidarisation et remise en
+route de la mécanique de mitose, libérée du piège de la matière. »
+
+RÈGLES (toutes de moi ; aucune n'est une parole de l'auteur)
+- Trame : règle 3-2-1, tous ensemble, depuis un tétraèdre. À chaque battement t, une cellule se divise si le fil
+  que sa règle désigne n'est pas capturé et si toutes les cellules qui portent ce fil le désignent aussi ; alors
+  elles se divisent ensemble. Sinon elle attend. Une division au plus par cellule et par battement (variante a).
+- Capture : au battement g0, un fil intérieur désigné est marqué ; il ne se divise plus.
+- Libération : au battement g0 + 6 la marque est retirée. Variante a : une division par battement, comme avant.
+  Variante b : à chaque battement, les cellules en retard se divisent autant de fois qu'il faut, tant que la règle
+  le permet, jusqu'à la génération courante.
+- Mesures : N(t) ; dette D(t) = 2^t − N(t) ; nombre de cellules en attente ; volume en retard, somme des 2^(−niveau)
+  sur les cellules dont le niveau est inférieur à t, compté en cellules du battement g0 ; valence du fil capturé ;
+  contrôle de variété par les liens tant que N ≤ 20 000. Départs g0 = 9 et g0 = 12, deux fils différents à g0 = 9.
+
+PRÉDICTIONS
+K1. La valence du fil capturé ne change pas tant qu'il est capturé : toutes les cellules qui le portent attendent.
+    Ce qui croît n'est pas la valence, c'est la dette.
+K2. Le blocage reste local. Le volume en retard, compté en cellules du battement g0, se stabilise : j'attends une
+    limite entre 20 et 400, du même ordre (à un facteur 2 près) pour g0 = 9 et g0 = 12 quand le bord n'est pas
+    atteint. Si ce volume croît sans se stabiliser jusqu'à remplir la boule, la prédiction est fausse : un seul fil
+    capturé gèlerait alors tout le tissu.
+K3. Le nombre de cellules en attente croît sans borne pendant la capture, moins vite que 2^t : j'attends un
+    doublement tous les 1,25 à 2 battements (loi de surface).
+K4. La dette D(t) double à chaque battement, à terme, pendant la capture.
+K5. Le contrôle de variété passe à chaque battement contrôlé ; aucune face n'est dans plus de deux cellules.
+K6. Libération, variante a : pas de rattrapage. N(t)/2^t ne remonte pas vers 1 ; il se stabilise sous 1.
+K7. Libération, variante b : N(t) = 2^t est retrouvé en 12 battements au plus après la libération, sans blocage
+    définitif ; la mitose rendue en un battement atteint son maximum dans les 3 battements qui suivent la libération.
+
+CE QUE CELA ÉTABLIRAIT, ET CE QUE CELA N'ÉTABLIRAIT PAS
+Au mieux : que, dans le seul modèle du laboratoire qui donne un tissu étendu, bloquer la mitose en un lieu crée une
+dette locale qui croît, sans geler le reste, et qu'une libération peut ou non la rendre selon une règle qui n'est
+pas de l'auteur. Cela ne modélise ni liant, ni usure, ni matière ; la capture est posée à la main. Cela ne
+démontre pas la cosmogonie et ne déplace aucun verrou. TOE démontrée : NON (état à ce jour). Portes physiques : 0/7.
