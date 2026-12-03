@@ -1,0 +1,62 @@
+X-50 — PRÉDICTION SCELLÉE AVANT CALCUL
+La scission de sommet, le lemme d'expansion appliqué au tissu de contact, et le témoin de Dot refait
+
+Écrite par le pilote IA (Claude) le 3 décembre 2026, avant tout calcul de cette séance.
+Aucun programme x50 n'existe au moment où ce fichier est poussé.
+
+CE QUE J'AI VU AVANT DE SCELLER
+- Les carnets du laboratoire, dont : C-136c et C-137c (12 et 13 novembre) — règle 3-2-1, degré maximal 26,
+  distances entre fondateurs 16 à la génération 12 et 32 à la génération 15, 2^g cellules ; C-138c ; C-139c ;
+  C-52 et C-53 ; X-31 (T23 à T26) ; X-38 (T33 à T41).
+- L'énoncé du témoin de Dot, lu dans son message de la nuit du 2 au 3 décembre : deux tétraèdres qui ne se
+  touchent que par un sommet passent la règle « au plus deux cellules par face » sans former une variété.
+- Aucune sortie de calcul sur les objets ci-dessous : ni diamètre du tissu de contact, ni scission de sommet.
+
+OBJETS
+(a) Contrôle de variété : un complexe pur de tétraèdres est une variété de dimension 3 (avec bord) quand le lien
+    de chaque sommet est une sphère ou un disque : surface connexe, chaque arête du lien dans une ou deux faces,
+    les faces autour de chaque sommet du lien en un seul cycle ou un seul chemin, caractéristique d'Euler 2 sans
+    bord, ou 1 avec un seul bord.
+(b) Scission de sommet : dans une sphère triangulée de dimension 3, le sommet v se scinde le long d'une courbe
+    fermée simple C tracée sur son lien ; C coupe le lien en deux disques D1 et D2 ; v garde D1, la fille v' reçoit
+    D2, les deux sont liées, et les sommets de C sont liés aux deux.
+(c) Tissu de contact de rang 3, règle à la lettre (toutes les cellules enfantent) : S(n) est l'ensemble des
+    constituants dont la tuile-porte est à la distance n au plus du germe de cinq ; deux constituants sont liés
+    quand leur produit vaut −1.
+(d) Trame de la bissection généalogique (règle 3-2-1 de C-136c), depuis un tétraèdre.
+(e) Naissance dans la cellule sans rondeur (1→4), synchrone, depuis le premier tétraèdre pris avec ses deux côtés.
+
+PRÉDICTIONS
+P1 [théorème, issue certaine]. Deux tétraèdres joints par un seul sommet, puis par une seule arête : chaque face
+   est dans deux cellules au plus ; le contrôle (a) échoue, au sommet commun dans le premier cas, aux deux bouts de
+   l'arête dans le second. Deux tétraèdres joints par une face, et le bord du simplexe de dimension 4 : (a) passe.
+P2. La trame (d) passe le contrôle (a) à chaque génération de 1 à 12 ; c'est une boule (caractéristique d'Euler 1).
+P3 [identités, issue certaine si mon énoncé est juste]. Sur 200 tirages chacun :
+   C = bord d'une face du lien  ⇒ la scission est la naissance dans la cellule (1→4), cellule pour cellule ;
+   C = anneau des voisins communs à v et à un voisin b ⇒ la scission est la division de l'arête (v, b) ;
+   dans les deux cas le résultat passe (a).
+P4. C passant par tous les voisins de v (cycle hamiltonien du lien), répétée depuis le bord du simplexe de
+   dimension 4 : à chaque pas tous les constituants sont liés deux à deux (graphe complet), de 6 à 12 sommets, et
+   (a) passe. J'attends qu'un cycle hamiltonien existe à chaque pas ; si ce n'est pas le cas, je le dirai.
+P5 [théorème pour la borne ; les valeurs ne sont pas connues de moi]. Tissu (c), n = 0 à 5 :
+   le nombre N(n) de constituants est multiplié par plus de 3 à chaque palier à partir du palier 2 ;
+   j'attends N(5) entre 1 000 et 8 000 ;
+   le diamètre du graphe des contacts vérifie diam(n) ≤ 2n + 1, et j'attends en fait diam(5) ≤ 6 ;
+   la dimension apparente ln N / ln diam dépasse 3 dès le palier 3 et croît ensuite.
+   Si diam(n) dépasse 2n + 1 à un palier, mon énoncé « aucun contact ne se rompt, donc aucune paire ne s'éloigne »
+   est faux pour ce tissu et je le retire.
+P6. Trame (d), générations 3, 6, 9, 12, 15 : la distance entre fondateurs vaut 2, 4, 8, 16, 32 (les deux dernières
+   sont déjà au laboratoire) ; le nombre de cellules vaut 2^g ; ln N_cellules / ln(distance) tend vers 3 par le haut.
+P7. Naissance (e) : 1, 2, 4, 6, 12, 24, … soit 3 × 2^(g−2) constituants pour g ≥ 3, un appariement complet des
+   mères aux cellules existant à chaque génération jusqu'à g = 12 ; le diamètre reste ≤ 2g ; (a) passe à partir de
+   la génération 3 (à la génération 2 les deux cellules ont les mêmes quatre sommets : ce n'est pas un complexe
+   simplicial, je le déclare).
+
+CE QUE CELA ÉTABLIRAIT, ET CE QUE CELA N'ÉTABLIRAIT PAS
+- Si P5 tient : le tissu de contact de rang 3 est un petit monde en distance de contact ; ses trois dimensions sont
+  celles de l'espace rond posé par la lecture (R), non une propriété de ses contacts. Cela ne retire aucun des
+  théorèmes de X-25 à X-40.
+- Si P3 et P4 tiennent : les réalisations de la mitose que le registre dit s'exclure sont des cas d'une même
+  opération, qui ne diffèrent que par le partage des liens du parent entre les deux filles.
+- Rien de cela ne démontre la cosmogonie, ne déplace un verrou ni ne confronte une grandeur à une mesure.
+  TOE démontrée : NON (état à ce jour). Portes physiques : 0/7.
