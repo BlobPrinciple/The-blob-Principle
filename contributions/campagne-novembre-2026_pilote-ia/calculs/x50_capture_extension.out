@@ -1,0 +1,74 @@
+X-50 — extension déclarée (non scellée) : capture longue, rattrapage pendant la capture, forme, profil
+
+====================================================================================================
+g0 = 9 ; fil capturé : bouts à 1 et 1 fils du bord, valence 6 ; capture de 12 battements ; une passe par battement
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | acc. | niv. min | valence | étendue de la région en retard (3 axes, en côtés de cellule g0)
+ 10 |     1018 | 0.994141 |        6 |          6 |        6.00 |  6.00 |        9 |       6 | 0.45  0.30  0.00
+ 11 |     2018 | 0.985352 |       30 |         18 |       12.00 |  6.00 |        9 |       6 | 0.58  0.40  0.12
+ 12 |     3970 | 0.969238 |      126 |         66 |       24.00 | 12.00 |        9 |       6 | 0.79  0.54  0.18
+ 13 |     7730 | 0.943604 |      462 |        210 |       42.00 | 18.00 |        9 |       6 | 0.96  0.66  0.23
+ 14 |    15058 | 0.919067 |     1326 |        402 |       54.00 | 12.00 |        9 |       6 | 1.04  0.72  0.25
+ 15 |    29250 | 0.892639 |     3518 |        866 |       68.50 | 14.50 |        9 |       6 | 1.13  0.79  0.28
+ 16 |    56666 | 0.864655 |     8870 |       1834 |       83.62 | 15.12 |        9 |       6 | 1.19  0.85  0.30
+ 17 |   110410 | 0.842361 |    20662 |       2922 |       92.12 |  8.50 |        9 |       6 | 1.22  0.88  0.32
+ 18 |   215594 | 0.822426 |    46550 |       5226 |      101.12 |  9.00 |        9 |       6 | 1.26  0.91  0.33
+ 19 |   421410 | 0.803776 |   102878 |       9778 |      110.02 |  8.89 |        9 |       6 | 1.28  0.93  0.34
+ 20 |   828178 | 0.789812 |   220398 |      14642 |      114.77 |  4.75 |        9 |       6 | 1.30  0.95  0.35
+ 21 |  1631794 | 0.778100 |   465358 |      24562 |      119.61 |  4.84 |        9 |       6 | 1.31  0.96  0.35
+  profil du retard au dernier battement (distance au milieu du fil, en côtés de cellule g0 ; retard moyen en niveaux ; volume de la tranche en cellules g0) :
+    de  0.0 à   0.5 : retard moyen 12.000 ; volume      2.0
+    de  0.5 à   1.0 : retard moyen  8.829 ; volume     26.3
+    de  1.0 à   1.5 : retard moyen  4.609 ; volume     47.3
+    de  1.5 à   2.0 : retard moyen  2.503 ; volume     86.8
+    de  2.0 à   3.0 : retard moyen  0.644 ; volume    206.1
+    de  3.0 à   4.0 : retard moyen  0.034 ; volume     96.8
+    de  4.0 à   6.0 : retard moyen  0.000 ; volume     45.8
+    de  6.0 à   8.0 : retard moyen  0.000 ; volume      0.8
+
+====================================================================================================
+g0 = 9 ; fil capturé : bouts à 1 et 1 fils du bord, valence 6 ; capture de 12 battements ; plusieurs passes par battement
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | acc. | niv. min | valence | étendue de la région en retard (3 axes, en côtés de cellule g0)
+ 10 |     1018 | 0.994141 |        6 |          6 |        6.00 |  6.00 |        9 |       6 | 0.45  0.30  0.00
+ 11 |     2018 | 0.985352 |       30 |         18 |       12.00 |  6.00 |        9 |       6 | 0.58  0.40  0.12
+ 12 |     3970 | 0.969238 |      126 |         66 |       24.00 | 12.00 |        9 |       6 | 0.79  0.54  0.18
+ 13 |     7730 | 0.943604 |      462 |        210 |       42.00 | 18.00 |        9 |       6 | 0.96  0.66  0.23
+ 14 |    15058 | 0.919067 |     1326 |        402 |       54.00 | 12.00 |        9 |       6 | 1.04  0.72  0.25
+ 15 |    29250 | 0.892639 |     3518 |        866 |       68.50 | 14.50 |        9 |       6 | 1.13  0.79  0.28
+ 16 |    56666 | 0.864655 |     8870 |       1834 |       83.62 | 15.12 |        9 |       6 | 1.19  0.85  0.30
+ 17 |   110410 | 0.842361 |    20662 |       2922 |       92.12 |  8.50 |        9 |       6 | 1.22  0.88  0.32
+ 18 |   215594 | 0.822426 |    46550 |       5226 |      101.12 |  9.00 |        9 |       6 | 1.26  0.91  0.33
+ 19 |   421410 | 0.803776 |   102878 |       9778 |      110.02 |  8.89 |        9 |       6 | 1.28  0.93  0.34
+ 20 |   828178 | 0.789812 |   220398 |      14642 |      114.77 |  4.75 |        9 |       6 | 1.30  0.95  0.35
+ 21 |  1631794 | 0.778100 |   465358 |      24562 |      119.61 |  4.84 |        9 |       6 | 1.31  0.96  0.35
+  profil du retard au dernier battement (distance au milieu du fil, en côtés de cellule g0 ; retard moyen en niveaux ; volume de la tranche en cellules g0) :
+    de  0.0 à   0.5 : retard moyen 12.000 ; volume      2.0
+    de  0.5 à   1.0 : retard moyen  8.829 ; volume     26.3
+    de  1.0 à   1.5 : retard moyen  4.609 ; volume     47.3
+    de  1.5 à   2.0 : retard moyen  2.503 ; volume     86.8
+    de  2.0 à   3.0 : retard moyen  0.644 ; volume    206.1
+    de  3.0 à   4.0 : retard moyen  0.034 ; volume     96.8
+    de  4.0 à   6.0 : retard moyen  0.000 ; volume     45.8
+    de  6.0 à   8.0 : retard moyen  0.000 ; volume      0.8
+
+====================================================================================================
+g0 = 12 ; fil capturé : bouts à 2 et 2 fils du bord, valence 6 ; capture de 9 battements ; plusieurs passes par battement
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | acc. | niv. min | valence | étendue de la région en retard (3 axes, en côtés de cellule g0)
+ 13 |     8186 | 0.999268 |        6 |          6 |        6.00 |  6.00 |       12 |       6 | 0.45  0.30  0.00
+ 14 |    16354 | 0.998169 |       30 |         18 |       12.00 |  6.00 |       12 |       6 | 0.58  0.40  0.12
+ 15 |    32642 | 0.996155 |      126 |         66 |       24.00 | 12.00 |       12 |       6 | 0.79  0.54  0.18
+ 16 |    65074 | 0.992950 |      462 |        210 |       42.00 | 18.00 |       12 |       6 | 0.96  0.66  0.23
+ 17 |   129746 | 0.989883 |     1326 |        402 |       54.00 | 12.00 |       12 |       6 | 1.04  0.72  0.25
+ 18 |   258610 | 0.986519 |     3534 |        882 |       69.00 | 15.00 |       12 |       6 | 1.14  0.79  0.28
+ 19 |   515282 | 0.982822 |     9006 |       1938 |       85.50 | 16.50 |       12 |       6 | 1.23  0.85  0.30
+ 20 |  1027426 | 0.979830 |    21150 |       3138 |       94.88 |  9.38 |       12 |       6 | 1.27  0.88  0.31
+ 21 |  2049074 | 0.977075 |    48078 |       5778 |      105.19 | 10.31 |       12 |       6 | 1.32  0.91  0.32
+  profil du retard au dernier battement (distance au milieu du fil, en côtés de cellule g0 ; retard moyen en niveaux ; volume de la tranche en cellules g0) :
+    de  0.0 à   0.5 : retard moyen  9.000 ; volume      2.0
+    de  0.5 à   1.0 : retard moyen  5.916 ; volume     26.6
+    de  1.0 à   1.5 : retard moyen  2.314 ; volume     56.8
+    de  1.5 à   2.0 : retard moyen  1.020 ; volume    116.5
+    de  2.0 à   3.0 : retard moyen  0.154 ; volume    428.6
+    de  3.0 à   4.0 : retard moyen  0.001 ; volume    731.7
+    de  4.0 à   6.0 : retard moyen  0.000 ; volume   1635.8
+    de  6.0 à   8.0 : retard moyen  0.000 ; volume    735.5
+    de  8.0 à 100.0 : retard moyen  0.000 ; volume    362.5

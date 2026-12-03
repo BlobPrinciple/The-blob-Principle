@@ -1,0 +1,63 @@
+X-50 — contrôle de variété, témoin de Dot, scission de sommet, trame, naissance dans la cellule
+graine 20261203
+==============================================================================
+P1 — Témoins (dont celui de Dot : deux tétraèdres joints par un seul sommet)
+- deux tétraèdres, un sommet commun (témoin de Dot)
+    règle des faces (deux cellules au plus) : passe ; variété : NON ; Euler 1
+    défaut au sommet 0 : lien non connexe
+- deux tétraèdres, une arête commune
+    règle des faces (deux cellules au plus) : passe ; variété : NON ; Euler 1
+    défaut au sommet 0 : lien non connexe
+    défaut au sommet 1 : lien non connexe
+- deux tétraèdres, une face commune
+    règle des faces (deux cellules au plus) : passe ; variété : oui ; Euler 1
+- bord du simplexe de dimension 4
+    règle des faces (deux cellules au plus) : passe ; variété : oui ; Euler 0
+==============================================================================
+P2 et P6 — Trame de la bissection généalogique (règle 3-2-1 de C-136c)
+  g | cellules | sommets | désaccords | variété | Euler | degré max | dist. fondateurs | ln N / ln d
+  1 |        2 |       5 |          0 | oui |     1 |         4 |                - | -
+  2 |        4 |       7 |          0 | oui |     1 |         6 |                - | -
+  3 |        8 |      10 |          0 | oui |     1 |         9 |              [2] | 3.000
+  4 |       16 |      14 |          0 | oui |     1 |         9 |                - | -
+  5 |       32 |      23 |          0 | oui |     1 |        11 |                - | -
+  6 |       64 |      35 |          0 | oui |     1 |        17 |              [4] | 3.000
+  7 |      128 |      55 |          0 | oui |     1 |        18 |                - | -
+  8 |      256 |     105 |          0 | oui |     1 |        26 |                - | -
+  9 |      512 |     165 |          0 | oui |     1 |        26 |              [8] | 3.000
+ 10 |     1024 |     285 |          0 | oui |     1 |        26 |                - | -
+ 11 |     2048 |     609 |          0 | oui |     1 |        26 |                - | -
+ 12 |     4096 |     969 |          0 | oui |     1 |        26 |             [16] | 3.000
+ 13 |     8192 |    1785 |          0 | non contrôlée |     - |        26 |                - | -
+ 14 |    16384 |    4097 |          0 | non contrôlée |     - |        26 |                - | -
+ 15 |    32768 |    6545 |          0 | non contrôlée |     - |        26 |             [32] | 3.000
+==============================================================================
+P3 — Les deux réalisations connues sont des scissions de sommet (200 tirages chacune)
+  sphères d'épreuve : de 9 à 35 sommets
+  C = bord d'une face du lien  : identique à la naissance dans la cellule (1→4) dans 200 cas sur 200 ; variété après : 200
+  C = anneau des voisins communs : identique à la division de l'arête dans 200 cas sur 200 ; variété après : 200
+==============================================================================
+P4 — Héritage intégral : scission le long d'un cycle passant par tous les voisins
+  sommets | liens | complet (n(n-1)/2) | cellules | variété | Euler
+        6 |    15 |                oui |        9 |     oui | 0
+        7 |    21 |                oui |       14 |     oui | 0
+        8 |    28 |                oui |       20 |     oui | 0
+        9 |    36 |                oui |       27 |     oui | 0
+       10 |    45 |                oui |       35 |     oui | 0
+       11 |    55 |                oui |       44 |     oui | 0
+       12 |    66 |                oui |       54 |     oui | 0
+==============================================================================
+P7 — Naissance dans la cellule sans rondeur (1→4), tous ensemble, depuis le premier tétraèdre
+  g = 0, 1, 2 : 1, 2, 4 constituants (héritage intégral, H1) ; à g = 2 les deux côtés du tétraèdre
+  ont les mêmes quatre sommets : pas encore un complexe simplicial.
+  g | constituants | 3·2^(g-2) | mères appariées | cellules | variété | Euler | diamètre | 2g | degré max | ln N / ln diam
+  3 |            6 |         6 |           2 / 4 |        8 |     oui |     0 |       2 |  6 |         5 | 2.58
+  4 |           12 |        12 |           6 / 6 |       26 |     oui |     0 |       2 |  8 |        10 | 3.58
+  5 |           24 |        24 |         12 / 12 |       62 |     oui |     0 |       3 | 10 |        19 | 2.89
+  6 |           48 |        48 |         24 / 24 |      134 |     oui |     0 |       3 | 12 |        33 | 3.52
+  7 |           96 |        96 |         48 / 48 |      278 |     oui |     0 |       4 | 14 |        51 | 3.29
+  8 |          192 |       192 |         96 / 96 |      566 |     oui |     0 |       4 | 16 |        79 | 3.79
+  9 |          384 |       384 |       192 / 192 |     1142 |     oui |     0 |       5 | 18 |       119 | 3.70
+ 10 |          768 |       768 |       384 / 384 |     2294 |     oui |     0 |       5 | 20 |       195 | 4.13
+ 11 |         1536 |      1536 |       768 / 768 |     4598 | non contrôlée |     - |       6 | 22 |       307 | 4.09
+ 12 |         3072 |      3072 |     1536 / 1536 |     9206 | non contrôlée |     - |       6 | 24 |       481 | 4.48

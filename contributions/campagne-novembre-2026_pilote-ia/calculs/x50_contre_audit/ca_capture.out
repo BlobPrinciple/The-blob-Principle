@@ -1,0 +1,51 @@
+départ g0 = 9 : 512 cellules ; fils intérieurs désignés par toutes leurs cellules, valence 6 : 56 (dont 52 avec un bout sur le bord, 4 sans)
+fil n° 0 (un bout au bord), capture 6 battements, variante a
+  t      N   N/2^t    dette  attente  vol.retard  valence  divisions  variété
+  10    1018  0.994        6        6       6.00        6        506  True
+  11    2020  0.986       28       16      11.00        6       1002  True
+  12    3992  0.975      104       48      19.00        6       1972  True
+  13    7854  0.959      338      130      29.25        6       3862  True
+  14   15478  0.945      906      230      35.50        6       7624  True
+  15   30490  0.930     2278      466      42.88        6      15012  None
+  16   60018  0.916     5518      974      50.72        0      29528  None
+  17  118528  0.904    12544     1552      55.06        0      58510  None
+  18  234384  0.894    27760     2824      59.73        0     115856  None
+  19  463768  0.885    60520     5468      64.44        0     229384  None
+fil n° 0 (un bout au bord), capture 6 battements, variante b
+  t      N   N/2^t    dette  attente  vol.retard  valence  divisions  variété
+  10    1018  0.994        6        6       6.00        6        506  None
+  11    2020  0.986       28       16      11.00        6       1002  None
+  12    3992  0.975      104       48      19.00        6       1972  None
+  13    7854  0.959      338      130      29.25        6       3862  None
+  14   15478  0.945      906      230      35.50        6       7624  None
+  15   30490  0.930     2278      466      42.88        6      15012  None
+  16   65536  1.000        0        0       0.00        0      35046  None
+  17  131072  1.000        0        0       0.00        0      65536  None
+  18  262144  1.000        0        0       0.00        0     131072  None
+  19  524288  1.000        0        0       0.00        0     262144  None
+
+départ g0 = 9 : 512 cellules ; fils intérieurs désignés par toutes leurs cellules, valence 6 : 56 (dont 52 avec un bout sur le bord, 4 sans)
+fil n° 52 (aucun bout au bord), capture 6 battements, variante a
+  t      N   N/2^t    dette  attente  vol.retard  valence  divisions  variété
+  10    1018  0.994        6        6       6.00        6        506  True
+  11    2018  0.985       30       18      12.00        6       1000  True
+  12    3970  0.969      126       66      24.00        6       1952  True
+  13    7730  0.944      462      210      42.00        6       3760  True
+  14   15058  0.919     1326      402      54.00        6       7328  True
+  15   29250  0.893     3518      866      68.50        6      14192  None
+  16   56672  0.865     8864     1840      83.62        0      27422  None
+  17  110440  0.843    20632     2952      92.12        0      53768  None
+  18  215720  0.823    46424     5352     101.12        0     105280  None
+  19  421872  0.805   102416    10240     110.02        0     206152  None
+fil n° 52 (aucun bout au bord), capture 6 battements, variante b
+  t      N   N/2^t    dette  attente  vol.retard  valence  divisions  variété
+  10    1018  0.994        6        6       6.00        6        506  None
+  11    2018  0.985       30       18      12.00        6       1000  None
+  12    3970  0.969      126       66      24.00        6       1952  None
+  13    7730  0.944      462      210      42.00        6       3760  None
+  14   15058  0.919     1326      402      54.00        6       7328  None
+  15   29250  0.893     3518      866      68.50        6      14192  None
+  16   65536  1.000        0        0       0.00        0      36286  None
+  17  131072  1.000        0        0       0.00        0      65536  None
+  18  262144  1.000        0        0       0.00        0     131072  None
+  19  524288  1.000        0        0       0.00        0     262144  None

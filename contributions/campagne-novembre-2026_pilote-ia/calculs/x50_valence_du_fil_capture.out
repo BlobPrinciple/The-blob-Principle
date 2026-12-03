@@ -1,0 +1,22 @@
+X-50 — valence d'un fil dont seule la coupe est interdite, règle 3-2-1 : les dix-huit états
+  battement | place du fil | cellules terminales issues de la cellule | coupes avant l'arrêt
+          3 | (0, 1)       |                                        1 | 2
+          3 | (0, 2)       |                                        1 | 1
+          3 | (0, 3)       |                                        1 | 0
+          3 | (1, 2)       |                                        2 | 2
+          3 | (1, 3)       |                                        1 | 1
+          3 | (2, 3)       |                                        1 | 2
+          2 | (0, 1)       |                                        1 | 1
+          2 | (0, 2)       |                                        1 | 0
+          2 | (0, 3)       |                                        1 | 2
+          2 | (1, 2)       |                                        1 | 1
+          2 | (1, 3)       |                                        2 | 2
+          2 | (2, 3)       |                                        1 | 2
+          1 | (0, 1)       |                                        1 | 0
+          1 | (0, 2)       |                                        1 | 2
+          1 | (0, 3)       |                                        1 | 1
+          1 | (1, 2)       |                                        1 | 2
+          1 | (1, 3)       |                                        1 | 1
+          1 | (2, 3)       |                                        2 | 3
+Au plus 2 cellules terminales par cellule de départ ; au plus 3 coupes avant l'arrêt.
+La valence ne peut donc pas dépasser 2 fois sa valeur de départ.

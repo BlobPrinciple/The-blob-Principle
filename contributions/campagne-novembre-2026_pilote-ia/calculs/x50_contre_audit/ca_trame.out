@@ -1,0 +1,8 @@
+g =  3 :     8 cellules,    10 sommets, distances entre fondateurs [2, 2, 2, 2, 2, 2] (max 2), variété True
+g =  6 :    64 cellules,    35 sommets, distances entre fondateurs [4, 4, 4, 4, 4, 4] (max 4), variété True
+g =  9 :   512 cellules,   165 sommets, distances entre fondateurs [8, 8, 8, 8, 8, 8] (max 8), variété True
+g = 12 :  4096 cellules,   969 sommets, distances entre fondateurs [16, 16, 16, 16, 16, 16] (max 16), variété non contrôlé
+deux tétraèdres, un sommet commun : faces au plus 2 : True ; variété : False
+deux tétraèdres, une arête commune : faces au plus 2 : True ; variété : False
+deux tétraèdres, une face commune : faces au plus 2 : True ; variété : True
+bord du simplexe de dimension 4 : faces au plus 2 : True ; variété : True

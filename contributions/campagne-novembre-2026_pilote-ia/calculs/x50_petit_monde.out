@@ -1,0 +1,13 @@
+X-50 — tissu de contact de rang 3, règle à la lettre, distance de contact
+graine 20261203 ; palier maximal 5
+
+  n | tuiles à la distance n | nés au palier n | N(n) | rapport N(n)/N(n-1) | liens | degré max | exc. d'un fondateur | diamètre | 2n+1 | ln N / ln diam | paires non liées de produit > -1
+  0 |                      1 |               5 |      5 |                   - |      10 |         4 |                   1 |      1 |    1 |              - | 0
+  1 |                      5 |               5 |     10 |                2.00 |      30 |         8 |                   2 |      2 |    3 |           3.32 | 0
+  2 |                     20 |              20 |     30 |                3.00 |     120 |        20 |                   2 |      2 |    5 |           4.91 | 0
+  3 |                     70 |              60 |     90 |                3.00 |     390 |        44 |                   2 |      3 |    7 |           4.10 | 0
+  4 |                    240 |             210 |    300 |                3.33 |    1350 |       104 |                   2 |      3 |    9 |           5.19 | 0
+  5 |                    810 |             690 |    990 |                3.30 |    4500 |       236 |                   3 |      4 |   11 |           4.98 | 0
+
+« + » : diamètre minoré par balayages (16 départs, 3 rebonds), non exact.
+La dernière colonne compte les paires de constituants distincts dont le produit dépasse −1 : zéro veut dire qu'aucune paire ne se chevauche.

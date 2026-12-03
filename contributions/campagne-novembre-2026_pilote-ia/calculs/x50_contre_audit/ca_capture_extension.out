@@ -1,0 +1,13 @@
+capture de 12 battements (10 à 21), fil n° 52, une passe par battement
+  10     1018 0.994 dette        6 attente      6 vol     6.00 valence 6
+  11     2018 0.985 dette       30 attente     18 vol    12.00 valence 6
+  12     3970 0.969 dette      126 attente     66 vol    24.00 valence 6
+  13     7730 0.944 dette      462 attente    210 vol    42.00 valence 6
+  14    15058 0.919 dette     1326 attente    402 vol    54.00 valence 6
+  15    29250 0.893 dette     3518 attente    866 vol    68.50 valence 6
+  16    56666 0.865 dette     8870 attente   1834 vol    83.62 valence 6
+  17   110410 0.842 dette    20662 attente   2922 vol    92.12 valence 6
+  18   215594 0.822 dette    46550 attente   5226 vol   101.12 valence 6
+  19   421410 0.804 dette   102878 attente   9778 vol   110.02 valence 6
+  20   828178 0.790 dette   220398 attente  14642 vol   114.77 valence 6
+  21  1631794 0.778 dette   465358 attente  24562 vol   119.61 valence 6

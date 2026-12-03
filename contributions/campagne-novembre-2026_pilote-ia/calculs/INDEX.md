@@ -1829,3 +1829,27 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-49 (sorties du calcul, lot B) | `x49_falsificateur_lot_B.json` | 4 077 |
 | X-49 (scellé : les quatre réponses de l'auteur et le falsificateur lu à la lettre, poussé avant tout calcul) | `x49_le_falsificateur_w_egal_moins_un_a_la_lettre_prediction.txt` | 7 123 |
 | X-49 (lecture des sorties et verdicts des attentes scellées) | `x49_lecture.py` | 7 373 |
+| X-50 (sortie scellée : K1 à K7) | `x50_capture.out` | 6 738 |
+| X-50 (programme : capture d'un fil sur la trame, libération, variantes a et b) | `x50_capture.py` | 8 443 |
+| X-50 (sortie, extension non scellée) | `x50_capture_extension.out` | 6 966 |
+| X-50 (programme, extension non scellée : capture de douze battements, forme et profil de la région en retard) | `x50_capture_extension.py` | 5 898 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_capture.out` | 3 867 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_capture.py` | 7 544 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_capture_extension.out` | 949 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_capture_extension.py` | 497 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_contact.out` | 386 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_contact.py` | 2 033 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_trame.out` | 777 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_trame.py` | 2 045 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_valence.out` | 1 203 |
+| X-50 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x50_contre_audit/ca_valence.py` | 1 110 |
+| X-50 (contre-audit indépendant : rapport, premier passage) | `x50_contre_audit_rapport.md` | 11 386 |
+| X-50 (second scellé : capture d'un fil sur la trame 3-2-1 ; poussé avant calcul) | `x50_la_capture_sur_la_trame_prediction.txt` | 4 182 |
+| X-50 (premier scellé : scission de sommet, tissu de contact en distance de contact, témoin de Dot ; poussé avant calcul) | `x50_la_scission_de_sommet_le_lemme_d_expansion_et_le_temoin_de_Dot_prediction.txt` | 5 229 |
+| X-50 (sortie scellée : paliers 0 à 5) | `x50_petit_monde.out` | 1 487 |
+| X-50 (programme : tissu de contact de rang 3 en distance de contact) | `x50_petit_monde.py` | 4 518 |
+| X-50 (sortie, extension déclarée : paliers 0 à 8) | `x50_petit_monde_extension.out` | 1 966 |
+| X-50 (sortie : au plus 2 cellules terminales, 3 coupes) | `x50_valence_du_fil_capture.out` | 1 677 |
+| X-50 (programme : recalcul de la borne de Dot, dix-huit états) | `x50_valence_du_fil_capture.py` | 2 419 |
+| X-50 (sortie : P1, P2, P3, P4, P6, P7) | `x50_variete_scission.out` | 5 281 |
+| X-50 (programme : contrôle de variété par les liens, témoins, scission de sommet, trame, naissance dans la cellule) | `x50_variete_scission.py` | 18 806 |

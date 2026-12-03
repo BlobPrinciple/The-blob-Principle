@@ -1,0 +1,68 @@
+X-50, second scellé — capture d'un fil sur la trame 3-2-1
+colonnes : dette = 2^t − N ; en attente = cellules de niveau < t après le battement ; vol. retard = somme
+des 2^(g0 − niveau) sur ces cellules (en cellules du battement g0) ; rendues = divisions de cellules qui
+avaient plus d'un niveau de retard.
+contrôle, trame libre à t = 12 : 4096 cellules, niveaux 12 à 12, 969 sommets
+
+====================================================================================================
+Départ g0 = 9 (512 cellules) ; 56 fils désignés à anneau fermé ; fil capturé : rang 0 de la liste, bouts à 1 et 1 fils du bord, valence 6
+--- capture, du battement 10 au battement 15 (une passe par battement)
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 10 |     1018 | 0.994141 |        6 |        6 |       6.00 |      9 |       6 |      506 |        0 | oui (faces max 2)
+ 11 |     2018 | 0.985352 |       30 |       18 |      12.00 |      9 |       6 |     1000 |        0 | oui (faces max 2)
+ 12 |     3970 | 0.969238 |      126 |       66 |      24.00 |      9 |       6 |     1952 |        0 | oui (faces max 2)
+ 13 |     7730 | 0.943604 |      462 |      210 |      42.00 |      9 |       6 |     3760 |        0 | oui (faces max 2)
+ 14 |    15058 | 0.919067 |     1326 |      402 |      54.00 |      9 |       6 |     7328 |        0 | oui (faces max 2)
+ 15 |    29250 | 0.892639 |     3518 |      866 |      68.50 |      9 |       6 |    14192 |        0 | -
+--- libération au battement 15, variante a
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 16 |    56672 | 0.864746 |     8864 |     1840 |      83.62 |     10 |       0 |    27422 |        6 | -
+ 17 |   110440 | 0.842590 |    20632 |     2952 |      92.12 |     11 |       0 |    53768 |       24 | -
+ 18 |   215720 | 0.822906 |    46424 |     5352 |     101.12 |     12 |       0 |   105280 |       96 | -
+ 19 |   421872 | 0.804657 |   102416 |    10240 |     110.02 |     13 |       0 |   206152 |      336 | -
+--- libération au battement 15, variante b
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 16 |    65536 | 1.000000 |        0 |        0 |       0.00 |     16 |       0 |    36286 |     3518 | -
+ 17 |   131072 | 1.000000 |        0 |        0 |       0.00 |     17 |       0 |    65536 |        0 | -
+ 18 |   262144 | 1.000000 |        0 |        0 |       0.00 |     18 |       0 |   131072 |        0 | -
+ 19 |   524288 | 1.000000 |        0 |        0 |       0.00 |     19 |       0 |   262144 |        0 | -
+
+====================================================================================================
+Départ g0 = 9 (512 cellules) ; 56 fils désignés à anneau fermé ; fil capturé : rang 5 de la liste, bouts à 0 et 1 fils du bord, valence 6
+--- capture, du battement 10 au battement 15 (une passe par battement)
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 10 |     1018 | 0.994141 |        6 |        6 |       6.00 |      9 |       6 |      506 |        0 | oui (faces max 2)
+ 11 |     2020 | 0.986328 |       28 |       16 |      11.00 |      9 |       6 |     1002 |        0 | oui (faces max 2)
+ 12 |     3992 | 0.974609 |      104 |       48 |      19.00 |      9 |       6 |     1972 |        0 | oui (faces max 2)
+ 13 |     7854 | 0.958740 |      338 |      130 |      29.25 |      9 |       6 |     3862 |        0 | oui (faces max 2)
+ 14 |    15478 | 0.944702 |      906 |      230 |      35.50 |      9 |       6 |     7624 |        0 | oui (faces max 2)
+ 15 |    30490 | 0.930481 |     2278 |      466 |      42.88 |      9 |       6 |    15012 |        0 | -
+--- libération au battement 15, variante a
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 16 |    60018 | 0.915802 |     5518 |      974 |      50.72 |     10 |       0 |    29528 |        6 | -
+ 17 |   118528 | 0.904297 |    12544 |     1552 |      55.06 |     11 |       0 |    58510 |       22 | -
+ 18 |   234384 | 0.894104 |    27760 |     2824 |      59.73 |     12 |       0 |   115856 |       76 | -
+ 19 |   463768 | 0.884567 |    60520 |     5468 |      64.44 |     13 |       0 |   229384 |      234 | -
+--- libération au battement 15, variante b
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 16 |    65536 | 1.000000 |        0 |        0 |       0.00 |     16 |       0 |    35046 |     2278 | -
+ 17 |   131072 | 1.000000 |        0 |        0 |       0.00 |     17 |       0 |    65536 |        0 | -
+ 18 |   262144 | 1.000000 |        0 |        0 |       0.00 |     18 |       0 |   131072 |        0 | -
+ 19 |   524288 | 1.000000 |        0 |        0 |       0.00 |     19 |       0 |   262144 |        0 | -
+
+====================================================================================================
+Départ g0 = 12 (4096 cellules) ; 560 fils désignés à anneau fermé ; fil capturé : rang 0 de la liste, bouts à 2 et 2 fils du bord, valence 6
+--- capture, du battement 13 au battement 18 (une passe par battement)
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 13 |     8186 | 0.999268 |        6 |        6 |       6.00 |     12 |       6 |     4090 |        0 | oui (faces max 2)
+ 14 |    16354 | 0.998169 |       30 |       18 |      12.00 |     12 |       6 |     8168 |        0 | oui (faces max 2)
+ 15 |    32642 | 0.996155 |      126 |       66 |      24.00 |     12 |       6 |    16288 |        0 | -
+ 16 |    65074 | 0.992950 |      462 |      210 |      42.00 |     12 |       6 |    32432 |        0 | -
+ 17 |   129746 | 0.989883 |     1326 |      402 |      54.00 |     12 |       6 |    64672 |        0 | -
+ 18 |   258610 | 0.986519 |     3534 |      882 |      69.00 |     12 |       6 |   128864 |        0 | -
+--- libération au battement 18, variante a
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 19 |   515288 | 0.982834 |     9000 |     1944 |      85.50 |     13 |       0 |   256678 |        6 | -
+--- libération au battement 18, variante b
+  t |        N |  N / 2^t |    dette | en attente | vol. retard | niv. min | valence | divisions | dont rendues | variété
+ 19 |   524288 | 1.000000 |        0 |        0 |       0.00 |     19 |       0 |   265678 |     3534 | -
