@@ -3,8 +3,8 @@
  "author": "Rudolphe Mirante",
  "orcid": "0009-0001-0990-7122",
  "doi": "10.5281/zenodo.23188586",
- "version": "1.18",
- "updated": "2026-11-27",
+ "version": "1.19",
+ "updated": "2026-12-04",
  "status": {
   "toe_demonstrated": false,
   "physical_gates_passed": "0/7",
@@ -770,6 +770,34 @@
     "RO-08"
    ],
    "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/60",
+   "path_step": "P1",
+   "state": "ouvert",
+   "history": [
+    {
+     "date": "2026-12-04",
+     "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/61",
+     "by": "pilote IA du laboratoire (Claude, Anthropic)",
+     "result": "[T] lemme : une fraction ≥ 1 − √(μ(1 − G)/m) des valeurs est sous m (moyenne μ, Gini G) ; donc un graphe vérifiant (C3) partout a G_a ≤ 1 − 3/c̄ (voisins communs par arête) et G_s ≤ 1 − 6/t̄ (triangles par sommet), seuils optimaux pour (moyenne, Gini) ; [M] variante de DEFI-M20, κ = 6,6 ; 10 ; 14, N = 1 000 et 2 000, 4 graines, critère déposé d'avance (3 prédictions vérifiées) : la concentration force ≥ 37 % de sommets en violation à κ = 6,6, aucun à κ = 14 ; par arêtes, 13,5 % à 31 % d'arêtes en violation dans les 24 configurations du Blob, aucune pour le témoin RGG à κ ≥ 10",
+     "effect": "second livrable traité (argument démontré) : une concentration des triangles sur les arêtes au-dessus de 1 − 3/c̄ est incompatible avec (C3), et le Blob mesuré y est à tous les κ testés ; le lemme n'ajoute aucune exclusion aux graphes mesurés ; DEFI-M21 reste ouvert (balayage β, τ, durée) ; aucun changement de statut",
+     "result_en": "[T] lemma: a fraction ≥ 1 − √(μ(1 − G)/m) of the values lie below m (mean μ, Gini G); hence a graph satisfying (C3) everywhere has G_a ≤ 1 − 3/c̄ (common neighbours per edge) and G_s ≤ 1 − 6/t̄ (triangles per vertex), thresholds optimal for (mean, Gini); [M] DEFI-M20 variant, κ = 6.6; 10; 14, N = 1,000 and 2,000, 4 seeds, criterion filed in advance (3 predictions hold): concentration forces ≥ 37 % violating vertices at κ = 6.6, none at κ = 14; per edge, 13.5 % to 31 % violating edges in all 24 Blob configurations, none for the RGG control at κ ≥ 10",
+     "effect_en": "second deliverable addressed (proven argument): a triangle concentration on edges above 1 − 3/c̄ is incompatible with (C3), and the measured Blob lies above it at every κ tested; the lemma adds no exclusion for the measured graphs; DEFI-M21 stays open (β, τ, length sweep); no status change"
+    }
+   ],
+   "derived": [
+    "DEFI-M22"
+   ]
+  },
+  {
+   "code": "DEFI-M22",
+   "level": 2,
+   "statement_fr": "Au-delà du Gini : une statistique qui force la violation de (C3) à grand κ (RO-08). DEFI-M21 a démontré qu'un graphe vérifiant (C3) partout a G_s ≤ 1 − 6/t̄ et G_a ≤ 1 − 3/c̄, seuils optimaux pour la seule donnée (moyenne, Gini) (contributions/DEFI-M21_pilote-ia/NOTE.md). À κ = 14, ces bornes ne forcent que 0 % des sommets et 14 à 18 % des arêtes en violation, alors que 97 % des sommets et 47 à 50 % des arêtes violent (C3). Quelle statistique de la répartition des triangles au-delà de (moyenne, Gini) force, par un argument démontré, une fraction de sommets en violation supérieure à 0,5 sur ces configurations ?",
+   "statement_en": "Beyond the Gini: a statistic that forces the violation of (C3) at large κ (RO-08). DEFI-M21 proved that a graph satisfying (C3) everywhere has G_s ≤ 1 − 6/t̄ and G_a ≤ 1 − 3/c̄, thresholds optimal for (mean, Gini) data alone (contributions/DEFI-M21_pilote-ia/NOTE_EN.md). At κ = 14 these bounds force only 0 % of vertices and 14 to 18 % of edges to violate, while 97 % of vertices and 47 to 50 % of edges violate (C3). Which statistic of the triangle distribution beyond (mean, Gini) forces, by a proven argument, a violating vertex fraction above 0.5 on these configurations?",
+   "deliverable_fr": "Une inégalité démontrée reliant une statistique explicite à la fraction des sommets (ou des arêtes) violant (C3), appliquée aux configurations de m21_borne.py à κ = 14 ; ou un contre-exemple montrant qu'aucune statistique d'une classe donnée ne peut y parvenir.",
+   "deliverable_en": "A proven inequality linking an explicit statistic to the fraction of vertices (or edges) violating (C3), applied to the configurations of m21_borne.py at κ = 14; or a counterexample showing that no statistic of a given class can do it.",
+   "open_research": [
+    "RO-08"
+   ],
+   "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/62",
    "path_step": "P1",
    "state": "ouvert",
    "history": [],

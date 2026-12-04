@@ -24,7 +24,7 @@ Every challenge serves a single goal, stated by the author: make the Blob a stro
 ### Challenge status
 
 <!-- ETAT-DEFIS:DEBUT (généré par outils/defis.py, ne pas modifier à la main) -->
-*Status as of 2026-11-27 — challenges v1.18.*
+*Status as of 2026-12-04 — challenges v1.19.*
 
 | Challenge | Proof-path step | State | Latest event |
 |---|---|---|---|
@@ -61,7 +61,8 @@ Every challenge serves a single goal, stated by the author: make the Blob a stro
 | DEFI-M18 | P1 | open | — |
 | DEFI-M19 | P1 | open | — |
 | DEFI-M20 | P1 | open | 2026-11-27: [M] variant with κ alone changed (canonical β, τ, therm_fac), κ = 6.6 to 14, N = 1,000 to 4,000, 4 seeds, criterion filed in advance: the aristocracy is kept at every κ (Blob − RGG gaps ≥ 0.37 in triangle Gini, ≥ 0.43 in top-decile share); 97 to 98 % of Blob vertices violate a link condition, all through (C3), against 0.92 → 0.47 without viability; at κ ≥ 12 the chain loses triangles relative to its initial state (n_tri/N 12.04 against 16.42 at κ = 14, N = 4,000) |
-| DEFI-M21 | P1 | open | — |
+| DEFI-M21 | P1 | open | 2026-12-04: [T] lemma: a fraction ≥ 1 − √(μ(1 − G)/m) of the values lie below m (mean μ, Gini G); hence a graph satisfying (C3) everywhere has G_a ≤ 1 − 3/c̄ (common neighbours per edge) and G_s ≤ 1 − 6/t̄ (triangles per vertex), thresholds optimal for (mean, Gini); [M] DEFI-M20 variant, κ = 6.6; 10; 14, N = 1,000 and 2,000, 4 seeds, criterion filed in advance (3 predictions hold): concentration forces ≥ 37 % violating vertices at κ = 6.6, none at κ = 14; per edge, 13.5 % to 31 % violating edges in all 24 Blob configurations, none for the RGG control at κ ≥ 10 |
+| DEFI-M22 | P1 | open | — |
 | DEFI-G1 | P2 | open | — |
 | DEFI-G2 | P2 | open | — |
 | DEFI-G3 | P2 | open | — |
@@ -122,6 +123,7 @@ Source: [docs/defis.json](../docs/defis.json), machine-readable version.
 | **DEFI-M19** | **The filter before matter.** The author proposes that viability sorts the possibles explored in t₁ and that only viable configurations enter t₂ ([clarifications of 26 October](debates/AUTHOR_CLARIFICATIONS_2026-10-26.md), P3). Write this filter as an object of the model, without presupposing what it must sort and without reducing it to "π > 0". | **RO-20**, **RO-21**, **RO-23** | A written definition, a pair of configurations with the same S_sim separated by the filter and not by π, and a consistency theorem with A4; or a demonstration that no such non-circular filter exists. |
 | **DEFI-M20** | **The edge cost of the RO-08 bridge.** At κ = 6.6, the A_Gibbs graph cannot be the 1-skeleton of any connected closed 3-manifold (Walkup's bound) and violates the local link conditions at 96 to 97.5 % of vertices ([note](../contributions/RO-08_pilote-ia/NOTE_EN.md)); at κ = 8 to 14, the local obstacle persists ([note](../contributions/DEFI-M20_pilote-ia/NOTE_EN.md)). What is the smallest number of edge changes towards a triangulation of T³, and does the cost per vertex have a limit as N grows? | **RO-08**, [#56](https://github.com/BlobPrinciple/The-blob-Principle/issues/56) | An explicit completion algorithm with its cost measured at several N; or a proven lower bound better than 0.7·N + 20. |
 | **DEFI-M21** | **Aristocracy and 2-sphere link.** Under a variant with κ alone changed (κ = 6.6 to 14), the aristocracy is kept and 97 to 98 % of vertices violate a link condition, all through (C3), while the control without viability recedes from 0.92 to 0.47 ([note](../contributions/DEFI-M20_pilote-ia/NOTE_EN.md)). Does a setting (κ, β, τ, duration) reconcile aristocracy and link conditions, or are they incompatible by nature? | **RO-08**, [#60](https://github.com/BlobPrinciple/The-blob-Principle/issues/60) | A sweep of at least two values of β and τ at κ ≥ 10, relaxation four times longer, two sizes, 4 seeds, criterion filed in advance; or a proven argument. |
+| **DEFI-M22** | **Beyond the Gini.** A graph satisfying (C3) everywhere has G_s ≤ 1 − 6/t̄ and G_a ≤ 1 − 3/c̄, thresholds optimal for (mean, Gini); at κ = 14 these bounds force only 0 % of vertices and 14 to 18 % of edges to violate, against 97 % and 47 to 50 % observed ([note](../contributions/DEFI-M21_pilote-ia/NOTE_EN.md)). Which statistic beyond (mean, Gini) forces a violating vertex fraction above 0.5? | **RO-08**, [#62](https://github.com/BlobPrinciple/The-blob-Principle/issues/62) | A proven inequality, applied to the configurations at κ = 14; or a counterexample for a class of statistics. |
 
 ## Level 3 — Specialist (gate G0)
 
@@ -162,6 +164,7 @@ Accepted refutations are entered on the **Wall of Refuters**, with the name of t
 | 2026-11-06 | The laboratory's AI pilot (Claude, Anthropic) — not reviewed by a person | DEFI-M14 (RO-25, RO-20) | [M] Aristocracy sojourn measured at n = 225 and 257 by two engines: the √n law holds at 225 and is exceeded by 30 % at 257 (criterion written in advance: undecided); the DEFI-M13 linear calibration is excluded; [H] an exploratory point at n = 289 indicates an acceleration ([report](../contributions/RO-25_pilote-ia/DEFI-M14_REPORT_EN.md), [#48](https://github.com/BlobPrinciple/The-blob-Principle/issues/48)) | Partial result; derived challenge DEFI-M16; status unchanged |
 | 2026-11-20 | The laboratory's AI pilot (Claude, Anthropic) — not reviewed by a person | DEFI-R7 | [M] Viable condensation survives the periodic box, with no size effect (L₁c/r_N ≈ 2.73–2.75 → 2.93–2.95 from 80 to 1,280 sweeps at all three sizes) and still coarsens slowly; [OPEN] stop ([note](../contributions/R7_pilote-ia/NOTE_EN.md), [#57](https://github.com/BlobPrinciple/The-blob-Principle/issues/57)) | Partial result; derived challenge DEFI-R8; no status change |
 | 2026-11-27 | The laboratory's AI pilot (Claude, Anthropic) — not reviewed by a person | DEFI-M20 (RO-08) | [M] Raising κ up to 14 lifts Walkup's lock but not the obstacle: the aristocracy is kept and 97 to 98 % of vertices violate a link condition, against 0.47 without viability at κ = 14; criterion filed in advance ([note](../contributions/DEFI-M20_pilote-ia/NOTE_EN.md), [#59](https://github.com/BlobPrinciple/The-blob-Principle/issues/59)) | Partial result; derived challenge DEFI-M21; no status change |
+| 2026-12-04 | The laboratory's AI pilot (Claude, Anthropic) — not reviewed by a person | DEFI-M21 (RO-08) | [T] A strong enough triangle concentration (edge common-neighbour Gini above 1 − 3/c̄) forbids (C3); the measured Blob lies above it at κ = 6.6 to 14; criterion filed in advance ([note](../contributions/DEFI-M21_pilote-ia/NOTE_EN.md), [#61](https://github.com/BlobPrinciple/The-blob-Principle/issues/61)) | Partial result; derived challenge DEFI-M22; status unchanged |
 
 ## Wall of Refuters
 
