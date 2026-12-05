@@ -1,0 +1,75 @@
+🕯️ LE BLOB SURNATUREL · TOME II · Chapitre 1
+LE SABLE QUI DANSE
+
+Du sable sur une plaque de métal.
+Un archet de violon.
+Et les grains se mettent à fuir, à courir, à dessiner des étoiles.
+Un empereur veut savoir pourquoi.
+
+Wittenberg, en Saxe. Ernst Chladni devait être juriste : son père l'y poussait. Il obtient son diplôme de droit en 1782, l'année où ce père meurt. Alors il se tourne vers ce qui l'attire vraiment : le son.
+
+Son idée est d'une simplicité désarmante. Il fixe une plaque de métal par son centre, la saupoudre de sable, puis frotte son bord avec un archet de violon.
+
+La plaque chante. Et le sable quitte certaines zones pour s'amasser le long de lignes fines : des figures nettes, symétriques, d'une beauté stupéfiante. Il change la note, la figure change.
+
+En 1787, il publie ses découvertes sur la théorie du son. Puis il prend la route de l'Europe, plaques et archet dans ses bagages, pour les montrer aux salons et aux savants.
+
+Il arrive à Paris en 1808. Par l'intermédiaire de Laplace, Napoléon l'invite aux Tuileries. Il regarde le sable danser. Il fait remarquer que les mathématiciens ne savent pas encore traiter de telles surfaces.
+
+Alors un prix est promis à qui en trouvera la théorie. Un concours s'ouvre à l'Institut de France.
+
+Le défi est lancé : une théorie mathématique des plaques qui vibrent. Selon plusieurs récits, il paraît hors de portée : les outils mathématiques n'existent pas encore.
+
+Une seule personne se présente. Sophie Germain, autodidacte, qui avait obtenu les cours de l'École polytechnique sous le nom d'un ancien élève, « M. LeBlanc ».
+
+En 1811, elle est la seule candidate. Son mémoire est jugé insuffisant : pas de prix. Mais Lagrange, l'un des juges, corrige ses calculs et propose une équation qui pourrait décrire les figures de Chladni.
+
+Elle recommence. Deuxième tentative : une mention honorable. Elle recommence encore. À la troisième, le jury lui décerne le prix, une médaille d'or d'un kilogramme, même si des failles de rigueur subsistent. Nous sommes en 1816. Elle ne vient pas à la cérémonie.
+
+Et le sable, qu'avait-il montré, au fond ? Pas la vibration. Son contraire. Les grains fuient les zones qui bougent et s'entassent le long des lignes où la plaque reste immobile. Chaque figure est la carte du repos à l'intérieur d'un mouvement.
+
+Plus étrange encore : la plaque n'accepte pas n'importe quelle note. À presque toutes les fréquences, le sable s'agite sans rien dessiner. À quelques-unes seulement, une forme apparaît, se fige et tient.
+
+Ici, la forme n'est pas posée sur la vibration. Elle est la vibration, quand celle-ci trouve un rythme qui se tient.
+
+Et si tout ce qui nous entoure, un cristal, un coquillage, une cellule, n'était qu'un rythme qui a réussi à tenir ?
+
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Hypothèse du Blob : une forme qui dure n'est pas une chose posée dans le monde, c'est un rythme qui se tient ; et seuls les rythmes qui tiennent laissent une forme.
+
+Regardez la plaque avec les yeux du Blob. À presque toutes les fréquences, rien ne se dessine. À quelques-unes, une figure se fixe. C'est, en miniature, l'intuition de l'auteur sur la viabilité : tout peut être essayé, mais seul ce qui peut persister demeure. Ici, le filtre se voit : c'est la plaque elle-même, son métal, sa taille, son épaisseur, qui trie les rythmes admis.
+
+Le Blob y ajoute deux fils, à titre d'image. D'abord les trois temps : t₀, le substrat indifférencié, serait le sable avant la note, où tout est possible et rien n'est dessiné ; t₁, le temps de l'inscription, serait celui où chaque relation nouvelle s'inscrit et où la figure se construit. Ensuite, la relation précède la chose : l'étoile de sable n'existe que par le couplage entre le rythme du haut-parleur et la plaque qui le reçoit.
+
+Niveau de preuve. Côté science : établi. Les figures de Chladni relèvent d'une physique bien comprise, celle des modes de vibration d'une plaque. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour. La plaque ne prouve rien du Blob. Le Blob propose une lecture ; le laboratoire public cherche à la tester ou à la casser.
+
+Ce qui montrerait que le Blob se trompe ici : si personne n'arrivait jamais à écrire le filtre de viabilité comme un objet du modèle, sans présupposer ce qu'il doit trier (c'est le défi ouvert DEFI-M19), l'image du filtre ne serait qu'une jolie métaphore, et il faudrait l'abandonner.
+
+Règle commune : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie, rien ne se vend, aucun destin ne se calcule.
+
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Une plaque de Chladni maison (une soirée).
+
+Ce que vous testez : à quelles fréquences précises une plaque fait apparaître une figure, et si ces fréquences reviennent d'un jour à l'autre.
+
+Matériel : une enceinte (Bluetooth ou filaire) et une appli « générateur de tonalités » sur téléphone (onde sinus) ; une plaque métallique fine et plate (fond de moule à gâteau, par exemple), du scotch solide ; une cuillère de sel fin ou de sucre ; un appareil photo.
+
+Protocole : 1) Fixez la plaque à plat, par son centre, sur la membrane ou le dessus de l'enceinte. 2) Saupoudrez une fine couche de sel. 3) Lancez une tonalité pure, volume moyen, et montez lentement de 100 à 2000 Hz. 4) Quand le sel s'assemble en lignes nettes, affinez de quelques Hz, notez, photographiez. 5) Le lendemain, recommencez.
+
+Mesure : un tableau avec la fréquence (Hz), un croquis de la figure, une netteté de 0 à 3, et si la même fréquence redonne la même figure.
+
+Ligne de base : sans effet réel, les fréquences gagnantes changeraient à chaque essai, et à une fréquence tirée au hasard le sel sauterait en désordre.
+
+Ce que la science a trouvé : depuis Chladni (1787), les figures reviennent aux mêmes fréquences, qui dépendent du métal, de la taille et de l'épaisseur. Le montage maison est capricieux : des figures floues sont normales. Partagez votre plus belle figure et ses fréquences avec #LabBlob.
+
+⚠️ Volume modéré, jamais d'écouteurs, séances courtes ; s'abstenir en cas d'hypersensibilité au bruit ou d'acouphènes. Limez ou recouvrez les bords de la plaque (coupures), ne laissez jamais de sel tomber dans l'enceinte. Les mineurs pratiquent accompagnés.
+
+👇 La forme vient-elle avant la matière, ou la matière finit-elle par dessiner ce qui tient ? Le débat est ouvert.
+
+🌙 Demain soir, 19 h · Chapitre 2 — Les horloges qui s'accordent seules
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
