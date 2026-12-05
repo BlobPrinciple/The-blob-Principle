@@ -1,0 +1,73 @@
+🕯️ LE BLOB SURNATUREL · TOME II · Chapitre 16
+CHAQUE ÊTRE VIT DANS SON PROPRE TEMPS
+
+Vous levez la main.
+La mouche est déjà partie.
+Vous n'étiez pas lent.
+Vous étiez peut-être vu au ralenti.
+
+Pour savoir combien de temps « dure » un instant pour un animal, on a une mesure : la fréquence de fusion du scintillement. C'est la vitesse de clignotement à partir de laquelle une lumière qui clignote paraît allumée en continu. Plus elle est élevée, plus l'œil sépare des instants rapprochés.
+
+Chez nous, environ soixante clignotements par seconde. C'est pour cela qu'un écran qui scintille pour un chien nous paraît stable.
+
+En 2013, Kevin Healy et ses collègues (Trinity College Dublin, St Andrews, Édimbourg) rassemblent dans Animal Behaviour les mesures de trente-quatre espèces de vertébrés.
+
+L'anguille : une quinzaine. La tortue luth : une quinzaine. Le chien : quatre-vingts. Le pigeon : cent. Un écureuil : cent vingt.
+
+Une règle se dessine : plus l'animal est petit et plus son métabolisme, gramme pour gramme, est rapide, plus son œil découpe le temps finement. Le monde ne défile pas à la même vitesse pour tout le monde.
+
+Mais cette règle a des exceptions. Trois ans plus tard, de très petits oiseaux la mettent à l'épreuve.
+
+En 2016, une équipe suédoise (Boström et collègues, PLoS ONE) entraîne trois espèces sauvages, mésange bleue, gobemouche à collier et gobemouche noir, à distinguer une lumière qui clignote d'une lumière fixe. Ces oiseaux voient encore le clignotement à environ cent trente fois par seconde en moyenne : environ trente à cinquante pour cent de plus que ce que prédisait le modèle de Healy pour leur taille et leur métabolisme, et une cinquantaine de hertz au-dessus du record connu pour un vertébré. Pour les auteurs, c'est la trace d'une forte sélection sur la vitesse de la vue. La taille n'est donc pas un destin.
+
+Et la même rétine peut fabriquer des couleurs qui n'existent pas. En 1894, à Londres, Charles Benham met en vente une toupie blanche et noire, l'« Artificial Spectrum Top ». Quand elle tourne, des couleurs apparaissent : il n'y en a pas sur le papier. L'effet avait déjà été observé par Prévost en 1826 et décrit par Fechner en 1838. Dans Nature, en 1895, Abney constate que les teintes changent avec la vitesse de rotation et s'inversent si l'on inverse le sens. Plus d'un siècle plus tard, le mécanisme n'est toujours pas entièrement tranché ; on pense que les différentes vitesses de réponse des systèmes de couleur de l'œil y jouent un rôle.
+
+Un disque noir et blanc, trois petits oiseaux : chacun semble fabriquer sa part de temps, à sa vitesse.
+
+Et si le temps n'était pas une chose que l'on partage, mais une chose que chaque être fabrique à son rythme ?
+
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Ce chapitre touche l'hypothèse la plus forte du Blob, et la plus exposée : une même mécanique à toutes les échelles, à des vitesses différentes. Elle est de l'auteur, étiquetée [I], absente de l'armature officielle. Du tardigrade à la baleine, un seul mécanisme tournerait avec des horloges différentes, selon l'état de leurs liants.
+
+Voici ce que le laboratoire public constate lui-même. Côté vivant, la loi de Kleiber (1932) et le modèle de West, Brown et Enquist (1997) sont des lois de puissance : un animal quinze fois plus lourd n'est pas cent mille fois plus lent, mais environ deux fois. Côté Blob, ses propres mesures sur graphes abstraits donnent un ralentissement exponentiel en √n : de l'ordre de cent mille entre n = 17 et n = 257. Une exponentielle n'est pas une loi de puissance. Si l'hypothèse valait telle quelle, le vivant devrait montrer la forme du moteur. Il ne la montre pas.
+
+Trois issues honnêtes. Le régime mesuré n'est pas celui du vivant : à refroidissement fixé, la lenteur disparaît (DEFI-M12) et la loi pourrait redevenir une puissance : c'est DEFI-M18, ouvert à tous. Ou bien la correspondance entre n et la masse est mal posée et doit être écrite puis défendue. Ou bien l'hypothèse est fausse, et c'est une réfutation utile.
+
+Côté science : Healy et al. trouvent un lien statistique avec la taille et le métabolisme ; mais de 0,2 g à 354 kg, le scintillement perçu reste entre 14 et 120 hertz, et les petits oiseaux de 2016 dépassent la règle. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme : la tension, elle, est mesurée.
+
+Ce qui montrerait que le Blob se trompe ici : si, à refroidissement fixé, la loi ne redevenait pas une puissance, ou si aucune correspondance défendable entre taille et masse ne reproduisait les lois du vivant.
+
+Règle commune : des nombres sans unité ; aucun chiffre du Blob ne s'applique à une vie.
+
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Le disque de Benham (30 minutes, une imprimante).
+
+Ce que vous testez : si un disque noir et blanc qui tourne vous fait voir des couleurs qui n'y sont pas.
+
+Matériel : imprimante, carton, ciseaux, crayon à pointe émoussée, un proche, lumière du jour.
+
+Protocole :
+1. Imprimez un disque de Benham (moitié noire, moitié blanche portant quatre arcs noirs concentriques), puis un disque témoin sans les arcs. Collez-les sur le carton, perforez le centre, enfilez-les sur le crayon : ce sont des toupies.
+2. Votre proche cache les disques, en tire un au hasard (pile ou face) et le fait tourner 5 à 10 secondes. Vous notez les couleurs vues, s'il y en a, puis vous devinez : « Benham » ou « témoin ».
+3. Il inverse ensuite le sens de rotation : les teintes changent-elles ?
+4. 20 essais, avec une pause d'une minute tous les 5.
+
+Mesure : le nombre de bonnes identifications sur 20.
+
+Ligne de base : au hasard, 10 sur 20. À partir de 15 sur 20, le hasard devient peu probable (environ 2 %).
+
+Ce que la science a trouvé : Benham l'a commercialisé en 1894, Abney a décrit en 1895 des couleurs qui varient avec la vitesse et le sens de rotation, et le mécanisme exact reste discuté. L'effet dépend de la lumière et de la personne : certains voient peu.
+
+Partagez votre résultat avec #LabBlob.
+
+⚠️ Le scintillement peut déclencher des crises chez les personnes épileptiques photosensibles ou migraineuses : abstenez-vous, vous et vos proches, dans ce cas. Séances brèves, arrêt au moindre malaise ; aucun écran qui clignote ni lumière stroboscopique. Les mineurs pratiquent accompagnés.
+
+👇 Un être plus petit vit-il « plus lentement » ? Et peut-on parler de temps sans parler de celui qui le vit ?
+
+🌙 Demain soir, 19 h · Chapitre 17 — L'eau qui entendait l'amour
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple

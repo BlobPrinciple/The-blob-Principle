@@ -1,0 +1,77 @@
+🕯️ LE BLOB SURNATUREL · TOME II · Chapitre 15
+QUAND LE TEMPS S'ARRÊTE
+
+Trente et un mètres de vide.
+Deux secondes et demie de chute.
+Les volontaires disent que le temps s'est étiré.
+Ont-ils vraiment vu plus vite ?
+
+À huit ans, David Eagleman regarde le bord d'un toit en construction et y pose le pied. Ce n'était que du papier goudronné. Il tombe.
+
+Il le raconte : l'événement lui a semblé durer très longtemps. La physique, elle, donne environ trois mètres et demi de chute, soit moins d'une seconde.
+
+Devenu neuroscientifique, il veut savoir si le cerveau, face au danger, passe en « haute vitesse » comme une caméra qui tourne à l'image par image.
+
+Alors il choisit un parc d'attractions de Dallas, au Texas. Une tour. On y est hissé, harnaché, puis lâché dos au vide : trente et un mètres de chute libre jusqu'à un filet.
+
+Au poignet de chaque volontaire, un appareil construit pour l'occasion : un « chronomètre de perception ». Il affiche un chiffre qui clignote trop vite pour être lu au repos. Réglé juste au-dessus du seuil de chacun, il reste illisible.
+
+Mais si la peur accélère la vision, pendant la chute, le chiffre ralentirait aux yeux du volontaire. Il deviendrait lisible.
+
+La chute dure 2,49 secondes. Le filet se referme. Eagleman demande à chacun de lire le chiffre.
+
+Ils n'y arrivent pas mieux qu'au sol.
+
+Aucun gain de vitesse de la vision pendant la chute. Pourtant, quand on leur demande combien de temps leur chute a duré, ils répondent trop long : en moyenne 36 % de plus que l'estimation qu'ils font de la chute d'un autre. L'étude (Stetson, Fiesta et Eagleman, PLoS ONE, 2007) en tire cette conclusion prudente : le ralenti ne serait pas dans la perception, mais dans le souvenir. Un événement terrifiant est mieux encodé, avec plus de détails, et relu après coup, il semble avoir duré plus longtemps. C'est une hypothèse des auteurs, pas une certitude : l'étude est petite, une seule situation, et ne mesure que la résolution visuelle.
+
+Et le cerveau fabrique du temps à bien moins de frais que cela. En 2001, Yarrow, Haggard, Heal, Brown et Rothwell publient dans Nature l'illusion de l'horloge arrêtée, la chronostase. Quand on déplace brusquement le regard vers un objet, le cerveau antidate ce qu'on voit : il étire l'instant d'arrivée vers le passé, jusqu'au moment juste avant le mouvement des yeux. Résultat dans leur expérience : un premier chiffre affiché environ 0,8 seconde était jugé aussi long qu'un chiffre d'une seconde. Beaucoup ont déjà eu l'impression d'une trotteuse figée un instant quand on la regarde soudain.
+
+Le temps que nous vivons n'est donc jamais un flux brut. Il est assemblé, retouché, parfois rétroactivement.
+
+Et si le temps, pour chacun de nous, n'était jamais celui de l'horloge, mais celui que notre cerveau a décidé d'inscrire ?
+
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Hypothèse du Blob : le temps vécu n'est pas le temps de l'horloge ; c'est le rythme auquel une structure inscrit ses relations.
+
+Le fil de l'intuition de l'auteur, ce sont les trois temps. t₀ est le substrat indifférencié, avant toute horloge : rien à vivre, donc pas de durée. t₁ est le temps de l'inscription : chaque relation nouvelle s'inscrit, la structure se construit, et c'est cette construction qu'un être appelle « du temps qui passe ». t₂ est le temps de la matière et de l'usure. Dans cette lecture, un événement dense en inscriptions (chute, peur, nouveauté) laisse plus de traces qu'un quart d'heure de routine ; lu après coup, il paraît long. Cela ressemble à l'hypothèse des auteurs de 2007 (un encodage plus riche), mais c'est un rapprochement de vocabulaire, pas une explication de plus. Quant à la chronostase, elle illustre une autre idée de l'auteur : l'univers se construit à chaque instant, et le présent vécu est assemblé plutôt que reçu.
+
+Côté science : établi, dans l'étude de 2007, que la vision n'accélère pas pendant la chute ; proposé par les auteurs, que le ralenti vienne de la mémoire ; décrit en laboratoire, l'effet de chronostase. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour. Le Blob propose une lecture ; le laboratoire public cherche à la tester ou à la casser.
+
+Ce qui montrerait que le Blob se trompe ici : si, de façon répétée, des événements très pauvres en souvenirs paraissaient aussi longs que des événements très riches, le lien entre durée vécue et densité d'inscription serait à abandonner.
+
+Règle commune : le Blob ne produit que des nombres sans unité. Aucun chiffre du Blob ne s'applique à une vie. Rien ne se vend, aucun destin ne se calcule.
+
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+La seconde qui dure trop (15 minutes, un proche, une horloge).
+
+D'abord, ce qu'on ne fait pas : la tour de Dallas n'est pas reproductible chez soi, et il ne faut imiter aucun saut ni situation de peur. Ce qui l'est, c'est l'illusion de 2001.
+
+Ce que vous testez : si le premier pas d'une trotteuse vous paraît plus long quand vous venez de déplacer le regard.
+
+Matériel : une horloge à trotteuse silencieuse qui avance par pas d'une seconde, un post-it marqué d'une croix, un proche, papier et crayon.
+
+Protocole :
+1. Posez la croix à 50 cm de l'horloge, à hauteur des yeux, à 2 m de vous.
+2. Série A : fixez la croix. À un « maintenant » dit au hasard (2 à 8 s), regardez aussitôt la trotteuse et jugez son premier pas : plus long, pareil ou plus court que les suivants.
+3. Série B (témoin) : mêmes consignes, mais vous fixez déjà la trotteuse.
+4. 15 essais par série, mélangés au hasard.
+
+Mesure : pourcentage de « plus long » dans A et dans B.
+
+Ligne de base : sans illusion, A et B donnent des résultats voisins, B servant de référence.
+
+Ce que la science a trouvé : chez Yarrow et al. (Nature, 2001), un premier chiffre affiché environ 0,8 s était jugé aussi long qu'un chiffre d'une seconde. L'effet est de l'ordre d'un dixième de seconde : discret. Ne concluez rien d'un seul essai. Pour la chute, l'étude de 2007 n'a trouvé aucune accélération de la vision.
+
+Partagez votre résultat avec #LabBlob.
+
+⚠️ Aucun test de chute, de saut ou de peur. Arrêtez en cas de fatigue des yeux, de vertige ou de maux de tête. Les mineurs pratiquent accompagnés.
+
+👇 Le temps est-il une chose qu'on mesure, ou une chose que l'on fabrique ?
+
+🌙 Demain soir, 19 h · Chapitre 16 — Chaque être vit dans son propre temps
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
