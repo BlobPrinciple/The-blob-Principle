@@ -1,0 +1,65 @@
+🕯️ LE BLOB SURNATUREL · TOME II · Chapitre 10
+LE BLOB EXISTE
+
+Pas de cerveau. Pas d'yeux. Pas de bouche.
+Il trouve pourtant la sortie d'un labyrinthe.
+Il porte le nom d'un film d'horreur.
+Et un zoo de Paris l'a exposé.
+
+Il existe vraiment. Il s'appelle Physarum polycephalum et le grand public le surnomme « le blob ». Ni plante ni animal : une seule cellule géante, qui rampe en réseau de tubes.
+
+Septembre 2000, revue Nature. Toshiyuki Nakagaki, Hiroyasu Yamada et Ágota Tóth découpent un labyrinthe dans un film plastique posé sur de la gélose. Ils y déposent des fragments du blob. Les fragments se rejoignent, ne forment plus qu'un seul organisme et remplissent tout le labyrinthe.
+
+Puis les chercheurs placent de la nourriture à deux endroits : l'entrée et la sortie. Quatre chemins possibles relient les deux.
+
+Le blob n'a aucun neurone. Personne ne lui montre la route.
+
+Et pourtant, peu à peu, les branches qui s'enfoncent dans les culs-de-sac se résorbent. Un seul tube épais reste, qui relie la nourriture par le trajet le plus court.
+
+Dans l'expérience décrite en 2000, quand deux chemins avaient presque la même longueur, le blob utilisait les deux à peu près à égalité. Quand l'un était nettement plus court (environ 22 % de moins), c'est lui qui restait. Les auteurs proposent un mécanisme : les tubes alignés avec le flux se renforcent, les autres s'effacent.
+
+2010, revue Science. Atsushi Tero, Toshiyuki Nakagaki et leurs collègues posent des flocons d'avoine sur une surface humide, aux emplacements des villes autour de Tokyo. Le blob relie les flocons par un réseau que les auteurs jugent comparable à celui du rail japonais en efficacité, en tolérance aux pannes et en coût. Ils en tirent un modèle mathématique à quelques règles locales.
+
+2012, PNAS : Reid et ses collègues montrent que le blob évite les zones où il a déjà laissé sa traînée de mucus, une sorte de mémoire déposée hors de lui. Dans un test en Y, 39 blobs sur 40 évitent le bras déjà marqué. Face à un piège en U, 96 % atteignent le but sur gélose vierge, contre 33 % sur gélose recouverte de mucus.
+
+2016, Proceedings of the Royal Society B : Boisseau, Vogel et Dussutour montrent qu'il s'habitue à la quinine ou à la caféine (il finit par les ignorer, puis y réagit de nouveau si le stimulus disparaît un temps). Fin 2016, Vogel et Dussutour : fusionnez un blob habitué et un blob naïf, et l'habitude passe de l'un à l'autre.
+
+16 octobre 2019 : le Parc zoologique de Paris, du Muséum, dévoile « le blob », ouvert au public le samedi suivant. Son surnom vient du film d'horreur de 1958, The Blob. Le 2 septembre 2021, Thomas Pesquet réveille quatre blobs à bord de la Station spatiale internationale ; le programme scolaire associé réunit plus de 400 000 jeunes (CNES).
+
+Sans cerveau, il évite, retient et apprend. Et si une forme pouvait trouver son chemin sans que personne la dirige ?
+
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Précision d'abord, sans ambiguïté : le Blob Principle et le blob des biologistes partagent un nom, rien de plus. L'organisme ne prouve pas le Principe, et le Principe n'explique pas l'organisme. Ce chapitre est un clin d'œil ; il a le droit d'en rester un.
+
+Le Blob propose pourtant une lecture de forme. Dans le labyrinthe, le blob étend des branches partout : tout peut apparaître. Mais seuls les tubes qui servent persistent, les autres se résorbent. C'est, en miniature, le filtre de viabilité de l'auteur : la viabilité trie les possibles, et ce qui demeure est ce qui tient. Le tri ne vient d'aucun centre : il se fait par l'usage. Chaque passage inscrit le chemin dans le tube, ce qui ressemble au temps t₁, celui de l'inscription, où la structure se construit en se parcourant ; la résorption des branches inutiles évoque, de loin, l'usure du temps t₂.
+
+Côté science : établi, par plusieurs équipes, que le blob optimise des réseaux, évite ses propres traces et s'habitue ; débattu, le mot « intelligence », qui désigne ici un comportement fonctionnel et non une pensée. Côté Blob : analogie d'intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour.
+
+Ce qui montrerait que le Blob se trompe ici : qu'aucune règle du Principe, écrite et testée par le laboratoire, ne reproduise la sélection des tubes observée chez le vrai blob mieux qu'un modèle sans filtre de viabilité. L'analogie resterait alors un mot.
+
+Rappel : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie, rien ne se vend, aucun destin ne se calcule.
+
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Le blob qui choisit son chemin (2 à 4 jours, ou 10 minutes en simulation).
+
+Ce que vous testez : le blob tend-il un tube vers la nourriture, ou s'étale-t-il au hasard ?
+
+Option 1, le vrai blob. Matériel : un kit à sclérotes (formes dormantes), deux boîtes de Petri, agar-agar, flocons d'avoine. Disponibilité : à la date de vérification, une « Blob Box » (2 sclérotes, 4 boîtes, agar, flocons) était vendue 29 € par Le Club Biotope ; stock et livraison ne sont pas garantis. Protocole : gélose d'eau et d'agar-agar dans chaque boîte, un sclérote au centre, quelques gouttes d'eau. Boîte A : 2 ou 3 flocons près d'un bord. Boîte B : aucun flocon. Gardez-les dans le noir, vers 20-25 °C, et photographiez matin, midi et soir. Mesure : l'heure où le blob atteint les flocons, et la forme : un tube épais vers la nourriture ? Ligne de base : la boîte B, où il explore dans toutes les directions.
+
+Option 2, la simulation : le simulateur de Physarum d'Amanda Ghassaei, gratuit dans le navigateur, inspiré du modèle de Jeff Jones (2010). Posez des points d'attractant comme des « villes » et regardez le réseau se former ; comparez avec zéro point.
+
+Ce que la science a trouvé : un tube vers la nourriture par le trajet le plus court (Nakagaki 2000), et un réseau comparable à un réseau de transport humain (Tero 2010). Cela ne prouve pas que le blob « calcule » : ce sont des comportements mesurés.
+
+Partagez vos photos ou captures avec #LabBlob.
+
+⚠️ Lavez-vous les mains avant et après. Non comestible, ne le goûtez pas, tenez-le loin des aliments. S'il forme des sporanges, ne les ouvrez pas (spores allergisantes si inhalées) ; si vous êtes asthmatique ou allergique aux moisissures, choisissez la simulation. Les mineurs pratiquent accompagnés.
+
+👇 Sans cerveau et pourtant ingénieux : intelligent, ou seulement bien construit ? Où met-on la frontière ? Le débat est ouvert.
+
+🌙 Demain soir, 19 h · Chapitre 11 — Treize et dix-sept ans
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple

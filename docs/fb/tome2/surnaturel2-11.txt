@@ -1,0 +1,73 @@
+🕯️ LE BLOB SURNATUREL · TOME II · Chapitre 11
+TREIZE ET DIX-SEPT ANS
+
+Pendant dix-sept ans, ils n'existent pas.
+Puis, un matin de mai, ils sortent de terre. Tous en même temps.
+En 2024, deux familles sont sorties ensemble.
+Cela n'était pas arrivé depuis 1803.
+
+Elles s'appellent les cigales périodiques (genre Magicicada) et vivent dans l'est des États-Unis. Elles passent presque toute leur vie sous terre, à l'état de nymphes. Quand le sol se réchauffe, vers 18 °C, elles émergent par masses, chantent, s'accouplent, puis disparaissent.
+
+Chaque cohorte porte un nom : une « couvée ». La couvée XIII, dans le nord de l'Illinois, revient tous les 17 ans. Son dernier passage datait de 2007. La couvée XIX, la « Grande couvée du Sud », revient tous les 13 ans. Dernier passage : 2011.
+
+2007 + 17 = 2024. 2011 + 13 = 2024.
+
+Deux horloges, lancées à des années d'écart, qui tombent sur la même date. Cela ne se produit qu'une fois tous les 221 ans, soit 13 × 17. La fois précédente : 1803, l'année de l'achat de la Louisiane. La suivante : 2245.
+
+Alors pourquoi 13 ? Pourquoi 17 ? Pourquoi pas 12, 14, 15 ou 16 ?
+
+Ces deux nombres ont un point commun. Les mathématiciens ont une réponse. Les biologistes, eux, ne sont pas tous d'accord.
+
+13 et 17 sont des nombres premiers : aucun autre nombre entier ne les divise, à part 1 et eux-mêmes.
+
+L'idée classique est la suivante. En sortant par masses, les cigales saturent leurs prédateurs, qui ne peuvent pas toutes les manger. Reste le calendrier. Un prédateur ou un rival au cycle de 4 ans retombe sur un cycle de 12 ans tous les 12 ans, mais sur un cycle de 13 ans seulement tous les 52 ans. Un cycle premier évite presque tous les rythmes des autres.
+
+Des modèles ont testé cette idée. Goles, Schulz et Markus (Complexity, 2001) ont simulé un système proie-prédateur où des cycles premiers finissent par l'emporter. Tanaka et ses collègues (PNAS, 2009) ont montré que l'avantage des cycles premiers tient surtout si l'on ajoute un effet Allee : les petites populations s'éteignent plus facilement. Leurs auteurs reconnaissent eux-mêmes des simplifications.
+
+Puis des données génétiques. Sota et ses collègues (PNAS, 2013) : les cycles de 13 et de 17 ans se sont séparés de façon indépendante dans trois lignées, la plus ancienne division remontant à environ 0,5 million d'années. Ces résultats servent à départager les hypothèses concurrentes, dont celle des nombres premiers. Ils ne les ont pas encore tranchées.
+
+Le fait établi : 13 et 17 sont premiers, et leurs coïncidences avec les autres cycles sont rares. Le débat : est-ce la cause, ou une conséquence d'autre chose ?
+
+Selon l'hypothèse des nombres premiers, les cigales ne comptent pas. Seuls les calendriers qui ne se heurtaient à personne sont arrivés jusqu'à nous.
+
+Et si ce qu'on appelle un « choix » de la nature n'était que ce qui a tenu ?
+
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Thèse du Blob, assumée et non démontrée : ce qui dure est ce qui a trouvé un rythme qui évite les mauvaises rencontres, et le tri précède ce que nous observons.
+
+Le Blob propose cette lecture. Tout peut apparaître : des cycles de 12, de 14, de 15 ans ont peut-être existé. La viabilité trie les possibles, et nous ne voyons que les survivants. C'est la précision P3 de l'auteur, de statut [I] : le filtre agit avant la matière que nous observons. Pour le Blob, tout ce qui dure est un rythme qui se tient, et un rythme qui se tient sait aussi avec quoi il ne doit pas résonner. Les horloges de Huygens se synchronisent ; les cigales, elles, durent en évitant. Le Blob ne dit pas que tout couplage est bon : il parle de couplage viable. Chaque génération qui revient serait alors une épreuve réussie : l'inscription, année après année, d'un rythme qui a tenu.
+
+Côté science : établi, l'arithmétique des coïncidences (le plus petit commun multiple) et l'existence de cycles de 13 et 17 ans ; débattu, l'explication évolutive par les nombres premiers, qui n'est pas établie. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour.
+
+Ce qui montrerait que le Blob se trompe ici : que les cycles de 13 et 17 ans s'expliquent entièrement par une cause sans lien avec l'évitement des rencontres, par exemple un simple héritage sans tri. Le filtre de viabilité n'aurait alors rien à y faire.
+
+Rappel : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie, rien ne se vend, aucun destin ne se calcule.
+
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Le jeu des rencontres (une soirée, un tableur).
+
+Ce que vous testez : un cycle de 13 ou 17 ans croise-t-il moins souvent un prédateur au rythme régulier qu'un cycle de 12, 14 ou 18 ans ?
+
+Matériel : un tableur gratuit (LibreOffice, Google Sheets, Excel).
+
+Protocole : colonne A, cycles de 12 à 18 ans (A2 à A8). Ligne 1, périodes de prédateurs de 2 à 9 ans (B1 à I1). En B2 : =ENT(200/PPCM($A2;B$1)) (en anglais : INT(200/LCM(...))). Étirez la formule sur le tableau, puis additionnez chaque ligne en J.
+
+Mesure : le nombre total de rencontres en 200 ans pour chaque cycle.
+
+Ligne de base : des cycles « ordinaires ». Résultats attendus pour 12 à 18 ans : 82, 24, 49, 47, 48, 16, 54. Si 13 et 17 ne se distinguaient pas, vous verriez le même ordre de grandeur que 49 ou 54. Ajoutez 11 et 19 : 31 et 16.
+
+Ce que la science a trouvé : ce tableur ne reproduit que l'arithmétique des coïncidences. Les modèles publiés (Goles 2001, Tanaka 2009) ajoutent la dynamique des populations ; le lien avec les vraies cigales reste débattu, et supposer des prédateurs aussi réguliers est une simplification.
+
+Partagez vos totaux avec #LabBlob.
+
+⚠️ Aucun risque physique. Le seul danger est de prendre un modèle-jouet pour une preuve. Un tableur ne démontre rien sur la nature. Les mineurs pratiquent accompagnés.
+
+👇 La nature a-t-elle « choisi » les nombres premiers, ou ne voyons-nous que les calendriers qui ont survécu ? Le débat est ouvert.
+
+🌙 Demain soir, 19 h · Chapitre 12 — Le village qui ne mourait pas du cœur
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
