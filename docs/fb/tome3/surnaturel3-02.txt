@@ -1,0 +1,79 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 2
+LE POISSON QUI NE DEVAIT PLUS EXISTER
+
+Pour la science, il avait disparu avec les dinosaures.
+Un matin de décembre, un filet le remonte vivant.
+Il est bleu. Il pèse près de soixante kilos.
+Et ses nageoires ressemblent à des membres.
+
+Afrique du Sud, 22 décembre 1938. Au large de l'embouchure de la rivière Chalumna, près d'East London, le chalutier Nerine du capitaine Hendrik Goosen remonte ses filets.
+
+Dans la prise, un poisson que Goosen n'a jamais vu : environ un mètre cinquante, d'un bleu éclatant, avec de grosses nageoires charnues. Il meurt en quelques heures sur le pont.
+
+À quai, Goosen prévient le musée d'East London. Sa conservatrice, Marjorie Courtenay-Latimer, trente-deux ans, comprend que ce poisson est exceptionnel. Elle en fait un croquis et l'envoie à un ichtyologue de l'université Rhodes : James Leonard Brierley Smith.
+
+Smith reçoit la lettre début janvier 1939. Il pense reconnaître un cœlacanthe. Or les fossiles de cœlacanthes remontent à environ 410 millions d'années, et les derniers confirmés datent d'environ 66 millions d'années. Aucun scientifique n'en a jamais vu un vivant.
+
+Il télégraphie aussitôt à Courtenay-Latimer : il faut absolument conserver le squelette et les organes.
+
+Trop tard. Le poisson se décomposait ; les entrailles ont déjà été retirées et jetées.
+
+Smith, lui, doit voir l'animal pour en être sûr. Il lui faudra encore des semaines.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple #cœlacanthe
+━━━━━━━━━━
+Smith voit enfin le poisson environ six semaines après sa capture. Il le nomme Latimeria chalumnae, d'après la conservatrice et la rivière. Mais l'animal avait été naturalisé : pas de squelette ni de branchies à examiner. Un doute subsiste, et Smith cherchera un second spécimen pendant plus de treize ans.
+
+Le 20 décembre 1952, un cœlacanthe est pêché au large d'Anjouan, aux Comores. Smith en est informé le 22. Le 26 au soir, il téléphone au Premier ministre sud-africain, D. F. Malan, qui fait affecter un avion militaire. Un Dakota décolle le 28 décembre et atteint Dzaoudzi le 29. Selon le récit de ce vol, Smith, à la vue du poisson, a les larmes aux yeux.
+
+Détail qui compte : les pêcheurs de Grande Comore et d'Anjouan connaissaient ce poisson. Seule la science l'ignorait.
+
+En septembre 1997, au marché de Manado, à Sulawesi (Indonésie), le biologiste Mark Erdmann et sa femme Arnaz Mehta remarquent un poisson étrange. Il le photographie. Un second spécimen est capturé en juillet 1998 et annoncé dans Nature en septembre. L'ADN suggère une lignée séparée de celle des Comores depuis des dizaines de millions d'années (30 à 40, selon une étude de 2005). L'espèce, Latimeria menadoensis, est décrite en 1999.
+
+Ce que la science nuance :
+
+« Fossile vivant » est trompeur. Les cœlacanthes fossiles étaient divers, et Latimeria est un genre distinct, sans fossile connu. Et l'absence de fossiles après 66 millions d'années n'implique pas l'extinction : un fossile retrouvé n'est jamais le dernier qui ait existé.
+
+Aujourd'hui, l'espèce des Comores est classée en danger critique.
+
+Et si certaines « disparitions » n'étaient que des silences de nos registres ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Thèse du Blob, assumée et non démontrée : le cœlacanthe n'a pas « survécu » à l'extinction, il a persisté là où la viabilité tenait, et la science l'a simplement inscrit tard.
+
+Le Blob propose un filtre : tout peut apparaître, mais seul ce qui peut persister demeure. Dans les eaux profondes et stables des Comores, un mode de vie lent, discret, étroitement relié à son milieu, a pu se tenir des dizaines de millions d'années. Une lignée n'est pas un objet : c'est un lien que chaque génération reconduit.
+
+Le Blob distingue aussi deux inscriptions. Dans l'océan, le poisson existait depuis longtemps. Dans le savoir humain, il n'existe que depuis le 22 décembre 1938 : c'est là que la structure « cœlacanthe vivant » s'est construite, au temps t₁ de l'inscription, dans un carnet, un croquis, un télégramme. Et quand Smith, selon le récit, a les larmes aux yeux devant le poisson, le Blob y lit un couplage : un savoir qui rencontre enfin ce qu'il cherchait.
+
+Côté science : établi, des cœlacanthes vivent aujourd'hui, et le registre fossile est lacunaire ; débattu, la part de l'effet d'échantillonnage dans l'absence de fossiles récents. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour. Le laboratoire public cherche à la tester ou à la casser.
+
+Ce qui montrerait que le Blob se trompe ici : si l'on établissait que les lignées « relictuelles » ne se trouvent pas plus souvent dans des milieux stables que dans des milieux instables, la persistance relèverait du pur hasard, sans tri de viabilité.
+
+Rappel de la règle commune : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie ; rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Chasser un « fossile vivant » dans une base de données (une soirée, gratuit).
+
+Ce que vous testez : une espèce « disparue » apparaît-elle dans les données avant sa redécouverte ?
+
+Matériel : un ordinateur ou un téléphone, le site gbif.org (accès libre).
+
+Protocole : 1) Cherchez « Latimeria chalumnae », puis ouvrez l'onglet Occurrences. 2) Triez les enregistrements par date et notez l'année du plus ancien. 3) Notez les pays et le nombre d'enregistrements par période. 4) Refaites la même chose pour Latimeria menadoensis (découverte 1997-1998) et Wollemia nobilis, un arbre connu des fossiles puis trouvé vivant en 1994 en Australie.
+
+Mesure : pour chaque espèce, l'année de la redécouverte, l'année du plus ancien enregistrement, la répartition avant et après.
+
+Ligne de base : si ces espèces étaient « sorties de nulle part », vous trouveriez très peu ou aucun enregistrement avant la redécouverte, puis une montée après. Cela dirait surtout que l'effort d'observation a suivi la découverte.
+
+Ce que la science a trouvé : Signor et Lipps (1982, Geological Society of America) ont montré qu'un fossile rare paraît disparaître plus tôt qu'il ne l'a fait, faute d'échantillonnage. Les bases comme GBIF reflètent donc les observateurs autant que les espèces. Partagez ce que vous trouvez avec #LabBlob.
+
+⚠️ Ne cherchez jamais à retrouver, déranger ou photographier une population sensible sur place, et ne diffusez pas de coordonnées de sites protégés. Les mineurs pratiquent accompagnés.
+
+👇 Quelle autre espèce « disparue » aimeriez-vous voir réapparaître ? Et que dit ce poisson de notre confiance dans le mot « éteint » ?
+
+🌙 Demain soir, 19 h · Chapitre 3 — « Le miracle du lait »
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple #LabBlob

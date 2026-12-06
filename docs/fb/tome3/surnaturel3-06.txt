@@ -1,0 +1,80 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 6
+LOCH NESS, L'ADN NE MENT PAS
+
+Pour chercher un monstre, on n'a pas cherché le monstre.
+On a cherché ce qu'il laisserait derrière lui.
+Une trace invisible. Dans l'eau.
+
+Écosse, juin 2018. Un généticien de l'université d'Otago, en Nouvelle-Zélande, le professeur Neil Gemmell, remplit des flacons au bord de Loch Ness.
+
+Pas de sonar, pas de caméra. De l'eau, seulement. Elle est prélevée tout autour du loch, en son centre, jusque dans ses parties profondes : 250 échantillons en tout.
+
+Le principe est simple. Tout être vivant perd de l'ADN dans son milieu : peau, mucus, déjections. Dans l'eau, ces fragments restent un temps. On filtre, on séquence, puis on compare chaque fragment aux banques génétiques. Dès 2008, une équipe avait montré que la méthode détecte une espèce discrète, la grenouille-taureau américaine, rien qu'avec l'eau d'une mare.
+
+Et un monstre n'est pas une seule hypothèse. C'est une liste. Un reptile marin, genre plésiosaure. Un énorme poisson-chat. Un esturgeon géant. Un requin du Groenland. Une anguille géante. Chacun laisserait sa signature génétique.
+
+Les flacons repartent à l'autre bout du monde. Des mois de séquençage.
+
+Puis, en septembre 2019, le professeur annonce ce que l'eau a répondu.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
+━━━━━━━━━━
+Dans l'eau du loch, il y avait de l'ADN humain, beaucoup. Des chiens, des moutons, des vaches. Des cerfs, des blaireaux, des renards, des lapins, des campagnols, des oiseaux.
+
+Du plésiosaure ? Rien. Gemmell dit ne trouver aucune trace d'une créature qui s'en approche, même de loin. Pas de requin, pas de poisson-chat, pas d'esturgeon non plus.
+
+Mais il y avait des anguilles. Partout, ou presque, et en très grande quantité.
+
+Alors, un monstre, l'anguille géante ? Le chercheur reste précis. L'ADN dit qui est passé, pas la taille de l'animal. La quantité d'ADN d'anguille est telle qu'on ne peut pas exclure l'existence d'anguilles géantes, dit-il, et il appelle à poursuivre les recherches. Autrement dit : l'hypothèse n'est ni prouvée, ni écartée. Une anguille ordinaire suffit à expliquer le signal. Ce qu'on ne sait pas, c'est la taille.
+
+Retenons ce que cette étude a de rare. Elle pouvait trouver. Chaque monstre avait une chance d'apparaître dans les tubes, et ils ont presque tous manqué le rendez-vous.
+
+Ce que cela ne prouve pas non plus : qu'aucun animal inconnu n'a jamais traversé ce lac. Un échantillon est une photographie de l'eau à un moment, pas un registre de dix mille ans.
+
+Mais le mystère a changé de forme. On ne demande plus « croyez-vous au monstre ? ». On demande : « où est sa trace ? »
+
+Et si la plus belle réponse à un monstre n'était pas de le nier, mais de lui avoir offert, enfin, la possibilité d'être trouvé ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Hypothèse du Blob : ce qui persiste est relié à son milieu, et toute relation laisse une inscription.
+
+L'auteur du Blob avance une intuition : la relation précède la chose. Un être, ce n'est pas un objet posé dans l'eau, c'est un faisceau d'échanges : manger, respirer, muer, se reproduire. Dans le langage du Blob, chaque relation nouvelle s'inscrit, c'est le temps t₁. L'ADN dans l'eau en est une inscription presque littérale : un fragment de relation entre un vivant et son lac.
+
+Le Blob ajoute un filtre : tout peut apparaître, seul ce qui peut persister demeure. Or, pour qu'un grand animal dure des siècles, il lui faut une population : des individus qui naissent, muent, meurent. Autant d'échanges, donc autant d'inscriptions dans l'eau. Un monstre viable sans aucune trace serait, pour le Blob, une contradiction.
+
+Le Blob ne conclut rien sur Nessie : il propose une lecture, que le laboratoire public cherche à tester ou à casser.
+
+Côté science : établi, le protocole d'ADN environnemental fonctionne, et dans ces 250 échantillons on ne trouve ni reptile apparenté au plésiosaure, ni requin, ni esturgeon, ni poisson-chat, mais des anguilles ; l'ADN ne donne pas leur taille. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour.
+
+Ce qui montrerait que le Blob se trompe ici : une population de grands animaux qui persisterait dans un lac pendant des générations sans laisser la moindre trace génétique mesurable, malgré des échantillonnages répétés et sensibles.
+
+Rappel : le Blob ne produit que des nombres sans unité ; rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Le lac virtuel (une soirée, sur écran)
+
+Ce que vous testez : si l'on ne voit aucune trace d'un animal rare dans un échantillon, peut-on dire qu'il n'existe pas ?
+
+Matériel : un tableur (Excel, LibreOffice ou Google Sheets), un quart d'heure.
+
+Protocole : 1) En A1, tapez =ALEA() et copiez jusqu'en A1000 : ce sont 1000 « fragments d'ADN » du lac. 2) En B1, tapez =NB.SI(A1:A1000;"<0,001") : on compte les fragments « monstre ». Il représente 1 fragment sur 1000. 3) Recalculez 20 fois (touche F9, ou modifiez une cellule vide) et notez si B1 vaut 0 ou plus. 4) Recommencez avec 3000 lignes. (En anglais : RAND, COUNTIF.)
+
+Mesure : sur 20 essais, combien de fois le monstre est « vu » ?
+
+Ligne de base : avec 1000 fragments, il apparaît dans environ 63 % des essais (près de 13 sur 20) et rate 37 % du temps ; avec 3000 fragments, dans environ 95 %. Règle des trois : si l'on n'en voit aucun sur n fragments, sa part est très probablement inférieure à 3/n (Hanley et Lippman-Hand, JAMA, 1983).
+
+Ce que la science a trouvé : Ficetola et collègues (Biology Letters, 2008) détectent la grenouille-taureau dans des mares grâce à l'eau seule ; Gemmell et son équipe (2019, 250 échantillons) trouvent de l'ADN d'anguille presque partout et aucun reptile, requin, esturgeon ni poisson-chat.
+
+Partagez votre résultat avec #LabBlob.
+
+⚠️ Expérience sur écran uniquement : ne prélevez pas d'eau dans un lac, une rivière ou une mare pour la tester, et ne vous approchez pas des berges dans ce but. Les mineurs pratiquent accompagnés.
+
+👇 Une absence de trace prouve-t-elle une absence ? Ou faut-il laisser une porte ouverte ?
+
+🌙 Demain soir, 19 h · Chapitre 7 — La danse qui ne s'arrêtait plus
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple #ADNenvironnemental
