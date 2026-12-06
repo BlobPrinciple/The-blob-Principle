@@ -1,0 +1,83 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 8
+LE LINCEUL DE TURIN
+
+Un ruban de lin d'un centimètre sur sept.
+Trois laboratoires, trois pays.
+Un cardinal devant les caméras.
+Et, près de quarante ans plus tard, un débat qui n'est pas clos.
+
+Pour des millions de croyants, c'est un objet de dévotion. On raconte ici le dossier, avec respect.
+
+Un long drap de lin, d'environ 4,4 mètres sur 1,10, porte l'empreinte faible d'un homme, de face et de dos. Son histoire documentée commence autour de 1354, à Lirey, dans le nord de la France. En 1578, il arrive à Turin, où il se trouve toujours.
+
+Depuis longtemps, une question tourne : de quand date ce tissu ?
+
+Le 21 avril 1988, au matin, dans la sacristie de la cathédrale de Turin, on découpe une bande d'environ un centimètre sur sept dans un coin du tissu. Elle est partagée en échantillons. Trois laboratoires les attendent : Arizona, Oxford et Zurich.
+
+Chacun reçoit aussi des tissus de contrôle, d'âge connu, pour vérifier la méthode.
+
+Les mesures s'étalent sur plusieurs mois. Puis, le 13 octobre 1988, le cardinal de Turin, gardien du linceul, convoque la presse.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
+━━━━━━━━━━
+Le cardinal Anastasio Ballestrero annonce la date : entre 1260 et 1390 de notre ère, avec 95 % de confiance.
+
+Le 16 février 1989, la revue Nature publie l'étude (Damon et collègues). Les auteurs jugent leurs résultats concluants : le lin est médiéval.
+
+Le cardinal précise aussitôt que la question de l'origine de l'image reste largement non résolue. Il affirme le respect et la vénération de l'Église pour le linceul, et laisse aux scientifiques l'évaluation des résultats.
+
+C'est une position que l'Église a gardée. En 1998, à Turin, Jean-Paul II le dit ainsi : l'Église n'a pas de compétence propre pour se prononcer, et elle confie aux scientifiques la tâche de continuer à chercher. Elle n'a pas tranché sur l'authenticité ; elle vénère le linceul comme une icône de la Passion.
+
+Depuis, la datation est discutée.
+
+En 2005, le chimiste Raymond Rogers soutient que l'échantillon, pris sur un bord réparé, n'était pas représentatif. D'autres chercheurs contestent. En 2013, une équipe d'analyse statistique relève une hétérogénéité dans les douze mesures. En 2019, Casabianca et ses collègues, dans la revue Archaeometry, réexaminent les données brutes et jugent que l'homogénéité n'est pas démontrée. Ils ne proposent pas de date plus ancienne : ils demandent une nouvelle étude.
+
+Résumé honnête : la datation de 1988 reste la référence publiée. Elle est contestée sur la statistique, pas renversée. Aucun consensus n'existe sur la formation de l'image.
+
+Une datation donne un âge au lin. Elle ne dit pas ce que ce lin est devenu pour ceux qui le regardent.
+
+Et si ce qui garde un objet vivant n'était pas seulement sa matière, mais les mains qui en prennent soin ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Hypothèse du Blob : un objet traverse les siècles parce que des liens autour de lui sont renouvelés avant qu'ils ne cèdent.
+
+Le Blob ne dit rien de l'authenticité du linceul ni de la foi : ce n'est pas son domaine, et il respecte ceux qui vénèrent. Il propose seulement une lecture de la durée.
+
+L'auteur du Blob avance une intuition : tout objet s'use. Au temps de la matière et de la dissipation, t₂, les liants se calcifient, la structure se rigidifie, puis se fragmente. Mais régénérer les liens avant la rupture prolonge la viabilité. Pour un lin ancien, cela veut dire des gestes concrets : les nonnes qui reprisent les trous après l'incendie de Chambéry en 1532, les vitrines, les expositions rares, les conservateurs. L'objet tient par la matière, et surtout par les soins qui la prolongent.
+
+Le Blob rappelle aussi que tout peut apparaître, mais seul ce qui peut persister demeure. Peu de tissus durent des siècles. Celui-ci a été entouré, porté, protégé.
+
+Côté science : établi, une datation publiée en 1989 situe le lin entre 1260 et 1390 ; débattu, la statistique de cette datation et la représentativité de l'échantillon ; l'origine de l'image n'a pas d'explication faisant consensus. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour. Le laboratoire public cherche à la tester ou à la casser.
+
+Ce qui montrerait que le Blob se trompe ici : des tissus comparables, laissés sans aucun soin, qui durent aussi longtemps et s'usent aussi peu que ceux qu'on entretient.
+
+Rappel : aucun chiffre Blob ne s'applique à une vie ; rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Le carbone 14 avec des pièces (une soirée)
+
+Ce que vous testez : comment on lit un âge dans une décroissance, et pourquoi la taille de l'échantillon change la précision.
+
+Matériel : 100 pièces de monnaie (ou 20 si vous en avez moins), une table, de quoi noter.
+
+Protocole : 1) Lancez toutes les pièces. Retirez celles qui tombent sur pile : elles « se sont désintégrées ». Comptez celles qui restent. 2) Relancez uniquement les restantes, retirez les piles, comptez. Un tour égale une demi-vie. 3) Après 2 tours, notez la fraction restante f (restantes divisées par le départ) et estimez l'âge : 5 730 × LOG(1/f ; 2), la demi-vie du carbone 14 étant d'environ 5 700 ans. 4) Refaites 5 séries avec 100 pièces, puis 5 avec 20, et comparez la dispersion. Vous connaissez l'âge réel : 2 tours, soit environ 11 500 ans. C'est votre « tissu de contrôle ».
+
+Mesure : pour chaque série, la fraction restante et l'âge qu'on en déduit, comparé à 11 500 ans.
+
+Ligne de base : en moyenne, il reste 1/4 des pièces après 2 tours. Avec 100 pièces, les âges estimés restent assez proches de 11 500 ans ; avec 20, ils s'éparpillent beaucoup plus, et il peut même ne rien rester.
+
+Ce que la science a trouvé : en 1988, trois laboratoires ont daté de petits échantillons du linceul et trois tissus de contrôle d'âge connu, pour vérifier la méthode (Damon et collègues, Nature, 1989 : 1260-1390, 95 % de confiance). Un petit échantillon se mesure avec une marge ; c'est pourquoi on croise plusieurs laboratoires et des témoins.
+
+Partagez votre résultat avec #LabBlob.
+
+⚠️ Expérience inoffensive, mais ne l'utilisez pas pour dater un objet réel ni pour conclure sur un objet sacré : la datation demande des laboratoires. Les mineurs pratiquent accompagnés.
+
+👇 Faut-il refaire la datation avec les techniques d'aujourd'hui, ou la question est-elle ailleurs ?
+
+🌙 Demain soir, 19 h · Chapitre 9 — Le Mary Celeste
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple

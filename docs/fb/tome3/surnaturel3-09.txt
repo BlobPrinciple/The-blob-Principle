@@ -1,0 +1,81 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 9
+MARY CELESTE : LE NAVIRE QUI AVANÇAIT SEUL
+
+Un navire qui tient encore la mer.
+Aucun message. Aucun corps. Aucune trace de combat.
+Dix personnes ont disparu.
+Et le dernier mot du journal n'annonce rien de grave.
+
+Le 4 décembre 1872, au large, entre les Açores et le Portugal, l'équipage du Dei Gratia, navire britannique du capitaine David Morehouse, aperçoit un brick-goélette qui avance de façon étrange. Voiles en partie absentes. Personne ne répond aux signaux.
+
+Le second, Oliver Deveau, monte à bord avec deux hommes. Le pont est désert.
+
+Dans la cale : 1 701 barils d'alcool industriel, presque tous intacts. Des vivres pour des mois. Les affaires des marins sont encore dans leurs quartiers. Un peu plus d'un mètre d'eau dans le fond du navire, rien d'alarmant pour un bâtiment de cette taille.
+
+Mais il manque le canot. Il manque les instruments de navigation et les papiers de bord. Et il manque tout le monde : le capitaine Benjamin Briggs, 37 ans, sa femme Sarah, leur fille Sophia, deux ans, et sept hommes d'équipage.
+
+Le Mary Celeste avait quitté New York début novembre, cap sur Gênes. La dernière ligne du journal date du 25 novembre. Elle indique simplement la position du navire : tout près d'une île.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
+━━━━━━━━━━
+Cette île, c'est Santa Maria, dans les Açores. Selon la transcription faite à Gibraltar, le 25 novembre au matin, la pointe est de l'île est à environ six milles. Puis plus rien. Neuf jours plus tard, le navire est retrouvé à près de 400 milles marins de là (environ 740 km).
+
+Le Dei Gratia mène le Mary Celeste jusqu'à Gibraltar. L'enquête de la cour de vice-amirauté dure plus de trois mois. Le procureur Frederick Solly-Flood soupçonne un crime : des entailles à l'étrave, des taches sur une épée. L'analyse montrera que ce n'était pas du sang. Aucune preuve de crime n'a jamais été trouvée.
+
+Les légendes viennent après. En 1884, Arthur Conan Doyle publie une nouvelle de fiction, « J. Habakuk Jephson's Statement », qui rebaptise le navire « Marie Celeste » et invente tout le reste. Puis viennent le thé encore chaud, les repas servis, les noms d'équipage fantaisistes : le dossier officiel n'en contient aucun.
+
+Que reste-t-il de solide ? Plusieurs hypothèses, toutes débattues :
+
+Les vapeurs d'alcool. Neuf barils étaient vides, de bois plus poreux. Une expérience de 2006 (chimiste Andrea Sella) a montré qu'une déflagration de vapeurs pouvait souffler un panneau sans laisser de brûlures. Mais l'écoutille principale était fermée et personne n'a signalé d'odeur : beaucoup d'historiens doutent.
+
+La peur de couler. De l'eau dans la cale, une pompe en difficulté, des sondages impossibles : un capitaine prudent a pu faire embarquer tout le monde dans le canot, en attendant que la mer se calme.
+
+Une erreur de navigation. Selon une hypothèse, Briggs se croyait plus à l'est qu'il ne l'était d'environ 120 milles.
+
+Piraterie, monstre marin, mutinerie : écartés, la cargaison étant intacte.
+
+On ne saura sans doute jamais. Le journal original est probablement perdu.
+
+Et si le plus troublant n'était pas ce que nous ignorons, mais la vitesse à laquelle nous avons rempli le vide ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Thèse du Blob, assumée et non démontrée : un navire et son équipage forment une structure couplée, et une structure peut se rompre sans cause spectaculaire, dès qu'un seuil perçu fait basculer le lien.
+
+Le Blob propose cette lecture du dossier. Pour l'auteur, un lien est un rythme qui se tient : le navire, la mer, les hommes, l'ordre du capitaine. Quand une seule boucle devient illisible (de l'eau qu'on ne peut plus mesurer, une position incertaine), la décision de partir peut paraître viable à l'instant t₁, celui où l'on s'inscrit dans un choix, même si elle ne l'est pas ensuite. Le Blob ne dit pas que c'est ce qui s'est passé.
+
+Le même filtre de viabilité s'applique aux récits. Parmi toutes les versions possibles de l'affaire, celles qui persistent ne sont pas les plus vraies mais celles qui tiennent le mieux en bouche : le thé encore chaud, le fantôme. Le dossier d'archives, lui, est moins viable que la fiction (précision P3 de l'auteur, statut [I] : la viabilité trie les possibles).
+
+Côté science : établi, les faits du dossier de Gibraltar ; débattu, la cause de l'abandon ; réfuté, les repas servis et les crimes. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour. Le laboratoire public cherche à la tester ou à la casser.
+
+Ce qui montrerait que le Blob se trompe ici : la découverte d'un document établissant un abandon pris sans aucune perception d'un danger (un crime avéré, par exemple), ou des récits fidèles aux archives qui se diffuseraient aussi bien que les légendes, sans effort particulier.
+
+Rappel : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie, rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Le journal contre la légende (une soirée, un tableur).
+
+Ce que vous testez : à quelle vitesse a dérivé un navire laissé à lui-même, et combien de « faits » du Mary Celeste sont des légendes.
+
+Matériel : un tableur, une calculatrice, 4 ou 5 proches.
+
+Protocole : 1) Position du 25 novembre : 37° 01' N, 25° 01' O. Position de découverte : 38° 20' N, 17° 15' O. 2) Écart nord-sud : 79 minutes d'arc = 79 milles marins. 3) Écart est-ouest : 466 minutes d'arc × cos(37,7°) ≈ 369 milles. 4) Distance : √(79² + 369²) ≈ 377 milles. 5) Durée : environ 9 jours et 5 h 30 = 221 h. Vitesse moyenne ≈ 1,7 nœud.
+
+Mesure : votre vitesse moyenne. Puis demandez aux proches, vrai ou faux : thé encore chaud sur la table ; toutes les voiles hissées ; canot de sauvetage absent ; cargaison presque intacte ; navire remorqué à Gibraltar. Notez le score de chacun.
+
+Ligne de base : au hasard, 2,5 bonnes réponses sur 5.
+
+Ce que la science a trouvé : selon le Smithsonian Magazine (2007), des chercheurs ont jugé la dérive plausible sans équipage. Réponses : faux, faux, vrai, vrai, faux (le navire a été conduit à la voile par Deveau et deux hommes).
+
+Partagez votre score avec #LabBlob.
+
+⚠️ Une expérience de calcul, sans risque. Elle ne dit pas ce qui est arrivé aux disparus : respectons leur mémoire. Les mineurs pratiquent accompagnés.
+
+👇 Selon vous, vaut-il mieux un mystère non résolu ou une explication probable mais décevante ?
+
+🌙 Demain soir, 19 h · Chapitre 10 — Quand toute la planète se trompe
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple

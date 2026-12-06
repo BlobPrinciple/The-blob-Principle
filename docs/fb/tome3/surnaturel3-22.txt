@@ -1,0 +1,81 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 22
+LA MACHINE D'ANTICYTHÈRE
+
+Un naufrage romain.
+Une motte de bronze rongée, remontée avec des statues.
+Dedans, une roue dentée. Il y a plus de deux mille ans.
+
+Printemps 1900. Des plongeurs d'éponges de l'île de Symi, conduits par le capitaine Dimitrios Kontos, découvrent au large d'Anticythère, entre la Crète et le Péloponnèse, l'épave d'un cargo romain. Elle repose par une quarantaine de mètres de fond.
+
+L'expédition, soutenue par la marine royale hellénique, remonte des statues de bronze et de marbre, des vases, des bijoux. Un trésor.
+
+Puis, en 1901, un bloc informe, corrodé, d'allure insignifiante. On le range avec le reste, au musée d'Athènes.
+
+Le 17 mai 1902, l'archéologue Valerios Stais remarque, dans la masse, une roue dentée prise dans la roche.
+
+Une roue dentée. Dans une épave de l'Antiquité. Plus d'un millénaire avant les premières horloges mécaniques d'Europe.
+
+On cherche à comprendre. Les spécialistes se disputent sur sa nature.
+
+Pendant des décennies, personne n'a de réponse.
+
+Il faudra des rayons X, puis un siècle de patience.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
+━━━━━━━━━━
+Les premiers à lire la machine sont des savants. Le philologue allemand Albert Rehm est le premier à avancer qu'il pourrait s'agir d'un calculateur astronomique. Le débat dure.
+
+Dans les années 1970, l'historien des sciences Derek de Solla Price, avec le physicien grec Charalampos Karakalos, fait radiographier les fragments aux rayons X et aux rayons gamma, pour regarder à l'intérieur. En 1974, il publie « Gears from the Greeks » (Transactions of the American Philosophical Society) : un « calculateur de calendrier » à engrenages, datant d'environ 80 avant notre ère selon lui.
+
+En 2005, une équipe internationale dirigée par Mike Edmunds (université de Cardiff) passe les fragments au tomographe à rayons X. En 2006, dans Nature, elle présente le décryptage : 82 fragments conservés au Musée archéologique national d'Athènes, une trentaine de roues dentées, des cadrans à l'arrière, des inscriptions. Le cycle de Méton (235 mois lunaires pour 19 ans), le cycle de Saros (223 mois lunaires, environ 6 585 jours) qui sert à prévoir les éclipses, le cycle callippique de 76 ans.
+
+En 2021, une équipe de l'University College London dirigée par Tony Freeth publie dans Scientific Reports un modèle de l'affichage des planètes à l'avant, construit pour concorder avec les inscriptions et les roues existantes. Attention : aucun engrenage planétaire n'a survécu, c'est une reconstruction proposée. Environ un tiers du mécanisme seulement nous est parvenu.
+
+On ne sait pas qui l'a fabriqué. La date de construction reste débattue (entre le IIᵉ siècle et le début du Iᵉʳ siècle avant notre ère selon les estimations). Une machine capable de suivre la Lune, le Soleil et les éclipses, par des rapports entiers de dents.
+
+Les Grecs avaient donc transformé le ciel en rapports de nombres, puis en bronze. Et si cette machine ne calculait pas seulement le ciel, mais montrait comment des rythmes différents peuvent être tenus ensemble ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Hypothèse du Blob : la machine d'Anticythère est un lien rendu visible : des rythmes qui ne s'accordent pas naturellement, la Lune, le Soleil, les éclipses, sont tenus ensemble par des rapports entiers inscrits dans le bronze.
+
+Voici le fil de l'intuition de l'auteur. Pour lui, tout ce qui dure est un rythme qui se tient, et les rythmes qui se couplent forment des structures plus viables que les rythmes isolés. 235 mois pour 19 ans, 223 mois pour une éclipse qui revient : ces nombres sont des rapports qui tiennent, et c'est la viabilité qui les a triés, car un rapport faux se désaccorde en quelques cycles. En t₁, le temps de l'inscription, les Grecs ont inscrit ces rapports dans une structure ; en t₂, le temps de la matière et de l'usure, le bronze s'est corrodé, la machine s'est fragmentée en 82 morceaux, puis a été relue grâce à la tomographie et au calcul.
+
+Niveau de preuve. Côté science : l'usage astronomique des cycles de Méton et de Saros est établi par les inscriptions, la structure interne est largement reconstruite, les détails des planètes et la date restent débattus. Côté Blob : intuition de l'auteur, non démontrée ; aucune mesure du laboratoire ne la confirme à ce jour, et l'idée d'une même mécanique à toutes les échelles est la plus exposée.
+
+Ce qui montrerait que le Blob se trompe ici : des mécanismes de couplage qui ne dureraient pas mieux que les rythmes isolés, ou des rapports retenus par les constructeurs sans lien avec leur justesse.
+
+Règle commune : le Blob ne produit que des nombres sans unité. Rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Refaire les cycles de la machine en tableur (une soirée).
+
+Ce que vous testez : si 235 mois lunaires correspondent bien à 19 ans, et si 223 mois ramènent bien une éclipse.
+
+Matériel : un tableur (Excel, LibreOffice, Google Sheets), du papier.
+
+Protocole :
+1. Notez la durée moyenne d'un mois synodique : 29,530589 jours, et celle de l'année tropique : 365,2422 jours.
+2. Calculez 235 × 29,530589 et 19 × 365,2422. Comparez.
+3. Calculez 223 × 29,530589 : environ 6 585,32 jours, soit 18 ans et une dizaine de jours.
+4. Ajoutez 6 585,32 jours au 21 août 2017 (éclipse totale de Soleil). Quelle date obtenez-vous ?
+5. Testez d'autres couples (mois, années) pour voir s'il existe un meilleur rapport que 235/19.
+
+Mesure : l'écart en jours pour chaque couple.
+
+Ligne de base : le hasard donnerait des écarts de plusieurs jours ; 12 mois lunaires ne font pas une année (écart d'environ 11 jours).
+
+Ce que la science a trouvé : 235 mois valent environ 6 939,69 jours et 19 ans environ 6 939,60 : l'écart est d'à peine un dixième de jour. Le calcul mène à début septembre 2035, et l'éclipse totale du 2 septembre 2035 appartient bien à la même série (Saros 145).
+
+Partagez votre résultat avec #LabBlob.
+
+⚠️ C'est un calcul, pas une observation. Ne regardez jamais le Soleil à l'œil nu, même pendant une éclipse. Les mineurs pratiquent accompagnés.
+
+👇 Qu'est-ce qui vous frappe le plus : le savoir des Grecs, ou le temps qu'il a fallu pour le relire ? Dites-le-nous.
+
+🌙 Demain soir, 19 h · Chapitre 23 — Bonus lecteur : la synthèse du tome III
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple

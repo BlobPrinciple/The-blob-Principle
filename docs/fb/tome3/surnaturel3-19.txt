@@ -1,0 +1,77 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 19
+LA BUZZER
+
+Un bourdonnement. Toutes les deux ou trois secondes.
+Jour et nuit, depuis plus de quarante ans.
+Sur la même fréquence. Personne ne le revendique.
+À qui parle-t-il ?
+
+Sur les ondes courtes, à 4625 kilohertz, les radioamateurs et les écouteurs du monde entier connaissent un signal que rien n'annonce. Un bourdonnement sec, répété une vingtaine de fois par minute, sans interruption. En anglais, on l'appelle « The Buzzer », la Buzzer. Les écouteurs l'ont d'abord appelé UVB-76, à cause d'un indicatif qu'ils avaient mal transcrit : le vrai était UZB-76.
+
+On ne sait pas exactement quand il commence. Selon les écouteurs, il est repéré à la fin des années 1970 ; la plus ancienne trace sonore conservée date de 1982. À l'époque, la guerre froide bat son plein, et personne ne sait qui émet, ni pourquoi.
+
+Pendant des années, rien d'autre que ce bourdonnement. Puis, le 24 décembre 1997, quelque chose change : le signal s'interrompt et une voix se met à parler. Elle donne l'indicatif UZB-76, puis un mot de code, puis des groupes de chiffres.
+
+Une voix. Des chiffres. Aucun destinataire connu.
+
+Les écouteurs comprennent que ce bourdonnement n'est pas un accident. C'est un poste qui garde la ligne ouverte. Mais pour qui, et pour quoi ?
+
+Alors, en 2010, le signal se met à changer. Et la voix revient.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple #UVB76
+━━━━━━━━━━
+En 2010, la Buzzer s'agite. Le 5 juin, elle s'arrête puis reprend le lendemain. À l'été, elle s'interrompt et repart plusieurs fois. Début septembre, des passages du « Lac des cygnes » sont captés sur la fréquence. Et le 7 septembre, une voix annonce un nouvel indicatif, MDZhB, suivi de chiffres. En novembre, les bourdonnements s'allongent. Le 11 novembre, une conversation téléphonique est même diffusée par erreur pendant une demi-heure.
+
+Les écouteurs du collectif Priyom, qui surveillent ces stations, concluent à un poste militaire russe, rattaché au district militaire de l'Ouest. L'émetteur historique se trouvait à Povarovo, près de Moscou ; il a déménagé en 2010. Le bourdonnement serait un « marqueur de canal » : il garde la fréquence occupée et prouve que l'émetteur fonctionne. Priyom n'y a trouvé aucune information cachée dans le son.
+
+Les voix, elles, relèveraient d'un trafic militaire, d'après les écouteurs : essais de liaison, messages brefs. Le contenu des messages n'est pas public, et le but exact de la station reste incertain. La Russie n'a, à notre connaissance, jamais revendiqué ni expliqué publiquement ce poste.
+
+Et la légende ? Elle dit que la Buzzer serait la gâchette d'un système soviétique de riposte nucléaire automatique, la « Main morte » : si le signal s'arrêtait, les missiles partiraient. Priyom rejette cette idée : la station tombe régulièrement en panne ou s'arrête pour maintenance, sans aucune conséquence. Elle s'est tue de nombreuses fois. Rien n'est parti.
+
+Depuis, les indicatifs changent d'année en année (MDZhB, puis ZhUOZ, ANVF, NZhTI). Selon la presse spécialisée, en janvier 2022, des pirates ont même diffusé des chansons sur la fréquence. Le mystère s'entretient de lui-même : un signal qui dure, et un silence officiel.
+
+Mais la réponse la plus probable est modeste : un outil de communication militaire, aussi banal qu'un téléphone rouge au fond d'un couloir.
+
+Et si ce qui nous fascine n'était pas ce que dit la Buzzer, mais qu'elle ne s'arrête jamais ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Hypothèse du Blob : le Buzzer est l'image la plus nue de ce que « durer » veut dire : un rythme qui se tient parce qu'on le renouvelle.
+
+Le Blob propose cette lecture avec deux intuitions de son auteur. La première : tout ce qui dure est un rythme qui se tient. Un bourdonnement régulier, répété pendant des décennies, est le plus simple des rythmes : il ne dit rien, il persiste. La seconde : la construction continue. Pour l'auteur, l'univers se construit à chaque instant, et renouveler les liens avant la rupture prolonge la viabilité. Un émetteur, des relais, des opérateurs qui se succèdent, une alimentation entretenue : le signal ne dure que parce que ses liens sont régénérés.
+
+Côté science : établi, qu'il s'agit d'une station radio qui émet depuis des décennies, et que le bourdonnement sert de marqueur de canal ; débattu, la fonction exacte et les destinataires ; réfuté en pratique, la « Main morte » (la station s'est souvent arrêtée sans conséquence). Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour.
+
+Le Blob propose une lecture ; le laboratoire public cherche à la tester ou à la casser.
+
+Ce qui montrerait que le Blob se trompe ici : que la durée d'un tel système ne dépende en rien de l'entretien régulier de ses liens (relais, opérateurs, énergie), par exemple en comparant des stations entretenues et des stations laissées sans maintenance.
+
+Rappel de la règle commune : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie ; rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Écouter la Buzzer.
+
+Ce que vous testez : un signal « mystérieux » devient-il banal quand on le mesure soi-même ?
+
+Matériel : un navigateur et un casque, 3 soirées de 5 minutes.
+
+Protocole : 1. Cherchez un récepteur radio public en ligne (KiwiSDR ou WebSDR : des particuliers y partagent un récepteur d'ondes courtes via le navigateur). Choisissez-en un en Europe. 2. Réglez-le sur 4625 kHz, mode USB. 3. Écoutez 60 secondes à trois heures différentes (jour, soir, nuit).
+
+Mesure : comptez les bourdonnements en une minute et notez la force du signal affichée.
+
+Ligne de base : un signal constant, sans message, d'environ vingt bourdonnements par minute selon les écouteurs, mais sa force varie avec l'heure et la distance. Le signal peut avoir changé : notez ce que vous entendez, même rien.
+
+Ce que la science a trouvé : le guide de Priyom (« The Buzzer Primer », 2012) décrit une station militaire, un marqueur de canal sans message caché, et rejette la légende de la « Main morte ». Sa fonction exacte reste inconnue.
+
+Partagez votre résultat, même nul, avec #LabBlob.
+
+⚠️ Écoutez seulement : n'émettez jamais sur cette fréquence (illégal, et cela peut brouiller un service réel). Volume bas : un message peut éclater. Ne présentez jamais ce que vous entendez comme une alerte. Les mineurs pratiquent accompagnés.
+
+👇 Un signal officiellement muet mais éternel est-il un mystère, ou simplement un service qu'on ne nous doit pas expliquer ?
+
+🌙 Demain soir, 19 h · Chapitre 20 — Le miracle du soleil
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple

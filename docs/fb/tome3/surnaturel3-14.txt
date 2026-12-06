@@ -1,0 +1,76 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 14
+LE SIGNAL WOW!
+
+Une ligne de lettres sur un listing d'ordinateur.
+Un astronome la découvre quelques jours plus tard.
+Il prend un stylo rouge.
+Il écrit un seul mot dans la marge : « Wow! »
+Soixante-douze secondes. Et plus jamais rien.
+
+Delaware, Ohio. Le radiotélescope « Big Ear » de l'université d'État de l'Ohio écoute le ciel depuis 1973 pour une recherche de signaux extraterrestres, ce qu'on appelle le programme SETI. Il se règle près de 1420 MHz, la fréquence de l'hydrogène, l'élément le plus répandu de l'univers. En 1959, les physiciens Giuseppe Cocconi et Philip Morrison avaient proposé que d'éventuels émetteurs l'utilisent.
+
+Big Ear ne bouge pas : c'est la rotation de la Terre qui fait défiler le ciel devant lui. Chaque point du ciel reste donc dans le champ de l'antenne pendant 72 secondes.
+
+Le 15 août 1977, dans la soirée, une source traverse ce champ. L'ordinateur imprime six caractères : 6EQUJ5. Chaque caractère indique l'intensité du signal : un chiffre pour un signal faible, une lettre quand il dépasse le bruit de fond d'un facteur dix. Le U vaut environ trente fois le bruit.
+
+Montée, sommet, descente : exactement la courbe que donnerait un émetteur fixe passant devant l'antenne. Sur une bande étroite, juste à côté de la fréquence de l'hydrogène.
+
+Jerry Ehman, bénévole qui épluche les listings, entoure la séquence.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple #SETI
+━━━━━━━━━━
+Alors, qu'a-t-on fait ? On a cherché.
+
+Ehman a braqué Big Ear sur la même zone du ciel, dans la constellation du Sagittaire, pendant des mois : rien. Puis d'autres : Robert Gray, avec le réseau META en 1987 et 1989, puis avec le Very Large Array, bien plus sensible, en 1995-1996 : rien. En mai 2022, le programme Breakthrough Listen a observé la zone avec deux télescopes : aucun signe de technologie. En près de cinquante ans, personne n'a revu le signal.
+
+Un détail intrigue : Big Ear avait deux « cornets ». Une source céleste aurait dû passer dans les deux, l'un après l'autre. Le signal n'apparaît que dans un seul.
+
+En 2017, Antonio Paris, du St. Petersburg College, avance que des nuages d'hydrogène autour de deux comètes, dont 266P/Christensen, auraient pu produire le signal. L'idée fait le tour du monde, puis les spécialistes répondent : on n'a encore jamais détecté d'émission à 1420 MHz venant d'une comète ; la comète n'était pas au bon endroit ; et Paris admet lui-même ne pas expliquer l'histoire des deux cornets.
+
+En août 2024, Abel Méndez et ses collègues proposent autre chose, d'après des données de 2020 du radiotélescope d'Arecibo : de petits nuages d'hydrogène froid pourraient briller brusquement sous l'effet d'un éclair stellaire, comme un laser naturel. Ils ont trouvé des signaux de même type, environ cent fois plus faibles. L'astronome Jason Wright, qui n'a pas participé, se montre prudent : le phénomène n'a jamais été observé, les conditions sont très particulières. À ma connaissance, la publication était un préprint, non évalué par les pairs.
+
+Le Wow! n'a donc pas de réponse acceptée. Ehman lui-même a mis en garde, dès 1997, contre les conclusions trop vastes tirées de données trop maigres.
+
+Et si une seule observation ne suffisait jamais à devenir une connaissance ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Thèse du Blob, assumée et non démontrée : une information ne devient un sens qu'en étant éprouvée.
+
+Le Blob propose cette lecture. Pour l'auteur, « savoir n'est pas comprendre » : une donnée brute ne suffit pas, elle devient sens quand une structure l'éprouve, la relie, la met à l'épreuve d'autres rythmes. Le Wow! est une donnée parfaite, un rythme isolé : 72 secondes, une seule fois, sans écho. Aucun autre instrument ne s'est couplé à lui. Il reste donc information, pas encore sens.
+
+La viabilité joue ici comme un filtre, à la manière de la science : tout peut apparaître, mais seul ce qui peut se retrouver, être mesuré à nouveau, demeure dans le savoir. Le tri se fait avant la certitude.
+
+Côté science : établi, la mesure de 1977 existe, avec un pic d'environ trente fois le bruit ; débattu, son origine ; non reproduit, le signal lui-même, jamais revu depuis ; réfuté, l'explication par les comètes selon les spécialistes cités. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour. Le Blob ne dit pas que le Wow! prouve quoi que ce soit, ni qu'il vient d'ailleurs : il propose une lecture, que le laboratoire public cherche à tester ou à casser.
+
+Ce qui montrerait que le Blob se trompe ici : une connaissance largement acceptée par la communauté scientifique sans aucune épreuve supplémentaire, aucune répétition, aucun autre instrument.
+
+Rappel : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie ; rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+Chasser un faux signal (30 minutes, un tableur).
+
+Ce que vous testez : le hasard seul peut-il produire un pic qui ressemble à un signal ?
+
+Matériel : un tableur gratuit (LibreOffice, Google Sheets).
+
+Protocole : créez 50 colonnes (canaux) sur 100 lignes (instants), soit 5000 cases de « bruit » : dans chaque case, tapez =LOI.NORMALE.STANDARD.INV(ALEA()) (en anglais : =NORMSINV(RAND())). Comptez les cases au-dessus de 3, de 4 et de 5 avec NB.SI(plage;">=3"), etc. Recalculez 10 fois (touche F9).
+
+Mesure : le nombre de cases supérieures à 3, à 4 et à 5 à chaque tirage.
+
+Ligne de base : le hasard donne en moyenne environ 7 cases au-dessus de 3, un tirage sur six avec une case au-dessus de 4, et quasi jamais au-dessus de 5. Le Wow!, lui, atteignait environ 30 : nulle part dans votre tableur.
+
+Ce que la science a trouvé : un pic de cette taille ne vient pas d'un bruit gaussien ; mais le bruit réel n'est jamais parfait, et des parasites peuvent imiter un signal. Ni la comète, ni le nuage d'hydrogène, ni un message ne sont démontrés.
+
+Partagez votre résultat avec #LabBlob.
+
+⚠️ Ce jeu simule du bruit : il ne détecte rien dans le ciel. Ne présentez jamais un « pic » de tableur comme un signal réel. Les mineurs pratiquent accompagnés.
+
+👇 Un signal jamais répété : fait-il partie de la science, ou seulement de l'histoire de la science ?
+
+🌙 Demain soir, 19 h · Chapitre 15 — Les vampires de la Nouvelle-Angleterre
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple

@@ -1,0 +1,73 @@
+🕯️ LE BLOB SURNATUREL · TOME III · Chapitre 15
+LES VAMPIRES DE LA NOUVELLE-ANGLETERRE
+
+Une famille d'un village rural.
+Une maladie qui l'emporte, un membre après l'autre.
+Personne ne sait pourquoi.
+Alors un village cherche un coupable. Pas parmi les vivants.
+
+Exeter, Rhode Island, États-Unis, 1892. Chez George Brown, la tuberculose, que l'on appelle alors « consomption », est entrée en décembre 1883 avec la mort de son épouse, Mary Eliza. En juin 1884, c'est leur fille aînée, Mary Olive, qui meurt à 20 ans.
+
+Vers 1891, deux autres enfants tombent malades : Mercy Lena, 19 ans, et son frère Edwin. Mercy meurt en janvier 1892. Edwin va de plus en plus mal.
+
+À l'époque, la tuberculose est l'un des plus grands tueurs du monde : en 1882, elle emportait environ une personne sur sept en Europe et aux États-Unis. Dix ans plus tôt, le médecin allemand Robert Koch a découvert le bacille qui la cause et montré qu'elle est contagieuse. Mais la nouvelle n'a pas gagné tous les foyers.
+
+Dans certaines familles de campagne de Nouvelle-Angleterre, on a une autre explication : un défunt de la famille ne reposerait pas en paix, et serait en train de « prendre » la vie des vivants.
+
+Le 17 mars 1892, avec l'accord de George Brown, des voisins demandent l'ouverture des tombes de la famille. Un médecin, Harold Metcalf, est présent, avec un journaliste.
+
+⬇️ La suite de l'histoire dans les commentaires.
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple #MercyBrown
+━━━━━━━━━━
+Les tombes sont ouvertes. Les corps de Mary Eliza et de Mary Olive montrent une décomposition ordinaire.
+
+Celui de Mercy, morte quelques semaines plus tôt en plein hiver, est moins avancé, et du sang est encore présent dans le cœur. Selon les comptes rendus, le médecin y voit un état normal pour une personne décédée depuis peu, dans le froid.
+
+Les villageois, eux, y voient la preuve qu'on cherchait. Le cœur de Mercy est brûlé, et les cendres, mêlées à de l'eau, sont données à Edwin à boire. Cela ne le guérit pas : il meurt le 2 mai 1892. Mercy repose aujourd'hui dans le cimetière de l'église baptiste d'Exeter.
+
+Le dossier n'est pas isolé. Le folkloriste Michael Bell, dans Food for the Dead (2001), a rassemblé des dizaines de cas de ce genre dans la Nouvelle-Angleterre des XVIIIe et XIXe siècles ; il en cite aujourd'hui plus de quatre-vingts. Dans de nombreux cas, une même maladie : la tuberculose, qui rend les malades pâles et très maigres, comme revenus d'entre les morts. Bell y voit un dernier recours, quand les médecins n'avaient plus rien à proposer.
+
+Une légende dit que Bram Stoker aurait connu cette histoire et s'en serait inspiré pour Dracula. C'est une hypothèse de chercheurs, pas un fait établi.
+
+Il n'y avait pas de vampire dans la famille Brown. Il y avait un bacille, qui passe d'une personne à l'autre, de proche en proche, dans les maisons où l'on vit serrés. Le village avait raison sur un point : le mal courait le long des liens. Il cherchait seulement le coupable au mauvais endroit.
+
+Et si ce qui nous relie était aussi, parfois, ce qui nous met en danger ?
+━━━━━━━━━━
+🔺 CE QU'EN DIT LE BLOB
+
+Thèse du Blob, assumée et non démontrée : un lien est à double face. Ce qui fait tenir ensemble transmet aussi, et un groupe très relié est un groupe où tout circule, le soutien comme le mal.
+
+Le Blob propose cette lecture. Pour l'auteur, la relation précède la chose, et une structure dure grâce à ses liens. Une famille serrée sous un même toit en est l'exemple : elle persiste ensemble, et elle tombe ensemble. Dans sa précision P2, de statut [I], l'auteur dit que renouveler les liens avant la rupture prolonge la viabilité. Les rites d'Exeter, on peut les lire comme un geste de réparation du lien : devant un deuil en série, une communauté tente de recoudre ce qui se défait. Ce geste ne guérissait personne, et la vraie réparation est venue de la science : le bacille identifié, puis, bien plus tard, les antibiotiques.
+
+Côté science : établi, la tuberculose est une maladie infectieuse (Koch, 1882) et ces rites n'ont pas guéri ; débattu, la manière dont les historiens interprètent ces pratiques. Côté Blob : intuition de l'auteur, non démontrée, aucune mesure du laboratoire ne la confirme à ce jour. Le Blob ne dit pas que ces rites étaient efficaces, ni qu'il explique l'histoire de Mercy Brown : il propose une lecture, et le laboratoire public cherche à la tester ou à la casser.
+
+Ce qui montrerait que le Blob se trompe ici : si les historiens établissaient que ces exhumations ne suivaient pas les séries de deuils et de ruptures de liens, mais d'autres déclencheurs sans rapport (querelles, saisons, rumeurs), la lecture par la réparation du lien serait réfutée sur ce point.
+
+Rappel : le Blob ne produit que des nombres sans unité. Aucun chiffre Blob ne s'applique à une vie ; rien ne se vend, aucun destin ne se calcule.
+━━━━━━━━━━
+🌙 ET SI ON ESSAYAIT ?
+
+La chaîne de contagion (45 minutes, un dé).
+
+Ce que vous testez : une maladie contagieuse peut-elle frapper plusieurs membres d'une maison par le seul jeu des contacts, sans cause cachée ?
+
+Matériel : un dé, une feuille, un crayon, 6 pièces ou jetons.
+
+Protocole : une maison de 6 personnes, 1 malade au départ. Chaque « mois » (12 tours), chaque personne saine lance le dé : elle tombe malade si le dé affiche un nombre inférieur ou égal au nombre de malades de la maison (1 malade : seul le 1 ; 2 malades : le 1 ou le 2 ; etc.). Les malades restent contagieux. Jouez 10 maisons.
+
+Mesure : le nombre de malades après 12 mois, maison par maison ; combien de maisons comptent au moins 3 malades.
+
+Ligne de base : une maison sans contagion (personne ne contamine) : toujours 1 malade.
+
+Ce que la science a trouvé : le modèle de Reed et Frost (Johns Hopkins, années 1920), la « chaîne binomiale », sert depuis à enseigner la propagation d'une épidémie génération après génération ; Helen Abbey l'a examiné en 1952 (Human Biology). C'est un modèle jouet : la vraie tuberculose est bien plus lente et complexe.
+
+Partagez votre résultat avec #LabBlob.
+
+⚠️ Ce jeu n'est pas un outil médical. Une toux qui dure, une fièvre, un amaigrissement inexpliqué : consultez un médecin ; la tuberculose se soigne aujourd'hui. Ne perturbez jamais une sépulture. Les mineurs pratiquent accompagnés.
+
+👇 Les croyances d'hier cachaient parfois une part de bon sens : lesquelles des nôtres ?
+
+🌙 Demain soir, 19 h · Chapitre 16 — Les fantômes du temps
+
+#BlobSurnaturel #mystère #surnaturel #histoiresvraies #TheBlobPrinciple
