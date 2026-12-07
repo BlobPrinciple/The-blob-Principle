@@ -1865,6 +1865,7 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_r3.py` | 3 217 |
 | X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_verrou.out` | 3 095 |
 | X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_verrou.py` | 6 999 |
+| X-51 (contre-audit indépendant : rapport, deuxième passage) | `x51_contre_audit_2_rapport.md` | 6 286 |
 | X-51 (contre-audit indépendant : rapport) | `x51_contre_audit_rapport.md` | 19 657 |
 | X-51 (premier scellé : le cycle sans date imposée dans la trame, R0 à R3 ; poussé avant calcul) | `x51_le_cycle_sans_date_dans_la_trame_prediction.txt` | 5 571 |
 | X-51 (second scellé : le verrou de progression et les formes ; poussé avant calcul) | `x51_le_verrou_de_progression_prediction.txt` | 4 550 |

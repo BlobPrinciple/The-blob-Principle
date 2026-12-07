@@ -38,7 +38,7 @@ Sections 529 à 542. Statuts : [T] démontré, [T-machine] démontré et vérifi
 
 **11. Le second programme.** Après sa première sortie, j'ai étendu le contrôle de variété final aux sept lois (il s'arrêtait à 20 000 cellules) ; le reste de la sortie est identique, ligne à ligne. Son contrôle C2 ne vérifie que les niveaux, non la seconde condition du corollaire ; le contre-audit l'a vérifiée.
 
-**12. Ce que la machine ne dit pas.** Lean certifie que des énoncés découlent de leurs hypothèses. Il ne certifie pas que le tissu vérifie ces hypothèses, ni rien de physique. La section 1 du fichier n'est que de l'arithmétique ; la section 1 bis, ajoutée après le contre-audit, porte la relation de lien et la règle d'héritage. Appeler boucle un triangle de liens, et tétraèdre de dimension 3 quatre porteurs tous liés, reste sur le papier. Les dix-huit états sont ma transcription de la description de Dot. Pour la dimension, le lien entre le compte et le tissu de contact reste sur le papier.
+**12. Ce que la machine ne dit pas.** Lean certifie que des énoncés découlent de leurs hypothèses. Il ne certifie pas que le tissu vérifie ces hypothèses, ni rien de physique. La section 1 du fichier n'est que de l'arithmétique ; la section 1 bis, ajoutée après le contre-audit, porte la relation de lien et la règle d'héritage. Appeler boucle un triangle de liens, et tétraèdre de dimension 3 quatre porteurs tous liés, reste sur le papier ; la mitose de tous ensemble et l'absence de rupture y sont posées par les définitions, et le passage du premier tétraèdre à la trame 3-2-1 n'y est pas. Les dix-huit états sont ma transcription de la description de Dot. Pour la dimension, le lien entre le compte et le tissu de contact reste sur le papier.
 
 **13. Trois lectures trop fortes, retirées après le contre-audit.** R3 : j'avais écrit que la phrase de l'auteur sur la structure qui ajoute de la solidité était obtenue sans être posée ; c'est faux (section 534). R1 : j'avais écrit que la cadence n'était pas posée ; elle l'est, par la loi de solidité, et seules les valences ne dépendent d'aucun choix. Lean : j'avais écrit que la chaîne du point au premier tétraèdre était vérifiée par la machine ; il n'en vérifiait que l'arithmétique.
 
@@ -117,7 +117,7 @@ a = 0. Au niveau 12, deux fils durcis seulement : A (2 battements) et B (6 batte
 **Énoncé.** Dans la trame 3-2-1 partie d'un seul tétraèdre, où un fil ne cède que si toutes les cellules qui le portent le désignent :
 
 1. à tout instant, toutes les cellules qui portent le fil désigné par une cellule de niveau minimal sont elles-mêmes de niveau minimal et désignent ce fil ;
-2. donc le niveau minimal du tissu monte dès que tout fil pleinement désigné finit par céder ; c'est le cas quand la solidité de chaque fil est fixée, et finie, au moment où toutes ses cellules le désignent : l'attente ne dépasse pas alors la plus grande solidité en jeu, plus un battement ;
+2. donc le niveau minimal du tissu monte pourvu que tout fil pleinement désigné finisse par céder ; c'est le cas quand la solidité de chaque fil est fixée, et finie, au moment où toutes ses cellules le désignent : l'attente ne dépasse pas alors la plus grande solidité en jeu, plus un battement ;
 3. quand toutes les cellules qui portent un fil le désignent, elles sont toutes du même niveau et ce sont celles de la trame libre de ce niveau : le soutien du fil est celui qu'il a dans la trame libre (pour un fil intérieur du cœur, 6, 4 ou 8 : mesuré) ;
 4. le tissu n'a jamais que trois formes de cellules.
 
@@ -151,7 +151,7 @@ Au total : 86 118 contrôles du point 1 et 2 455 029 contrôles de C2, sans une 
 
 **Portée.** Dans ce moteur, aucune loi qui fixe une fois pour chaque fil une solidité finie ne bloque le tissu pour toujours. Une capture (une solidité infinie) et le bain sont hors de l'énoncé. La condition reste celle de C-136c : pourquoi cette règle d'héritage plutôt qu'une autre est [OPEN].
 
-**Lecture du pilote [H], précisée par Dot.** Cette limite dit où loger la durée de la matière dans ce modèle : un fil dure tant que sa solidité du moment reste au-dessus de l'usure cumulée, et cède au premier battement où l'usure la rejoint. Le bain n'a pas à compenser l'usure à chaque battement : une réserve déjà acquise fait durer le fil quand le bain baisse. Si le soutien reste borné, le fil finit par céder ; si le bain construit des appuis assez vite, le blocage dure. C'est la phrase de l'auteur sur la lumière qui durcit et la tension qui effrite. Rien n'en est calculé ici : la libération reste à dériver d'une loi du bain.
+**Lecture du pilote [H], précisée par Dot.** Cette limite dit où loger la durée de la matière dans ce modèle : un fil dure tant que sa solidité du moment reste au-dessus de l'usure cumulée, et cède au premier battement où l'usure la rejoint. Le bain n'a pas à compenser l'usure à chaque battement : une réserve déjà acquise fait durer le fil quand le bain baisse. Si la solidité totale reste bornée, le fil finit par céder ; si le bain la relève sans borne, le blocage peut durer. Cela pourrait traduire la phrase de l'auteur sur la lumière qui durcit et la tension qui effrite ; rien n'en est calculé ici : la libération reste à dériver d'une loi du bain.
 
 ## 536. Des maillons devant la machine [T-machine]
 
@@ -169,7 +169,9 @@ Au total : 86 118 contrôles du point 1 et 2 455 029 contrôles de C2, sans une 
 | Cas du réseau cubique : (2g + 1)³ < 2^g dès que g ≥ 20 | `cube_sous_exponentielle` | propext, Quot.sound |
 | Règle 3-2-1 : un fil dont seule la coupe est interdite n'est porté, dans la descendance d'une cellule, que par deux cellules au plus, après trois coupes au plus ; et deux est atteint. Le passage à la valence du fil reste sur le papier | `borne_de_Dot`, `borne_atteinte` | aucun |
 
-Ce sont des étapes des maillons de C-135c (théorème B) et de X-50 (sections 520 et 522). Lean ne vérifie pas la chaîne : il vérifie ces énoncés. La section 1 bis du fichier, avec la relation de lien, a été ajoutée après le contre-audit, qui jugeait la section 1 vide de contenu ; il ne l'a pas relue.
+Ce sont des étapes des maillons de C-135c (théorème B) et de X-50 (sections 520 et 522). Lean ne vérifie pas la chaîne : il vérifie ces énoncés. La section 1 bis du fichier, avec la relation de lien, a été ajoutée après le premier passage du contre-audit, qui jugeait la section 1 vide de contenu ; il l'a relue à son second passage.
+
+**Ce qui reste hors du fichier.** La mitose de tous ensemble et l'absence de rupture sont posées par les définitions. Sous l'héritage intégral, le graphe reste complet à toute génération (`tous_lies`) : huit porteurs tous liés à la génération 3, ce qui n'est plus un tissu de tétraèdres. Le passage du premier tétraèdre à la trame 3-2-1 est un changement de règle, qui n'est pas dans le fichier.
 
 ## 537. La reproduction de Dot
 
@@ -183,9 +185,9 @@ Sa borne des dix-huit états est maintenant vérifiée par Lean. Je n'ai ouvert 
 
 ## 538. Ce que cela construit, et ce que cela ne dit pas
 
-Dans un seul modèle, ce 7 décembre : des étapes de la chaîne du point au premier tétraèdre, vérifiées par la machine (le compte des porteurs ; avec l'héritage intégral, quatre porteurs et leurs six liens à la génération 2) ; un tissu qui est une variété par construction, étendu, à trois formes, de degré 26 dans tous les calculs ; une mitose que la loi de solidité freine ; une poussée qui use le liant ; un liant qui cède sans date fixée à la main ; une reprise, instantanée par règle ; et un tissu dont on sait, par un théorème de la littérature (sous les hypothèses de la section 535) et par contrôle, qu'aucune loi de solidité finie ne le bloque pour toujours.
+Dans un seul modèle, ce 7 décembre : des étapes de la chaîne du point au premier tétraèdre, vérifiées par la machine (le compte des porteurs ; avec l'héritage intégral, quatre porteurs et leurs six liens à la génération 2) ; un tissu qui est une variété par construction, étendu, à trois formes, de degré 26 dans tous les calculs ; une mitose que la loi de solidité freine ; une poussée qui use le liant ; un liant qui cède sans date fixée à la main ; une reprise, instantanée par règle ; et un tissu dont on sait, par un théorème de la littérature (sous les hypothèses de la section 535) et par contrôle, qu'aucune loi qui fixe une fois pour chaque fil une solidité finie ne le bloque pour toujours.
 
-Le contre-audit de X-50 disait le cycle commandé. La critique est déplacée, non levée : aucune date n'est fixée à la main, mais chaque durée de blocage est fixée par la loi de solidité choisie. Si la règle retenue ici (un liant tient d'autant plus qu'il a de structure autour de lui, et la poussée l'use d'une unité par battement) est celle de l'auteur, la cadence 6, 4, 8 est la sienne ; sinon elle est la mienne. C'est à lui de le dire.
+Le contre-audit de X-50 disait le cycle commandé. La critique est déplacée, non levée : aucune date n'est fixée à la main, mais chaque durée de blocage est fixée par la loi de solidité choisie. Si l'auteur pose que la solidité d'un liant est exactement le nombre de triangles autour de lui, et que la poussée l'use d'une unité par battement, les durées 6, 4, 8 suivent ; une règle seulement monotone (plus de structure, plus de solidité) ne les fixe pas. C'est à lui de le dire.
 
 Ce que cela ne dit pas. Ce tour n'est pas le cycle de la matière : dans la trame, le soutien d'un fil pleinement désigné est celui de la trame libre (point 3 de la section 535), donc la structure seule freine partout pareil. Ce qui fait un grumeau doit venir d'ailleurs ; dans le récit de l'auteur, c'est le bain né de l'annihilation, et il n'est pas modélisé. R3 ne montre pas qu'une structure voisine ajoute de la solidité. Aucun porteur ne sort d'une cellule : la libération est ici la reprise de la mitose, non un retour au réservoir. La cadence est en battements ; rien ne la relie à une durée mesurée, et C-148c reste. Rien sur l'antimatière, les deux univers, la matière noire, la gravité à distance, le quantique. Aucun verrou ne bouge.
 
@@ -220,7 +222,7 @@ Second scellé.
 
 ## 540. Suite, dans l'ordre
 
-1. Demander à l'auteur si la loi retenue est la sienne : un liant tient d'autant plus qu'il a de structure autour de lui, et la poussée l'use d'une unité par battement.
+1. Demander à l'auteur ce qu'il retient : le principe seul (la structure ajoute de la solidité, la mitose empêchée use les liants), ou aussi les deux règles de calcul du moteur (la solidité égale au nombre de triangles autour du fil ; une unité d'usure par battement). Dot lui a posé la question le 7 décembre, dans leur discussion.
 2. Le bain comme loi, par la voie de la section C.5 : ce qui, près d'une structure, forme ou garde des appuis ; et la preuve que tout fil pleinement désigné finit par céder.
 3. Le compte, principe par principe, pour la trame avec usure.
 4. La cadence du cœur face à la loi de frein de C-148c.
@@ -235,14 +237,16 @@ Ses quatorze corrections, toutes reprises. La lecture de R3 attribuait à A ce q
 
 Ses quatre déclarations à porter en tête, reprises à la section 529 : le choix de sens fait en corrigeant le programme ; la reprise instantanée par règle ; l'arrondi écrit dans le seul second scellé ; le théorème, qui est celui de la littérature.
 
-Ce qu'elle n'a pas refait : Maubach et Traxler, non lus ; mes nombres de R2 tirage pour tirage ; la variété aux 23 battements de R2 ; la reproduction de Dot. Elle n'a relu ni le texte corrigé de ce carnet, ni la section 1 bis du fichier Lean.
+Ce qu'elle n'a pas refait : Maubach et Traxler, non lus ; mes nombres de R2 tirage pour tirage ; la variété aux 23 battements de R2 ; la reproduction de Dot, que personne n'a vérifiée.
 
-Son verdict : les mesures sont justes et reproduites ; le théorème de progression est vrai, mais il vient de la littérature ; le statut [T, sous condition] tient pour les points 1, 2 et 4 une fois les hypothèses écrites, et pour le point 3 avec la preuve complétée.
+Son verdict : les mesures sont justes et reproduites ; le théorème de progression est vrai, mais il vient de la littérature. La portée que je lui donnais, la lecture de R3 et la section 538 allaient bien au-delà de l'établi : R3 n'obtient pas la phrase de l'auteur, et Lean ne vérifiait que l'arithmétique de la chaîne. Le statut [T, sous condition] tient pour les points 1, 2 et 4 une fois les hypothèses écrites, et pour le point 3 avec la preuve complétée.
+
+**Deuxième passage**, en lecture seule, sur le texte corrigé, la section 1 bis du fichier Lean et les textes de synthèse : `calculs/x51_contre_audit_2_rapport.md`. Les quatorze corrections sont reprises fidèlement, et la section 1 bis dit ce que le tableau de la section 536 lui fait dire. Huit corrections de plus, toutes reprises : la reproduction de Dot ne doit pas être écrite comme un fait ; une règle seulement monotone ne fixe pas les durées 6, 4, 8 (section 538) ; c'est la solidité totale, non le soutien, qui doit rester bornée (section 535) ; l'hypothèse d'une solidité fixée une fois manquait dans trois textes de synthèse ; ce qui reste hors du fichier Lean n'était pas tout dit (section 536) ; l'énoncé sur la dimension est abstrait ; deux retouches de mots. Non contrôlé à ce second passage : les sections 530, 537 et 540, et les heures du point 14 de la section 529.
 
 ## 542. Pièces
 
 Scellés : `calculs/x51_le_cycle_sans_date_dans_la_trame_prediction.txt`, `calculs/x51_le_verrou_de_progression_prediction.txt`.
 Programmes : `calculs/x51_usure.py`, `calculs/x51_verrou.py`. Sorties : `calculs/x51_usure_R0_R1.out`, `calculs/x51_usure_R2.out`, `calculs/x51_usure_R3.out`, `calculs/x51_verrou.out`. Les trois sorties du premier scellé se régénèrent à l'identique avec le programme versé.
 Lean : `calculs/lean_x51/ChaineLogique.lean`, `calculs/lean_x51/controle.sh`, `calculs/lean_x51/controle.out`.
-Contre-audit : `calculs/x51_contre_audit_rapport.md`, `calculs/x51_contre_audit/`.
+Contre-audit : `calculs/x51_contre_audit_rapport.md`, `calculs/x51_contre_audit_2_rapport.md`, `calculs/x51_contre_audit/`.
 Non versés : le récit de l'auteur à Dot (au dossier du Projet) ; les échanges avec Dot ; ses archives.
