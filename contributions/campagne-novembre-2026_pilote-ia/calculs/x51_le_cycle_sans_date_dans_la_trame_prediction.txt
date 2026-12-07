@@ -1,0 +1,62 @@
+X-51 — PRÉDICTION SCELLÉE AVANT CALCUL
+Le cycle sans date imposée dans le tissu étendu : chaque liant porte sa solidité, la poussée de la mitose l'use
+
+Écrite par le pilote IA (Claude) le 7 décembre 2026, avant tout calcul de X-51. Aucun programme x51 n'existe à cet
+instant.
+
+CE QUE J'AI VU AVANT DE SCELLER
+- X-50 et son contre-audit : la capture et la libération y étaient imposées à date fixe ; « le cycle n'est pas
+  obtenu, il est commandé ».
+- Le carnet du 12 et 13 novembre : C-140c (usure : chaque refus use le lien, il cède quand l'usure atteint son
+  soutien, le nombre de triangles qui le contiennent ; cycle sans espace), C-141c (espace sous usure, degré non
+  stabilisé, sans libération), C-143 à C-145 (loi de dose), C-147c (loi en 1/r d'une grandeur conservée).
+- Le master : tome V343, section 2 (« freinage progressif à l'arête, au triangle, au tétraèdre · calcification qui
+  fige · paroxysme de la calcification qui provoque l'effet inverse · effondrement · libération de la mitose »), et
+  la section C.5 (« La calcification (masse-avec-l'âge) = accumulation de liens, pas durcissement par lien »).
+- Dans la discussion de l'auteur avec Dot (après le 3 décembre) : le récit de la mécanique écrit par l'auteur, les
+  réponses de Dot et ses deux essais (ordre de fermeture). Aucun de leurs nombres n'est repris ici.
+- Aucun calcul d'usure sur la trame 3-2-1, ni de moi ni d'un autre à ma connaissance.
+
+LE MOTEUR (règles posées par moi ; la lecture des phrases de l'auteur est la mienne)
+- Trame de la bissection généalogique 3-2-1 (C-136c), depuis un tétraèdre. Une horloge commune : au battement t,
+  toute cellule de niveau inférieur à t tente de se diviser, autant de fois que la règle le permet.
+- Un fil ne peut céder que si toutes les cellules qui le portent le désignent (conformité).
+- Chaque fil désigné porte une solidité S, fixée quand toutes ses cellules le désignent pour la première fois, et
+  une usure u, nulle au départ. À chaque battement où il est demandé et ne cède pas, u augmente de 1 : c'est la
+  poussée de la mitose empêchée. Il cède de lui-même au premier battement où u ≥ S. Aucune date n'est imposée.
+- S = a × (soutien du fil) + x. Le soutien est le nombre de triangles qui contiennent le fil (sa valence, plus un au
+  bord) : c'est la « quantité de liens » autour de lui. x est un durcissement supplémentaire (le bain).
+  Lectures : a = 1 (une unité d'usure par battement et par fil, témoin proposé par Dot) ; a = 1/2 (une unité par
+  porteur du fil, convention de C-140c) ; a = 0 (vide sans solidité propre, pour isoler le durcissement).
+
+ÉPREUVES ET PRÉDICTIONS
+R0 [contrôle]. a = 0, x = 0 : la trame libre, 2^t cellules.
+R1. a = 1, puis a = 1/2, x = 0, jusqu'à 2^15 cellules au moins.
+  U1. Aucun blocage définitif : tout fil finit par céder.
+  U2. Le tissu est la trame libre au ralenti : à chaque battement où toutes les cellules ont le même niveau g, il a
+      2^g cellules ; degré maximal 26 ; distances entre fondateurs 2, 4, 8, 16 aux niveaux 3, 6, 9, 12.
+  U3. L'écart de niveau entre cellules (maximum moins minimum) ne dépasse jamais 3.
+  U4. Cadence (niveaux par battement), une fois le régime établi : entre 1/8 et 1/6 pour a = 1 ; entre 1/4,5 et
+      1/3,5 pour a = 1/2. J'attends des valences 6, 4 et 8 aux trois temps du battement ; je n'en suis pas sûr.
+R2. a = 0 ; chaque fil est durci avec la probabilité q (x = 6), sinon x = 0 ; q = 0,05 ; 0,2 ; 0,5 ; tirage fixé par
+    le fil lui-même (fonction de hachage, graine écrite au programme). Jusqu'à 2^16 cellules ou 150 battements.
+  U5. Le contrôle de variété par les liens passe à chaque battement contrôlé (tant qu'il y a moins de 20 000 cellules).
+  U6. Aucun blocage définitif.
+  U7. Cadence : entre 0,35 et 0,75 pour q = 0,05 ; entre 0,17 et 0,40 pour q = 0,2 ; entre 0,143 et 0,22 pour q = 0,5.
+  U8. L'écart de niveau reste inférieur ou égal à 10 quand le niveau moyen atteint 15 ; le degré maximal ne dépasse
+      pas 80 ; le rapport ln N / ln (distance entre fondateurs) finit entre 2,6 et 3,4.
+R3. a = 0 ; deux fils durcis seulement, A (x = 3) et B (x = 12), au niveau 12, à plusieurs distances (comptées en
+    contacts entre leurs bouts) ; témoins : A seul, B seul. On suit la région de A (les cellules du niveau 12 qui
+    touchent un bout de A) et l'on note le battement où toute sa descendance a rattrapé l'horloge.
+  U9. A seul : rattrapage à 12 + 4, à un battement près.
+  U10. B à deux contacts au plus de A : la région de A ne rattrape qu'à la libération de B (12 + 13, à un battement
+       près). B à six contacts ou plus : A rattrape comme s'il était seul. Entre les deux, je ne sais pas.
+  Si U10 tient, une région durcie dure plus longtemps près d'une autre qui dure : ce serait la phrase de l'auteur,
+  « la structure complète qui ajoute de la pression donc de la solidité », obtenue sans être posée.
+
+CE QUE CELA ÉTABLIRAIT, ET CE QUE CELA N'ÉTABLIRAIT PAS
+Au mieux : que le cycle de l'auteur (blocage par la fermeture, usure par la poussée, libération, reprise) tourne dans
+le tissu étendu sans date imposée, que le tissu reste un espace quelles que soient les solidités, et qu'une durée de
+vie y dépend de la structure voisine. La solidité supplémentaire x reste tirée au hasard ou posée : le bain n'est
+pas modélisé. Rien n'est confronté à une mesure. Aucun verrou ne bouge de ce seul fait.
+TOE démontrée : NON (état à ce jour). Portes physiques : 0/7.
