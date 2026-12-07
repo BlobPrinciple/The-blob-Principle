@@ -1,0 +1,8 @@
+base : 4096 cellules ; A à 2 contacts du bord ; distances disponibles : {0: 14, 1: 86, 2: 147, 3: 155, 4: 165, 5: 90, 6: 62, 7: 46, 8: 29, 9: 11, 10: 6, 11: 3, 12: 1}
+A seul                  : région 90 cellules ; durcis cédés (battement, S) [(15, 2)] ; région rattrapée au battement 15 ; retard par battement 13:6 14:18 15:0 16:0 17:0 18:0 19:0
+B seul (0 contact)      : région 90 cellules ; durcis cédés (battement, S) [(19, 6)] ; région rattrapée au battement 19 ; retard par battement 13:6 14:12 15:34 16:98 17:174 18:358 19:0
+A et B à 0 contact(s)   : région 90 cellules ; durcis cédés (battement, S) [(15, 2), (19, 6)] ; région rattrapée au battement 19 ; retard par battement 13:12 14:26 15:34 16:98 17:174 18:358 19:0
+A et B à 1 contact(s)   : région 90 cellules ; durcis cédés (battement, S) [(15, 2), (19, 6)] ; région rattrapée au battement 19 ; retard par battement 13:6 14:20 15:10 16:34 17:64 18:138 19:0
+A et B à 2 contact(s)   : région 90 cellules ; durcis cédés (battement, S) [(15, 2), (19, 6)] ; région rattrapée au battement 15 ; retard par battement 13:6 14:18 15:0 16:0 17:0 18:0 19:0
+A et B à 3 contact(s)   : région 90 cellules ; durcis cédés (battement, S) [(15, 2), (19, 6)] ; région rattrapée au battement 15 ; retard par battement 13:6 14:18 15:0 16:0 17:0 18:0 19:0
+A et B à 4 contact(s)   : région 90 cellules ; durcis cédés (battement, S) [(15, 2), (19, 6)] ; région rattrapée au battement 15 ; retard par battement 13:6 14:18 15:0 16:0 17:0 18:0 19:0

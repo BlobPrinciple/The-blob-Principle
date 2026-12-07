@@ -1,0 +1,24 @@
+X-51 — le cycle sans date imposée dans la trame ; épreuves : R3
+====================================================================================================
+R3 — a = 0 ; deux fils durcis au niveau 12 : A (x = 2) et B (x = 6) ; les autres x = 0
+  ÉCART AU SCELLÉ : le scellé annonçait x = 3 et x = 12 ; il faudrait 2^25 cellules. Durées réduites à 2 et 6.
+  220 fils désignés sans bout au bord ; A = (21, 233), à 2 contacts du bord ; distances disponibles de A aux autres : {0: 14, 1: 70, 2: 78, 3: 36, 4: 16, 5: 4, 6: 1}
+  région de A : 90 cellules du niveau 12 qui touchent un bout de A
+  A seul                       | fils durcis cédés (battement, solidité) : [(15, 2)] | région de A rattrapée au battement : 15
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/6  14:18/18  15:0/0  16:0/0  17:0/0  18:0/0  19:0/0  20:0/0
+  B seul (à 0 contact(s) de A) | fils durcis cédés (battement, solidité) : [(19, 6)] | région de A rattrapée au battement : 19
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/6  14:12/18  15:30/66  16:78/210  17:132/402  18:258/882  19:0/0  20:0/0
+  A et B à 0 contact(s)        | fils durcis cédés (battement, solidité) : [(15, 2), (19, 6)] | région de A rattrapée au battement : 19
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:12/12  14:30/36  15:30/66  16:78/210  17:132/402  18:258/882  19:0/0  20:0/0
+  A et B à 1 contact(s)        | fils durcis cédés (battement, solidité) : [(15, 2), (19, 6)] | région de A rattrapée au battement : 19
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/12  14:18/36  15:0/66  16:0/210  17:6/402  18:24/882  19:0/0  20:0/0
+  A et B à 2 contact(s)        | fils durcis cédés (battement, solidité) : [(15, 2), (19, 6)] | région de A rattrapée au battement : 15
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/12  14:18/36  15:0/66  16:0/210  17:0/402  18:0/882  19:0/0  20:0/0
+  A et B à 3 contact(s)        | fils durcis cédés (battement, solidité) : [(15, 2), (19, 6)] | région de A rattrapée au battement : 15
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/12  14:18/36  15:0/66  16:0/210  17:0/402  18:0/874  19:0/0  20:0/0
+  A et B à 4 contact(s)        | fils durcis cédés (battement, solidité) : [(15, 2), (19, 6)] | région de A rattrapée au battement : 15
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/12  14:18/36  15:0/66  16:0/210  17:0/402  18:0/874  19:0/0  20:0/0
+  A et B à 5 contact(s)        | fils durcis cédés (battement, solidité) : [(15, 2), (19, 6)] | région de A rattrapée au battement : 15
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/12  14:18/36  15:0/66  16:0/210  17:0/402  18:0/866  19:0/0  20:0/0
+  A et B à 6 contact(s)        | fils durcis cédés (battement, solidité) : [(15, 2), (19, 6)] | région de A rattrapée au battement : 15
+      battement : cellules en retard dans la région de A / dans tout le tissu : 13:6/12  14:18/36  15:0/66  16:0/210  17:0/402  18:0/866  19:0/0  20:0/0

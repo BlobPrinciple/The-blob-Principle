@@ -1,0 +1,16 @@
+Kuhn, niveau 1 : 2 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 2 : 4 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 3 : 8 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 4 : 16 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 5 : 32 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 6 : 64 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 7 : 128 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 8 : 256 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+Kuhn, niveau 9 : 512 simplexes ; mêmes simplexes que Stevenson type 0 : True ; mêmes fils désignés : True
+L1 soutien                      :  67 battements,  17836 cellules, niveaux 14 à 33 ; C1 83722 contrôles, 0 exceptions ; C2 240782 contrôles, 0 exceptions (écart de niveau ≥ 2 : 0) ; formes 3 ; degré 26 ; plus longue attente du niveau minimal 8 (plus grande solidité cédée 8) ; variété True
+L5 6 avec p = 0,5               :  73 battements,  18345 cellules, niveaux 12 à 27 ; C1 4332 contrôles, 0 exceptions ; C2 224101 contrôles, 0 exceptions (écart de niveau ≥ 2 : 0) ; formes 3 ; degré 26 ; plus longue attente du niveau minimal 7 (plus grande solidité cédée 6) ; variété True
+L6 uniforme 0 à 12              : 114 battements,  12654 cellules, niveaux 12 à 21 ; C1 7819 contrôles, 0 exceptions ; C2 330956 contrôles, 0 exceptions (écart de niveau ≥ 2 : 0) ; formes 3 ; degré 26 ; plus longue attente du niveau minimal 11 (plus grande solidité cédée 12) ; variété True
+L7 40 avec p = 0,1              : 125 battements,  22237 cellules, niveaux 9 à 60 ; C1 402 contrôles, 0 exceptions ; C2 935037 contrôles, 0 exceptions (écart de niveau ≥ 2 : 0) ; formes 3 ; degré 26 ; plus longue attente du niveau minimal 41 (plus grande solidité cédée 40) ; variété True
+A1 bord libre, intérieur 15     :  15 battements,  16976 cellules, niveaux 9 à 15 ; C1 1166 contrôles, 0 exceptions ; C2 75570 contrôles, 0 exceptions (écart de niveau ≥ 2 : 0) ; formes 3 ; degré 26 ; plus longue attente du niveau minimal 1 (plus grande solidité cédée 0) ; variété True
+A2 S = 3 × niveau               : 275 battements,  16384 cellules, niveaux 14 à 14 ; C1 606216 contrôles, 0 exceptions ; C2 1123820 contrôles, 0 exceptions (écart de niveau ≥ 2 : 0) ; formes 3 ; degré 26 ; plus longue attente du niveau minimal 39 (plus grande solidité cédée 39) ; variété True
+A3 piège local 60, ailleurs 0   :  15 battements,  13572 cellules, niveaux 6 à 15 ; C1 180 contrôles, 0 exceptions ; C2 56450 contrôles, 0 exceptions (écart de niveau ≥ 2 : 0) ; formes 3 ; degré 26 ; plus longue attente du niveau minimal 1 (plus grande solidité cédée 0) ; variété True

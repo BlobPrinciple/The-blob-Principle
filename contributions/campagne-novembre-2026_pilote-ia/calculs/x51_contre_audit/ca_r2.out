@@ -1,0 +1,9 @@
+q = 0.05 graine 0 : 19 battements, 76268 cellules, cadence 0.90, écart à moyenne 15 : 11, degré 26, ln N / ln d = 3.34, fils durcis cédés 52
+q = 0.05 graine 1 : 20 battements, 108215 cellules, cadence 0.82, écart à moyenne 15 : 8, degré 26, ln N / ln d = 3.26, fils durcis cédés 73
+q = 0.05 graine 2 : 20 battements, 116362 cellules, cadence 0.90, écart à moyenne 15 : 9, degré 26, ln N / ln d = 3.06, fils durcis cédés 88
+q = 0.20 graine 0 : 43 battements, 110010 cellules, cadence 0.47, écart à moyenne 15 : 21, degré 26, ln N / ln d = 2.88, fils durcis cédés 1980
+q = 0.20 graine 1 : 44 battements, 120839 cellules, cadence 0.38, écart à moyenne 15 : 23, degré 26, ln N / ln d = 2.82, fils durcis cédés 2136
+q = 0.20 graine 2 : 43 battements, 142596 cellules, cadence 0.50, écart à moyenne 15 : 15, degré 26, ln N / ln d = 2.75, fils durcis cédés 2635
+q = 0.50 graine 0 : 79 battements, 76357 cellules, cadence 0.19, écart à moyenne 15 : 13, degré 26, ln N / ln d = 2.81, fils durcis cédés 5642
+q = 0.50 graine 1 : 74 battements, 75587 cellules, cadence 0.17, écart à moyenne 15 : 10, degré 26, ln N / ln d = 2.83, fils durcis cédés 5279
+q = 0.50 graine 2 : 79 battements, 79815 cellules, cadence 0.21, écart à moyenne 15 : 14, degré 26, ln N / ln d = 2.72, fils durcis cédés 5965

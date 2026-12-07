@@ -1,0 +1,65 @@
+X-51 — le cycle sans date imposée dans la trame ; épreuves : R0 R1
+====================================================================================================
+R0 [contrôle] — a = 0, x = 0 : la trame libre
+  battement 12 : 4096 cellules, niveaux 12 à 12, 969 sommets, degré maximal 26, distances entre fondateurs [16]
+====================================================================================================
+R1 — S = 1/1 × soutien, x = 0 (aucune date imposée)
+  battements : 75 ; cellules : 36262 ; niveaux 15 à 37 ; écart de niveau maximal sur toute l'histoire : 22
+  fils encore en attente à la fin : 6289
+  battements où toutes les cellules ont le même niveau g :
+    battement | g | cellules | 2^g | sommets | degré max | distances entre fondateurs
+            3 |  1 |        2 |      2 |
+            5 |  2 |        4 |      4 |
+            8 |  3 |        8 |      8 |      10 |         9 | [2]
+  [lecture ajoutée] battement où le niveau minimal atteint g, et durée du niveau :
+    g=1:t=3(+3)  g=2:t=5(+2)  g=3:t=8(+3)  g=4:t=12(+4)  g=5:t=16(+4)  g=6:t=21(+5)  g=7:t=27(+6)  g=8:t=31(+4)  g=9:t=39(+8)  g=10:t=45(+6)  g=11:t=49(+4)  g=12:t=57(+8)  g=13:t=63(+6)  g=14:t=67(+4)  g=15:t=75(+8)
+  [lecture ajoutée] niveaux des cellules selon leur profondeur (contacts entre le bord et le plus proche de ses porteurs) :
+    profondeur | cellules | niveau min | moyen | max
+             0 |    16490 |         15 | 15.75 |  37
+             1 |    10532 |         15 | 15.02 |  17
+             2 |     5880 |         15 | 15.00 |  15
+             3 |     2640 |         15 | 15.00 |  15
+             4 |      696 |         15 | 15.00 |  15
+             5 |       24 |         15 | 15.00 |  15
+    degré maximal 26 ; 7880 sommets
+  fils qui ont cédé, par temps du battement, valence, bord, solidité : nombre, et durées de blocage constatées
+    temps 1 | valence  1 | bord      | solidité  2 |     140 | durées (battements : nombre) {2: 140}
+    temps 1 | valence  2 | bord      | solidité  3 |      35 | durées (battements : nombre) {3: 35}
+    temps 1 | valence  4 | bord      | solidité  5 |    1022 | durées (battements : nombre) {5: 1022}
+    temps 1 | valence  8 | intérieur | solidité  8 |    1860 | durées (battements : nombre) {8: 1860}
+    temps 2 | valence  1 | bord      | solidité  2 |     126 | durées (battements : nombre) {2: 126}
+    temps 2 | valence  2 | bord      | solidité  3 |    1126 | durées (battements : nombre) {3: 1126}
+    temps 2 | valence  4 | intérieur | solidité  4 |    2106 | durées (battements : nombre) {4: 2106}
+    temps 3 | valence  1 | bord      | solidité  2 |      95 | durées (battements : nombre) {2: 95}
+    temps 3 | valence  3 | bord      | solidité  4 |     670 | durées (battements : nombre) {4: 670}
+    temps 3 | valence  6 | intérieur | solidité  6 |     696 | durées (battements : nombre) {6: 696}
+====================================================================================================
+R1 — S = 1/2 × soutien, x = 0 (aucune date imposée)
+  battements : 39 ; cellules : 34480 ; niveaux 15 à 38 ; écart de niveau maximal sur toute l'histoire : 23
+  fils encore en attente à la fin : 6095
+  battements où toutes les cellules ont le même niveau g :
+    battement | g | cellules | 2^g | sommets | degré max | distances entre fondateurs
+            2 |  1 |        2 |      2 |
+            3 |  2 |        4 |      4 |
+  [lecture ajoutée] battement où le niveau minimal atteint g, et durée du niveau :
+    g=1:t=2(+2)  g=2:t=3(+1)  g=3:t=5(+2)  g=4:t=7(+2)  g=5:t=9(+2)  g=6:t=12(+3)  g=7:t=15(+3)  g=8:t=17(+2)  g=9:t=21(+4)  g=10:t=24(+3)  g=11:t=26(+2)  g=12:t=30(+4)  g=13:t=33(+3)  g=14:t=35(+2)  g=15:t=39(+4)
+  [lecture ajoutée] niveaux des cellules selon leur profondeur (contacts entre le bord et le plus proche de ses porteurs) :
+    profondeur | cellules | niveau min | moyen | max
+             0 |    14804 |         15 | 15.31 |  38
+             1 |    10436 |         15 | 15.00 |  16
+             2 |     5880 |         15 | 15.00 |  15
+             3 |     2640 |         15 | 15.00 |  15
+             4 |      696 |         15 | 15.00 |  15
+             5 |       24 |         15 | 15.00 |  15
+    degré maximal 26 ; 7220 sommets
+  fils qui ont cédé, par temps du battement, valence, bord, solidité : nombre, et durées de blocage constatées
+    temps 1 | valence  1 | bord      | solidité  1 |     138 | durées (battements : nombre) {1: 138}
+    temps 1 | valence  2 | bord      | solidité  2 |      33 | durées (battements : nombre) {2: 33}
+    temps 1 | valence  4 | bord      | solidité  3 |     930 | durées (battements : nombre) {3: 930}
+    temps 1 | valence  8 | intérieur | solidité  4 |    1860 | durées (battements : nombre) {4: 1860}
+    temps 2 | valence  1 | bord      | solidité  1 |     114 | durées (battements : nombre) {1: 114}
+    temps 2 | valence  2 | bord      | solidité  2 |     796 | durées (battements : nombre) {2: 796}
+    temps 2 | valence  4 | intérieur | solidité  2 |    2042 | durées (battements : nombre) {2: 2042}
+    temps 3 | valence  1 | bord      | solidité  1 |      77 | durées (battements : nombre) {1: 77}
+    temps 3 | valence  3 | bord      | solidité  2 |     544 | durées (battements : nombre) {2: 544}
+    temps 3 | valence  6 | intérieur | solidité  3 |     682 | durées (battements : nombre) {3: 682}

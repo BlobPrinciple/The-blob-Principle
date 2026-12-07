@@ -1853,3 +1853,24 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-50 (programme : recalcul de la borne de Dot, dix-huit états) | `x50_valence_du_fil_capture.py` | 2 419 |
 | X-50 (sortie : P1, P2, P3, P4, P6, P7) | `x50_variete_scission.out` | 5 281 |
 | X-50 (programme : contrôle de variété par les liens, témoins, scission de sommet, trame, naissance dans la cellule) | `x50_variete_scission.py` | 18 806 |
+| X-51 (des maillons de logique pure devant Lean 4 : énoncés, script de contrôle, sortie) | `lean_x51/ChaineLogique.lean` | 17 846 |
+| X-51 (des maillons de logique pure devant Lean 4 : énoncés, script de contrôle, sortie) | `lean_x51/controle.out` | 2 383 |
+| X-51 (des maillons de logique pure devant Lean 4 : énoncés, script de contrôle, sortie) | `lean_x51/controle.sh` | 4 512 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_moteur.py` | 4 349 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_r1.out` | 750 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_r1.py` | 1 834 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_r2.out` | 1 329 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_r2.py` | 2 135 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_r3.out` | 1 524 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_r3.py` | 3 217 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_verrou.out` | 3 095 |
+| X-51 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x51_contre_audit/ca_verrou.py` | 6 999 |
+| X-51 (contre-audit indépendant : rapport) | `x51_contre_audit_rapport.md` | 19 657 |
+| X-51 (premier scellé : le cycle sans date imposée dans la trame, R0 à R3 ; poussé avant calcul) | `x51_le_cycle_sans_date_dans_la_trame_prediction.txt` | 5 571 |
+| X-51 (second scellé : le verrou de progression et les formes ; poussé avant calcul) | `x51_le_verrou_de_progression_prediction.txt` | 4 550 |
+| X-51 (programme : trame 3-2-1 avec solidité et usure, épreuves R0 à R3) | `x51_usure.py` | 17 653 |
+| X-51 (sortie : R0, contrôle ; R1, usure proportionnelle au soutien) | `x51_usure_R0_R1.out` | 5 446 |
+| X-51 (sortie : R2, durcissement tiré au hasard) | `x51_usure_R2.out` | 10 213 |
+| X-51 (sortie : R3, deux fils durcis ; écart au scellé déclaré) | `x51_usure_R3.out` | 3 263 |
+| X-51 (sortie : C1 à C5, sept lois) | `x51_verrou.out` | 10 118 |
+| X-51 (programme : contrôles du verrou de progression et des formes, sept lois de solidité) | `x51_verrou.py` | 9 683 |

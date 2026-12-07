@@ -1,0 +1,54 @@
+== outils
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+== empreinte
+93cd74b1a945b5c7bde9b30e3af35bc26fe272e63c4e7df69be599a5a10e15b1  ChaineLogique.lean
+== 1. Lean compile les enonces et les preuves
+'X51.boucle_ssi' depends on axioms: [propext, Quot.sound]
+'X51.premiere_fermeture' depends on axioms: [propext, Quot.sound]
+'X51.dimension_trois' does not depend on any axioms
+'X51.boucle_ensuite' depends on axioms: [propext, Quot.sound]
+'X51.une_a_une' depends on axioms: [propext, Quot.sound]
+'X51.tous_lies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X51.jamais_lie_a_soi' depends on axioms: [propext, Quot.sound]
+'X51.pas_trois_porteurs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X51.premiere_fermeture_avec_liens' depends on axioms: [propext]
+'X51.generation_2_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X51.expansion' depends on axioms: [propext, Quot.sound]
+'X51.a_g_contacts_du_premier' depends on axioms: [propext, Quot.sound]
+'X51.cube_sous_exponentielle' depends on axioms: [propext, Quot.sound]
+'X51.exp_bat_poly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X51.pas_de_dimension_finie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'X51.borne_de_Dot' does not depend on any axioms
+'X51.borne_atteinte' does not depend on any axioms
+lean ChaineLogique : code 0
+== 2. mots interdits (attendu : 0 partout)
+sorry : 0
+native_decide : 0
+axiom : 0
+unsafe : 0
+implemented_by : 0
+extern : 0
+opaque : 0
+== 3. rejeu par le verificateur de Lean
+leanchecker : code 0
+== 4. enonces modifies : la preuve ne doit plus passer (code 1). Passe (code 0) : l'enonce intact
+intact_recopie : code 0
+boucle_a_deux_porteurs : code 1
+fermeture_des_la_generation_1 : code 1
+fermeture_a_huit_porteurs : code 1
+une_a_une_sans_triangle : code 1
+heritage_sans_les_soeurs : code 1
+trois_porteurs_a_la_generation_1 : code 1
+generation_2_a_cinq_porteurs : code 1
+un_porteur_lie_a_lui_meme : code 1
+expansion_trop_forte : code 1
+expansion_si_les_contacts_se_rompent : code 1
+expansion_sans_contact_a_la_naissance : code 1
+polynome_qui_gagne : code 1
+cube_trop_tot : code 1
+dimension_finie_sans_la_mitose : code 1
+borne_de_Dot_a_une_cellule : code 1
+borne_de_Dot_a_deux_coupes : code 1
+borne_atteinte_a_trois : code 1
+regle_sans_la_fille_2 : code 1
+== fin

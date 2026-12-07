@@ -1,0 +1,102 @@
+X-51 — le verrou de progression et les formes (second scellé)
+====================================================================================================
+----------------------------------------------------------------------------------------------------
+L1 — S = soutien (R1, a = 1)
+  battements : 63 ; cellules : 9774 ; porteurs : 2431 ; niveaux 13 à 31 ; écart de niveau maximal : 18
+  C1  cellules de niveau minimal contrôlées : 47626 ; exceptions : 0
+  C2  couples (cellule, voisine par une face contenant son fil désigné) contrôlés : 147080 ; exceptions : 0
+  C3  formes rencontrées sur toute l'histoire : 3 ; au plus 3 à un même battement
+        longueurs au carré, rapportées à la plus grande : (0.25, 0.5, 0.5, 0.75, 0.75, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.333333333, 0.333333333, 0.333333333, 0.666666667, 0.666666667, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.375, 0.375, 0.375, 0.5, 0.5, 1.0)
+  C4  degré maximal sur toute l'histoire : 26
+  C5  [non prédit] cellules dont une cellule autour du fil désigné sort de la règle : 3910
+  montée du niveau minimal : dernier niveau atteint 13 au battement 63 ; plus longue attente entre deux montées : 8
+  niveau minimal g atteint au battement t (durée du niveau) : g=1:t=3(+3)  g=2:t=5(+2)  g=3:t=8(+3)  g=4:t=12(+4)  g=5:t=16(+4)  g=6:t=21(+5)  g=7:t=27(+6)  g=8:t=31(+4)  g=9:t=39(+8)  g=10:t=45(+6)  g=11:t=49(+4)  g=12:t=57(+8)  g=13:t=63(+6)
+  variété à la fin (contrôle par les liens) : oui ; faces max 2 ; Euler 1
+----------------------------------------------------------------------------------------------------
+L2 — S = moitié du soutien, arrondie au-dessus (R1, a = 1/2)
+  battements : 33 ; cellules : 9234 ; porteurs : 2195 ; niveaux 13 à 32 ; écart de niveau maximal : 19
+  C1  cellules de niveau minimal contrôlées : 28501 ; exceptions : 0
+  C2  couples (cellule, voisine par une face contenant son fil désigné) contrôlés : 75192 ; exceptions : 0
+  C3  formes rencontrées sur toute l'histoire : 3 ; au plus 3 à un même battement
+        longueurs au carré, rapportées à la plus grande : (0.25, 0.5, 0.5, 0.75, 0.75, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.333333333, 0.333333333, 0.333333333, 0.666666667, 0.666666667, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.375, 0.375, 0.375, 0.5, 0.5, 1.0)
+  C4  degré maximal sur toute l'histoire : 26
+  C5  [non prédit] cellules dont une cellule autour du fil désigné sort de la règle : 878
+  montée du niveau minimal : dernier niveau atteint 13 au battement 33 ; plus longue attente entre deux montées : 4
+  niveau minimal g atteint au battement t (durée du niveau) : g=1:t=2(+2)  g=2:t=3(+1)  g=3:t=5(+2)  g=4:t=7(+2)  g=5:t=9(+2)  g=6:t=12(+3)  g=7:t=15(+3)  g=8:t=17(+2)  g=9:t=21(+4)  g=10:t=24(+3)  g=11:t=26(+2)  g=12:t=30(+4)  g=13:t=33(+3)
+  variété à la fin (contrôle par les liens) : oui ; faces max 2 ; Euler 1
+----------------------------------------------------------------------------------------------------
+L3 — S = 6 avec la probabilité 0,05, sinon 0
+  battements : 17 ; cellules : 33640 ; porteurs : 7723 ; niveaux 9 à 17 ; écart de niveau maximal : 8
+  C1  cellules de niveau minimal contrôlées : 64 ; exceptions : 0
+  C2  couples (cellule, voisine par une face contenant son fil désigné) contrôlés : 133608 ; exceptions : 0
+  C3  formes rencontrées sur toute l'histoire : 3 ; au plus 3 à un même battement
+        longueurs au carré, rapportées à la plus grande : (0.25, 0.5, 0.5, 0.75, 0.75, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.333333333, 0.333333333, 0.333333333, 0.666666667, 0.666666667, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.375, 0.375, 0.375, 0.5, 0.5, 1.0)
+  C4  degré maximal sur toute l'histoire : 26
+  C5  [non prédit] cellules dont une cellule autour du fil désigné sort de la règle : 19627
+  montée du niveau minimal : dernier niveau atteint 9 au battement 15 ; plus longue attente entre deux montées : 7
+  niveau minimal g atteint au battement t (durée du niveau) : g=1:t=1(+1)  g=2:t=2(+1)  g=6:t=9(+7)  g=9:t=15(+6)
+  variété à la fin (contrôle par les liens) : oui ; faces max 2 ; Euler 1
+----------------------------------------------------------------------------------------------------
+L4 — S = 6 avec la probabilité 0,2, sinon 0
+  battements : 31 ; cellules : 18989 ; porteurs : 4795 ; niveaux 10 à 28 ; écart de niveau maximal : 18
+  C1  cellules de niveau minimal contrôlées : 363 ; exceptions : 0
+  C2  couples (cellule, voisine par une face contenant son fil désigné) contrôlés : 207775 ; exceptions : 0
+  C3  formes rencontrées sur toute l'histoire : 3 ; au plus 3 à un même battement
+        longueurs au carré, rapportées à la plus grande : (0.25, 0.5, 0.5, 0.75, 0.75, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.333333333, 0.333333333, 0.333333333, 0.666666667, 0.666666667, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.375, 0.375, 0.375, 0.5, 0.5, 1.0)
+  C4  degré maximal sur toute l'histoire : 26
+  C5  [non prédit] cellules dont une cellule autour du fil désigné sort de la règle : 37774
+  montée du niveau minimal : dernier niveau atteint 10 au battement 31 ; plus longue attente entre deux montées : 7
+  niveau minimal g atteint au battement t (durée du niveau) : g=1:t=1(+1)  g=2:t=2(+1)  g=5:t=9(+7)  g=6:t=12(+3)  g=7:t=15(+3)  g=8:t=21(+6)  g=9:t=25(+4)  g=10:t=31(+6)
+  variété à la fin (contrôle par les liens) : oui ; faces max 2 ; Euler 1
+----------------------------------------------------------------------------------------------------
+L5 — S = 6 avec la probabilité 0,5, sinon 0
+  battements : 73 ; cellules : 17219 ; porteurs : 4163 ; niveaux 12 à 23 ; écart de niveau maximal : 11
+  C1  cellules de niveau minimal contrôlées : 2856 ; exceptions : 0
+  C2  couples (cellule, voisine par une face contenant son fil désigné) contrôlés : 211713 ; exceptions : 0
+  C3  formes rencontrées sur toute l'histoire : 3 ; au plus 3 à un même battement
+        longueurs au carré, rapportées à la plus grande : (0.25, 0.5, 0.5, 0.75, 0.75, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.333333333, 0.333333333, 0.333333333, 0.666666667, 0.666666667, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.375, 0.375, 0.375, 0.5, 0.5, 1.0)
+  C4  degré maximal sur toute l'histoire : 26
+  C5  [non prédit] cellules dont une cellule autour du fil désigné sort de la règle : 19023
+  montée du niveau minimal : dernier niveau atteint 12 au battement 73 ; plus longue attente entre deux montées : 7
+  niveau minimal g atteint au battement t (durée du niveau) : g=1:t=7(+7)  g=2:t=13(+6)  g=3:t=19(+6)  g=4:t=25(+6)  g=5:t=31(+6)  g=6:t=37(+6)  g=7:t=43(+6)  g=8:t=49(+6)  g=9:t=55(+6)  g=10:t=61(+6)  g=11:t=67(+6)  g=12:t=73(+6)
+  variété à la fin (contrôle par les liens) : oui ; faces max 2 ; Euler 1
+----------------------------------------------------------------------------------------------------
+L6 — S tiré uniformément entre 0 et 12
+  battements : 120 ; cellules : 17569 ; porteurs : 4146 ; niveaux 12 à 21 ; écart de niveau maximal : 9
+  C1  cellules de niveau minimal contrôlées : 5849 ; exceptions : 0
+  C2  couples (cellule, voisine par une face contenant son fil désigné) contrôlés : 486414 ; exceptions : 0
+  C3  formes rencontrées sur toute l'histoire : 3 ; au plus 3 à un même battement
+        longueurs au carré, rapportées à la plus grande : (0.25, 0.5, 0.5, 0.75, 0.75, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.333333333, 0.333333333, 0.333333333, 0.666666667, 0.666666667, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.375, 0.375, 0.375, 0.5, 0.5, 1.0)
+  C4  degré maximal sur toute l'histoire : 26
+  C5  [non prédit] cellules dont une cellule autour du fil désigné sort de la règle : 19474
+  montée du niveau minimal : dernier niveau atteint 12 au battement 116 ; plus longue attente entre deux montées : 12
+  niveau minimal g atteint au battement t (durée du niveau) : g=1:t=6(+6)  g=2:t=14(+8)  g=3:t=20(+6)  g=4:t=30(+10)  g=5:t=41(+11)  g=6:t=51(+10)  g=7:t=60(+9)  g=8:t=72(+12)  g=9:t=82(+10)  g=10:t=93(+11)  g=11:t=104(+11)  g=12:t=116(+12)
+  variété à la fin (contrôle par les liens) : oui ; faces max 2 ; Euler 1
+----------------------------------------------------------------------------------------------------
+L7 — S = 40 avec la probabilité 0,1, sinon 0
+  battements : 123 ; cellules : 42756 ; porteurs : 11182 ; niveaux 9 à 54 ; écart de niveau maximal : 46
+  C1  cellules de niveau minimal contrôlées : 859 ; exceptions : 0
+  C2  couples (cellule, voisine par une face contenant son fil désigné) contrôlés : 1193247 ; exceptions : 0
+  C3  formes rencontrées sur toute l'histoire : 3 ; au plus 3 à un même battement
+        longueurs au carré, rapportées à la plus grande : (0.25, 0.5, 0.5, 0.75, 0.75, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.333333333, 0.333333333, 0.333333333, 0.666666667, 0.666666667, 1.0)
+        longueurs au carré, rapportées à la plus grande : (0.375, 0.375, 0.375, 0.5, 0.5, 1.0)
+  C4  degré maximal sur toute l'histoire : 26
+  C5  [non prédit] cellules dont une cellule autour du fil désigné sort de la règle : 320395
+  montée du niveau minimal : dernier niveau atteint 9 au battement 123 ; plus longue attente entre deux montées : 41
+  niveau minimal g atteint au battement t (durée du niveau) : g=1:t=1(+1)  g=2:t=2(+1)  g=5:t=43(+41)  g=6:t=46(+3)  g=7:t=83(+37)  g=8:t=86(+3)  g=9:t=123(+37)
+  variété à la fin (contrôle par les liens) : oui ; faces max 2 ; Euler 1
+====================================================================================================
+BILAN sur les sept lois : C1 86118 contrôles, 0 exception(s) ; C2 2455029 contrôles, 0 exception(s) ; C5 [non prédit] 421081 cellule(s) hors règle
