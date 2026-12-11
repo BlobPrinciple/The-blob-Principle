@@ -3,8 +3,8 @@
  "author": "Rudolphe Mirante",
  "orcid": "0009-0001-0990-7122",
  "doi": "10.5281/zenodo.23188586",
- "version": "1.19",
- "updated": "2026-12-04",
+ "version": "1.20",
+ "updated": "2026-12-11",
  "status": {
   "toe_demonstrated": false,
   "physical_gates_passed": "0/7",
@@ -316,6 +316,32 @@
    "deliverable_en": "Periodic-box campaign beyond 10,000 sweeps (at least two sizes, 8 seeds), L(t)/r_N with error bars and a test of a stop against logarithmic or power-law growth, with the criterion deposited publicly before the measurement; and at least two values of β and of τ; or a proven argument that fixes the limiting length.",
    "open_research": [],
    "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/58",
+   "path_step": "T",
+   "state": "ouvert",
+   "history": [
+    {
+     "date": "2026-12-11",
+     "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/64",
+     "by": "pilote IA du laboratoire (Claude, Anthropic)",
+     "result": "[M] critère déposé d'avance (#58) ; N = 2 500, 1 280 balayages, 4 graines : le spectre dépend de τ (L₁c/r_N = 2,61 à τ = 0,25 ; 2,97 à 0,50 ; 3,95 à 1,00 ; valeurs extrêmes dépendantes de la fenêtre de l'estimateur), aucun effet de β détecté (0,15 à 0,60) ; P1 réfutée (τ = 1,00), P2 réfutée, P3 vérifiée ; L₁c/r_N grossit encore jusqu'à 2 560 balayages (N = 2 500, 8 graines : 3,087 ± 0,020, sans ralentissement détecté) ; N = 5 000, 4 graines : pas d'effet de boîte détecté, [H] dernier accroissement plus faible",
+     "effect": "premier volet : β et τ traités à une durée ; le critère d'arrêt (5 120 → 10 240 balayages) n'est pas encore appliqué, positions sauvegardées pour la reprise ; DEFI-R8 reste ouvert ; DEFI-R9 ouvert ; aucun changement de statut",
+     "result_en": "[M] criterion filed in advance (#58); N = 2,500, 1,280 sweeps, 4 seeds: the spectrum depends on τ (L₁c/r_N = 2.61 at τ = 0.25; 2.97 at 0.50; 3.95 at 1.00; extreme values estimator-window dependent), no effect of β detected (0.15 to 0.60); P1 refuted (τ = 1.00), P2 refuted, P3 holds; L₁c/r_N still grows up to 2,560 sweeps (N = 2,500, 8 seeds: 3.087 ± 0.020, no slowing detected); N = 5,000, 4 seeds: no box effect detected, [H] smaller last increment",
+     "effect_en": "first part: β and τ covered at one duration; the stop criterion (5,120 → 10,240 sweeps) not yet applied, positions saved for resumption; DEFI-R8 stays open; DEFI-R9 opened; no status change"
+    }
+   ],
+   "derived": [
+    "DEFI-R9"
+   ]
+  },
+  {
+   "code": "DEFI-R9",
+   "level": 1,
+   "statement_fr": "τ et la longueur de la condensation viable. En boîte périodique, sous la règle de DEFI-R7, le spectre de la condensation viable dépend de τ à durée égale : à 1 280 balayages, N = 2 500, L₁c/r_N = 2,61 (τ = 0,25), 2,97 (0,50), 3,95 (1,00), sans effet détecté de β (contributions/R8_pilote-ia/NOTE.md). Les valeurs extrêmes touchent les bords de la fenêtre de l'estimateur et l'acceptation varie avec τ. La dépendance en τ survit-elle à une boîte plus grande, à un estimateur sans coupure et à une comparaison à nombre de pas acceptés égal ? Quelle loi L(τ) ?",
+   "statement_en": "τ and the length of viable condensation. In a periodic box, under the DEFI-R7 rule, the spectrum of viable condensation depends on τ at equal duration: at 1,280 sweeps, N = 2,500, L₁c/r_N = 2.61 (τ = 0.25), 2.97 (0.50), 3.95 (1.00), with no detected effect of β (contributions/R8_pilote-ia/NOTE_EN.md). The extreme values touch the edges of the estimator window and acceptance varies with τ. Does the τ dependence survive a larger box, a cutoff-free estimator and a comparison at equal accepted moves? Which law L(τ)?",
+   "deliverable_fr": "Au moins trois valeurs de τ (dont τ ≥ 1), au moins deux tailles dont N ≥ 10 000 pour τ ≥ 1, 4 graines, estimateur dont la fenêtre englobe tout l'excès (ou corrélation dans l'espace réel), comparaison à nombre de pas acceptés égal, critère déposé publiquement avant la mesure ; ou argument démontré liant τ à la longueur.",
+   "deliverable_en": "At least three values of τ (including τ ≥ 1), at least two sizes including N ≥ 10,000 for τ ≥ 1, 4 seeds, an estimator whose window covers the whole excess (or a real-space correlation), comparison at equal accepted moves, criterion publicly filed before the measurement; or a proven argument linking τ to the length.",
+   "open_research": [],
+   "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/63",
    "path_step": "T",
    "state": "ouvert",
    "history": [],

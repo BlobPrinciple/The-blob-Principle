@@ -1,0 +1,30 @@
+N2500_b0.3_t0.5 g=0 t=2560: L1c/rN exact 3.060 | A (grille 64³) 3.070 (-0.4 %) | vides 0.9031 / 0.9031
+N2500_b0.3_t0.5 g=1 t=2560: L1c/rN exact 3.108 | A (grille 64³) 3.132 (-0.8 %) | vides 0.9044 / 0.9044
+N2500_b0.3_t0.5 g=2 t=2560: L1c/rN exact 3.099 | A (grille 64³) 3.120 (-0.7 %) | vides 0.9060 / 0.9060
+N2500_b0.3_t0.5 g=3 t=2560: L1c/rN exact 3.165 | A (grille 64³) 3.180 (-0.5 %) | vides 0.9036 / 0.9036
+N2500_b0.3_t0.5 g=4 t=2560: L1c/rN exact 3.009 | A (grille 64³) 3.024 (-0.5 %) | vides 0.9078 / 0.9078
+N2500_b0.3_t0.5 g=5 t=2560: L1c/rN exact 3.073 | A (grille 64³) 3.092 (-0.6 %) | vides 0.9041 / 0.9041
+N2500_b0.3_t0.5 g=6 t=2560: L1c/rN exact 3.040 | A (grille 64³) 3.057 (-0.5 %) | vides 0.9061 / 0.9061
+N2500_b0.3_t0.5 g=7 t=2560: L1c/rN exact 3.008 | A (grille 64³) 3.020 (-0.4 %) | vides 0.9076 / 0.9076
+N5000_b0.3_t0.5 g=0 t=2560: L1c/rN exact 3.006 | A (grille 64³) 3.033 (-0.9 %) | vides 0.8599 / 0.8599
+N5000_b0.3_t0.5 g=1 t=2560: L1c/rN exact 3.040 | A (grille 64³) 3.065 (-0.8 %) | vides 0.8591 / 0.8591
+N5000_b0.3_t0.5 g=2 t=2560: L1c/rN exact 3.048 | A (grille 64³) 3.077 (-0.9 %) | vides 0.8599 / 0.8599
+N5000_b0.3_t0.5 g=3 t=2560: L1c/rN exact 2.926 | A (grille 64³) 2.953 (-0.9 %) | vides 0.8562 / 0.8562
+N2500_b0.15_t0.5 g=0 t=1280: L1c/rN exact 2.889 | A (grille 64³) 2.905 (-0.6 %) | vides 0.8935 / 0.8935
+N2500_b0.15_t0.5 g=1 t=1280: L1c/rN exact 3.000 | A (grille 64³) 3.017 (-0.6 %) | vides 0.8911 / 0.8911
+N2500_b0.15_t0.5 g=2 t=1280: L1c/rN exact 3.002 | A (grille 64³) 3.024 (-0.8 %) | vides 0.8960 / 0.8960
+N2500_b0.15_t0.5 g=3 t=1280: L1c/rN exact 2.960 | A (grille 64³) 2.971 (-0.4 %) | vides 0.8968 / 0.8968
+N2500_b0.6_t0.5 g=0 t=1280: L1c/rN exact 2.972 | A (grille 64³) 2.985 (-0.4 %) | vides 0.8906 / 0.8906
+N2500_b0.6_t0.5 g=1 t=1280: L1c/rN exact 2.917 | A (grille 64³) 2.930 (-0.4 %) | vides 0.8895 / 0.8895
+N2500_b0.6_t0.5 g=2 t=1280: L1c/rN exact 3.031 | A (grille 64³) 3.052 (-0.7 %) | vides 0.8948 / 0.8948
+N2500_b0.6_t0.5 g=3 t=1280: L1c/rN exact 2.927 | A (grille 64³) 2.942 (-0.5 %) | vides 0.8924 / 0.8924
+N2500_b0.3_t0.25 g=0 t=1280: L1c/rN exact 2.599 | A (grille 64³) 2.614 (-0.6 %) | vides 0.9120 / 0.9120
+N2500_b0.3_t0.25 g=1 t=1280: L1c/rN exact 2.588 | A (grille 64³) 2.605 (-0.7 %) | vides 0.9090 / 0.9090
+N2500_b0.3_t0.25 g=2 t=1280: L1c/rN exact 2.623 | A (grille 64³) 2.640 (-0.7 %) | vides 0.9115 / 0.9115
+N2500_b0.3_t0.25 g=3 t=1280: L1c/rN exact 2.543 | A (grille 64³) 2.563 (-0.8 %) | vides 0.9101 / 0.9101
+N2500_b0.3_t1 g=0 t=1280: L1c/rN exact 3.785 | A (grille 64³) 3.799 (-0.4 %) | vides 0.8433 / 0.8433
+N2500_b0.3_t1 g=1 t=1280: L1c/rN exact 3.929 | A (grille 64³) 3.936 (-0.2 %) | vides 0.8496 / 0.8496
+N2500_b0.3_t1 g=2 t=1280: L1c/rN exact 3.932 | A (grille 64³) 3.951 (-0.5 %) | vides 0.8555 / 0.8555
+N2500_b0.3_t1 g=3 t=1280: L1c/rN exact 4.088 | A (grille 64³) 4.114 (-0.6 %) | vides 0.8400 / 0.8400
+écart relatif L1c : moyenne -0.59 %, max |écart| 0.93 % sur 28 graines
+ACCORD

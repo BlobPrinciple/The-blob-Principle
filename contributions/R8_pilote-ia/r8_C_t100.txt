@@ -1,0 +1,8 @@
+N2500_b0.3_t1 g=0 t=0 0s vides 0.730 L1c/rN 3.461 Smax 1.1 kmax 10
+N2500_b0.3_t1 g=0 t=1280 55s vides 0.843 L1c/rN 3.799 Smax 49.1 kmax 3
+N2500_b0.3_t1 g=1 t=0 0s vides 0.735 L1c/rN 2.109 Smax 1.1 kmax 6
+N2500_b0.3_t1 g=1 t=1280 62s vides 0.850 L1c/rN 3.936 Smax 63.4 kmax 2
+N2500_b0.3_t1 g=2 t=0 0s vides 0.734 L1c/rN 4.370 Smax 1.5 kmax 1
+N2500_b0.3_t1 g=2 t=1280 70s vides 0.856 L1c/rN 3.951 Smax 73.2 kmax 2
+N2500_b0.3_t1 g=3 t=0 0s vides 0.730 L1c/rN 1.821 Smax 1.1 kmax 6
+N2500_b0.3_t1 g=3 t=1280 56s vides 0.840 L1c/rN 4.114 Smax 59.3 kmax 2

@@ -1,0 +1,14 @@
+N5000_b0.3_t0.5 g=0 t=0 0s vides 0.533 L1c/rN 2.019 Smax 1.1 kmax 10
+N5000_b0.3_t0.5 g=0 t=80 2s vides 0.709 L1c/rN 2.762 Smax 13.8 kmax 5
+N5000_b0.3_t0.5 g=0 t=160 7s vides 0.772 L1c/rN 2.803 Smax 24.0 kmax 5
+N5000_b0.3_t0.5 g=0 t=320 20s vides 0.807 L1c/rN 2.815 Smax 37.4 kmax 4
+N5000_b0.3_t0.5 g=0 t=640 54s vides 0.827 L1c/rN 2.853 Smax 44.1 kmax 4
+N5000_b0.3_t0.5 g=0 t=1280 139s vides 0.843 L1c/rN 2.969 Smax 50.6 kmax 4
+N5000_b0.3_t0.5 g=0 t=2560 368s vides 0.860 L1c/rN 3.033 Smax 72.2 kmax 4
+N5000_b0.3_t0.5 g=1 t=0 0s vides 0.535 L1c/rN 2.290 Smax 1.1 kmax 9
+N5000_b0.3_t0.5 g=1 t=80 2s vides 0.703 L1c/rN 2.708 Smax 12.7 kmax 5
+N5000_b0.3_t0.5 g=1 t=160 6s vides 0.766 L1c/rN 2.692 Smax 23.4 kmax 5
+N5000_b0.3_t0.5 g=1 t=320 19s vides 0.794 L1c/rN 2.742 Smax 28.4 kmax 5
+N5000_b0.3_t0.5 g=1 t=640 45s vides 0.818 L1c/rN 2.817 Smax 35.9 kmax 5
+N5000_b0.3_t0.5 g=1 t=1280 122s vides 0.837 L1c/rN 2.970 Smax 52.4 kmax 4
+N5000_b0.3_t0.5 g=1 t=2560 347s vides 0.859 L1c/rN 3.065 Smax 66.1 kmax 4
