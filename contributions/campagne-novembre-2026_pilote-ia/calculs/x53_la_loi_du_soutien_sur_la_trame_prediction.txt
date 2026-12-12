@@ -1,0 +1,66 @@
+X-53, PARTIE C — SCELLÉ : LA LOI DES LONGUEURS DU MASTER PORTÉE SUR LA TRAME
+Prédiction écrite et poussée AVANT le calcul. Claude, pilote IA, 12 décembre 2026, après les deux passes du contre-audit
+sur les parties A et B. Auteur du Blob Principle : Rudolphe Mirante.
+
+D'OÙ VIENT CE CALCUL
+En corrigeant le carnet X-53, j'ai relu le Tome V298 du master (20 juillet 2026). Deux choses que ma première rédaction
+ignorait. (1) CX.1, la tautologie du plongement : si les longueurs sont les distances d'un plongement dans l'espace plat,
+tous les déficits sont nuls ; l'auteur y corrige l'import d'une métrique là où le corpus lit la géométrie sur le graphe.
+Mon contrôle plat de la partie B est cette tautologie. (2) CX.2 : le master pose une loi des longueurs, lue sur le graphe :
+la longueur d'un fil est une fonction décroissante du nombre de triangles qui le contiennent, essayée sur la triangulation
+de Delaunay avec trois familles, 1/(1+κt), exp(−κt), (1+t)^(−κ). Je ne peux donc pas écrire que la loi des longueurs
+manque. La question juste : cette loi, portée sur la trame de la campagne, donne-t-elle une géométrie lisse ?
+Sur la trame, le nombre de triangles qui contiennent un fil intérieur est son soutien (le nombre de cellules autour de lui).
+
+CE QUE J'AI VU AVANT DE SCELLER
+- Les sorties de la partie B : aux battements multiples de 3, les fils de la grille ont un soutien de 4 ou de 8, les
+  diagonales de face un soutien de 4, les grandes diagonales un soutien de 6 ; la loi du rang donne le plat.
+- C-154c (14 novembre) : à fils tous égaux, déficits de +78°, −63°, −204°. Le contre-auditeur a établi que c'est le même tissu.
+- Un raisonnement à la main, fait avant ce scellé, qui donne déjà S1 et S2 : dans une cellule (x0, x1, x2, x3), les fils
+  x0x1 et x2x3 touchent la grande diagonale x0x3 et auraient un soutien de 8, le fil x1x2 un soutien de 4, les diagonales
+  x0x2 et x1x3 un soutien de 4, x0x3 un soutien de 6. Sous une loi du soutien, toutes les cellules sont alors égales ; des
+  déficits nuls exigent les angles dièdres 45°, 90°, 90°, 60°, qui sont ceux du tétraèdre de Kuhn ; ses longueurs
+  demandent à la fois f(8) = f(4) et f(4) = √2·f(8), ce qui est impossible.
+- Aucun programme n'a tourné pour cette partie. Je n'ai calculé aucune des valeurs numériques attendues ci-dessous, sauf S4.
+
+MÉTHODE (programme x53_loi_du_soutien.py, à écrire après ce scellé ; il réutilise la trame de x53_regge_trame.py)
+C1. Battements 9, 12 et 15. Pour chaque cellule (x0, x1, x2, x3), dans l'ordre que donne la règle de division, dont les
+    six fils sont intérieurs : le soutien de chacun des six fils, selon sa place.
+C2. Loi du soutien : longueur = f(soutien). On pose f(4) = 1, f(8) = u, f(6) = v. La cellule a pour longueurs
+    u (x0x1, x2x3), 1 (x1x2, x0x2, x1x3), v (x0x3). Déficits : 2π − 8·θ(x0x1) pour les fils de soutien 8 ;
+    2π − 4·θ(x1x2) et 2π − 4·θ(x0x2) pour les fils de soutien 4 ; 2π − 6·θ(x0x3) pour les grandes diagonales.
+    Recherche, sur tous les (u, v) où le tétraèdre existe, du plus petit « plus grand déficit en valeur absolue ».
+C3. Fils tous égaux (u = v = 1) : les déficits, à comparer à C-154c.
+C4. Les trois familles du master : f(t) = 1/(1+κt), exp(−κt), (1+t)^(−κ), κ de 0 à la limite d'existence du tétraèdre.
+    Pour chacune : la somme des L·ε de la cellule, chaque fil compté pour 1/soutien, divisée par le volume ; les κ où
+    elle change de signe ; à ces κ, le plus grand déficit en valeur absolue.
+C5. Contrôle : sur la trame entière (battement 12), avec les longueurs de la loi du soutien au point trouvé en C2, les
+    déficits calculés par le programme de la partie B redonnent ceux de la cellule type.
+
+MES ATTENTES
+S1. Dans toutes les cellules dont les six fils sont intérieurs : soutien 8 pour x0x1 et x2x3, 4 pour x1x2, 4 pour x0x2
+    et x1x3, 6 pour x0x3. Sans exception, aux trois battements.
+S2. Aucun couple (u, v) n'annule les quatre déficits.
+S3. Le plus petit « plus grand déficit » est supérieur à 10°. Pari, sans calcul : entre 20° et 60°.
+S4. Fils tous égaux : +77,9° (soutien 4), −63,2° (soutien 6), −204,2° (soutien 8).
+S5. Pour chaque famille du master, il existe un κ où la courbure moyenne change de signe. Pari : je n'en suis pas sûr.
+S6. À ce κ, le plus grand déficit en valeur absolue dépasse 10°.
+S7. Sur la valeur de ces κ devant ceux du master (0,140 ; 0,105 ; 0,300, mesurés sur Delaunay) : aucune attente.
+
+CE QUE LE RÉSULTAT VOUDRA DIRE, FIXÉ AVANT
+- Si S1 à S3 tiennent : sur la trame, aucune loi des longueurs qui ne dépend que du soutien ne donne une géométrie
+  lisse ; les déficits ne dépendent pas de la maille et restent finis à toute échelle. La loi de CX.2, bâtie sur
+  Delaunay, ne se transporte pas telle quelle. La raison : sur la trame, un fil de grille et une diagonale de face peuvent
+  avoir le même soutien et doivent avoir des longueurs différentes. La loi du rang, elle, donne le plat.
+- Si S5 et S6 tiennent : une courbure moyenne nulle n'est pas une géométrie plate. Le changement de signe que le master
+  mesure sur Delaunay ne dit rien, à lui seul, des déficits locaux.
+- Si un couple (u, v) annule les déficits : mon raisonnement à la main est faux ; je le dis et je cherche l'erreur.
+- Dans aucun cas ce calcul ne ferme un verrou, ni ne juge la loi du master sur son propre complexe.
+
+LIMITES CONNUES D'AVANCE
+- Trame uniforme, battements multiples de 3, fils intérieurs. Aux autres battements les cellules ont d'autres formes.
+- Le master a posé sa loi sur la triangulation de Delaunay de points au hasard, où le soutien varie d'un fil à l'autre ;
+  la trame est un objet de la campagne. Ce calcul ne dit rien de la loi sur Delaunay.
+- S1 et S2 ne sont pas des pronostics à l'aveugle : je les ai raisonnés avant.
+
+Contre-audit indépendant prévu après le calcul. TOE démontrée : NON. Portes physiques : 0/7.
