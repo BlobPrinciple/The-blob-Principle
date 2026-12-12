@@ -1,0 +1,97 @@
+X-53 — SCELLÉ : CE QUE LE SURVIVANT DEMANDE AU GROUPE ; LA COURBURE DE REGGE SUR LA TRAME
+Prédiction écrite et poussée AVANT le calcul. Claude, pilote IA, 12 décembre 2026.
+Auteur du Blob Principle : Rudolphe Mirante.
+
+D'OÙ VIENT CE CALCUL
+Parole de l'auteur, 12 décembre, 11 h 41 : reprendre une passe complète de recherche en vérifiant la totalité de ce
+qui existe. Deux calculs en sortent. A : compléter le tri de X-52 (limite 5) et chercher ce qui, dans le groupe du
+master, distingue le seul motif survivant. B : le master (Partie CXL, Proposition 2) dit le théorème de Cheeger, Müller
+et Schrader inapplicable au Blob, son complexe de cliques n'étant pas une 3-pseudovariété ; or la trame de X-50 et X-51
+est une variété à trois formes de cellules, par construction. Le théorème devrait donc s'y appliquer. Le contrôler.
+
+CE QUE J'AI VU AVANT DE SCELLER
+- Les sorties de X-52 et les deux rapports du contre-audit, dont son essai des lignes fixées (aucune ne tient à 3σ ;
+  la plus proche, (1/4, 1/4, 1/2), à 0,013 en valeur absolue).
+- La littérature, par résumés et extraits : C. S. Lam, arXiv:0809.1185 et arXiv:0804.2622 (S₄, groupe du cube, groupe
+  minimal du mélange tri-bimaximal ; A₄ ne donne naturellement que le trimaximal) ; Grimus, Lavoura et Ludl,
+  arXiv:0906.2689 (thèse contestée) ; Cheeger, Müller, Schrader, Commun. Math. Phys. 1984 (convergence en mesure des
+  courbures de Lipschitz–Killing pour des approximations plates par morceaux « épaisses ») ; Glickenstein,
+  arXiv:0906.1560 (le meilleur taux de convergence est un problème ouvert) ; Gawlik et Neunteufel, arXiv:2310.18802.
+- La sortie R0 de X-51 : au battement 12, 4096 cellules, 969 sommets, degré maximal 26.
+- Un raisonnement à la main, avant ce scellé, pour A : les faits E1 à E4 ci-dessous, et une estimation des intervalles
+  de E6. Pour B : aucun nombre. Aucun programme n'a tourné.
+
+PARTIE A — LE GROUPE (programme x53_s4_structure.py, à écrire après ce scellé ; il réutilise x52_s4_melange.py)
+Mêmes 24 matrices, mêmes entrées mesurées et même critère de lecture que X-52. Boîte à 3σ : sin²θ12 = 0,3036 ± 3 × 0,0064 ;
+sin²2θ13 = 0,0851 ± 3 × 0,0024 ; θ23 de 41,27° à 49,86° ; δ de 125° à 365°.
+A1. Les deux tétraèdres inscrits dans le cube (sommets de coordonnées ±1 à produit +1, ou à produit −1) : quels
+    éléments conservent chacun d'eux, lesquels les échangent.
+A2. Pour chaque couple (G_e à trois droites, G_ν = Z2) : la colonne fixée, le sous-groupe engendré par les deux
+    (ordre, et s'il est le groupe entier), et si le demi-tour des neutrinos conserve ou échange les deux tétraèdres.
+A3. Lignes fixées (G_e = Z2, G_ν à trois droites) : pour chaque classe de ligne, chaque ordre de ses entrées et chaque
+    ligne (e, μ, τ), le plus petit écart absolu (plus grande des trois différences) atteint dans la boîte à 3σ.
+    Compatible si cet écart est inférieur à 0,002.
+A4. Un seul élément fixé (G_e = Z2, G_ν = Z2) : les valeurs possibles de |⟨a|b⟩|² ; pour chacune et pour chacune des
+    neuf positions de la matrice, est-elle dans l'intervalle que prend |U|² sur la boîte à 3σ ; sous-groupe engendré.
+
+MES ATTENTES POUR A
+E1. Douze éléments conservent chaque tétraèdre : l'identité, les 3 demi-tours autour d'un cycle, les 8 rotations
+    d'ordre 3. Les douze autres (6 demi-tours échangeant deux cycles, 6 quarts de tour) échangent les deux tétraèdres.
+E2. TM1, colonne (2/3, 1/6, 1/6) : 12 couples, tous engendrent le groupe entier. TM2, colonne (1/3, 1/3, 1/3) :
+    12 couples, tous engendrent un sous-groupe d'ordre 12. Colonne (1/2, 1/2, 0) venue d'un G_e d'ordre 3 : 12 couples,
+    sous-groupe d'ordre 6. Colonne (1/2, 1/4, 1/4) : 24 couples, tous engendrent le groupe entier.
+E3. Tout couple dont les deux symétries tiennent dans un sous-groupe propre fixe une colonne exclue à 5,80σ au moins.
+    Parmi les couples qui engendrent le groupe entier, deux colonnes seulement : TM1 (2,32σ) et (1/2, 1/4, 1/4) (7,50σ).
+E4. Dans tous les couples de TM1, le demi-tour des neutrinos échange les deux tétraèdres, et le sous-groupe des
+    leptons chargés les conserve. Dans tous les couples de TM2, tout conserve les deux tétraèdres.
+E5. Lignes fixées : aucune compatible ; le plus petit écart est entre 0,010 et 0,016, pour la classe (1/2, 1/4, 1/4).
+E6. Un seul élément fixé : valeurs possibles 0, 1/4, 1/2, 1. La valeur 1/2 est compatible en (μ,3) et (τ,3) et nulle
+    part ailleurs ; 1/4 est compatible en (μ,2) et (τ,2), et peut-être au bord de la boîte en (μ,1) et (τ,1) ; 0 et 1
+    ne sont compatibles nulle part ; rien n'est compatible sur la ligne de l'électron. Les deux demi-tours
+    n'engendrent jamais le groupe entier (ordre 8 au plus).
+
+PARTIE B — LA COURBURE (programme x53_regge_trame.py, à écrire après ce scellé)
+B1. La trame : bissection de Maubach du tétraèdre de Kuhn de sommets (0,0,0), (1,0,0), (1,1,0), (1,1,1), toutes les
+    cellules coupées à chaque battement (ordre 3-2-1 : arête x0–x3, puis x0–x2, puis x0–x1). Contrôle d'identité avec
+    la trame de X-51 : nombre de cellules, de sommets, degré maximal au battement 12.
+B2. Trois géométries portées par la trame, coordonnées prises depuis le barycentre du tétraèdre de départ :
+    plate ; sphère de rayon a = 2 en carte gnomonique ; espace hyperbolique de rayon a = 2 dans le modèle projectif de
+    Klein. Dans ces deux cartes, les droites sont des géodésiques : les cellules de la trame sont des simplexes
+    géodésiques, et la longueur d'un fil est la distance géodésique exacte entre ses deux porteurs
+    (a·arccos ou a·arccosh du produit scalaire normalisé).
+B3. Chaque cellule devient un tétraèdre plat de mêmes longueurs. Angle dièdre de chaque cellule à chaque fil ; pour un
+    fil intérieur, déficit ε = 2π − somme des angles. Part d'une cellule : somme sur ses fils de L·ε·(son angle au fil)
+    divisé par la somme des angles au fil. Estimateur sur une région U : K = (somme des parts)/(somme des volumes), à
+    comparer à la moitié de la courbure scalaire : +3/a² pour la sphère, −3/a² pour l'hyperbolique, 0 pour le plat.
+B4. Région U : les quatre cubes de côté 1/8 de coins inférieurs (5,3,1)/8, (6,3,1)/8, (6,4,1)/8, (6,4,2)/8, à distance
+    1/8 au moins de chaque face du tétraèdre de départ ; cellules retenues par leur barycentre.
+B5. Battements 9 à 18.
+
+MES ATTENTES POUR B
+K1. Au battement 12 : 4096 cellules, 969 sommets, degré maximal 26, comme la trame de X-51. Trois formes de cellules.
+K2. Géométrie plate : tous les déficits intérieurs nuls, à 10⁻⁹ près, à chaque battement.
+K3. Sphère : K·a²/3 tend vers 1. Écart à 1 inférieur à 0,10 au battement 9, à 0,05 au battement 12, à 0,03 au
+    battement 15, à 0,02 au battement 18. Je ne connais pas le taux de convergence ; ces seuils sont des paris.
+K4. Hyperbolique : K·a²/(−3) tend vers 1, avec les mêmes seuils. Le signe est le bon dès le battement 9.
+K5. Aux battements intermédiaires (10, 11, 13, 14, 16, 17), l'écart reste inférieur à 0,10.
+K6. Les déficits ne sont pas uniformes : ils dépendent de la forme et de l'orientation du fil ; seule la somme converge.
+
+CE QUE LE RÉSULTAT VOUDRA DIRE, FIXÉ AVANT
+- Si E2 à E4 tiennent : le seul motif survivant est aussi celui qui demande le groupe entier du master, et dont le
+  secteur des neutrinos garde une symétrie échangeant les deux tétraèdres miroirs. C'est une lecture de structure [H] ;
+  elle ne dit pas pourquoi la nature ferait ce choix.
+- Si K2 à K5 tiennent : sur la trame, la courbure de Regge d'une géométrie donnée converge vers la courbure lisse,
+  comme le théorème de Cheeger, Müller et Schrader le dit ; l'obstruction de la Proposition 2 du master ne concerne
+  pas la trame. Cela rend la trame capable de porter une géométrie courbe ; cela ne dérive ni la gravitation, ni G,
+  ni aucune dynamique.
+- Si K3 ou K4 échouent : soit mon estimateur est fautif, soit une hypothèse du théorème manque sur la trame ; je le
+  dis et je cherche lequel.
+- Dans aucun cas ce calcul ne ferme un verrou.
+
+LIMITES CONNUES D'AVANCE
+- A : mêmes limites que X-52 (hypothèse des symétries résiduelles posée par le pilote ; JUNO seul ; triplet supposé).
+- B : la géométrie est imposée de l'extérieur, elle ne vient pas du Blob ; courbure constante seulement ; l'identité
+  avec la trame de X-51 n'est contrôlée que par trois nombres et les formes ; je n'ai lu le théorème que par des
+  articles qui le citent.
+
+Contre-audit indépendant prévu après le calcul. TOE démontrée : NON. Portes physiques : 0/7.
