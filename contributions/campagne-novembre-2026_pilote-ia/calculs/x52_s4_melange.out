@@ -1,0 +1,187 @@
+X-52 — Le S4 du master devant la mesure de JUNO (207,2 jours)
+Programme écrit après le scellé x52_s4_devant_juno_prediction.txt. Claude, pilote IA, 12 décembre 2026.
+
+================================================================================================================
+1. LE GROUPE : matrices de permutation signées de déterminant +1
+================================================================================================================
+Nombre d'éléments : 24
+Ordres et multiplicités : ordre 1 : 1, ordre 2 : 9, ordre 3 : 8, ordre 4 : 6
+Fermé pour le produit : oui
+W1 (ordres 1, 2, 3, 4 en nombres 1, 9, 8, 6) : TENUE
+
+================================================================================================================
+2. LES SOUS-GROUPES ABÉLIENS ET CEUX QUI FIXENT TROIS DROITES
+================================================================================================================
+nature   distingué   trois droites   nombre
+Klein    non         oui             3
+Klein    oui         oui             1
+Z2       non         non             9
+Z3       non         oui             4
+Z4       non         oui             3
+trivial  oui         non             1
+Sous-groupes à trois droites : 11 = 4 (Z3) + 3 (Z4) + 4 (Klein, dont 1 distingué)
+Sous-groupes d'ordre 2 : 9
+   (ajout après le scellé) dont demi-tours autour d'un des trois cycles (matrices diagonales, groupe de Klein distingué) : 3 ; demi-tours échangeant deux cycles : 6
+W2 (4 d'ordre 3, 3 cycliques d'ordre 4, 4 de Klein dont 1 distingué ; 9 d'ordre 2) : TENUE
+
+================================================================================================================
+LA MESURE : ligne de l'électron de la matrice de mélange
+================================================================================================================
+sin²θ12 = 0.3036 ± 0.0064 (JUNO, 207,2 jours) ; sin²2θ13 = 0.0851 ± 0.0024 (Daya Bay)
+sin²θ13 = 0.021748 ± 0.000627
+|U_e1|² = 0.68125 ± 0.00628
+|U_e2|² = 0.29700 ± 0.00626
+|U_e3|² = 0.02175 ± 0.00063
+
+================================================================================================================
+3. MOTIFS COMPLETS (G_e et G_ν à trois droites) devant la ligne de l'électron
+================================================================================================================
+Classe 1 — identité (pas de mélange) — 11 paires ordonnées ; types (G_e, G_ν) : (Klein, Klein), (Z3, Z3), (Z4, Z4) ; admise pour des neutrinos de Majorana
+              1           0           0
+              0           1           0
+              0           0           1
+   meilleure ligne de l'électron : (1, 0, 0) ; écart 50.8σ ; exclu sans appel
+Classe 2 — sans nom usuel — 18 paires ordonnées ; types (G_e, G_ν) : (Klein, Klein), (Klein, Z4), (Z4, Klein) ; admise pour des neutrinos de Majorana
+              1           0           0
+              0         1/2         1/2
+              0         1/2         1/2
+   meilleure ligne de l'électron : (1/2, 1/2, 0) ; écart 34.7σ ; exclu sans appel
+Classe 3 — tri-bimaximal — 12 paires ordonnées ; types (G_e, G_ν) : (Z3, Klein) ; admise pour des neutrinos de Majorana
+            2/3         1/3           0
+            1/6         1/3         1/2
+            1/6         1/3         1/2
+   meilleure ligne de l'électron : (2/3, 1/3, 0) ; écart 34.7σ ; exclu sans appel
+Classe 4 — sans nom usuel — 12 paires ordonnées ; types (G_e, G_ν) : (Klein, Z3) ; neutrinos de Dirac seulement
+            2/3         1/6         1/6
+            1/3         1/3         1/3
+              0         1/2         1/2
+   meilleure ligne de l'électron : (1/2, 1/2, 0) ; écart 34.7σ ; exclu sans appel
+Classe 5 — sans nom usuel — 24 paires ordonnées ; types (G_e, G_ν) : (Z3, Z4), (Z4, Z3) ; neutrinos de Dirac seulement
+       (2+√3)/6         1/3    (2-√3)/6
+            1/3         1/3         1/3
+       (2-√3)/6         1/3    (2+√3)/6
+   meilleure ligne de l'électron : ((2+√3)/6, 1/3, (2-√3)/6) ; écart 36.5σ ; exclu sans appel
+Classe 6 — bimaximal — 24 paires ordonnées ; types (G_e, G_ν) : (Klein, Klein), (Klein, Z4), (Z4, Klein), (Z4, Z4) ; admise pour des neutrinos de Majorana
+            1/2         1/2           0
+            1/4         1/4         1/2
+            1/4         1/4         1/2
+   meilleure ligne de l'électron : (1/2, 1/2, 0) ; écart 34.7σ ; exclu sans appel
+Classe 7 — sans nom usuel — 12 paires ordonnées ; types (G_e, G_ν) : (Z3, Z3) ; neutrinos de Dirac seulement
+            4/9         4/9         1/9
+            4/9         1/9         4/9
+            1/9         4/9         4/9
+   meilleure ligne de l'électron : (4/9, 4/9, 1/9) ; écart 142.5σ ; exclu sans appel
+Classe 8 — démocratique (tout à 1/3) — 8 paires ordonnées ; types (G_e, G_ν) : (Klein, Z3), (Z3, Klein) ; admise pour des neutrinos de Majorana
+            1/3         1/3         1/3
+            1/3         1/3         1/3
+            1/3         1/3         1/3
+   meilleure ligne de l'électron : (1/3, 1/3, 1/3) ; écart 496.7σ ; exclu sans appel
+Nombre de classes : 8 ; dont admises pour Majorana : 5
+W3 (7 classes, 5 pour Majorana, tri-bimaximal et bimaximal présents, tous à plus de 5σ) : FAUSSE
+
+================================================================================================================
+4. MOTIFS À UNE COLONNE (G_e à trois droites, G_ν = Z2) devant la ligne de l'électron
+================================================================================================================
+Colonne (1, 0, 0) — 15 couples (G_e, Z2) ; G_e de type : Klein, Z4
+      (ajout après le scellé) origine : G_e Klein, demi-tour autour d'un cycle : 6 ; G_e Klein, demi-tour échangeant deux cycles : 6 ; G_e Z4, demi-tour autour d'un cycle : 3
+      entrée    0 placée en |U_e3|² : écart   34.67σ ; exclu sans appel
+      entrée    0 placée en |U_e2|² : écart   47.42σ ; exclu sans appel
+      entrée    1 placée en |U_e1|² : écart   50.79σ ; exclu sans appel
+      entrée    0 placée en |U_e1|² : écart  108.55σ ; exclu sans appel
+      entrée    1 placée en |U_e2|² : écart  112.23σ ; exclu sans appel
+      entrée    1 placée en |U_e3|² : écart 1559.50σ ; exclu sans appel
+Colonne (2/3, 1/6, 1/6) — 12 couples (G_e, Z2) ; G_e de type : Z3
+      (ajout après le scellé) origine : G_e Z3, demi-tour échangeant deux cycles : 12
+      entrée  2/3 placée en |U_e1|² : écart    2.32σ ; EN TENSION
+      entrée  1/6 placée en |U_e2|² : écart   20.81σ ; exclu sans appel
+      entrée  2/3 placée en |U_e2|² : écart   59.02σ ; exclu sans appel
+      entrée  1/6 placée en |U_e1|² : écart   81.99σ ; exclu sans appel
+      entrée  1/6 placée en |U_e3|² : écart  231.03σ ; exclu sans appel
+      entrée  2/3 placée en |U_e3|² : écart 1028.11σ ; exclu sans appel
+Colonne (1/2, 1/2, 0) — 36 couples (G_e, Z2) ; G_e de type : Klein, Z3, Z4
+      (ajout après le scellé) origine : G_e Klein, demi-tour autour d'un cycle : 6 ; G_e Klein, demi-tour échangeant deux cycles : 6 ; G_e Z3, demi-tour échangeant deux cycles : 12 ; G_e Z4, demi-tour autour d'un cycle : 6 ; G_e Z4, demi-tour échangeant deux cycles : 6
+      entrée  1/2 placée en |U_e1|² : écart   28.88σ ; exclu sans appel
+      entrée  1/2 placée en |U_e2|² : écart   32.41σ ; exclu sans appel
+      entrée    0 placée en |U_e3|² : écart   34.67σ ; exclu sans appel
+      entrée    0 placée en |U_e2|² : écart   47.42σ ; exclu sans appel
+      entrée    0 placée en |U_e1|² : écart  108.55σ ; exclu sans appel
+      entrée  1/2 placée en |U_e3|² : écart  762.42σ ; exclu sans appel
+Colonne (1/2, 1/4, 1/4) — 24 couples (G_e, Z2) ; G_e de type : Klein, Z4
+      (ajout après le scellé) origine : G_e Klein, demi-tour échangeant deux cycles : 12 ; G_e Z4, demi-tour échangeant deux cycles : 12
+      entrée  1/4 placée en |U_e2|² : écart    7.50σ ; exclu sans appel
+      entrée  1/2 placée en |U_e1|² : écart   28.88σ ; exclu sans appel
+      entrée  1/2 placée en |U_e2|² : écart   32.41σ ; exclu sans appel
+      entrée  1/4 placée en |U_e1|² : écart   68.71σ ; exclu sans appel
+      entrée  1/4 placée en |U_e3|² : écart  363.87σ ; exclu sans appel
+      entrée  1/2 placée en |U_e3|² : écart  762.42σ ; exclu sans appel
+Colonne (1/3, 1/3, 1/3) — 12 couples (G_e, Z2) ; G_e de type : Z3
+      (ajout après le scellé) origine : G_e Z3, demi-tour autour d'un cycle : 12
+      entrée  1/3 placée en |U_e2|² : écart    5.80σ ; exclu sans appel
+      entrée  1/3 placée en |U_e1|² : écart   55.44σ ; exclu sans appel
+      entrée  1/3 placée en |U_e3|² : écart  496.72σ ; exclu sans appel
+Nombre de classes de colonnes : 5
+W4 (les cinq classes annoncées, et elles seules) : TENUE
+
+================================================================================================================
+5. LES SURVIVANTS SOUS 3σ
+================================================================================================================
+Nombre d'affectations sous 3σ : 1
+   colonne (2/3, 1/6, 1/6), entrée 2/3 en |U_e1|² : 2.32σ ; EN TENSION
+TM1, colonne (2/3, 1/6, 1/6) en première colonne : 2.32σ
+TM2, colonne (1/3, 1/3, 1/3) en deuxième colonne : 5.80σ
+Plus petit écart de toutes les autres affectations : 7.50σ
+W5 (un seul survivant, TM1 entre 2,0σ et 2,6σ ; TM2 entre 5,3σ et 6,3σ ; les autres à plus de 7σ) : TENUE
+
+La même chose dite en sin²θ12 (prédiction à θ13 de Daya Bay, incertitude de θ13 propagée) :
+   TM1            sin²θ12 = 0.31851 ± 0.00044 ; JUNO 207,2 jours : 2.32σ ; premières données de JUNO (hors scellé) : 1.07σ
+   TM2            sin²θ12 = 0.34074 ± 0.00022 ; JUNO 207,2 jours : 5.80σ ; premières données de JUNO (hors scellé) : 3.62σ
+   tri-bimaximal  sin²θ12 = 0.33333 ± 0.00000 ; JUNO 207,2 jours : 4.65σ ; premières données de JUNO (hors scellé) : 2.77σ
+
+================================================================================================================
+6. POUR LE SURVIVANT : LES DEUX AUTRES ENTRÉES ET LA PHASE δ
+================================================================================================================
+TM1 impose sin²θ12 = 0.31851 (pour θ13 de Daya Bay). Reste à obtenir |U_μ1|² = |U_τ1|² = 1/6.
+Au meilleur ajustement sin²θ23 = 0.47 : cos δ = -0.1328, soit δ = 97.6° ou δ = 262.4°
+   contrôle direct à δ = 262.4° : |U_μ1|² = 0.166667, |U_τ1|² = 0.166667, |U_e1|² = 0.666667
+   intervalle à 3σ de NuFIT 6.1 pour δ : 125° à 365° ; δ = 97.6° dedans : non ; δ = 262.4° dedans : oui
+Sur l'intervalle à 3σ de θ23 :
+   θ23 = 41.27° : cos δ = -0.2894 ; δ =  106.8° ou  253.2°
+   θ23 = 43.00° : cos δ = -0.1545 ; δ =   98.9° ou  261.1°
+   θ23 = 45.00° : cos δ = -0.0000 ; δ =   90.0° ou  270.0°
+   θ23 = 47.00° : cos δ = +0.1545 ; δ =   81.1° ou  278.9°
+   θ23 = 49.86° : cos δ = +0.3786 ; δ =   67.8° ou  292.2°
+Les deux autres entrées sont atteignables sur tout l'intervalle : oui
+Branche haute de δ sur l'intervalle à 3σ de θ23 : de 253.2° à 292.2°
+W6 (entrées atteignables ; δ entre 255° et 270° au meilleur ajustement ; l'autre solution hors de l'intervalle) : TENUE
+
+================================================================================================================
+7. L'ÉCHÉANCE : JUNO à 0,5 % sur sin²θ12, valeur centrale inchangée
+================================================================================================================
+Incertitude visée sur sin²θ12 : 0.00152 ; |U_e1|² = 0.68125 ± 0.00155
+TM1 serait alors à 9.4σ si la valeur centrale restait 0.3036 ; à 0σ si elle montait à 0.3185.
+Incertitude sur sin²θ12 qui donnerait 5σ à valeur centrale inchangée : 0.00295, soit 0.97 %
+Estimation, si l'incertitude décroît comme l'inverse de la racine du temps depuis 2,1 % à 207,2 jours : 976 jours de données (ordre de grandeur ; les erreurs systématiques sont ignorées)
+W7 (TM1 au-delà de 8σ à 0,5 %) : TENUE
+
+================================================================================================================
+8. ANNEXE : le rapport des écarts de masses carrées devant la relation d'Alikhanov
+================================================================================================================
+JUNO : Δm²21/Δm²31 = 0.029446 ± 0.000444
+Relation d'Alikhanov : 17 − 12√2 = (√2 − 1)⁴ = 0.02943725 ; contrôle (√2 − 1)⁴ = 0.02943725
+Écart : 0.02σ (différence relative +0.030 %)
+W8 (écart inférieur à 0,5σ) : TENUE
+
+================================================================================================================
+BILAN DES ATTENTES DU SCELLÉ
+================================================================================================================
+W1 : tenue
+W2 : tenue
+W3 : FAUSSE
+W4 : tenue
+W5 : tenue
+W6 : tenue
+W7 : tenue
+W8 : tenue
+
+Ce que ce calcul ne dit pas : quel couple (G_e, G_ν) le Blob retient. Aucun verrou ne bouge.
+TOE démontrée : NON. Portes physiques : 0/7.

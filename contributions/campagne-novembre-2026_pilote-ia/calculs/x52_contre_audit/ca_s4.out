@@ -1,0 +1,41 @@
+1. ordres : {1: 1, 2: 9, 3: 8, 4: 6}
+2. sous-groupes abéliens non triviaux : {'Z2': 9, 'Z4': 3, 'Z3': 4, 'Z2xZ2': 4}
+   dont à trois droites propres communes : {'Z4': 3, 'Z3': 4, 'Z2xZ2': 4}
+   Z2 : Counter({'hors diagonale': 6, 'diagonal': 3})
+3. couples (G_e, G_nu) à trois droites : 121 ; classes de |U|^2 : 8
+    [['0', '0', '1'], ['0', '1', '0'], ['1', '0', '0']] couples : 11 
+    [['0', '0', '1'], ['1/2', '1/2', '0'], ['1/2', '1/2', '0']] couples : 18 
+    [['0', '1/3', '2/3'], ['1/2', '1/3', '1/6'], ['1/2', '1/3', '1/6']] couples : 12 
+    [['0', '1/2', '1/2'], ['1/3', '1/3', '1/3'], ['2/3', '1/6', '1/6']] couples : 12 
+    [['0', '1/2', '1/2'], ['1/2', '1/4', '1/4'], ['1/2', '1/4', '1/4']] couples : 24 
+    [['0.044658', '0.3333333333333333', '0.622008'], ['0.3333333333333333', '0.3333333333333333', '0.3333333333333333'], ['0.622008', '0.3333333333333333', '0.044658']] couples : 24 (entrées irrationnelles : 2 ± racine 3 sur 6, etc.)
+    [['1/9', '4/9', '4/9'], ['4/9', '1/9', '4/9'], ['4/9', '4/9', '1/9']] couples : 12 
+    [['1/3', '1/3', '1/3'], ['1/3', '1/3', '1/3'], ['1/3', '1/3', '1/3']] couples : 8 
+4. colonnes pour G_nu = Z2 : {('1/3', '1/3', '1/3'): 12, ('1/2', '1/4', '1/4'): 24, ('1/2', '1/2', '0'): 36, ('2/3', '1/6', '1/6'): 12, ('1', '0', '0'): 15}
+5. s13^2 = 0.02175 ± 0.00063 ; ligne e = [0.68125 0.297   0.02175] ± [0.00628 0.00626 0.00063]
+   motif complet : meilleure ligne ['2/3', '1/3', '0'] ; écarts [2.32, 5.8, 34.67] ; plus grand 34.67 sigma ; chi2 avec corrélations (2 ddl) 1224.57
+   motif complet : meilleure ligne ['1/2', '1/2', '0'] ; écarts [28.88, 32.41, 34.67] ; plus grand 34.67 sigma ; chi2 avec corrélations (2 ddl) 2186.07
+   motif complet : meilleure ligne ['1/2', '1/2', '0'] ; écarts [28.88, 32.41, 34.67] ; plus grand 34.67 sigma ; chi2 avec corrélations (2 ddl) 2186.07
+   motif complet : meilleure ligne ['1/2', '1/2', '0'] ; écarts [28.88, 32.41, 34.67] ; plus grand 34.67 sigma ; chi2 avec corrélations (2 ddl) 2186.07
+   motif complet : meilleure ligne ['0.622008', '0.3333333333333333', '0.044658'] ; écarts [9.44, 5.8, 36.52] ; plus grand 36.52 sigma ; chi2 avec corrélations (2 ddl) 1381.74
+   motif complet : meilleure ligne ['1', '0', '0'] ; écarts [50.79, 47.42, 34.67] ; plus grand 50.79 sigma ; chi2 avec corrélations (2 ddl) 3553.50
+   motif complet : meilleure ligne ['4/9', '4/9', '1/9'] ; écarts [37.73, 23.54, 142.46] ; plus grand 142.46 sigma ; chi2 avec corrélations (2 ddl) 21072.48
+   motif complet : meilleure ligne ['1/3', '1/3', '1/3'] ; écarts [55.44, 5.8, 496.72] ; plus grand 496.72 sigma ; chi2 avec corrélations (2 ddl) 247169.21
+   colonnes (Z2) : écart de chaque entrée placée dans chaque colonne de la ligne e
+     entrée 1 : colonne 1 50.79 ; colonne 2 112.23 ; colonne 3 1559.50
+     entrée 0 : colonne 1 108.55 ; colonne 2 47.42 ; colonne 3 34.67
+     entrée 1/2 : colonne 1 28.88 ; colonne 2 32.41 ; colonne 3 762.42
+     entrée 0 : colonne 1 108.55 ; colonne 2 47.42 ; colonne 3 34.67
+     entrée 1/2 : colonne 1 28.88 ; colonne 2 32.41 ; colonne 3 762.42
+     entrée 1/4 : colonne 1 68.71 ; colonne 2 7.50 ; colonne 3 363.87
+     entrée 1/3 : colonne 1 55.44 ; colonne 2 5.80 ; colonne 3 496.72
+     entrée 2/3 : colonne 1 2.32 ; colonne 2 59.02 ; colonne 3 1028.11
+     entrée 1/6 : colonne 1 81.99 ; colonne 2 20.81 ; colonne 3 231.03
+6. TM1 : sin2 t12 imposé = 1 - 2/(3 c13^2) = 0.31851 ; écart à JUNO (0.3036 ± 0.0064) : 2.33 sigma (incertitude de s13^2 propagée : 0.00641 -> 2.32)
+   theta23 = 43.28 deg : cos delta = -0.1328 ; delta = ±97.6 deg
+   theta23 = 41.27 deg : cos delta = -0.2894 ; delta = ±106.8 deg
+   theta23 = 45.00 deg : cos delta = -0.0000 ; delta = ±90.0 deg
+   theta23 = 49.86 deg : cos delta = +0.3786 ; delta = ±67.8 deg
+   sur l'intervalle à 3 sigma de theta23 : |delta| de 67.8 à 106.8 deg (soit delta de 253.2 à 292.2 ou de 67.8 à 106.8)
+7. incertitude 0,5 % (0.00152) : écart TM1 9.8 sigma ; incertitude donnant 5 sigma : 0.00298 (0.98 %)
+8. Dm21/Dm31 = 0.02945 ± 0.00044 ; 17 - 12 sqrt2 = 0.02944 ; écart +0.02 sigma

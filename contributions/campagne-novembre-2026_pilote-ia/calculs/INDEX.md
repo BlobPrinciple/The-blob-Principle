@@ -1875,3 +1875,12 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-51 (sortie : R3, deux fils durcis ; écart au scellé déclaré) | `x51_usure_R3.out` | 3 263 |
 | X-51 (sortie : C1 à C5, sept lois) | `x51_verrou.out` | 10 118 |
 | X-51 (programme : contrôles du verrou de progression et des formes, sept lois de solidité) | `x51_verrou.py` | 9 683 |
+| X-52 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x52_contre_audit/ca_ligne.out` | 307 |
+| X-52 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x52_contre_audit/ca_ligne.py` | 2 196 |
+| X-52 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x52_contre_audit/ca_s4.out` | 4 100 |
+| X-52 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x52_contre_audit/ca_s4.py` | 8 071 |
+| X-52 (contre-audit indépendant : rapport, deuxième passage) | `x52_contre_audit_2_rapport.md` | 7 182 |
+| X-52 (contre-audit indépendant : rapport) | `x52_contre_audit_rapport.md` | 12 135 |
+| X-52 (scellé : le S₄ du master devant la mesure de JUNO, 207,2 jours ; poussé avant calcul) | `x52_s4_devant_juno_prediction.txt` | 7 540 |
+| X-52 (sortie : groupe, sous-groupes, motifs, écarts, phase, échéance, annexe) | `x52_s4_melange.out` | 13 272 |
+| X-52 (programme : motifs de mélange à symétries résiduelles de S₄, confrontation à la ligne de l'électron) | `x52_s4_melange.py` | 24 186 |
