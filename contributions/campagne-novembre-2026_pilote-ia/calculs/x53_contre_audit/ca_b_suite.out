@@ -1,0 +1,20 @@
+(g) épaisseur minimale : volume / (plus grande longueur)³, sur toute la trame
+battement   plate     sphère   hyperbolique
+        9  0.03208  0.02948  0.02724
+       10  0.02946  0.02735  0.02473
+       11  0.04167  0.03870  0.03695
+       12  0.03208  0.02925  0.02678
+       13  0.02946  0.02714  0.02431
+       14  0.04167  0.03858  0.03687
+       15  0.03208  0.02915  0.02654
+       16  0.02946  0.02704  0.02408
+       17  0.04167  0.03853  0.03682
+       18  0.03208  0.02910  0.02641
+(h) cliques du graphe des fils
+   battement 9 : 512 groupes de quatre, 512 cellules, identiques : True ; 1152 triangles, 1152 faces ; groupes de cinq : 0
+   battement 10 : 1024 groupes de quatre, 1024 cellules, identiques : True ; 2240 triangles, 2240 faces ; groupes de cinq : 0
+   battement 11 : 2048 groupes de quatre, 2048 cellules, identiques : True ; 4416 triangles, 4416 faces ; groupes de cinq : 0
+   battement 12 : 4096 groupes de quatre, 4096 cellules, identiques : True ; 8704 triangles, 8704 faces ; groupes de cinq : 0
+   battement 13 : 8192 groupes de quatre, 8192 cellules, identiques : True ; 17152 triangles, 17152 faces ; groupes de cinq : 0
+   battement 14 : 16384 groupes de quatre, 16384 cellules, identiques : True ; 34048 triangles, 34048 faces ; groupes de cinq : 0
+   battement 15 : 32768 groupes de quatre, 32768 cellules, identiques : True ; 67584 triangles, 67584 faces ; groupes de cinq : 0

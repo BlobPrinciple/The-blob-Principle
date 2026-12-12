@@ -1,0 +1,49 @@
+python3 -I ca_b.py 18  (battements 9 à 18 ; sphère × droite jusqu'au battement 15)
+contrôle des angles dièdres (Cayley–Menger contre plongement, 200 tétraèdres) : écart max 1.9e-13
+battement cellules sommets degré faces≤2 Euler formes  plat:|ε|max  sphère   hyperbolique  sphère×droite  cubes égaux (sph)
+        9      512     165    26    True     1      1  6.2e-15   0.997306  1.002812     0.996335     1.9e-14  U=24
+      loi du rang (carré de xi–xj = (j − i) × maille²) : True
+      miroir du plan x = 0.75 : cellules du cube 1 envoyées sur celles du cube 2 : True
+      miroir du plan y = 0.5 : cellules du cube 2 envoyées sur celles du cube 3 : True
+      miroir du plan z = 0.25 : cellules du cube 3 envoyées sur celles du cube 4 : True
+      symétrie (x, y, z) -> (1 - z, 1 - y, 1 - x) du tétraèdre de départ : U envoyée sur U : True
+      miroir x = 3/4 sur toute la trame (images restées dans le tétraèdre) : conservée : True
+       10     1024     285    26    True     1      1  2.7e-15   0.998271  1.001783     0.998269     0.0e+00  U=48
+       11     2048     609    26    True     1      1  3.6e-15   0.999248  1.000768     0.999132     0.0e+00  U=96
+       12     4096     969    26    True     1      1  5.3e-15   0.999321  1.000697     0.999078     0.0e+00  U=192
+      régions de côté 1/16, sphère : 220 régions de 6 cellules ; plus petit 0.976909 moyen 1.000094 plus grand 1.044386 ; la plus éloignée (0.518) : 1.044386
+      régions de côté 1/16, hyperbolique : 220 régions de 6 cellules ; plus petit 0.952773 moyen 0.999965 plus grand 1.024816 ; la plus éloignée (0.518) : 0.952773
+      loi du rang (carré de xi–xj = (j − i) × maille²) : True
+      miroir du plan x = 0.75 : cellules du cube 1 envoyées sur celles du cube 2 : True
+      miroir du plan y = 0.5 : cellules du cube 2 envoyées sur celles du cube 3 : True
+      miroir du plan z = 0.25 : cellules du cube 3 envoyées sur celles du cube 4 : True
+      symétrie (x, y, z) -> (1 - z, 1 - y, 1 - x) du tétraèdre de départ : U envoyée sur U : True
+      miroir x = 3/4 sur toute la trame (images restées dans le tétraèdre) : conservée : True
+       13     8192    1785    26    True     1      1  5.3e-15   0.999566  1.000444     0.999566     0.0e+00  U=384
+       14    16384    4097    26    True     1      1  8.9e-15   0.999812  1.000192     0.999783     1.9e-14  U=768
+       15    32768    6545    26    True     1      1  5.3e-15   0.999830  1.000174     0.999769     9.4e-15  U=1536
+      régions de côté 1/16, sphère : 220 régions de 48 cellules ; plus petit 0.999829 moyen 0.999834 plus grand 0.999855 ; la plus éloignée (0.518) : 0.999855
+      régions de côté 1/32, sphère : 3276 régions de 6 cellules ; plus petit 0.950266 moyen 1.000424 plus grand 1.084274 ; la plus éloignée (0.727) : 1.084274
+      régions de côté 1/16, hyperbolique : 220 régions de 48 cellules ; plus petit 1.000173 moyen 1.000179 plus grand 1.000204 ; la plus éloignée (0.518) : 1.000204
+      régions de côté 1/32, hyperbolique : 3276 régions de 6 cellules ; plus petit 0.904120 moyen 0.999571 plus grand 1.055786 ; la plus éloignée (0.727) : 0.904120
+      loi du rang (carré de xi–xj = (j − i) × maille²) : True
+      miroir du plan x = 0.75 : cellules du cube 1 envoyées sur celles du cube 2 : True
+      miroir du plan y = 0.5 : cellules du cube 2 envoyées sur celles du cube 3 : True
+      miroir du plan z = 0.25 : cellules du cube 3 envoyées sur celles du cube 4 : True
+      symétrie (x, y, z) -> (1 - z, 1 - y, 1 - x) du tétraèdre de départ : U envoyée sur U : True
+      miroir x = 3/4 sur toute la trame (images restées dans le tétraèdre) : conservée : True
+       16    65536   12529    26    True     1      1  1.8e-15   0.999891  1.000111     nan     9.5e-15  U=3072
+       17   131072   29953    26    True     1      1  8.0e-15   0.999953  1.000048     nan     1.4e-14  U=6144
+       18   262144   47905    26    True     1      1  6.2e-15   0.999957  1.000043     nan     4.9e-15  U=12288
+      régions de côté 1/16, sphère : 220 régions de 384 cellules ; plus petit 0.999957 moyen 0.999959 plus grand 0.999964 ; la plus éloignée (0.518) : 0.999964
+      régions de côté 1/32, sphère : 3276 régions de 48 cellules ; plus petit 0.999957 moyen 0.999959 plus grand 0.999970 ; la plus éloignée (0.727) : 0.999970
+      régions de côté 1/64, sphère : 34220 régions de 6 cellules ; plus petit 0.933404 moyen 1.000305 plus grand 1.107656 ; la plus éloignée (0.831) : 1.107656
+      régions de côté 1/16, hyperbolique : 220 régions de 384 cellules ; plus petit 1.000043 moyen 1.000045 plus grand 1.000051 ; la plus éloignée (0.518) : 1.000051
+      régions de côté 1/32, hyperbolique : 3276 régions de 48 cellules ; plus petit 1.000043 moyen 1.000046 plus grand 1.000060 ; la plus éloignée (0.727) : 1.000060
+      régions de côté 1/64, hyperbolique : 34220 régions de 6 cellules ; plus petit 0.872296 moyen 0.999677 plus grand 1.077382 ; la plus éloignée (0.831) : 0.872296
+      loi du rang (carré de xi–xj = (j − i) × maille²) : True
+      miroir du plan x = 0.75 : cellules du cube 1 envoyées sur celles du cube 2 : True
+      miroir du plan y = 0.5 : cellules du cube 2 envoyées sur celles du cube 3 : True
+      miroir du plan z = 0.25 : cellules du cube 3 envoyées sur celles du cube 4 : True
+      symétrie (x, y, z) -> (1 - z, 1 - y, 1 - x) du tétraèdre de départ : U envoyée sur U : True
+      miroir x = 3/4 sur toute la trame (images restées dans le tétraèdre) : conservée : True

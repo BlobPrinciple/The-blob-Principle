@@ -1,0 +1,41 @@
+python3 -I ca_c.py
+
+(a) Soutien de chaque fil selon sa place ; places sous lesquelles chaque fil intérieur est vu
+ battement 9 : 124 cellules aux six fils intérieurs ; motifs (x0x1, x0x2, x0x3, x1x2, x1x3, x2x3) : {(8, 4, 6, 4, 4, 8): 124}
+   fils intérieurs, (soutien, classes de place vues) : {(4, 'D4'): 196, (4, 'G4'): 96, (6, 'D6'): 56, (8, 'G8'): 72}
+ battement 12 : 2196 cellules aux six fils intérieurs ; motifs (x0x1, x0x2, x0x3, x1x2, x1x3, x2x3) : {(8, 4, 6, 4, 4, 8): 2196}
+   fils intérieurs, (soutien, classes de place vues) : {(4, 'D4'): 1800, (4, 'G4'): 896, (6, 'D6'): 560, (8, 'G8'): 784}
+ battement 15 : 24388 cellules aux six fils intérieurs ; motifs (x0x1, x0x2, x0x3, x1x2, x1x3, x2x3) : {(8, 4, 6, 4, 4, 8): 24388}
+   fils intérieurs, (soutien, classes de place vues) : {(4, 'D4'): 15376, (4, 'G4'): 7680, (6, 'D6'): 4960, (8, 'G8'): 7200}
+
+(c) Fils égaux : soutien 8 : -204.23° ; soutien 4, grille : +77.88° ; soutien 4, diagonale : +77.88° ; soutien 6 : -63.17°
+
+(b) Plus petit « plus grand déficit », sans seuil de volume (existence : déterminant de Cayley–Menger > 0)
+   grille 1250 × 1750 : 421503 couples où le tétraèdre existe ; meilleur 83.497° en u = 0.5740, v = 0.9160
+   meilleur « plus grand déficit » parmi les couples de volume ≤ V :
+     V = 1e-06 : 8 couples ; meilleur 359.08°
+     V = 0.0001 : 24 couples ; meilleur 349.00°
+     V = 0.001 : 259 couples ; meilleur 325.13°
+     V = 0.01 : 8577 couples ; meilleur 243.37°
+     V = 0.03 : 45044 couples ; meilleur 151.94°
+     V = 0.05 : 93361 couples ; meilleur 83.50°
+     V = 0.08 : 175093 couples ; meilleur 83.50°
+   raffiné : 83.4240° en u = f(8)/f(4) = 0.57318, v = f(6)/f(4) = 0.91611 ; volume 0.0470
+   déficits : soutien 8 : +83.42° ; soutien 4, grille : +83.42° ; soutien 4, diagonale : -32.47° ; soutien 6 : -83.42°
+
+(d) Familles du master, t = 4, 6, 8 ; u = f(8)/f(4), v = f(6)/f(4)
+   1/(1+κt) : existe jusqu'à κ ≈ 1.3055 ; changement de signe à κ = 0.01762 (u = 0.9382, v = 0.9681)
+      déficits : soutien 8 : -159.05° ; soutien 4, grille : +76.55° ; soutien 4, diagonale : +60.78° ; soutien 6 : -75.75° ; le plus grand 159.05°
+   exp(−κt) : existe jusqu'à κ ≈ 0.1610 ; changement de signe à κ = 0.01598 (u = 0.9381, v = 0.9686)
+      déficits : soutien 8 : -158.87° ; soutien 4, grille : +76.38° ; soutien 4, diagonale : +60.82° ; soutien 6 : -75.86° ; le plus grand 158.87°
+   (1+t)^(−κ) : existe jusqu'à κ ≈ 1.0385 ; changement de signe à κ = 0.10656 (u = 0.9393, v = 0.9648)
+      déficits : soutien 8 : -160.47° ; soutien 4, grille : +77.88° ; soutien 4, diagonale : +60.51° ; soutien 6 : -74.88° ; le plus grand 160.47°
+
+(e) Trame entière, battement 12, longueurs f(soutien) au point raffiné
+   soutien 4 : 1374 fils ; déficits -32.4654° à +83.4240°
+   soutien 6 : 220 fils ; déficits -83.4240° à -83.4240°
+   soutien 8 : 280 fils ; déficits +83.4240° à +83.4240°
+   plus grand écart à la cellule type : 8.9e-16 radian
+   fils intérieurs de soutien autre que 4, 6, 8 : 0
+
+Tétraèdre de Kuhn (x0x1, x0x2, x0x3, x1x2, x1x3, x2x3) : angles [45. 90. 60. 90. 90. 45.]

@@ -1,0 +1,33 @@
+X-53, partie B — autres rayons, autre centre de carte (contrôle ajouté après le scellé et après le contre-audit)
+Rapport de la courbure estimée à la cible (3/a² pour la sphère, −3/a² pour l'hyperbolique), région par région.
+Distance : du centre de la carte au centre de la région la plus éloignée, en coordonnées de la carte.
+
+    géométrie  rayon  centre de la carte  battement   côté  régions  cellules  plus petit      moyen  plus grand  écart max  distance
+       sphère    2.0          barycentre         15   1/16      220        48    0.999829   0.999834    0.999855   1.71e-04     0.518
+       sphère    1.0          barycentre         15   1/16      220        48    0.999321   0.999405    0.999670   6.79e-04     0.518
+       sphère    2.0    sommet (0, 0, 0)         15   1/16      220        48    0.999846   0.999907    0.999964   1.54e-04     1.365
+ hyperbolique    2.0          barycentre         15   1/16      220        48    1.000173   1.000179    1.000204   2.04e-04     0.518
+ hyperbolique    1.2          barycentre         15   1/16      220        48    1.000482   1.000532    1.000756   7.56e-04     0.518
+ hyperbolique    2.0    sommet (0, 0, 0)         15   1/16      220        48    1.000192   1.000307    1.000407   4.07e-04     1.365
+       sphère    2.0          barycentre         18   1/16      220       384    0.999957   0.999959    0.999964   4.29e-05     0.518
+       sphère    2.0          barycentre         18   1/32     3276        48    0.999957   0.999959    0.999970   4.30e-05     0.727
+       sphère    1.0          barycentre         18   1/16      220       384    0.999830   0.999851    0.999918   1.70e-04     0.518
+       sphère    1.0          barycentre         18   1/32     3276        48    0.999829   0.999861    0.999968   1.71e-04     0.727
+       sphère    2.0    sommet (0, 0, 0)         18   1/16      220       384    0.999962   0.999977    0.999991   3.85e-05     1.365
+       sphère    2.0    sommet (0, 0, 0)         18   1/32     3276        48    0.999958   0.999977    0.999996   4.18e-05     1.545
+ hyperbolique    2.0          barycentre         18   1/16      220       384    1.000043   1.000045    1.000051   5.09e-05     0.518
+ hyperbolique    2.0          barycentre         18   1/32     3276        48    1.000043   1.000046    1.000060   5.95e-05     0.727
+ hyperbolique    1.2          barycentre         18   1/16      220       384    1.000120   1.000133    1.000188   1.88e-04     0.518
+ hyperbolique    1.2          barycentre         18   1/32     3276        48    1.000120   1.000140    1.000278   2.78e-04     0.727
+ hyperbolique    2.0    sommet (0, 0, 0)         18   1/16      220       384    1.000048   1.000076    1.000101   1.01e-04     1.365
+ hyperbolique    2.0    sommet (0, 0, 0)         18   1/32     3276        48    0.999933   1.000076    1.000116   1.16e-04     1.545
+
+Mêmes régions de côté 1/16, du battement 15 (48 cellules) au battement 18 (384 cellules) : rapport des écarts maximaux
+(4 pour une erreur en carré de la maille) :
+   sphère, rayon 2, carte centrée sur le barycentre : 4.00
+   sphère, rayon 1, carte centrée sur le barycentre : 3.99
+   sphère, rayon 2, carte centrée sur le sommet (0, 0, 0) : 4.00
+   hyperbolique, rayon 2, carte centrée sur le barycentre : 4.00
+   hyperbolique, rayon 1.2, carte centrée sur le barycentre : 4.02
+   hyperbolique, rayon 2, carte centrée sur le sommet (0, 0, 0) : 4.01
+Plus grand écart à 1 au battement 18, tous cas confondus : 2.78e-04

@@ -1,0 +1,101 @@
+X-53, partie C — Une loi du soutien sur la trame, par analogie avec la loi des longueurs du master (CX.2)
+Programme écrit après le scellé x53_la_loi_du_soutien_sur_la_trame_prediction.txt. Claude, pilote IA, 12 décembre 2026.
+Loi du soutien : la longueur d'un fil ne dépend que du nombre de cellules autour de lui.
+
+================================================================================================================
+C1. LE SOUTIEN DE CHAQUE FIL, SELON SA PLACE DANS LA CELLULE (cellules dont les six fils sont intérieurs)
+================================================================================================================
+Battement 9 : 124 cellules sur 512 ont leurs six fils intérieurs. Soutiens (x0x1, x0x2, x0x3, x1x2, x1x3, x2x3) :
+   (8, 4, 6, 4, 4, 8) : 124 cellules
+Battement 12 : 2196 cellules sur 4096 ont leurs six fils intérieurs. Soutiens (x0x1, x0x2, x0x3, x1x2, x1x3, x2x3) :
+   (8, 4, 6, 4, 4, 8) : 2196 cellules
+Battement 15 : 24388 cellules sur 32768 ont leurs six fils intérieurs. Soutiens (x0x1, x0x2, x0x3, x1x2, x1x3, x2x3) :
+   (8, 4, 6, 4, 4, 8) : 24388 cellules
+S1 (soutien 8 pour x0x1 et x2x3, 4 pour x1x2, x0x2 et x1x3, 6 pour x0x3, sans exception) : TENUE
+
+================================================================================================================
+C2. SOUS UNE LOI DU SOUTIEN : LA CELLULE TYPE ET LE MIEUX QUE L'ON PUISSE FAIRE
+================================================================================================================
+Longueurs : f(4) = 1 ; f(8) = u (fils x0x1 et x2x3) ; f(6) = v (fil x0x3). Critère : le plus grand déficit en valeur absolue.
+Couples (u, v) examinés où le tétraèdre existe : 64927
+Plus petit « plus grand déficit » : 83.42°, atteint pour u = 0.5732, v = 0.9161 (volume 0.047)
+   (première version de ce programme : 83,58°, recherche arrêtée trop tôt ; corrigé après le contre-audit)
+   déficits en ce point : soutien 8 : +83.4° ; soutien 4, grille : +83.4° ; soutien 4, diagonale : -32.5° ; soutien 6 : -83.4°
+   Rappel : des déficits tous nuls demanderaient les angles 45°, 90°, 90°, 60° du tétraèdre de Kuhn,
+   donc à la fois f(8) = f(4) (fils x0x1 et x1x2 égaux) et f(4) = √2·f(8) (diagonale x0x2).
+S2 (aucun couple n'annule les quatre déficits) : TENUE
+S3 (le plus petit « plus grand déficit » dépasse 10° ; pari : entre 20° et 60°) : TENUE ; le pari ne tient pas
+
+================================================================================================================
+C3. FILS TOUS ÉGAUX, DEVANT C-154c
+================================================================================================================
+Déficits : soutien 8 : -204.2° ; soutien 4, grille : +77.9° ; soutien 4, diagonale : +77.9° ; soutien 6 : -63.2°
+Somme des L·ε de la cellule, chaque fil compté pour 1/soutien : -0.0554 (négative)
+S4 (+77,9° ; −63,2° ; −204,2°) : TENUE
+
+================================================================================================================
+C4. LES TROIS FAMILLES DE CX.2, AVEC t = SOUTIEN (hypothèse du pilote) : longueur fonction décroissante du soutien
+================================================================================================================
+Courbure moyenne : somme des L·ε de la cellule (chaque fil compté pour 1/soutien) divisée par le volume, fois f(4)².
+Famille 1/(1+κt) : le tétraèdre existe pour κ de 0.000 à 1.305 (grille de pas 0,001, bornée à 3)
+   courbure moyenne à κ = 0.000 : -0.4699 ; à κ = 1.305 : +35.0258
+   changement de signe à κ = 0.0176 : f(8)/f(4) = 0.9382, f(6)/f(4) = 0.9681
+      déficits : soutien 8 : -159.1° ; soutien 4, grille : +76.6° ; soutien 4, diagonale : +60.8° ; soutien 6 : -75.7° ; le plus grand en valeur absolue : 159.1°
+   le long de la famille, le plus petit « plus grand déficit » : 85.1°, à κ = 0.064
+Famille exp(−κt) : le tétraèdre existe pour κ de 0.000 à 0.161 (grille de pas 0,001, bornée à 3)
+   courbure moyenne à κ = 0.000 : -0.4699 ; à κ = 0.161 : +5.6276
+   changement de signe à κ = 0.0160 : f(8)/f(4) = 0.9381, f(6)/f(4) = 0.9686
+      déficits : soutien 8 : -158.9° ; soutien 4, grille : +76.4° ; soutien 4, diagonale : +60.8° ; soutien 6 : -75.9° ; le plus grand en valeur absolue : 158.9°
+   le long de la famille, le plus petit « plus grand déficit » : 84.8°, à κ = 0.048
+Famille (1+t)^(−κ) : le tétraèdre existe pour κ de 0.000 à 1.038 (grille de pas 0,001, bornée à 3)
+   courbure moyenne à κ = 0.000 : -0.4699 ; à κ = 1.038 : +10.6060
+   changement de signe à κ = 0.1066 : f(8)/f(4) = 0.9393, f(6)/f(4) = 0.9648
+      déficits : soutien 8 : -160.5° ; soutien 4, grille : +77.9° ; soutien 4, diagonale : +60.5° ; soutien 6 : -74.9° ; le plus grand en valeur absolue : 160.5°
+   le long de la famille, le plus petit « plus grand déficit » : 87.8°, à κ = 0.309
+S5 (pour chaque famille, un κ où la courbure moyenne change de signe) : TENUE
+S6 (à ce κ, le plus grand déficit dépasse 10°) : TENUE
+S7 : aucune attente. Le master donne, sur Delaunay, κ* = 0,140 ; 0,105 ; 0,300 pour ces trois familles ; ces valeurs
+     ne sont pas comparables aux nôtres : son t_e n'a ni le même sens ni les mêmes valeurs que le soutien.
+
+================================================================================================================
+C5. CONTRÔLE SUR LA TRAME ENTIÈRE (battement 12), avec les fonctions de la partie B
+================================================================================================================
+Longueurs données par la place du fil dans sa cellule ; sur les fils intérieurs, c'est la loi du soutien (S1).
+   soutien 8              :   784 fils ; déficit de +83.4240° à +83.4240° ; cellule type +83.4240°
+   soutien 4, grille      :   896 fils ; déficit de +83.4240° à +83.4240° ; cellule type +83.4240°
+   soutien 4, diagonale   :  1800 fils ; déficit de -32.4654° à -32.4654° ; cellule type -32.4654°
+   soutien 6              :   560 fils ; déficit de -83.4240° à -83.4240° ; cellule type -83.4240°
+   fils intérieurs d'un autre soutien : 0
+Plus grand écart entre la trame entière et la cellule type : 1.8e-15 radian
+Les déficits ne dépendent pas de la maille aux battements contrôlés (9, 12, 15) : la cellule type y est la même.
+
+================================================================================================================
+C6. (ajout après le contre-audit) CE QUE LE GRAPHE LIT DE PLUS QUE LE SOUTIEN : les degrés des deux bouts
+================================================================================================================
+Battement 12 : 4040 fils intérieurs ; 22 classes (soutien, degrés des deux bouts).
+   fils de grille de soutien 4, degrés des bouts : [(7, 7), (7, 10), (10, 10)]
+   diagonales de face de soutien 4, degrés des bouts : [(5, 17), (5, 26), (7, 9), (7, 11), (7, 17), (7, 26), (9, 10), (10, 11), (10, 17), (10, 26)]
+   les deux listes sont disjointes : oui ; chaque classe n'a qu'une direction, donc qu'une longueur plate : oui
+Battement 15 : 35216 fils intérieurs ; 22 classes (soutien, degrés des deux bouts).
+   fils de grille de soutien 4, degrés des bouts : [(7, 7), (7, 10), (10, 10)]
+   diagonales de face de soutien 4, degrés des bouts : [(5, 17), (5, 26), (7, 9), (7, 11), (7, 17), (7, 26), (9, 10), (10, 11), (10, 17), (10, 26)]
+   les deux listes sont disjointes : oui ; chaque classe n'a qu'une direction, donc qu'une longueur plate : oui
+Une loi lue sur le graphe, du soutien et des degrés des deux bouts, redonne donc les longueurs plates 1, √2, √3 : oui.
+Ce que la partie C exclut est une loi du seul soutien.
+
+================================================================================================================
+BILAN DES ATTENTES DE LA PARTIE C
+================================================================================================================
+S1 : tenue
+S2 : tenue
+S3 : tenue
+S4 : tenue
+S5 : tenue
+S6 : tenue
+S7 : sans attente
+
+Lecture fixée avant le calcul : si S1 à S3 tiennent, aucune loi des longueurs qui ne dépend que du soutien ne donne
+sur la trame une géométrie lisse ; la loi de CX.2, bâtie sur Delaunay, ne s'y transporte pas telle quelle.
+Après le contre-audit : porter CX.2 sur la trame par t = soutien est une hypothèse du pilote ; une loi lue sur le
+graphe avec les degrés des bouts donne le plat (C6). Ce calcul ne juge pas la loi du master sur son propre complexe.
+Aucun verrou ne bouge.

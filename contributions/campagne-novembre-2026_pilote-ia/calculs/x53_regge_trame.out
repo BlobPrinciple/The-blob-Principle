@@ -1,0 +1,196 @@
+X-53, partie B — La courbure de Regge sur la trame
+Programme écrit après le scellé x53_s4_structure_et_regge_sur_la_trame_prediction.txt. Claude, pilote IA, 12 décembre 2026.
+Rayon de courbure a = 2. Cible : moitié de la courbure scalaire, +3/a² (sphère), −3/a² (hyperbolique), 0 (plat).
+Région U : quatre cubes de côté 1/8, coins inférieurs (5,3,1)/8, (6,3,1)/8, (6,4,1)/8, (6,4,2)/8 ; cellules retenues par leur barycentre.
+
+================================================================================================================
+B1. LA TRAME : contrôles combinatoires à chaque battement
+================================================================================================================
+battement  cellules  sommets     fils    faces  Euler  variété  degré max  formes  cellules de U  volume plat de U
+        9       512      165      804     1152      1      oui         26       1             24      0.0078125000
+       10      1024      285     1500     2240      1      oui         26       1             48      0.0078125000
+       11      2048      609     2976     4416      1      oui         26       1             96      0.0078125000
+       12      4096      969     5576     8704      1      oui         26       1            192      0.0078125000
+       13      8192     1785    10744    17152      1      oui         26       1            384      0.0078125000
+       14     16384     4097    21760    34048      1      oui         26       1            768      0.0078125000
+       15     32768     6545    41360    67584      1      oui         26       1           1536      0.0078125000
+       16     65536    12529    81136   134144      1      oui         26       1           3072      0.0078125000
+       17    131072    29953   166144   267264      1      oui         26       1           6144      0.0078125000
+       18    262144    47905   318240   532480      1      oui         26       1          12288      0.0078125000
+Formes de cellules rencontrées sur les battements 9 à 18, à similitude près : 3
+   battements de reste 0 modulo 3 : 1 forme(s) ; carrés des six longueurs (unité commune) : (1, 1, 2, 2, 1, 3)
+   battements de reste 1 modulo 3 : 1 forme(s) ; carrés des six longueurs (unité commune) : (3, 3, 3, 4, 4, 8)
+   battements de reste 2 modulo 3 : 1 forme(s) ; carrés des six longueurs (unité commune) : (1, 2, 2, 3, 3, 4)
+Volume des quatre cubes : 0.0078125000
+Variété à bord (chaque face portée par une ou deux cellules, une seule au bord ; Euler = 1) à tous les battements : oui
+K1 (battement 12 : 4096 cellules, 969 sommets, degré maximal 26 ; trois formes) : TENUE
+
+================================================================================================================
+B2 à B4. COURBURE ESTIMÉE SUR U, rapportée à la cible
+================================================================================================================
+Colonnes « rapport » : K·a²/3 pour la sphère, K·a²/(−3) pour l'hyperbolique ; la cible est 1.
+battement  plat : plus grand |déficit|  sphère : rapport  écart à 1  hyperbolique : rapport  écart à 1
+        9                     3.55e-15          0.997306   0.002694                1.002812   0.002812
+       10                     1.78e-15          0.998271   0.001729                1.001783   0.001783
+       11                     3.55e-15          0.999248   0.000752                1.000768   0.000768
+       12                     3.55e-15          0.999321   0.000679                1.000697   0.000697
+       13                     1.78e-15          0.999566   0.000434                1.000444   0.000444
+       14                     3.55e-15          0.999812   0.000188                1.000192   0.000192
+       15                     3.55e-15          0.999830   0.000170                1.000174   0.000174
+       16                     1.78e-15          0.999891   0.000109                1.000111   0.000111
+       17                     3.55e-15          0.999953   0.000047                1.000048   0.000048
+       18                     3.55e-15          0.999957   0.000043                1.000043   0.000043
+
+K2 (géométrie plate : déficits nuls à 10⁻⁹ près, à chaque battement) : TENUE
+K3 (sphère : écart inférieur à 0.1 au battement 9, 0.05 au battement 12, 0.03 au battement 15, 0.02 au battement 18) : TENUE
+K4 (hyperbolique : mêmes seuils ; signe négatif dès le battement 9) : TENUE
+K5 (battements 10, 11, 13, 14, 16, 17 : écart inférieur à 0.1) : TENUE ; plus grand écart : 0.001783
+
+================================================================================================================
+K6. LES DÉFICITS, FIL PAR FIL (sphère ; fils des cellules de U)
+================================================================================================================
+Direction : composantes du fil dans la grille, triées. Soutien : nombre de cellules autour du fil.
+Battement 9 :
+   direction    soutien    fils  longueur moyenne  déficit moyen      minimum      maximum
+   (0, 0, 1)          4      18          0.124595      2.578e-03    2.578e-03    2.578e-03
+   (0, 0, 1)          8      18          0.124515      5.140e-03    5.127e-03    5.167e-03
+   (0, 1, 1)          4      21          0.176123      1.420e-06    1.417e-06    1.425e-06
+   (1, 1, 1)          6       4          0.215667      4.788e-06    4.788e-06    4.788e-06
+   étalement des déficits moyens entre classes, rapporté à leur moyenne absolue : 2.66 ; fils de déficit négatif sur une sphère : 0
+   (ajout après le scellé) déficit moyen des fils de la grille : 3.859e-03 ; des fils en diagonale : 1.959e-06 ; rapport : 1970
+Battement 12 :
+   direction    soutien    fils  longueur moyenne  déficit moyen      minimum      maximum
+   (0, 0, 1)          4      84          0.062319      6.466e-04    6.444e-04    6.494e-04
+   (0, 0, 1)          8      96          0.062298      1.292e-03    1.284e-03    1.299e-03
+   (0, 1, 1)          4     132          0.088124      8.759e-08   -8.053e-07    1.873e-06
+   (1, 1, 1)          6      32          0.107938      2.975e-07   -7.933e-07    3.555e-06
+   étalement des déficits moyens entre classes, rapporté à leur moyenne absolue : 2.66 ; fils de déficit négatif sur une sphère : 78
+   (ajout après le scellé) déficit moyen des fils de la grille : 9.906e-04 ; des fils en diagonale : 1.285e-07 ; rapport : 7707
+Battement 15 :
+   direction    soutien    fils  longueur moyenne  déficit moyen      minimum      maximum
+   (0, 0, 1)          4     528          0.031163      1.618e-04    1.608e-04    1.627e-04
+   (0, 0, 1)          8     552          0.031160      3.235e-04    3.210e-04    3.254e-04
+   (0, 1, 1)          4     912          0.044073      5.322e-09   -4.966e-07    6.723e-07
+   (1, 1, 1)          6     256          0.053982      1.840e-08   -3.902e-07    1.235e-06
+   étalement des déficits moyens entre classes, rapporté à leur moyenne absolue : 2.67 ; fils de déficit négatif sur une sphère : 600
+   (ajout après le scellé) déficit moyen des fils de la grille : 2.444e-04 ; des fils en diagonale : 8.188e-09 ; rapport : 29852
+Battement 18 :
+   direction    soutien    fils  longueur moyenne  déficit moyen      minimum      maximum
+   (0, 0, 1)          4    3648          0.015583      4.046e-05    4.013e-05    4.068e-05
+   (0, 0, 1)          8    3696          0.015582      8.092e-05    8.019e-05    8.137e-05
+   (0, 1, 1)          4    6720          0.022038      2.965e-10   -1.702e-07    1.944e-07
+   (1, 1, 1)          6    2048          0.026993      1.105e-09   -1.177e-07    3.551e-07
+   étalement des déficits moyens entre classes, rapporté à leur moyenne absolue : 2.67 ; fils de déficit négatif sur une sphère : 4560
+   (ajout après le scellé) déficit moyen des fils de la grille : 6.082e-05 ; des fils en diagonale : 4.854e-10 ; rapport : 125302
+K6 (déficits non uniformes ; seule la somme converge) : TENUE
+
+================================================================================================================
+AJOUTS APRÈS LE SCELLÉ (contrôles de solidité ; ils ne changent aucun verdict)
+================================================================================================================
+a) Même calcul avec la distance écrite sans soustraction de nombres voisins (arctan2, arcsinh) :
+battement  sphère : rapport  différence  hyperbolique : rapport  différence  écart relatif max des longueurs
+        9        0.99730561     9.9e-13              1.00281161     6.2e-12                          4.0e-14
+       10        0.99827089     2.0e-11              1.00178306    -2.4e-11                          5.7e-14
+       11        0.99924848     6.5e-11              1.00076775    -3.0e-11                          1.7e-13
+       12        0.99932069     3.3e-11              1.00069681    -1.1e-11                          1.7e-13
+       13        0.99956610     7.9e-12              1.00044405    -1.1e-10                          2.3e-13
+       14        0.99981188     1.2e-10              1.00019168    -1.1e-10                          6.7e-13
+       15        0.99982981     1.6e-10              1.00017382    -1.0e-10                          7.2e-13
+       16        0.99989142     5.9e-10              1.00011091     6.3e-10                          9.9e-13
+       17        0.99995296     2.7e-10              1.00004791     7.1e-11                          3.0e-12
+       18        0.99995743     2.6e-10              1.00004343    -4.7e-11                          3.1e-12
+b) Vitesse de la convergence (formule sans soustraction) : écart à 1, et son rapport d'un tour de trois battements au suivant
+   (la maille est divisée par 2 à chaque tour ; un rapport de 4 est une convergence en carré de la maille) :
+battement  sphère : écart  rapport  hyperbolique : écart  rapport
+        9       2.694e-03                      2.812e-03
+       12       6.793e-04     3.97             6.968e-04     4.03
+       15       1.702e-04     3.99             1.738e-04     4.01
+       18       4.257e-05     4.00             4.343e-05     4.00
+c) Cube par cube (rapport à la cible, formule du scellé) :
+battement   sphère, cube 1   sphère, cube 2   sphère, cube 3   sphère, cube 4  hyperb., cube 1  hyperb., cube 2  hyperb., cube 3  hyperb., cube 4
+        9         0.997306         0.997306         0.997306         0.997306         1.002812         1.002812         1.002812         1.002812
+       12         0.999321         0.999321         0.999321         0.999321         1.000697         1.000697         1.000697         1.000697
+       15         0.999830         0.999830         0.999830         0.999830         1.000174         1.000174         1.000174         1.000174
+       18         0.999957         0.999957         0.999957         0.999957         1.000043         1.000043         1.000043         1.000043
+   Les quatre cubes de U ont un sommet commun, le barycentre du tétraèdre de départ, centre des deux cartes : ils sont
+   images les uns des autres par des miroirs qui conservent la géométrie et la trame. Leur égalité est une symétrie,
+   pas un contrôle. Le contrôle est le suivant.
+d) Régions fixes, suivies d'un tour au suivant : les cubes de côté 1/16, 1/32, 1/64 de la grille qui restent à un cube
+   au moins du bord. Rapport à la cible, région par région : plus petit, moyen, plus grand ; et la région la plus
+   éloignée du centre de la carte (distance en coordonnées de la carte, à comparer au rayon a = 2).
+   Un cube de la maille compte 6 cellules ; le motif de la trame (cubes alternativement en miroir) en compte 48.
+       géométrie   côté  régions  battement  cellules par région  plus petit      moyen  plus grand  distance max  rapport là-bas
+          sphère   1/16      220         12                    6    0.976909   1.000094    1.044386         0.518        1.044386
+          sphère   1/16      220         15                   48    0.999829   0.999834    0.999855         0.518        0.999855
+          sphère   1/16      220         18                  384    0.999957   0.999959    0.999964         0.518        0.999964
+          sphère   1/32     3276         15                    6    0.950266   1.000424    1.084274         0.727        1.084274
+          sphère   1/32     3276         18                   48    0.999957   0.999959    0.999970         0.727        0.999970
+          sphère   1/64    34220         18                    6    0.933404   1.000305    1.107656         0.831        1.107656
+    hyperbolique   1/16      220         12                    6    0.952773   0.999965    1.024816         0.518        0.952773
+    hyperbolique   1/16      220         15                   48    1.000173   1.000179    1.000204         0.518        1.000204
+    hyperbolique   1/16      220         18                  384    1.000043   1.000045    1.000051         0.518        1.000051
+    hyperbolique   1/32     3276         15                    6    0.904120   0.999571    1.055786         0.727        0.904120
+    hyperbolique   1/32     3276         18                   48    1.000043   1.000046    1.000060         0.727        1.000060
+    hyperbolique   1/64    34220         18                    6    0.872296   0.999677    1.077382         0.831        0.872296
+ sphère × droite   1/16      220         12                    6    0.994168   0.999207    1.005111         0.518        1.005111
+ sphère × droite   1/16      220         15                   48    0.999768   0.999775    0.999814         0.518        0.999814
+ sphère × droite   1/16      220         18                  384    0.999942   0.999944    0.999954         0.518        0.999954
+ sphère × droite   1/32     3276         15                    6    0.989102   0.999856    1.011152         0.727        1.011152
+ sphère × droite   1/32     3276         18                   48    0.999942   0.999945    0.999963         0.727        0.999963
+ sphère × droite   1/64    34220         18                    6    0.985730   0.999990    1.014513         0.831        1.014513
+   Plus grand écart à 1 dès qu'une région contient un motif complet (48 cellules ou plus) : 0.000232
+e) Une géométrie dont la courbure n'est pas la même dans toutes les directions : sphère de dimension 2 et de rayon 2
+   (carte gnomonique en x, y) fois une droite (z). Distance exacte : racine de (distance sur la sphère)² + (écart en z)².
+   Cible : moitié de la courbure scalaire, 1/a². Région U du scellé. Rapport K·a² :
+battement    rapport  écart à 1
+        9   0.996335   0.003665
+       10   0.998269   0.001731
+       11   0.999132   0.000868
+       12   0.999078   0.000922
+       13   0.999566   0.000434
+       14   0.999783   0.000217
+       15   0.999769   0.000231
+       16   0.999891   0.000109
+       17   0.999946   0.000054
+       18   0.999942   0.000058
+f) La réalisation plate, écrite sans coordonnées. Aux battements multiples de 3, dans chaque cellule (x0, x1, x2, x3) prise
+   dans l'ordre que donne la règle de division, le carré de la longueur du fil xi–xj vaut (j − i) fois le carré de la maille :
+   battement 9 : oui (512 cellules) ; battement 12 : oui (4096 cellules) ; battement 15 : oui (32768 cellules) ; battement 18 : oui (262144 cellules)
+   C'est une réalisation plate parmi d'autres : toute image de la trame par une application affine en est une.
+g) Épaisseur des cellules (volume divisé par le cube de la plus grande longueur), plus petite valeur sur toute la trame :
+battement      plate     sphère  hyperbolique
+        9    0.03208    0.02948       0.02724
+       10    0.02946    0.02735       0.02473
+       11    0.04167    0.03870       0.03695
+       12    0.03208    0.02925       0.02678
+       13    0.02946    0.02714       0.02431
+       14    0.04167    0.03858       0.03687
+       15    0.03208    0.02915       0.02654
+       16    0.02946    0.02704       0.02408
+       17    0.04167    0.03853       0.03682
+       18    0.03208    0.02910       0.02641
+h) La trame dans la définition du master (CXL.2.4 : les cellules sont les cliques de quatre porteurs du graphe).
+   Compte dans le graphe de la trame, battements 9 à 15 (recoupe C-135c, carnet des 12 et 13 novembre) :
+battement  cellules  cliques de quatre    faces  triangles  cliques de cinq
+        9       512                512     1152       1152                0
+       10      1024               1024     2240       2240                0
+       11      2048               2048     4416       4416                0
+       12      4096               4096     8704       8704                0
+       13      8192               8192    17152      17152                0
+       14     16384              16384    34048      34048                0
+       15     32768              32768    67584      67584                0
+   Le complexe des cellules est exactement le complexe de cliques du graphe : oui
+
+================================================================================================================
+BILAN DES ATTENTES DE LA PARTIE B
+================================================================================================================
+K1 : tenue
+K2 : tenue
+K3 : tenue
+K4 : tenue
+K5 : FAUSSE
+K6 : tenue
+
+Lecture fixée avant le calcul : si K2 à K5 tiennent, la courbure de Regge d'une géométrie donnée converge sur la trame
+vers la courbure lisse ; l'obstruction de la Proposition 2 du master ne concerne pas la trame. Cela rend la trame
+capable de porter une géométrie courbe ; cela ne dérive ni la gravitation, ni G, ni aucune dynamique.

@@ -1,0 +1,65 @@
+A1. 24 éléments ; ordres {1: 1, 2: 9, 3: 8, 4: 6}
+   demi-tour autour d'un cycle         conserve  3
+   demi-tour échangeant deux cycles    échange   6
+   identité                            conserve  1
+   ordre 3                             conserve  8
+   quart de tour                       échange   6
+   conservent : 12 ; sous-groupe : True ; règle : conserve si et seulement si la permutation est paire : True
+   tous les éléments sont des rotations (déterminant +1) : l'échange des tétraèdres se fait par des rotations
+sous-groupes à trois droites : Counter({'Z3': 4, 'Z4': 3, 'Klein': 3, 'Klein distingué': 1}) ; Z2 : 9
+
+A2. 99 couples (G_e à trois droites, G_ν = Z2)
+   total 99
+   colonne ('1', '0', '0')          G_e Klein            couples   3 ordre  4 G_e échange en partie  G_ν conserve
+   colonne ('1', '0', '0')          G_e Klein            couples   6 ordre  4 G_e échange en partie  G_ν échange
+   colonne ('1', '0', '0')          G_e Klein distingué  couples   3 ordre  4 G_e conserve           G_ν conserve
+   colonne ('1', '0', '0')          G_e Z4               couples   3 ordre  4 G_e échange en partie  G_ν conserve
+   colonne ('1/2', '1/2', '0')      G_e Klein            couples   6 ordre  8 G_e échange en partie  G_ν conserve
+   colonne ('1/2', '1/2', '0')      G_e Klein distingué  couples   6 ordre  8 G_e conserve           G_ν échange
+   colonne ('1/2', '1/2', '0')      G_e Z3               couples  12 ordre  6 G_e conserve           G_ν échange
+   colonne ('1/2', '1/2', '0')      G_e Z4               couples   6 ordre  8 G_e échange en partie  G_ν conserve
+   colonne ('1/2', '1/2', '0')      G_e Z4               couples   6 ordre  8 G_e échange en partie  G_ν échange
+   colonne ('1/2', '1/4', '1/4')    G_e Klein            couples  12 ordre 24 G_e échange en partie  G_ν échange
+   colonne ('1/2', '1/4', '1/4')    G_e Z4               couples  12 ordre 24 G_e échange en partie  G_ν échange
+   colonne ('1/3', '1/3', '1/3')    G_e Z3               couples  12 ordre 12 G_e conserve           G_ν conserve
+   colonne ('2/3', '1/6', '1/6')    G_e Z3               couples  12 ordre 24 G_e conserve           G_ν échange
+   tri (G_e conserve, G_ν échange, groupe entier) :
+      (True, True, True) {('2/3', '1/6', '1/6'): 12}
+      (True, True, False) {('1/2', '1/2', '0'): 18}
+      (True, False, False) {('1/3', '1/3', '1/3'): 12, ('1', '0', '0'): 3}
+      (False, True, True) {('1/2', '1/4', '1/4'): 24}
+      (False, True, False) {('1/2', '1/2', '0'): 6, ('1', '0', '0'): 6}
+      (False, False, False) {('1', '0', '0'): 6, ('1/2', '1/2', '0'): 12}
+
+A3. lignes fixées : plus petit max|écart| sur la boîte à 3σ (grille 9×9×13×49 puis Nelder–Mead borné)
+   (1,0,0)         ligne e : 0.2986 ordre (np.int64(1), np.int64(0), np.int64(0)) à sin²θ12=0.2844 sin²2θ13=0.0779 θ23=41.27 δ=125.0
+   (1,0,0)         ligne μ : 0.4272 ordre (np.int64(0), np.int64(0), np.int64(1)) à sin²θ12=0.2844 sin²2θ13=0.0779 θ23=49.86 δ=125.0
+   (1,0,0)         ligne τ : 0.4463 ordre (np.int64(0), np.int64(0), np.int64(1)) à sin²θ12=0.2844 sin²2θ13=0.0779 θ23=41.27 δ=125.0
+   (2/3,1/6,1/6)   ligne e : 0.1430 ordre (np.float64(0.6667), np.float64(0.1667), np.float64(0.1667)) à sin²θ12=0.2844 sin²2θ13=0.0923 θ23=41.27 δ=125.0
+   (2/3,1/6,1/6)   ligne μ : 0.0939 ordre (np.float64(0.1667), np.float64(0.1667), np.float64(0.6667)) à sin²θ12=0.2844 sin²2θ13=0.0779 θ23=49.86 δ=310.0
+   (2/3,1/6,1/6)   ligne τ : 0.1130 ordre (np.float64(0.1667), np.float64(0.1667), np.float64(0.6667)) à sin²θ12=0.2844 sin²2θ13=0.0779 θ23=41.27 δ=125.0
+   (1/2,1/2,0)     ligne e : 0.1836 ordre (np.float64(0.5), np.float64(0.5), np.float64(0.0)) à sin²θ12=0.3228 sin²2θ13=0.0779 θ23=41.27 δ=125.0
+   (1/2,1/2,0)     ligne μ : 0.0781 ordre (np.float64(0.0), np.float64(0.5), np.float64(0.5)) à sin²θ12=0.2844 sin²2θ13=0.0923 θ23=45.69 δ=179.8
+   (1/2,1/2,0)     ligne τ : 0.0781 ordre (np.float64(0.0), np.float64(0.5), np.float64(0.5)) à sin²θ12=0.2844 sin²2θ13=0.0923 θ23=44.31 δ=359.9
+   (1/2,1/4,1/4)   ligne e : 0.2264 ordre (np.float64(0.5), np.float64(0.25), np.float64(0.25)) à sin²θ12=0.2844 sin²2θ13=0.0923 θ23=41.27 δ=125.0
+   (1/2,1/4,1/4)   ligne μ : 0.0125 ordre (np.float64(0.25), np.float64(0.25), np.float64(0.5)) à sin²θ12=0.3228 sin²2θ13=0.0923 θ23=45.69 δ=357.7
+   (1/2,1/4,1/4)   ligne τ : 0.0125 ordre (np.float64(0.25), np.float64(0.25), np.float64(0.5)) à sin²θ12=0.3228 sin²2θ13=0.0923 θ23=44.31 δ=179.8
+   (1/3,1/3,1/3)   ligne e : 0.3279 ordre (np.float64(0.3333), np.float64(0.3333), np.float64(0.3333)) à sin²θ12=0.3228 sin²2θ13=0.0923 θ23=41.27 δ=125.0
+   (1/3,1/3,1/3)   ligne μ : 0.0915 ordre (np.float64(0.3333), np.float64(0.3333), np.float64(0.3333)) à sin²θ12=0.2940 sin²2θ13=0.0923 θ23=41.27 δ=355.0
+   (1/3,1/3,1/3)   ligne τ : 0.0724 ordre (np.float64(0.3333), np.float64(0.3333), np.float64(0.3333)) à sin²θ12=0.3180 sin²2θ13=0.0923 θ23=49.86 δ=170.0
+   plus petit : (np.float64(0.01245640474298182), '(1/2,1/4,1/4)', 'τ') ; sous 0,002 : False
+
+A4. un seul élément fixé
+   0    : 24 couples ; ordres [4]
+   1/4  : 24 couples ; ordres [6]
+   1/2  : 24 couples ; ordres [8]
+   1    : 9 couples ; ordres [2]
+   (e,1) [0.6612 ; 0.7014] compatibles : []
+   (e,2) [0.2777 ; 0.3164] compatibles : []
+   (e,3) [0.0199 ; 0.0236] compatibles : []
+   (μ,1) [0.0597 ; 0.2606] compatibles : ['1/4']
+   (μ,2) [0.2150 ; 0.4759] compatibles : ['1/4']
+   (μ,3) [0.4248 ; 0.5728] compatibles : ['1/2']
+   (τ,1) [0.0645 ; 0.2661] compatibles : ['1/4']
+   (τ,2) [0.2277 ; 0.4894] compatibles : ['1/4']
+   (τ,3) [0.4058 ; 0.5537] compatibles : ['1/2']

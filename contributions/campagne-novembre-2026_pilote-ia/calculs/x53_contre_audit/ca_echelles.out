@@ -1,0 +1,18 @@
+python3 -I ca_echelles.py
+      sphère rayon 1.0 centre       barycentre battement 15 côté 1/16 : 220 régions de 48 cellules ; 0.999321 à 0.999670, moyen 0.999405 ; écart max 6.79e-04 ; distance max 0.518
+hyperbolique rayon 1.2 centre       barycentre battement 15 côté 1/16 : 220 régions de 48 cellules ; 1.000482 à 1.000756, moyen 1.000532 ; écart max 7.56e-04 ; distance max 0.518
+      sphère rayon 2.0 centre sommet (0, 0, 0) battement 15 côté 1/16 : 220 régions de 48 cellules ; 0.999846 à 0.999964, moyen 0.999907 ; écart max 1.54e-04 ; distance max 1.365
+hyperbolique rayon 2.0 centre sommet (0, 0, 0) battement 15 côté 1/16 : 220 régions de 48 cellules ; 1.000192 à 1.000407, moyen 1.000307 ; écart max 4.07e-04 ; distance max 1.365
+      sphère rayon 1.0 centre       barycentre battement 18 côté 1/16 : 220 régions de 384 cellules ; 0.999830 à 0.999918, moyen 0.999851 ; écart max 1.70e-04 ; distance max 0.518
+      sphère rayon 1.0 centre       barycentre battement 18 côté 1/32 : 3276 régions de 48 cellules ; 0.999829 à 0.999968, moyen 0.999861 ; écart max 1.71e-04 ; distance max 0.727
+hyperbolique rayon 1.2 centre       barycentre battement 18 côté 1/16 : 220 régions de 384 cellules ; 1.000120 à 1.000188, moyen 1.000133 ; écart max 1.88e-04 ; distance max 0.518
+hyperbolique rayon 1.2 centre       barycentre battement 18 côté 1/32 : 3276 régions de 48 cellules ; 1.000120 à 1.000278, moyen 1.000140 ; écart max 2.78e-04 ; distance max 0.727
+      sphère rayon 2.0 centre sommet (0, 0, 0) battement 18 côté 1/16 : 220 régions de 384 cellules ; 0.999962 à 0.999991, moyen 0.999977 ; écart max 3.85e-05 ; distance max 1.365
+      sphère rayon 2.0 centre sommet (0, 0, 0) battement 18 côté 1/32 : 3276 régions de 48 cellules ; 0.999958 à 0.999996, moyen 0.999977 ; écart max 4.18e-05 ; distance max 1.545
+hyperbolique rayon 2.0 centre sommet (0, 0, 0) battement 18 côté 1/16 : 220 régions de 384 cellules ; 1.000048 à 1.000101, moyen 1.000076 ; écart max 1.01e-04 ; distance max 1.365
+hyperbolique rayon 2.0 centre sommet (0, 0, 0) battement 18 côté 1/32 : 3276 régions de 48 cellules ; 0.999933 à 1.000116, moyen 1.000076 ; écart max 1.16e-04 ; distance max 1.545
+Rapport des écarts maximaux, côté 1/16, battement 15 sur battement 18 :
+   sphère, rayon 1, centre barycentre : 3.992
+   hyperbolique, rayon 1.2, centre barycentre : 4.016
+   sphère, rayon 2, centre sommet (0, 0, 0) : 3.998
+   hyperbolique, rayon 2, centre sommet (0, 0, 0) : 4.014

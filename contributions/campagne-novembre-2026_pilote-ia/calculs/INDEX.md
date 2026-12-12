@@ -1884,3 +1884,37 @@ Tous les fichiers sont ceux du répertoire de travail, sous leur nom d'origine. 
 | X-52 (scellé : le S₄ du master devant la mesure de JUNO, 207,2 jours ; poussé avant calcul) | `x52_s4_devant_juno_prediction.txt` | 7 540 |
 | X-52 (sortie : groupe, sous-groupes, motifs, écarts, phase, échéance, annexe) | `x52_s4_melange.out` | 13 272 |
 | X-52 (programme : motifs de mélange à symétries résiduelles de S₄, confrontation à la ligne de l'électron) | `x52_s4_melange.py` | 24 186 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_a.out` | 5 761 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_a.py` | 7 158 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b.out` | 5 640 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b.py` | 10 471 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_blocs.out` | 1 339 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_blocs.py` | 1 952 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_huitiemes.out` | 1 726 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_huitiemes.py` | 1 402 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_point.out` | 967 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_point.py` | 1 204 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_suite.out` | 1 415 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_b_suite.py` | 2 078 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_c.out` | 3 176 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_c.py` | 8 899 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_c_suite.out` | 1 084 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_c_suite.py` | 2 763 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_echelles.out` | 2 535 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_echelles.py` | 2 308 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_triangles.out` | 431 |
+| X-53 (contre-audit indépendant : programmes et sorties du contre-auditeur) | `x53_contre_audit/ca_triangles.py` | 1 398 |
+| X-53 (contre-audit indépendant : rapport, seconde passe, le carnet) | `x53_contre_audit_2_rapport.md` | 13 841 |
+| X-53 (contre-audit indépendant : rapport, troisième passe, la partie C, les autres rayons, le carnet récrit) | `x53_contre_audit_3_rapport.md` | 14 936 |
+| X-53 (contre-audit indépendant : rapport, quatrième passe, vérification finale du carnet et des synthèses) | `x53_contre_audit_4_rapport.md` | 5 806 |
+| X-53 (contre-audit indépendant : rapport, première passe, les calculs) | `x53_contre_audit_rapport.md` | 10 496 |
+| X-53 (second scellé, poussé avant calcul ; son titre parle de la loi des longueurs du master portée sur la trame : lu ensuite comme une analogie, carnet, limite 2) | `x53_la_loi_du_soutien_sur_la_trame_prediction.txt` | 6 015 |
+| X-53 (sortie, partie C) | `x53_loi_du_soutien.out` | 8 607 |
+| X-53 (programme, partie C : soutien selon la place, cellule type sous une loi du soutien, familles du master, contrôle sur la trame entière) | `x53_loi_du_soutien.py` | 16 958 |
+| X-53 (sortie du contrôle des rayons et du centre) | `x53_regge_echelles.out` | 3 543 |
+| X-53 (programme, partie B, contrôle ajouté après le contre-audit : autres rayons, autre centre de carte) | `x53_regge_echelles.py` | 4 233 |
+| X-53 (sortie, partie B) | `x53_regge_trame.out` | 17 779 |
+| X-53 (programme, partie B : trame de Maubach, géométries données, déficits, courbure de Regge, contrôles ajoutés après le scellé) | `x53_regge_trame.py` | 27 620 |
+| X-53 (sortie, partie A) | `x53_s4_structure.out` | 10 112 |
+| X-53 (programme, partie A : tétraèdres inscrits, sous-groupe engendré par chaque couple, lignes fixées, éléments seuls) | `x53_s4_structure.py` | 20 440 |
+| X-53 (scellé : ce que le survivant demande au groupe ; la courbure de Regge sur la trame ; poussé avant calcul) | `x53_s4_structure_et_regge_sur_la_trame_prediction.txt` | 8 737 |

@@ -1,0 +1,12 @@
+python3 -I ca_c_suite.py
+battement 12 : couples de degrés des bouts, fils de grille de soutien 4 : [(7, 7), (7, 10), (10, 10)]
+            diagonales de face de soutien 4 : [(5, 17), (5, 26), (7, 9), (7, 11), (7, 17), (7, 26), (9, 10), (10, 11), (10, 17), (10, 26)]
+            couples communs aux deux classes : []
+            signatures (voisins communs, degrés, fils entre voisins communs) communes : []
+battement 15 : couples de degrés des bouts, fils de grille de soutien 4 : [(7, 7), (7, 10), (10, 10)]
+            diagonales de face de soutien 4 : [(5, 17), (5, 26), (7, 9), (7, 11), (7, 17), (7, 26), (9, 10), (10, 11), (10, 17), (10, 26)]
+            couples communs aux deux classes : []
+            signatures (voisins communs, degrés, fils entre voisins communs) communes : []
+1/(1+κt) : le long de la famille, plus petit « plus grand déficit » 85.13° à κ = 0.0640
+exp(−κt) : le long de la famille, plus petit « plus grand déficit » 84.72° à κ = 0.0486
+(1+t)^(−κ) : le long de la famille, plus petit « plus grand déficit » 87.81° à κ = 0.3090

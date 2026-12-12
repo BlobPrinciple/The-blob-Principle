@@ -1,0 +1,128 @@
+X-53, partie A — Ce que le survivant demande au groupe
+Programme écrit après le scellé x53_s4_structure_et_regge_sur_la_trame_prediction.txt. Claude, pilote IA, 12 décembre 2026.
+Hypothèse [H] du pilote (X-52), absente du master : chaque secteur garde un sous-groupe du groupe de EG.2.
+
+================================================================================================================
+A1. LES DEUX TÉTRAÈDRES INSCRITS DANS LE CUBE
+================================================================================================================
+Tétraèdre T+ : les quatre sommets (±1, ±1, ±1) de produit +1. Tétraèdre T− : les quatre de produit −1 (son miroir).
+espèce                                 effet      nombre
+demi-tour autour d'un cycle            conserve   3
+demi-tour échangeant deux cycles       échange    6
+identité                               conserve   1
+quart de tour                          échange    6
+rotation d'ordre 3                     conserve   8
+Éléments qui conservent chaque tétraèdre : 12 ; ils forment un sous-groupe : oui
+E1 (12 conservent : 1 + 3 + 8 ; 12 échangent : 6 + 6) : TENUE
+
+================================================================================================================
+A2. COLONNE FIXÉE, SOUS-GROUPE ENGENDRÉ ET TÉTRAÈDRES, pour les 99 couples (G_e à trois droites, G_ν = Z2)
+================================================================================================================
+colonne                  G_e              couples  ordre engendré  G_e et les tétraèdres  G_ν et les tétraèdres  écart
+(1, 0, 0)                Klein                  3                       4  les échange en partie  les conserve           34.67σ
+(1, 0, 0)                Klein                  6                       4  les échange en partie  les échange            34.67σ
+(1, 0, 0)                Klein distingué        3                       4  les conserve           les conserve           34.67σ
+(1, 0, 0)                Z4                     3                       4  les échange en partie  les conserve           34.67σ
+(2/3, 1/6, 1/6)          Z3                    12   24 (le groupe entier)  les conserve           les échange            2.32σ
+(1/2, 1/2, 0)            Klein                  6                       8  les échange en partie  les conserve           28.88σ
+(1/2, 1/2, 0)            Klein distingué        6                       8  les conserve           les échange            28.88σ
+(1/2, 1/2, 0)            Z3                    12                       6  les conserve           les échange            28.88σ
+(1/2, 1/2, 0)            Z4                     6                       8  les échange en partie  les conserve           28.88σ
+(1/2, 1/2, 0)            Z4                     6                       8  les échange en partie  les échange            28.88σ
+(1/2, 1/4, 1/4)          Klein                 12   24 (le groupe entier)  les échange en partie  les échange            7.50σ
+(1/2, 1/4, 1/4)          Z4                    12   24 (le groupe entier)  les échange en partie  les échange            7.50σ
+(1/3, 1/3, 1/3)          Z3                    12  12 (ceux qui conservent)  les conserve           les conserve           5.80σ
+
+Colonne (2/3, 1/6, 1/6) : 12 couples, ordres engendrés [24]
+Colonne (1/3, 1/3, 1/3) : 12 couples, ordres engendrés [12] ; ce sous-groupe d'ordre 12 est celui qui conserve les tétraèdres : oui
+Colonne (1/2, 1/2, 0) venue d'un G_e d'ordre 3 : 12 couples, ordres engendrés [6]
+Colonne (1/2, 1/4, 1/4) : 24 couples, ordres engendrés [24]
+E2 : TENUE
+
+Couples dont les deux symétries tiennent dans un sous-groupe propre : 63 ; plus petit écart parmi eux : 5.80σ
+Couples qui engendrent le groupe entier : 36 ; colonnes : (2/3, 1/6, 1/6) à 2.32σ ; (1/2, 1/4, 1/4) à 7.50σ
+E3 : TENUE
+E4 (TM1 : G_ν échange, G_e conserve ; TM2 : tout conserve) : TENUE
+
+(ajout après le scellé) Tri par trois questions : G_e conserve-t-il les deux tétraèdres ? G_ν les échange-t-il ?
+les deux engendrent-ils le groupe entier ?
+G_e conserve  G_ν échange  groupe entier  colonnes (nombre de couples)
+oui           oui          oui            (2/3, 1/6, 1/6) (12)
+oui           oui          non            (1/2, 1/2, 0) (18)
+oui           non          non            (1, 0, 0) (3) ; (1/3, 1/3, 1/3) (12)
+non           oui          oui            (1/2, 1/4, 1/4) (24)
+non           oui          non            (1, 0, 0) (6) ; (1/2, 1/2, 0) (6)
+non           non          non            (1, 0, 0) (6) ; (1/2, 1/2, 0) (12)
+Les trois réponses « oui » ne laissent qu'une colonne : oui, (2/3, 1/6, 1/6)
+
+================================================================================================================
+A3. LIGNES FIXÉES (G_e = Z2, G_ν à trois droites) : plus petit écart atteint dans la boîte à 3σ
+================================================================================================================
+Contrôle de la formule de |U|² contre la matrice de x52, 200 points de la boîte : écart maximal 3.3e-16
+Boîte : sin²θ12 de 0.2844 à 0.3228 ; sin²2θ13 de 0.0779 à 0.0923 ; θ23 (°) de 41.2700 à 49.8600 ; δ (°) de 125.0000 à 365.0000
+Classes de lignes : (1, 0, 0) (15 couples) ; (2/3, 1/6, 1/6) (12 couples) ; (1/2, 1/2, 0) (36 couples) ; (1/2, 1/4, 1/4) (24 couples) ; (1/3, 1/3, 1/3) (12 couples)
+Critère du scellé : compatible si l'écart (plus grande des trois différences) est inférieur à 0.002
+
+classe                 ligne meilleur ordre (ν1, ν2, ν3)       écart  où
+(1, 0, 0)              e     (1, 0, 0)                        0.2986  sin²θ12 = 0.2844, sin²2θ13 = 0.0779, θ23 = 41.27°, δ = 125.0°
+(1, 0, 0)              μ     (0, 0, 1)                        0.4272  sin²θ12 = 0.2844, sin²2θ13 = 0.0779, θ23 = 49.86°, δ = 318.8°
+(1, 0, 0)              τ     (0, 0, 1)                        0.4463  sin²θ12 = 0.2964, sin²2θ13 = 0.0779, θ23 = 41.27°, δ = 201.3°
+(2/3, 1/6, 1/6)        e     (2/3, 1/6, 1/6)                  0.1430  sin²θ12 = 0.2844, sin²2θ13 = 0.0923, θ23 = 46.83°, δ = 133.8°
+(2/3, 1/6, 1/6)        μ     (1/6, 1/6, 2/3)                  0.0939  sin²θ12 = 0.3060, sin²2θ13 = 0.0779, θ23 = 49.86°, δ = 299.4°
+(2/3, 1/6, 1/6)        τ     (1/6, 1/6, 2/3)                  0.1130  sin²θ12 = 0.2916, sin²2θ13 = 0.0779, θ23 = 41.27°, δ = 211.3°
+(1/2, 1/2, 0)          e     (1/2, 1/2, 0)                    0.1836  sin²θ12 = 0.3228, sin²2θ13 = 0.0779, θ23 = 41.27°, δ = 181.3°
+(1/2, 1/2, 0)          μ     (0, 1/2, 1/2)                    0.0781  sin²θ12 = 0.2844, sin²2θ13 = 0.0923, θ23 = 45.69°, δ = 180.0°
+(1/2, 1/2, 0)          τ     (0, 1/2, 1/2)                    0.0781  sin²θ12 = 0.2844, sin²2θ13 = 0.0923, θ23 = 44.31°, δ = 360.0°
+(1/2, 1/4, 1/4)        e     (1/2, 1/4, 1/4)                  0.2264  sin²θ12 = 0.3108, sin²2θ13 = 0.0923, θ23 = 49.37°, δ = 273.8°
+(1/2, 1/4, 1/4)        μ     (1/4, 1/4, 1/2)                  0.0125  sin²θ12 = 0.3228, sin²2θ13 = 0.0923, θ23 = 45.69°, δ = 360.0°
+(1/2, 1/4, 1/4)        τ     (1/4, 1/4, 1/2)                  0.0125  sin²θ12 = 0.3228, sin²2θ13 = 0.0923, θ23 = 44.31°, δ = 180.0°
+(1/3, 1/3, 1/3)        e     (1/3, 1/3, 1/3)                  0.3279  sin²θ12 = 0.3228, sin²2θ13 = 0.0923, θ23 = 49.37°, δ = 296.3°
+(1/3, 1/3, 1/3)        μ     (1/3, 1/3, 1/3)                  0.0915  sin²θ12 = 0.3060, sin²2θ13 = 0.0923, θ23 = 41.27°, δ = 343.8°
+(1/3, 1/3, 1/3)        τ     (1/3, 1/3, 1/3)                  0.0724  sin²θ12 = 0.3190, sin²2θ13 = 0.0923, θ23 = 49.86°, δ = 163.8°
+
+Plus petit écart : 0.0125, classe (1/2, 1/4, 1/4), ligne μ, ordre (1/4, 1/4, 1/2)
+Lignes compatibles (écart < 0.002) : 0
+E5 (aucune compatible ; plus petit écart entre 0,010 et 0,016, classe (1/2, 1/4, 1/4)) : TENUE
+
+================================================================================================================
+A4. UN SEUL ÉLÉMENT FIXÉ (G_e = Z2, G_ν = Z2)
+================================================================================================================
+Valeurs possibles de |⟨a|b⟩|² (81 couples ordonnés de demi-tours) :
+   0    : 24 couples ; ordres des sous-groupes engendrés : [4]
+   1/4  : 24 couples ; ordres des sous-groupes engendrés : [6]
+   1/2  : 24 couples ; ordres des sous-groupes engendrés : [8]
+   1    :  9 couples ; ordres des sous-groupes engendrés : [2]
+Plus grand sous-groupe engendré par deux demi-tours : ordre 8
+
+Intervalle pris par chaque |U|² sur la boîte à 3σ, et valeurs qui y tombent :
+position    minimum   maximum   valeurs compatibles
+(e, 1)       0.6612    0.7014   aucune
+(e, 2)       0.2777    0.3164   aucune
+(e, 3)       0.0199    0.0236   aucune
+(μ, 1)       0.0597    0.2606   1/4
+(μ, 2)       0.2150    0.4759   1/4
+(μ, 3)       0.4248    0.5728   1/2
+(τ, 1)       0.0645    0.2661   1/4
+(τ, 2)       0.2277    0.4894   1/4
+(τ, 3)       0.4058    0.5537   1/2
+
+Valeur 0    compatible en : aucune position
+Valeur 1/4  compatible en : (μ, 1), (μ, 2), (τ, 1), (τ, 2)
+Valeur 1/2  compatible en : (μ, 3), (τ, 3)
+Valeur 1    compatible en : aucune position
+Point laissé ouvert par le scellé : 1/4 en (μ, 1) et (τ, 1) — compatible en (μ, 1), (τ, 1)
+E6 (parties fermes) : TENUE
+
+================================================================================================================
+BILAN DES ATTENTES DE LA PARTIE A
+================================================================================================================
+E1 : tenue
+E2 : tenue
+E3 : tenue
+E4 : tenue
+E5 : tenue
+E6 : tenue
+
+Lecture fixée avant le calcul : si E2 à E4 tiennent, le seul motif survivant est aussi celui qui demande le groupe
+entier du master et dont le secteur des neutrinos garde une symétrie échangeant les deux tétraèdres miroirs.
+C'est une lecture de structure [H]. Elle ne dit pas pourquoi la nature ferait ce choix. Aucun verrou ne bouge.
