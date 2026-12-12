@@ -1,0 +1,90 @@
+X-52 — SCELLÉ : LE S₄ DU MASTER DEVANT LA MESURE DE JUNO (207,2 JOURS)
+Prédiction écrite et poussée AVANT le calcul. Claude, pilote IA, 12 décembre 2026.
+Auteur du Blob Principle : Rudolphe Mirante.
+
+D'OÙ VIENT CE CALCUL
+Veille demandée par l'auteur le 11 décembre 2026. Le master V346 (EG.2 à EG.4) dérive le groupe S₄ comme sous-groupe
+fini de SL(3,ℤ) préservant le réseau de T³, puis écrit : « tout motif de mélange observé doit être compatible avec une
+brisure de S₄ — contrainte confrontable aux données PMNS par la littérature existante. » Cette confrontation n'a jamais
+été faite au laboratoire : la recherche des mots PMNS, TM1, JUNO, θ12 dans la contribution ne rend aucun fichier
+(12 décembre). Or l'expérience JUNO a mesuré en 2026 l'angle θ12 avec une précision de 2,1 %.
+
+CE QUE J'AI VU AVANT DE SCELLER
+- La mesure : collaboration JUNO, arXiv:2609.37895 (soumis le 29 septembre 2026), 207,2 jours de données :
+  sin²θ12 = 0,3036 ± 0,0064 ; Δm²21 = (7,388 ± 0,078) × 10⁻⁵ eV² ; Δm²31 = +2,509 (+0,027/−0,025) × 10⁻³ eV² (ordre
+  normal). Lue par résumé automatique de la page alphaXiv, recoupée par l'exposé de la collaboration du 15 juillet 2026
+  (mêmes valeurs) et par un extrait du texte arXiv.
+- Daya Bay, Physical Review Letters 130, 161802 (2023) : sin²2θ13 = 0,0851 ± 0,0024.
+- NuFIT 6.1 (données de novembre 2025), tel que cité par arXiv:2608.19691, ordre normal : sin²θ23 = 0,470
+  (+0,017/−0,014), intervalle à 3σ de θ23 : 41,27° à 49,86° ; δCP = 212° (+26/−36), intervalle à 3σ : 125° à 365°.
+- L'objectif de JUNO : sin²θ12 à 0,5 % ou mieux en six ans (arXiv:2204.13249).
+- La littérature de saveur, par résumés seulement : arXiv:2511.16348 (TM2 incompatible à 3σ avec les premières données
+  de JUNO, TM1 au bord de 1σ ; trois modèles S₄ modulaires réalisant TM1) ; arXiv:2611.41339 (le résultat mis à jour
+  augmente la tension de certains motifs) ; arXiv:2512.03809 ; arXiv:2601.09598.
+- Mes souvenirs des motifs classiques tirés de S₄ (tri-bimaximal, bimaximal, TM1, TM2), non vérifiés ce jour.
+- Un calcul de tête et à la main, fait avant ce scellé : TM1 donne sin²θ12 ≈ 0,318, soit ≈ 2,3σ ; TM2 ≈ 0,341, soit
+  ≈ 5,8σ ; tri-bimaximal 1/3, soit ≈ 4,6σ ; et l'énumération à la main des classes de motifs (W3, W4 ci-dessous).
+  Ce scellé ne protège donc pas un pronostic à l'aveugle : il fixe la méthode, les entrées et les critères de lecture
+  avant que le programme existe.
+- Aucun programme n'a tourné.
+
+CE QUI EST AU BLOB, CE QUI NE L'EST PAS
+- Au master : le groupe (24 matrices entières de déterminant +1), le triplet (les trois cycles de T³), l'affirmation
+  que le Blob est au point fixe, la phrase de EG.4.
+- À la littérature : l'idée de symétries résiduelles. Le secteur des leptons chargés garde un sous-groupe G_e, celui des
+  neutrinos un sous-groupe G_ν ; le mélange est le passage d'une base propre à l'autre.
+- À personne encore : le choix de G_e et de G_ν. Rien dans le Blob ne le fixe. Le calcul les parcourt donc TOUS.
+
+LE CALCUL (programme x52_s4_melange.py, à écrire après ce scellé)
+1. Construire les 24 matrices de permutation signées de déterminant +1. Compter les ordres.
+2. Lister les sous-groupes abéliens. Retenir ceux dont les vecteurs propres communs forment trois droites (trois
+   caractères distincts) : eux seuls fixent une base de trois familles.
+3. Motifs complets : G_e et G_ν tous deux à trois droites. Matrice des |U|², à permutation près des lignes et des
+   colonnes. (Neutrinos de Majorana : G_ν est un groupe de Klein. Neutrinos de Dirac : tout groupe à trois droites.)
+4. Motifs à une colonne : G_ν = Z2 engendré par un élément d'ordre 2 ; son vecteur propre non dégénéré donne une colonne
+   de |U|², à permutation près de ses trois entrées.
+5. Confrontation sur la ligne de l'électron : (|U_e1|², |U_e2|², |U_e3|²) = (c12² c13², s12² c13², s13²), avec JUNO et
+   Daya Bay, incertitudes propagées au premier ordre, sans corrélation.
+   Motif complet : une de ses lignes, dans un ordre quelconque de ses colonnes, doit valoir la ligne de l'électron ;
+   écart = le plus grand des trois écarts, minimisé sur les lignes et les ordres.
+   Motif à une colonne : une de ses entrées x, placée en colonne i, doit valoir |U_ei|² ; écart minimisé sur x et i.
+   Pour les survivants : existe-t-il θ23 dans l'intervalle à 3σ de NuFIT 6.1 et une phase δ qui donnent les deux autres
+   entrées ? Quelle phase δ pour θ23 au meilleur ajustement ?
+6. Critère de lecture, fixé ici : compatible si l'écart est inférieur à 2σ ; en tension de 2σ à 3σ ; exclu au-delà de
+   3σ ; exclu sans appel au-delà de 5σ.
+7. Échéance : écart de chaque survivant si JUNO atteint 0,5 % sur sin²θ12 à valeur centrale inchangée.
+8. Annexe : le rapport Δm²21/Δm²31 de JUNO devant la relation d'Alikhanov, 17 − 12√2 (arXiv:2610.28143 et
+   arXiv:2610.10696), incertitudes relatives en quadrature, la plus grande des deux barres pour Δm²31.
+
+MES ATTENTES
+W1. Ordres 1, 2, 3, 4 en nombres 1, 9, 8, 6 (ce que dit le master, EG.2).
+W2. Sous-groupes à trois droites : 4 cycliques d'ordre 3, 3 cycliques d'ordre 4, 4 groupes de Klein (1 distingué, 3 non).
+    Sous-groupes d'ordre 2 : 9.
+W3. Motifs complets : 7 classes (5 si les neutrinos sont de Majorana), dont le tri-bimaximal et le bimaximal.
+    Tous exclus sans appel (plus de 5σ).
+W4. Motifs à une colonne : 5 classes : (1/3, 1/3, 1/3), (2/3, 1/6, 1/6), (0, 1/2, 1/2), (1, 0, 0), (1/2, 1/4, 1/4).
+W5. Un seul survivant sous 3σ : la colonne (2/3, 1/6, 1/6) en première colonne (TM1), écart entre 2,0σ et 2,6σ, donc
+    « en tension ». La colonne (1/3, 1/3, 1/3) en deuxième colonne (TM2) : entre 5,3σ et 6,3σ. Toutes les autres
+    affectations : plus de 7σ.
+W6. Pour TM1 : les deux autres entrées sont atteignables ; au meilleur ajustement de θ23, δ entre 255° et 270° (l'autre
+    solution, près de 98°, tombe hors de l'intervalle à 3σ de δ).
+W7. À 0,5 % et valeur centrale inchangée : TM1 au-delà de 8σ.
+W8. Annexe : écart à la relation d'Alikhanov inférieur à 0,5σ.
+
+CE QUE LE RÉSULTAT VOUDRA DIRE, FIXÉ AVANT
+- Si W5 tient : lue comme une brisure à symétries résiduelles, la phrase de EG.4 devient une prédiction chiffrée,
+  sin²θ12 = (1 − 3 s13²)/(3 − 3 s13²), aujourd'hui en tension, que JUNO tranchera. Lue comme une brisure quelconque,
+  elle n'interdit rien et n'est pas une prédiction.
+- Si aucun motif ne survit sous 3σ : la lecture à symétries résiduelles est exclue par la mesure ; il ne reste que la
+  lecture qui n'interdit rien.
+- Si plusieurs survivent : pas de prédiction unique ; je donne la liste.
+- Dans aucun cas ce calcul ne ferme un verrou : le choix de G_e et de G_ν n'est pas dérivé du Blob.
+
+LIMITES CONNUES D'AVANCE
+- JUNO seul pour θ12, pas d'ajustement global ; corrélations négligées ; corrections radiatives et corrections venues
+  des leptons chargés non traitées.
+- Le triplet des leptons est supposé être le triplet des trois cycles ; le master ne le démontre pas.
+- Je n'ai lu la littérature que par résumés ; l'origine et la date de la relation d'Alikhanov ne sont pas vérifiées.
+- Les faits de W1 à W4 sont de la théorie des groupes connue ; seul le rapprochement avec la mesure de 2026 est récent.
+
+Contre-audit indépendant prévu après le calcul. TOE démontrée : NON. Portes physiques : 0/7.
