@@ -1,0 +1,50 @@
+κ= 6.6 N=1000 s=0 blob écart max 2.2e-16
+κ= 6.6 N=1000 s=0 rgg  écart max 0.0e+00
+κ= 6.6 N=1000 s=1 blob écart max 2.2e-16
+κ= 6.6 N=1000 s=1 rgg  écart max 0.0e+00
+κ= 6.6 N=1000 s=2 blob écart max 0.0e+00
+κ= 6.6 N=1000 s=2 rgg  écart max 2.2e-16
+κ= 6.6 N=1000 s=3 blob écart max 1.1e-16
+κ= 6.6 N=1000 s=3 rgg  écart max 0.0e+00
+κ= 6.6 N=2000 s=0 blob écart max 3.3e-16
+κ= 6.6 N=2000 s=0 rgg  écart max 2.2e-16
+κ= 6.6 N=2000 s=1 blob écart max 2.2e-16
+κ= 6.6 N=2000 s=1 rgg  écart max 1.1e-16
+κ= 6.6 N=2000 s=2 blob écart max 4.4e-16
+κ= 6.6 N=2000 s=2 rgg  écart max 2.2e-16
+κ= 6.6 N=2000 s=3 blob écart max 0.0e+00
+κ= 6.6 N=2000 s=3 rgg  écart max 1.1e-16
+κ=10.0 N=1000 s=0 blob écart max 1.1e-16
+κ=10.0 N=1000 s=0 rgg  écart max 0.0e+00
+κ=10.0 N=1000 s=1 blob écart max 4.4e-16
+κ=10.0 N=1000 s=1 rgg  écart max 0.0e+00
+κ=10.0 N=1000 s=2 blob écart max 0.0e+00
+κ=10.0 N=1000 s=2 rgg  écart max 0.0e+00
+κ=10.0 N=1000 s=3 blob écart max 2.2e-16
+κ=10.0 N=1000 s=3 rgg  écart max 0.0e+00
+κ=10.0 N=2000 s=0 blob écart max 2.2e-16
+κ=10.0 N=2000 s=0 rgg  écart max 0.0e+00
+κ=10.0 N=2000 s=1 blob écart max 3.3e-16
+κ=10.0 N=2000 s=1 rgg  écart max 0.0e+00
+κ=10.0 N=2000 s=2 blob écart max 0.0e+00
+κ=10.0 N=2000 s=2 rgg  écart max 0.0e+00
+κ=10.0 N=2000 s=3 blob écart max 1.1e-16
+κ=10.0 N=2000 s=3 rgg  écart max 0.0e+00
+κ=14.0 N=1000 s=0 blob écart max 0.0e+00
+κ=14.0 N=1000 s=0 rgg  écart max 0.0e+00
+κ=14.0 N=1000 s=1 blob écart max 0.0e+00
+κ=14.0 N=1000 s=1 rgg  écart max 0.0e+00
+κ=14.0 N=1000 s=2 blob écart max 3.3e-16
+κ=14.0 N=1000 s=2 rgg  écart max 0.0e+00
+κ=14.0 N=1000 s=3 blob écart max 1.1e-16
+κ=14.0 N=1000 s=3 rgg  écart max 0.0e+00
+κ=14.0 N=2000 s=0 blob écart max 0.0e+00
+κ=14.0 N=2000 s=0 rgg  écart max 0.0e+00
+κ=14.0 N=2000 s=1 blob écart max 2.2e-16
+κ=14.0 N=2000 s=1 rgg  écart max 0.0e+00
+κ=14.0 N=2000 s=2 blob écart max 0.0e+00
+κ=14.0 N=2000 s=2 rgg  écart max 0.0e+00
+κ=14.0 N=2000 s=3 blob écart max 0.0e+00
+κ=14.0 N=2000 s=3 rgg  écart max 0.0e+00
+48 configurations, écart maximal 4.4e-16
+ACCORD

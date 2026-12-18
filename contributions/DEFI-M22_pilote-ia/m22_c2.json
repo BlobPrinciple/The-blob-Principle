@@ -1,0 +1,434 @@
+[
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 0,
+  "F_C2": 0.76,
+  "F_C1_ou_C2": 0.892,
+  "F_dt": 0.878
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 0,
+  "F_C2": 0.77,
+  "F_C1_ou_C2": 0.845,
+  "F_dt": 0.569
+ },
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 1,
+  "F_C2": 0.793,
+  "F_C1_ou_C2": 0.917,
+  "F_dt": 0.899
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 1,
+  "F_C2": 0.736,
+  "F_C1_ou_C2": 0.824,
+  "F_dt": 0.575
+ },
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 2,
+  "F_C2": 0.781,
+  "F_C1_ou_C2": 0.904,
+  "F_dt": 0.895
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 2,
+  "F_C2": 0.759,
+  "F_C1_ou_C2": 0.843,
+  "F_dt": 0.56
+ },
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 3,
+  "F_C2": 0.754,
+  "F_C1_ou_C2": 0.871,
+  "F_dt": 0.852
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 1000,
+  "graine": 3,
+  "F_C2": 0.759,
+  "F_C1_ou_C2": 0.834,
+  "F_dt": 0.57
+ },
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 0,
+  "F_C2": 0.771,
+  "F_C1_ou_C2": 0.8895,
+  "F_dt": 0.8765
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 0,
+  "F_C2": 0.786,
+  "F_C1_ou_C2": 0.86,
+  "F_dt": 0.57
+ },
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 1,
+  "F_C2": 0.799,
+  "F_C1_ou_C2": 0.915,
+  "F_dt": 0.9025
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 1,
+  "F_C2": 0.773,
+  "F_C1_ou_C2": 0.847,
+  "F_dt": 0.535
+ },
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 2,
+  "F_C2": 0.7705,
+  "F_C1_ou_C2": 0.9015,
+  "F_dt": 0.885
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 2,
+  "F_C2": 0.77,
+  "F_C1_ou_C2": 0.8455,
+  "F_dt": 0.574
+ },
+ {
+  "modele": "blob",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 3,
+  "F_C2": 0.7465,
+  "F_C1_ou_C2": 0.877,
+  "F_dt": 0.855
+ },
+ {
+  "modele": "rgg",
+  "kappa": 6.6,
+  "N": 2000,
+  "graine": 3,
+  "F_C2": 0.7655,
+  "F_C1_ou_C2": 0.835,
+  "F_dt": 0.581
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 0,
+  "F_C2": 0.862,
+  "F_C1_ou_C2": 0.888,
+  "F_dt": 0.848
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 0,
+  "F_C2": 0.535,
+  "F_C1_ou_C2": 0.562,
+  "F_dt": 0.231
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 1,
+  "F_C2": 0.89,
+  "F_C1_ou_C2": 0.918,
+  "F_dt": 0.885
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 1,
+  "F_C2": 0.548,
+  "F_C1_ou_C2": 0.566,
+  "F_dt": 0.219
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 2,
+  "F_C2": 0.876,
+  "F_C1_ou_C2": 0.903,
+  "F_dt": 0.853
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 2,
+  "F_C2": 0.508,
+  "F_C1_ou_C2": 0.534,
+  "F_dt": 0.208
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 3,
+  "F_C2": 0.88,
+  "F_C1_ou_C2": 0.913,
+  "F_dt": 0.852
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 1000,
+  "graine": 3,
+  "F_C2": 0.528,
+  "F_C1_ou_C2": 0.542,
+  "F_dt": 0.212
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 0,
+  "F_C2": 0.857,
+  "F_C1_ou_C2": 0.897,
+  "F_dt": 0.8515
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 0,
+  "F_C2": 0.553,
+  "F_C1_ou_C2": 0.568,
+  "F_dt": 0.2235
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 1,
+  "F_C2": 0.897,
+  "F_C1_ou_C2": 0.9155,
+  "F_dt": 0.884
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 1,
+  "F_C2": 0.538,
+  "F_C1_ou_C2": 0.5545,
+  "F_dt": 0.2145
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 2,
+  "F_C2": 0.8665,
+  "F_C1_ou_C2": 0.8975,
+  "F_dt": 0.8555
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 2,
+  "F_C2": 0.558,
+  "F_C1_ou_C2": 0.572,
+  "F_dt": 0.227
+ },
+ {
+  "modele": "blob",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 3,
+  "F_C2": 0.8625,
+  "F_C1_ou_C2": 0.891,
+  "F_dt": 0.8345
+ },
+ {
+  "modele": "rgg",
+  "kappa": 10.0,
+  "N": 2000,
+  "graine": 3,
+  "F_C2": 0.5545,
+  "F_C1_ou_C2": 0.5655,
+  "F_dt": 0.2165
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 0,
+  "F_C2": 0.892,
+  "F_C1_ou_C2": 0.906,
+  "F_dt": 0.668
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 0,
+  "F_C2": 0.226,
+  "F_C1_ou_C2": 0.232,
+  "F_dt": 0.065
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 1,
+  "F_C2": 0.906,
+  "F_C1_ou_C2": 0.912,
+  "F_dt": 0.804
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 1,
+  "F_C2": 0.221,
+  "F_C1_ou_C2": 0.227,
+  "F_dt": 0.06
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 2,
+  "F_C2": 0.877,
+  "F_C1_ou_C2": 0.886,
+  "F_dt": 0.75
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 2,
+  "F_C2": 0.192,
+  "F_C1_ou_C2": 0.202,
+  "F_dt": 0.064
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 3,
+  "F_C2": 0.888,
+  "F_C1_ou_C2": 0.898,
+  "F_dt": 0.716
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 1000,
+  "graine": 3,
+  "F_C2": 0.225,
+  "F_C1_ou_C2": 0.228,
+  "F_dt": 0.055
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 0,
+  "F_C2": 0.883,
+  "F_C1_ou_C2": 0.893,
+  "F_dt": 0.7505
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 0,
+  "F_C2": 0.242,
+  "F_C1_ou_C2": 0.2465,
+  "F_dt": 0.0545
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 1,
+  "F_C2": 0.8985,
+  "F_C1_ou_C2": 0.906,
+  "F_dt": 0.7795
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 1,
+  "F_C2": 0.237,
+  "F_C1_ou_C2": 0.24,
+  "F_dt": 0.0495
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 2,
+  "F_C2": 0.888,
+  "F_C1_ou_C2": 0.898,
+  "F_dt": 0.757
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 2,
+  "F_C2": 0.2335,
+  "F_C1_ou_C2": 0.239,
+  "F_dt": 0.0575
+ },
+ {
+  "modele": "blob",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 3,
+  "F_C2": 0.896,
+  "F_C1_ou_C2": 0.903,
+  "F_dt": 0.753
+ },
+ {
+  "modele": "rgg",
+  "kappa": 14.0,
+  "N": 2000,
+  "graine": 3,
+  "F_C2": 0.22,
+  "F_C1_ou_C2": 0.224,
+  "F_dt": 0.047
+ }
+]

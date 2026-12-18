@@ -3,8 +3,8 @@
  "author": "Rudolphe Mirante",
  "orcid": "0009-0001-0990-7122",
  "doi": "10.5281/zenodo.23188586",
- "version": "1.20",
- "updated": "2026-12-11",
+ "version": "1.21",
+ "updated": "2026-12-18",
  "status": {
   "toe_demonstrated": false,
   "physical_gates_passed": "0/7",
@@ -824,6 +824,34 @@
     "RO-08"
    ],
    "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/62",
+   "path_step": "P1",
+   "state": "en cours",
+   "history": [
+    {
+     "date": "2026-12-18",
+     "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/66",
+     "by": "pilote IA du laboratoire (Claude, Anthropic)",
+     "result": "[T] élémentaire : (C3) sur toutes les arêtes de v ⇒ link de degré minimum ≥ 3, donc d_v ≥ 4 et t_v ≥ ⌈3d_v/2⌉ ; optimal sommet par sommet (tout couple (d, t) au-dessus est réalisable) ; [M] critère déposé d'avance (#62), configurations de m21_borne.py : à κ = 14, la part F_dt des sommets avec 2t_v < 3d_v va de 0,668 à 0,804 dans les 8 configurations du Blob (observé 0,97), le lemme moyenne–Gini sur r_v = 2t_v/d_v ne force que 0,235 à 0,306 ; P1, P2, P3 vérifiées ; 17 à 31 % des violateurs ont un link de degré moyen ≥ 3",
+     "effect": "livrable proposé (statistique explicite : la loi jointe (d_v, t_v), > 0,5 sur 8/8 à κ = 14), à valider par une personne ; statistique locale, sans exclusion nouvelle par rapport au comptage direct ; DEFI-M22 en cours ; DEFI-M23 ouvert ; aucun changement de statut",
+     "result_en": "[T] elementary: (C3) on all edges at v ⇒ link of minimum degree ≥ 3, hence d_v ≥ 4 and t_v ≥ ⌈3d_v/2⌉; optimal vertex by vertex (every pair (d, t) above is realisable); [M] criterion filed in advance (#62), m21_borne.py configurations: at κ = 14 the fraction F_dt of vertices with 2t_v < 3d_v ranges from 0.668 to 0.804 over the 8 Blob configurations (observed 0.97), the mean–Gini lemma on r_v = 2t_v/d_v forces only 0.235 to 0.306; P1, P2, P3 hold; 17 to 31 % of violators have a link of mean degree ≥ 3",
+     "effect_en": "deliverable proposed (explicit statistic: the joint law of (d_v, t_v), > 0.5 on 8/8 at κ = 14), to be validated by a person; local statistic, no new exclusion beyond direct counting; DEFI-M22 in progress; DEFI-M23 opened; no status change"
+    }
+   ],
+   "derived": [
+    "DEFI-M23"
+   ]
+  },
+  {
+   "code": "DEFI-M23",
+   "level": 2,
+   "statement_fr": "Le coût minimal pour donner à tout link un degré minimum 3 (RO-08). DEFI-M22 a démontré qu'un sommet dont toutes les arêtes vérifient (C3) a t_v ≥ ⌈3d_v/2⌉ et mesuré qu'à κ = 14, 67 à 80 % des sommets du Blob sont sous ce seuil (contributions/DEFI-M22_pilote-ia/NOTE.md). Combien de triangles faut-il créer, et d'arêtes changer au minimum, pour que tous les links aient un degré minimum ≥ 3 ? D = Σ_v max(0, ⌈3d_v/2⌉ − t_v) minore-t-elle ce coût à un facteur démontré près, et quelle est la limite de D/N quand N croît ?",
+   "statement_en": "The minimum cost to give every link minimum degree 3 (RO-08). DEFI-M22 proved that a vertex whose edges all satisfy (C3) has t_v ≥ ⌈3d_v/2⌉ and measured that at κ = 14, 67 to 80 % of Blob vertices fall below it (contributions/DEFI-M22_pilote-ia/NOTE_EN.md). What is the minimum number of triangles to create, and of edge changes, so that every link has minimum degree ≥ 3? Does D = Σ_v max(0, ⌈3d_v/2⌉ − t_v) bound this cost up to a proven factor, and what is the limit of D/N as N grows?",
+   "deliverable_fr": "Une borne inférieure démontrée du nombre de changements d'arêtes vers un graphe vérifiant (C3) partout, fonction de la loi jointe (d_v, t_v), appliquée aux configurations de m22_loi_jointe.py ; ou une construction explicite atteignant un coût mesuré, comparée à la borne ; critère déposé publiquement avant la mesure.",
+   "deliverable_en": "A proven lower bound on the number of edge changes towards a graph satisfying (C3) everywhere, as a function of the joint law of (d_v, t_v), applied to the configurations of m22_loi_jointe.py; or an explicit construction reaching a measured cost, compared with the bound; criterion publicly filed before the measurement.",
+   "open_research": [
+    "RO-08"
+   ],
+   "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/65",
    "path_step": "P1",
    "state": "ouvert",
    "history": [],
