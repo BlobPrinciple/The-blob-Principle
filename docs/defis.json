@@ -3,8 +3,8 @@
  "author": "Rudolphe Mirante",
  "orcid": "0009-0001-0990-7122",
  "doi": "10.5281/zenodo.23188586",
- "version": "1.21",
- "updated": "2026-12-18",
+ "version": "1.22",
+ "updated": "2026-12-25",
  "status": {
   "toe_demonstrated": false,
   "physical_gates_passed": "0/7",
@@ -852,6 +852,34 @@
     "RO-08"
    ],
    "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/65",
+   "path_step": "P1",
+   "state": "en cours",
+   "history": [
+    {
+     "date": "2026-12-25",
+     "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/68",
+     "by": "pilote IA du laboratoire (Claude, Anthropic)",
+     "result": "[T] élémentaire : borne de pavage K ≥ ½ Σ demandes (couplage de poids maximal ; sommet de degré < 4 : 4 − d_v, arête violant (C3) : 1) ; un retrait réduit D d'au plus 4, un ajout à c voisins communs d'au plus max(0, 3c − 2), donc |E Δ E′| ≥ D/(3Δ(G′) − 5), et une famille où K = 1 et D = 2⌈m/2⌉ (aucun facteur indépendant de Δ) ; 4 pivots reliés à tous donnent (C1) et (C3), K ≤ 4(N − 4) + 6 ; [M] critère déposé d'avance (#65), configurations de m22_loi_jointe.py : pour le Blob 0,25 ≤ K/N ≤ 3,94 à κ = 6,6 ; 10 ; 14 (RGG à κ = 14 : borne inférieure 0,086 à 0,097·N) ; borne combinée par D 0,026 à 0,056·N ; P1 vérifiée, P2 et P3 réfutées",
+     "effect": "livrable proposé (borne inférieure démontrée et construction explicite, comparées), à valider par une personne ; encadrement large (facteur 10 à 45) ; DEFI-M23 en cours ; DEFI-M24 ouvert ; aucun changement de statut",
+     "result_en": "[T] elementary: packing bound K ≥ ½ Σ demands (maximum-weight matching; vertex of degree < 4: 4 − d_v, (C3)-violating edge: 1); a removal lowers D by at most 4, an addition with c common neighbours by at most max(0, 3c − 2), hence |E Δ E′| ≥ D/(3Δ(G′) − 5), and a family with K = 1 and D = 2⌈m/2⌉ (no factor independent of Δ); 4 pivots joined to all give (C1) and (C3), K ≤ 4(N − 4) + 6; [M] criterion filed in advance (#65), m22_loi_jointe.py configurations: for the Blob 0.25 ≤ K/N ≤ 3.94 at κ = 6.6, 10, 14 (RGG at κ = 14: lower bound 0.086 to 0.097·N); combined bound via D 0.026 to 0.056·N; P1 holds, P2 and P3 refuted",
+     "effect_en": "deliverable proposed (proven lower bound and explicit construction, compared), to be validated by a person; wide bracket (factor 10 to 45); DEFI-M23 in progress; DEFI-M24 opened; no status change"
+    }
+   ],
+   "derived": [
+    "DEFI-M24"
+   ]
+  },
+  {
+   "code": "DEFI-M24",
+   "level": 2,
+   "statement_fr": "Resserrer l'encadrement du coût vers (C1) et (C3) (RO-08). DEFI-M23 a montré que, pour le Blob, le nombre minimal K de changements d'arêtes vers (C1) et (C3) partout vérifie 0,25·N ≤ K ≤ 3,94·N (contributions/DEFI-M23_pilote-ia/NOTE.md) ; la borne inférieure (pavage par un couplage) est plafonnée par construction (0,26 à 0,45·N selon κ) et la borne supérieure relie 4 pivots à tous les sommets (degré final N − 1). Une borne inférieure démontrée peut-elle dépasser ce plafond, ou une construction locale de degré final borné atteindre un coût mesuré bien inférieur à 3,94·N ?",
+   "statement_en": "Tighten the bracket on the cost towards (C1) and (C3) (RO-08). DEFI-M23 showed that for the Blob the minimum number K of edge changes towards (C1) and (C3) everywhere satisfies 0.25·N ≤ K ≤ 3.94·N (contributions/DEFI-M23_pilote-ia/NOTE_EN.md); the lower bound (matching packing) is capped by construction (0.26 to 0.45·N depending on κ) and the upper bound joins 4 pivots to every vertex (final degree N − 1). Can a proven lower bound exceed that ceiling, or a local construction with bounded final degree reach a measured cost well below 3.94·N?",
+   "deliverable_fr": "Une borne inférieure démontrée de K strictement supérieure à ½(⌊N/2⌋ + Σ_v max(0, 4 − d_v)) sur au moins une configuration du Blob, ou une construction explicite de degré final borné, vérifiée, avec son coût mesuré et comparé à 3,94·N ; critère déposé publiquement avant la mesure.",
+   "deliverable_en": "A proven lower bound on K strictly above ½(⌊N/2⌋ + Σ_v max(0, 4 − d_v)) on at least one Blob configuration, or an explicit verified construction with bounded final degree, its cost measured and compared with 3.94·N; criterion publicly filed before the measurement.",
+   "open_research": [
+    "RO-08"
+   ],
+   "issue": "https://github.com/BlobPrinciple/The-blob-Principle/issues/67",
    "path_step": "P1",
    "state": "ouvert",
    "history": [],

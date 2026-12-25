@@ -1,0 +1,9 @@
+κ= 6.6 blob LB_N=[0.363 ; 0.374] D_N=[4.726 ; 5.162] UB_N=[3.823 ; 3.937] UB_sur_LB=[10.328 ; 10.796] Walkup_N=[0.690 ; 0.695] B2_combinee_N=[0.038 ; 0.056] plafond_B1_N=[0.437 ; 0.454] UB_ok=True couplage/N=[0.611 ; 0.621]
+κ= 6.6 rgg  LB_N=[0.266 ; 0.282] D_N=[1.598 ; 1.746] UB_N=[3.919 ; 3.963] UB_sur_LB=[13.873 ; 14.891] Walkup_N=[0.690 ; 0.695] B2_combinee_N=[0.029 ; 0.039] plafond_B1_N=[0.350 ; 0.372] UB_ok=True couplage/N=[0.460 ; 0.473]
+κ=10.0 blob LB_N=[0.269 ; 0.286] D_N=[5.604 ; 6.242] UB_N=[3.788 ; 3.912] UB_sur_LB=[13.504 ; 14.462] Walkup_N=[0.000 ; 0.000] B2_combinee_N=[0.036 ; 0.047] plafond_B1_N=[0.290 ; 0.315] UB_ok=True couplage/N=[0.520 ; 0.533]
+κ=10.0 rgg  LB_N=[0.157 ; 0.170] D_N=[0.513 ; 0.618] UB_N=[3.892 ; 3.953] UB_sur_LB=[22.894 ; 24.990] Walkup_N=[0.000 ; 0.000] B2_combinee_N=[0.007 ; 0.009] plafond_B1_N=[0.269 ; 0.286] UB_ok=True couplage/N=[0.300 ; 0.317]
+κ=14.0 blob LB_N=[0.251 ; 0.257] D_N=[3.876 ; 5.647] UB_N=[3.747 ; 3.885] UB_sur_LB=[14.793 ; 15.360] Walkup_N=[0.000 ; 0.000] B2_combinee_N=[0.026 ; 0.031] plafond_B1_N=[0.263 ; 0.271] UB_ok=True couplage/N=[0.493 ; 0.502]
+κ=14.0 rgg  LB_N=[0.086 ; 0.097] D_N=[0.100 ; 0.164] UB_N=[3.863 ; 3.942] UB_sur_LB=[40.713 ; 44.763] Walkup_N=[0.000 ; 0.000] B2_combinee_N=[0.001 ; 0.002] plafond_B1_N=[0.253 ; 0.261] UB_ok=True couplage/N=[0.166 ; 0.187]
+P1 (LB/N >= 0,15, Blob) : 24/24 -> vérifiée
+P2 (D/N >= 5 à κ = 14, Blob) : 6/8 -> réfutée
+P3 (UB/LB <= 20, 48 configurations) : 32/48 -> réfutée
